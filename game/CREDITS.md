@@ -2,7 +2,7 @@
 A free fan-size game made for one person and whoever they hand their phone to. A side story, not part of the novel. Ami, Juni, their faces and their world belong to the author of Hightale. The paintings are not free to reuse.
 
 # People, beasts and moving pictures
-Ami, Juni and everybody they meet are built from the Universal LPC character parts (github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator), recoloured, reshaped and combined. Drawn by Ahmad3366, Benjamin K. Smith (BenCreating), Durrani, Eliza Wyatt (ElizaWy), Evert, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Mandi Paugh, Manuel Riecke (MrBeast), Matthew Krohn (makrohn), MuffinElZangano, Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), TheraHedwig, bluecarrot16.
+Ami, Juni and everybody they meet are built from the Universal LPC character parts (github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator), recoloured, reshaped and combined. Drawn by Ahmad3366, Benjamin K. Smith (BenCreating), Durrani, Eliza Wyatt (ElizaWy), Evert, thecilekli, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Mandi Paugh, Manuel Riecke (MrBeast), Matthew Krohn (makrohn), MuffinElZangano, Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), TheraHedwig, bluecarrot16.
 Bear, fox, deer, rat and shark: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
 Wolf: Stephen Challener (Redshrike) and William.Thompsonj. CC-BY 3.0. opengameart.org/content/lpc-wolf-animation
 Birds, and Ami's owl which is painted over one: bluecarrot16, commissioned by castelonia. opengameart.org/content/lpc-birds
@@ -60,3 +60,7 @@ opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-ba
 opengameart.org/content/lpc-wings-new-animations
 opengameart.org/content/puck-overland
 opengameart.org/content/ulpc-expanded-expressions
+opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more
+opengameart.org/content/lpc-expanded-hats-facial-helmets
+opengameart.org/content/lpc-long-straight-hair-with-12-colors
+opengameart.org/content/lpc-roman-armor

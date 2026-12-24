@@ -62,6 +62,11 @@ NP.update({
  'auctioneer':dict(b='male',head='male',skin='light',hair='messy1/adult',hc='#e6e2ea',mask=GILT,parts=[(BT+'male','#201018'),('legs/pants/male','#2c1420'),(LS+'male','#9a2436')]),
  'hanne':dict(b='female',head='female_elderly',skin='amber',hair='braid/adult',hc='#e4ddd6',parts=[(BT+'thin','#4a3a34'),(SK,'#4a6a5a'),(LS+'female','#c9a26a')]),
 })
+NP.update({
+ 'ottoline':dict(b='female',head='female_elderly',skin='brown',hair='curly_short/adult',hc='#d8d4dc',parts=[(BT+'thin','#2c2430'),('legs/pants/thin','#3a3a54'),(LS+'female','#3c5a94')]),
+ 'bess':dict(b='female',head='female_elderly',skin='light',hair='long_straight/adult',hc='#f0ece6',parts=[(SK,'#cfd4e8'),(LS+'female','#e4e6f2')]),
+ 'longnight':dict(b='male',head='male',skin=['#05060f','#0a0c1c','#10142c','#171c3c','#222a54','#8fa0ff'],hair='messy1/adult',hc='#0c0c18',hood='#141838',mask=['#05060f','#0a0c1c','#10142c','#171c3c','#222a54','#8fa0ff'],parts=[(BT+'male','#0a0c1c'),('legs/pants/male','#0e1128'),(LS+'male','#161a3e')]),
+})
 def npcs():
     M={}; ims=[]; y=x=top=0
     for k,v in NP.items():
