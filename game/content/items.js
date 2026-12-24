@@ -12,7 +12,7 @@ export const ITEMS = {
   badpie: { name: "Bess's pie", icon: 'i_badpie', key: true, note: 'Grey. It has a radish in it. It has taken three attempts to get it this bad.' },
   whistle: { name: 'A tin whistle', icon: 'chest', key: true, note: 'Sixteen years under the sea. It sounds like a duck being brave.' },
   ring: { name: "Linnet's ring", icon: 'f_yellow', key: true, note: 'Plain silver, worn thin on one side by a thumb.' },
-  pearl: { name: 'The one-breath pearl', icon: 'i_egg', key: true, note: 'Holds one breath, about an hour. Passes from mouth to mouth. No other way has been tried.' },
+  pearl: { name: 'The one-breath pearl', icon: 'shell', key: true, note: 'Holds one breath, about an hour. Passes from mouth to mouth. No other way has been tried.' },
   letters: { name: "Pella's letters", icon: 'w_white', key: true, note: 'Three letters. Two are bills. One smells of soap.' },
 };
 // "3 carrots", "2 trout", "1 radish"

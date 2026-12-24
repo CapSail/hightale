@@ -1,9 +1,9 @@
 // The walkable world. Maps are built by small painters so new places are quick to make.
 import { G, IMG, J, person, frames, hash, clamp, lerp, ok, save, snd, music, $, el, DIR, note } from './core.js';
 const T = 32; export const MAPS = {};
-const SOLID = { house1: [6, 4], house2: [4, 3], house3: [5, 3], mushhouse: [2, 1], granny: [6, 3], granny_sick: [6, 3], granny_mid: [6, 3], well: [2, 2], stall: [3, 2], bed: [2, 2], bedred: [2, 2], table: [3, 1], longtable: [9, 1], hearth: [3, 1], barrels: [2, 1], trough: [2, 1], logs: [2, 1], books: [3, 1], drawers: [4, 1], desk: [2, 1], bench: [3, 1], sacks: [2, 1], grain: [2, 1], crateveg: [3, 1], cratefruit: [4, 1], rockbig: [2, 1], wolfstone: [2, 1], grave: [3, 1], hay: [2, 2], board: [2, 1], fence: [3, 1], fencev: [1, 3] };
-const SOFT = new Set(['rug', 'bridge', 'dock', 'shade', 'lily', 'lilypink', 'embers', 'reedlow', 'fern', ...['white', 'pink', 'red', 'blue', 'violet', 'yellow', 'orange'].flatMap((c) => ['f_' + c, 'w_' + c]), 'papers', 'papers2', 'shell', 'shells', 'crab', 'shroomred', 'shroombrown', 'shroomwhite']);
-const FLAT = new Set(['rug', 'dock', 'shade', 'lily', 'lilypink', 'embers', 'bridge']);
+const SOLID = { house1: [6, 4], house2: [4, 3], house3: [5, 3], mushhouse: [2, 1], granny: [6, 3], granny_sick: [6, 3], granny_mid: [6, 3], well: [2, 2], stall: [3, 2], bed: [2, 2], bedred: [2, 2], table: [3, 1], longtable: [9, 1], hearth: [3, 1], barrels: [2, 1], trough: [2, 1], logs: [2, 1], books: [3, 1], drawers: [4, 1], desk: [2, 1], bench: [3, 1], sacks: [2, 1], grain: [2, 1], crateveg: [3, 1], cratefruit: [4, 1], rockbig: [2, 1], wolfstone: [2, 1], grave: [3, 1], hay: [2, 2], board: [2, 1], fence: [3, 1], fencev: [1, 3], cellar: [3, 2], coop: [2, 2], stairs: [1, 2], drawers3: [3, 1], cavemouth: [3, 1], planks: [3, 1] };
+const SOFT = new Set(['roots', 'roots2', 'hatch', 'ladder', 'rug', 'bridge', 'dock', 'shade', 'lily', 'lilypink', 'embers', 'reedlow', 'fern', ...['white', 'pink', 'red', 'blue', 'violet', 'yellow', 'orange'].flatMap((c) => ['f_' + c, 'w_' + c]), 'papers', 'papers2', 'shell', 'shells', 'crab', 'shroomred', 'shroombrown', 'shroomwhite']);
+const FLAT = new Set(['roots', 'roots2', 'hatch', 'rug', 'dock', 'shade', 'lily', 'lilypink', 'embers', 'bridge']);
 export function map(id, o, paint) {
   const { w, h } = o, c = Array.from({ length: h }, () => Array(w).fill(o.fill || '#')); const m = { id, props: [], npcs: [], spots: [], exits: [], foes: [], lights: [], ...o, c };
   const P = painter(m); paint(P, m); m.build = () => finish(m); MAPS[id] = m; return m;
@@ -11,7 +11,7 @@ export function map(id, o, paint) {
 // a later adventure can carve new ground into an old map, and put things there. Must run before anybody has walked in.
 export function extend(id, fn) { const m = MAPS[id]; fn(painter(m), m); m.built = false; m.ground = null; }
 function painter(m) {
-  const { w, h, c, id } = m; const put = (x, y, v) => { x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < w && y < h) c[y][x] = v; };
+  const { w, h, c, id } = m; const put = (x, y, v) => { x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < w && y < h && !(v === '.' && c[y][x] === ',')) c[y][x] = v; }; // a clearing never wipes out a path that is already there
   const P = {
     clear: (x, y, rx, ry = rx, v = '.') => { for (let j = Math.floor(y - ry - 1); j <= y + ry + 1; j++) for (let i = Math.floor(x - rx - 1); i <= x + rx + 1; i++) if (((i - x) / rx) ** 2 + ((j - y) / ry) ** 2 < 0.86 + hash(i, j, w) * 0.3) put(i, j, v); },
     water: (x, y, rx, ry) => P.clear(x, y, rx, ry, '~'),
@@ -28,8 +28,14 @@ function painter(m) {
   };
   return P;
 }
+// no one-tile slivers: grass caught between two bits of path becomes path, and water too thin to have two banks becomes grass
+function tidy({ w, h, c }) {
+  const at = (x, y) => c[clamp(y, 0, h - 1)][clamp(x, 0, w - 1)], wet = (x, y) => at(x, y) === '~' || at(x, y) === 's';
+  for (let n = 0; n < 2; n++) { const l = []; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (c[y][x] === '.' && ((at(x - 1, y) === ',' && at(x + 1, y) === ',') || (at(x, y - 1) === ',' && at(x, y + 1) === ','))) l.push([x, y]); for (const [x, y] of l) c[y][x] = ','; }
+  const l = []; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (c[y][x] === '~' && ![[0, 0], [-1, 0], [0, -1], [-1, -1]].some(([a, b]) => wet(x + a, y + b) && wet(x + a + 1, y + b) && wet(x + a, y + b + 1) && wet(x + a + 1, y + b + 1))) l.push([x, y]); for (const [x, y] of l) c[y][x] = '.';
+}
 function finish(m) { // work out what blocks, and where trees stand
-  const { w, h, c } = m; m.block = Array.from({ length: h }, (_, y) => Array.from({ length: w }, (_, x) => c[y][x] === '#' || c[y][x] === '~')); m.auto = []; const open = (x, y) => c[y]?.[x] !== undefined && c[y][x] !== '#';
+  const { w, h, c } = m; if (!m.indoors) tidy(m); m.block = Array.from({ length: h }, (_, y) => Array.from({ length: w }, (_, x) => c[y][x] === '#' || c[y][x] === '~')); m.auto = []; const open = (x, y) => c[y]?.[x] !== undefined && c[y][x] !== '#';
   if (!m.indoors) { const set = m.trees || (m.season === 'spring' ? ['oak', 'oak', 'blossom'] : ['dark', 'dark', 'pine']); for (let y = 0; y < h + 2; y++) for (let x = -1; x <= w; x++) { const v = y >= h ? c[h - 1][clamp(x, 0, w - 1)] : x < 0 || x >= w ? c[y][clamp(x, 0, w - 1)] : c[y][x]; if (v !== '#') continue; const south = [1, 2, 3].some((k) => [-1, 0, 1].some((i) => open(x + i, y - k))); if (south) { if (open(x, y - 1) || open(x - 1, y - 1) || open(x + 1, y - 1) || open(x - 1, y) || open(x + 1, y) || (x + y) % 2 === 0) m.auto.push({ n: hash(x, y, 9) < 0.72 ? 'bush' : 'shrub', x, y, auto: true }); continue; } if ((x + (y % 2)) % 2 === 0) m.auto.push({ n: set[Math.floor(hash(x, y, 3) * set.length)], x, y, auto: true }); else if (open(x, y + 1) || open(x, y - 1) || open(x - 1, y) || open(x + 1, y)) m.auto.push({ n: hash(x, y, 9) < 0.6 ? 'bush' : 'shrub', x, y, auto: true }); } }
   const spread = (p) => { if (SOFT.has(p.n) || p.soft) return; const [a, b] = SOLID[p.n] || [1, 1], x0 = Math.round(p.x - (a - 1) / 2), y0 = p.y - b + 1; for (let j = 0; j < b; j++) for (let i = 0; i < a; i++) if (m.block[y0 + j]?.[x0 + i] !== undefined) m.block[y0 + j][x0 + i] = true; };
   for (const p of m.props) { if (p.n === 'bridge') { for (const i of [-1, 0, 1]) { if (m.block[p.y]?.[p.x + i] !== undefined) { m.block[p.y][p.x + i] = false; } } } if (p.n === 'dock') for (let j = 0; j < 2; j++) for (const i of [-1, 0, 1]) if (m.block[p.y - j]?.[p.x + i] !== undefined) m.block[p.y - j][p.x + i] = false; }
@@ -55,7 +61,7 @@ function paintGround(m) {
   const img = IMG[m.season || 'summer'], dirt = (x, y) => at(x, y) === ',', wat = (x, y) => at(x, y) === '~' || at(x, y) === 's', grass = (x, y) => !dirt(x, y);
   for (let y = 0; y < m.h; y++) for (let x = 0; x < m.w; x++) {
     if (dirt(x, y)) { const r = hash(x, y); g.drawImage(img, (3 + Math.floor(r * 3)) * 32, (r > 0.85 ? 4 : 3) * 32, 32, 32, x * T, y * T, T, T); continue; }
-    if (wat(x, y)) { quad(g, img, 3, 10, [3, 13], x, y, wat); if (wat(x, y - 1) && wat(x, y + 1) && wat(x - 1, y) && wat(x + 1, y) && [[-1, -1], [1, -1], [-1, 1], [1, 1]].every(([a, b]) => wat(x + a, y + b))) g.drawImage(img, 12 * 32 + Math.floor(hash(x, y) * 4) * 32, (hash(y, x) > 0.8 ? 16 : 17) * 32 * 1, 32, 32, x * T, y * T, T, T); continue; }
+    if (wat(x, y)) { g.drawImage(img, 384, 512, 32, 32, x * T, y * T, T, T); if (m.beach) quad(g, img, 10, 20, [13, 20], x, y, wat); else quad(g, img, 3, 10, [3, 13], x, y, wat); if (wat(x, y - 1) && wat(x, y + 1) && wat(x - 1, y) && wat(x + 1, y) && [[-1, -1], [1, -1], [-1, 1], [1, 1]].every(([a, b]) => wat(x + a, y + b))) g.drawImage(img, 12 * 32 + Math.floor(hash(x, y) * 4) * 32, (hash(y, x) > 0.8 ? 16 : 17) * 32 * 1, 32, 32, x * T, y * T, T, T); continue; }
     const r = hash(x, y, 5); g.drawImage(img, 3 * 32, 3 * 32, 32, 32, x * T, y * T, T, T); quad(g, img, 0, 0, [0, 6], x, y, grass); if (grass(x, y - 1) && grass(x, y + 1) && grass(x - 1, y) && grass(x + 1, y) && r > 0.55) g.drawImage(img, (3 + Math.floor(hash(y, x, 2) * 3)) * 32, (r > 0.8 ? 1 : 2) * 32, 32, 32, x * T, y * T, T, T);
   }
   if (m.sky && (m.night || noMoon())) { // night, and the moon if there is one

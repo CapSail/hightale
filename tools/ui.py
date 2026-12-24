@@ -10,8 +10,7 @@ for n,f in dict(orchard='Juni Tends the Orchard',ami='Ami Looking Right',junicup
     i=Image.open(G+f+' - Soft Oil.png').convert('RGB'); i.thumbnail((900,1300),Image.LANCZOS); i.save(A+f'c_{n}.webp',quality=84)
 B='D:/_work/Drakehold/Novel/10 Legacy/Before the new Ami face and Juni curves (Dec 11) - Local Only/' # red-haired Juni only; feet cropped off, the toes are soft
 for n,f,b in(('dusk','Juni and Ami/Juni and Ami - Under the Lanterns.png',(0,0,896,1130)),('pear','Juni and Ami/Juni and Ami - Pear for Two.png',(0,130,896,1030)),('cider','Juni/Juni - Cider Toast.png',(0,0,880,1328))): Image.open(B+f).convert('RGB').crop(b).save(A+f'c_{n}.webp',quality=86)
-i=Image.open(G+'Juni and Ami Under Lanterns - Soft Oil.png').convert('RGB').crop((130,60,1010,940))
-for s in (192,512): i.resize((s,s),Image.LANCZOS).save(R+f'game/icon{s}.png')
+# the app icon is made by tools/icon.py
 os.makedirs(R+'game/fonts',exist_ok=True)
 for s,d in (('Alegreya_wght','alegreya'),('Alegreya-Italic_wght','alegreya-i'),('Jersey15-Regular','jersey')): subprocess.check_call([sys.executable,'-m','fontTools.subset',R+f'vendor/fonts/{s}.ttf','--unicodes=U+0020-007E,U+00A0-00FF,U+2013,U+2014,U+2018-201D,U+2022,U+2026,U+2192,U+2190','--flavor=woff',f'--output-file={R}game/fonts/{d}.woff'])
 shutil.copytree('D:/_work/LittleHeroes/snd',R+'game/snd',dirs_exist_ok=True); print({f:os.path.getsize(A+f)//1024 for f in os.listdir(A)},[os.path.getsize(R+'game/fonts/'+f)//1024 for f in os.listdir(R+'game/fonts')])

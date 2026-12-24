@@ -23,7 +23,7 @@ for n,f,a in [('bed',F+'Beds/Beds, Double C.png',(8,12,2,2)),('bedred',F+'Beds/B
 for i in range(4): add(f'fire{i}',cut(S+'Fire, Camp.png',i,1,1,1),False); add(f'pot{i}',cut(F+'Cauldron.png',0,1+i,1,1),False)
 add('embers',cut(S+'Fire, Camp.png',0,0,1,1),False)
 CB=F+'Cabinet.png'; SF=S+'Food/Seafood A.png'
-for n,f,a in [('books',CB,(2,2.95,3,2.35)),('drawers',CB,(0,0,4,2.35)),('desk',F+'Desk, Office.png',(4,2.4,2,1.4)),('bench',F+'Shelf.png',(0,.2,3,.85)),('papers',S+'Loose Paper.png',(0,2,1,1)),('papers2',S+'Loose Paper.png',(2,2,1,1)),('shell',SF,(9,0,1,1)),('shells',SF,(10,0,1,1)),('crab',SF,(11,0,1,1)),*[(f'fish{i}',SF,(c,0,1,1)) for i,c in enumerate((1,3,4,5))]]: add(n,cut(f,*a))
+for n,f,a in [('books',CB,(2,3.05,3,2.25)),('drawers',CB,(0,0,4,2.35)),('drawers3',CB,(1,0,3,2.35)),('desk',F+'Desk, Office.png',(4,2.4,2,1.4)),('bench',F+'Shelf.png',(0,.2,3,.85)),('papers',S+'Loose Paper.png',(0,2,1,1)),('papers2',S+'Loose Paper.png',(2,2,1,1)),('shell',SF,(9,0,1,1)),('shells',SF,(10,0,1,1)),('crab',SF,(11,0,1,1)),*[(f'fish{i}',SF,(c,0,1,1)) for i,c in enumerate((1,3,4,5))]]: add(n,cut(f,*a))
 # for the Long Table: kitchen things, fish, suppers
 BB=S+'Food/Bread B.png'; ME=S+'Food/Meals.png'
 for n,f,a in [('clock',F+'Clock, Grandfather.png',(0,0,1,3)),('planter',F+'Planter.png',(0,1,1,2)),('ladder',F+'Ladder.png',(0,0,1,3)),('mirror',F+'Mirror, Standing.png',(0,0,2,2)),('picture',E+'Objects/Wall Items/Paintings, Landscape.png',(0,3,2.6,1)),('candle',S+'Lighting, Table.png',(4,0,1,1)),('bucket',S+'Buckets.png',(0,0,1,1)),('vase',S+'Flowers.png',(0,2,1,1)),
@@ -70,6 +70,28 @@ for _f,_l in {'Food/Vegetables C':dict(i_pear=(3,6),i_leek=(7,11),i_cabbage=(15,
 _s=im(T+'tilled_soil.png').crop((10,6,88,87)); _o=Image.new('RGBA',(46,42)); _w,_h=_s.size
 for _x,_y,_q in ((0,0,(0,0,23,21)),(23,0,(_w-23,0,_w,21)),(0,21,(0,_h-21,23,_h)),(23,21,(_w-23,_h-21,_w,_h))): _o.paste(_s.crop(_q),(_x,_y))
 P['soil']=_o; _a=_o.getchannel('A'); _d=ImageEnhance.Brightness(ImageEnhance.Color(_o.convert('RGB')).enhance(.8)).enhance(.62).convert('RGBA'); _d.putalpha(_a); P['soilwet']=_d
+# doors, roots and small buildings, all put together from pack pieces (Dec 24, second polish)
+CL=T+'cliff_spring.png'
+def cellar():
+    W=112; top=cut(CL,5,6,2,2); mid=cut(CL,10,9,1,3); arch=cut(CL,6,9,1,3)
+    f=Image.new('RGBA',(W,64)); f.paste(top.crop((0,0,24,64)),(0,0)); [f.paste(top.crop((24,0,40,64)),(x,0)) for x in range(24,W-24,16)]; f.paste(top.crop((40,0,64,64)),(W-24,0))
+    lid=Image.new('RGBA',(W,44)); lid.paste(f.crop((0,0,W,24)),(0,0)); lid.paste(f.crop((0,44,W,64)),(0,24))
+    def low(i): o=Image.new('RGBA',(32,64)); o.paste(i.crop((0,4,32,36)),(0,0)); o.paste(i.crop((0,64,32,96)),(0,32)); return o
+    wall=Image.new('RGBA',(W,64)); [wall.paste(low(mid),(x,0)) for x in range(0,W,32)]; wall.paste(low(arch),(40,0))
+    o=Image.new('RGBA',(W,106)); o.alpha_composite(wall,(0,42)); o.alpha_composite(lid)
+    a=np.array(o); 
+    for q,n in enumerate((10,7,5,4,3,2,2,1,1)): a[q,:n]=0; a[q,W-n:]=0 # soft shoulders
+    o=Image.fromarray(a); door=cut(ST+'Doors/32x48px Doors/12 Panel Door A.png',9,0,1,2); door=door.crop(door.getbbox()); o.alpha_composite(door,(71,106-door.height-3)); return o
+P['cellar']=cellar()
+def roots(flip=False,h=93): # a bare tree, upside down, coming out of a crack
+    b=P['bare'].transpose(Image.FLIP_TOP_BOTTOM); b=b.crop((0,b.height-h,b.width,b.height)); b=b.transpose(Image.FLIP_LEFT_RIGHT) if flip else b
+    k=np.array(cut(CR,8,11,1,1)); k[...,3]=np.where(k[...,:3].max(axis=2)<34,255,0); k=Image.fromarray(k); o=Image.new('RGBA',(b.width,h+10)); o.alpha_composite(k,(b.width//2-17,0)); o.alpha_composite(b.crop((0,0,b.width,h)),(0,10)); return o
+P['roots']=roots(); P['roots2']=roots(True,82)
+add('stairs',cut(ST+'Stairs/Wood Interior Stairs A.png',1,8,1,3)); add('hatch',cut(CR,14,9,1,1)); add('planks',cut(S+'Lumber.png',0,2,4,1))
+_b=cut(F+'Crate.png',2,2,1,1); _b=_b.crop(_b.getbbox()); _o=Image.new('RGBA',(_b.width,_b.height+15)); _o.alpha_composite(_b,(0,15)); _o.alpha_composite(_b,(0,0)); P['hive']=_o
+_r=cut(ST+'Roofing/Gable Shingle Roof A.png',17,14,2,1); _r=_r.crop(_r.getbbox()); _pl=im(F+'Table, Rough Wood.png').crop((0,20,86,60)); _bb=_pl.getbbox(); _pl=_pl.crop((_bb[0]+2,_bb[1]+1,_bb[0]+66,_bb[1]+23)); _s=cut(F+'Trough.png',2,6,2,.62); _s=_s.crop(_s.getbbox())
+_o=Image.new('RGBA',(68,84)); _po=P['ladder'].crop((0,0,5,82)); [_o.alpha_composite(_po.crop((0,0,5,26)),(x,52)) for x in (4,59)]; _o.alpha_composite(_pl,(2,28)); _o.alpha_composite(_pl,(2,46)); _h=cut(CL,6,9,1,1).crop((3,8,29,32)); _o.alpha_composite(_h,(21,36)); _o.alpha_composite(_s.crop((0,0,_s.width,_s.height)),(34-_s.width//2,60)); [_o.paste(_r,(x,0),_r) for x in (0,4)]; P['coop']=_o.crop(_o.getbbox())
+_m=cut(O+'lpc-caves/caves.png',5,.22,3,2.1); _k=np.array(_m); _k[(_k[...,3]>0)&(_k[...,3]<250)]=(33,29,38,255); P['cavemouth']=Image.fromarray(_k)
 def pack():
     it=sorted(P.items(),key=lambda k:-k[1].height); W=1280;x=y=h=0;M={};L=[]
     for n,i in it:

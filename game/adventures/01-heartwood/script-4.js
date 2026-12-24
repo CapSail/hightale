@@ -61,6 +61,13 @@ ami.warm: No.
 : They leave a trail. One boot, one boot, an apron, a red dress over the back of the good chair. Ami gets as far as the bedpost, and is held up there for some time.
 juni.warm: I've been looking at the back of your neck since breakfast.
 ami.warm: I know. It's been very hard to chop onions.
+: It's a slow one. There's nothing to hurry for. The sun's still gold on the wall, and Ami watches it, and feels herself being taken up toward the top of something, one step and then one more, by somebody who knows every stair.
+: Near the top she hears a voice telling the whole empty house that it's close, oh, it's so close. It's hers.
+> flash #ffd9b0
+: Then the gold goes everywhere.
+> wait 700
+ami.look: ...It's not even dark.
+juni.warm: No.
 > cool
 : It gets dark eventually. Neither of them could tell you when.
 > set tired
@@ -123,7 +130,11 @@ juni.warm: And you call *me* loud.
 : It goes up against the dresser, for a while. All the plates chatter. Juni's got a knee between hers, and a hand in the small of her back under the red dress, and she's still keeping time, the wretch, five beats, slow, over and over.
 ami.look: Juni. If you hum *one more verse*...
 juni.warm: There's only the chorus left. It repeats.
+: Every fifth beat it climbs one stair, and stops there, and waits. Ami has never hated a number before. She hates four.
 : It repeats until Ami's forehead is down on her shoulder, and she's shaking, and she's making a noise that isn't in any key at all. Two plates and a gravy boat are lost. It was an ugly gravy boat.
+juni.warm: That was the big finish.
+ami.warm: It was *your* big finish, too. I felt it.
+juni: ...I hid it in the tune.
 > cool
 : The dance never does get finished. Bram, going by with a lantern, sees two shadows on the curtain turn into one. He goes home the long way round, whistling.
 > music map
@@ -159,9 +170,14 @@ ami: Only when I let it.
 juni.warm: I've got you. Go as high as you like. I'll be the bit that stays down.
 > hot
 : So she goes. Juni kisses her throat while the moon has hold of the rest of her, and gets her hands inside the red dress, on skin that's silver and shivering and hot as a stove. The pull comes in like a tide, each one further up than the last. Juni can feel where the next one will break, and she's waiting for it there, with her mouth.
+: The last one's the size of a hill. They can both see it coming. There's time to be a little bit frightened of it, and time to want it more than breath.
+ami.look: Juni. Hold me down.
+juni.look: No. You go up. I'm coming with you.
 ami: They'll hear me in the village...
 juni.warm: Then howl. They'll think it's wolves.
 : Ami does. All over the hills, a long way off, wolves answer.
+> flash #cfd8ff
+: And for as long as a held note there isn't any roof, or any hill, or any telling which of them is which. Then there's a slate in Ami's back, and Juni collapsed on top of her, laughing, with no bones left.
 > cool
 : They're up there until the dew comes. They lose the blanket. A slate comes off, and nobody goes to look for it until Thursday.
 > fade in 900
@@ -184,6 +200,10 @@ ami: You're clever. You'll think of something.
 : She does one ankle, and then the other. She takes the inside of the knee very seriously. Ami keeps hold of her half of the bed for as long as she can, which is about as far as the thigh.
 ami.look: All right. All right, you can have a side. Have *both* sides...
 juni.warm: No, no. You stay where you are. I'm very comfortable here.
+: Ami finds out what it's like to be wanted by somebody patient. It's dreadful. Three times she's right at the edge, with her toes curled and her eyes shut, and three times Juni stops to ask her if she's comfortable.
+ami.look: I'll give you the *house*.
+juni.warm: It's my house.
+: The fourth time, she doesn't ask.
 : She stays there until Ami has pulled every one of the new sheets off its corners, and has said a number of things in Wolf. Then Ami gets her breath back, and turns her over, and there's a use for the width of it after all.
 > cool
 : In the morning they find out that it's an excellent bed, and very well made, and that Hollister, who sold it to them, had been quite wrong about the slats.
@@ -215,6 +235,16 @@ juni.warm: I'm settled. Your turn.
 ami.warm: I'm not getting out of it.
 juni.warm: I noticed.
 : The thunder comes over the roof. Juni moves against her, slow and heavy, and keeps on, and every bang seems to come up through the floor and through both of them. Ami's got her heels in the small of Juni's back, and she's stopped being quiet. It's a good thing about the noise.
+: They've started counting, the way you do, from the flash to the bang. It's to see how far off it is. Four. Then three. It's getting closer. So is everything else.
+ami.look: Two...
+juni.look: Don't you dare go without me.
+> flash #cfe0ff
+> wait 500
+> shake 1
+> sound boom 0.3
+: *One.*
+> wait 700
+: Nobody in the whole Vale hears a thing but thunder.
 > cool
 : The storm goes over at about two. They miss it.
 > fade in 900
@@ -245,6 +275,11 @@ ami.look: You've done there.
 juni.warm: Have I? I'd better make sure.
 : Ami puts her head back on Juni's shoulder and holds on to the copper with both hands. The water starts to rock. It's only small, at first. Then it's going over the side in sheets, and hissing in the hearth, and somebody who isn't Juni is saying *don't stop, don't stop, don't stop.*
 : She doesn't stop.
+> wait 400
+: Ami goes stiff as a plank, and then goes to pieces, and takes half the bath with her. The fire says *hsss*. Juni holds on to her all the way through, with her face in that wet neck, and shakes every bit as hard, and nobody's so much as touched her.
+> wait 600
+juni.warm: Well. You're clean.
+ami.warm: I've never been less clean in my life.
 > cool
 : The floor's wet till Friday.
 > fade in 900
@@ -275,6 +310,10 @@ ami.warm: I saw. I'm getting to it.
 juni.look: Ami. There's no... there can't be any jam down there.
 ami.warm: You can't be sure until you've looked.
 : Juni holds on to the edge of the table, and looks at the ceiling, and tries to remember what ceilings are called. She can taste strawberries. She can taste what Ami tastes. It goes off behind her eyes like a whole summer at once.
+> wait 700
+: When she can see again she's flat on her back on the table, with a fork under one shoulder, and Ami's chin on her stomach. Ami looks like a cat that's found out where they keep the dairy.
+juni.look: Was that me, or was that you?
+ami.warm: Yes.
 > cool
 : They have the rest of the tart for breakfast. There's a handprint in it.
 > fade in 900

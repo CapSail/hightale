@@ -456,6 +456,7 @@ juni.warm: I was hoping for some.
 juni: How... how many is it?
 ami.warm: You keep moving. I'll have to start again.
 : She starts again. This time she starts from lower down.
+: Juni's heart is going so hard that Ami has it too, behind her own ribs, half a beat late. After a minute it isn't late.
 > wait 500
 juni: Wait. Wait, it's my turn. Turn round.
 : The red dress laces up the back. Juni grows trees from pips, and she has never hurried anything in her life. She draws the lace out hole by hole, and kisses her way down the gap as it opens.
@@ -497,18 +498,29 @@ juni: There...
 ami: I know. I know, I've got it too...
 : They find the pace of it together, hip against hip. The bed joins in. It's a very old bed, and it has opinions. Juni starts to laugh, and then she's got no breath to laugh with.
 : Whatever one of them gives, the other one feels, and gives it back with something added. It goes round, and round again, and it's higher every time. Ami's nails are in her back. Juni has her face in that dark hair, saying her name, over and over, and she can't tell now whose heart it is or whose mouth.
+ami.look: Wait. Stay there. Don't move.
+: They stop dead, right on the lip of it, forehead to forehead. Nobody breathes. It's like carrying a cup that's too full, in the dark, between the two of them.
+> wait 700
+juni.look: I can't... Ami, I can't hold it...
+ami.look: Then don't.
+: It's the smallest movement. It's hardly anything. It's all it needed.
 ami.look: Don't let go.
 juni.look: I won't. I've got you. Go on, love. Go on.
 > twine
 > flash #ffd9b0
 > shake 0.6
 : And Ami goes, all at once, with her back like a drawn bow. Juni feels it coming the way you'd feel a wave through the floor of a boat, and has time to say *oh*, and it takes her too.
+: It takes its time, and it takes everything. And when Juni thinks it's finished with her, she feels Ami feel it, and round it goes again.
 > wait 1300
 : Outside, all down the hill, every pear tree in the row lets go of its blossom at once. Bram will put it down to frost.
 > wait 900
 : For a good while there's only breathing.
 juni.warm: I think I can hear the sea.
 ami.warm: That's you. That's your ears.
+ami: Hesper's got books with this in. They call it the *climax*.
+juni.warm: What do they call the bit after?
+ami: There isn't one. They stop there.
+juni: Well, that's just bad writing.
 juni: You've got a petal on your... no. Lower. Hold still, I'll get it.
 : She doesn't use her hands.
 ami.warm: I thought tree people went in for resting.
@@ -532,6 +544,7 @@ juni.warm: Wasn't going to.
 : A jar goes off the shelf and rolls away under the bed. There used to be twelve kinds of jam.
 > wait 700
 : The candle gives up long before they do.
+: Some time towards dawn Ami gets up for water, and finds that her legs have stopped working. She sits down on the floor, very surprised. Juni laughs so much that she has to come down and join her.
 > cool
 > fade out 900 candle
 > card off
