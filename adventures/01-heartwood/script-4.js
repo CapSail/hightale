@@ -48,16 +48,20 @@ ami: There. Now you've got two.
 > set tired
 > end
 = again
-juni: I was thinking about that first night.
+> card cider
+juni.warm: I was thinking about that first night.
 ami.warm: I know you were. You've been stirring an empty pot.
+> card off
 > then firstnight
 = early
 juni: It's not even dark.
 ami.warm: No.
 > fade out 900 candle
+> hot
 : They leave a trail. One boot, one boot, an apron, a red dress over the back of the good chair. Ami gets as far as the bedpost, and is held up there for some time.
 juni.warm: I've been looking at the back of your neck since breakfast.
 ami.warm: I know. It's been very hard to chop onions.
+> cool
 : It gets dark eventually. Neither of them could tell you when.
 > set tired
 > fade in 900
@@ -111,7 +115,16 @@ ami.look: That's cheating. I can feel the tune.
 juni.warm: Where?
 : Ami takes her hand, and shows her where. It's just under the breastbone. Then it's a good way further down.
 juni.warm: And you call *me* loud.
+> card dusk
+: The fire's burned down to red. They can hardly be said to be moving at all.
+> card off
 > fade out 1000 candle
+> hot
+: It goes up against the dresser, for a while. All the plates chatter. Juni's got a knee between hers, and a hand in the small of her back under the red dress, and she's still keeping time, the wretch, five beats, slow, over and over.
+ami.look: Juni. If you hum *one more verse*...
+juni.warm: There's only the chorus left. It repeats.
+: It repeats until Ami's forehead is down on her shoulder, and she's shaking, and she's making a noise that isn't in any key at all. Two plates and a gravy boat are lost. It was an ugly gravy boat.
+> cool
 : The dance never does get finished. Bram, going by with a lantern, sees two shadows on the curtain turn into one. He goes home the long way round, whistling.
 > music map
 > fade in 900
@@ -144,10 +157,12 @@ juni.look: Oh. Oh, my God. Is it always like that?
 ami: Only when I let it.
 : She's never let it with somebody there. She's shaking a bit. Juni gets an arm across her, to keep her on the roof.
 juni.warm: I've got you. Go as high as you like. I'll be the bit that stays down.
+> hot
 : So she goes. Juni kisses her throat while the moon has hold of the rest of her, and gets her hands inside the red dress, on skin that's silver and shivering and hot as a stove. The pull comes in like a tide, each one further up than the last. Juni can feel where the next one will break, and she's waiting for it there, with her mouth.
 ami: They'll hear me in the village...
 juni.warm: Then howl. They'll think it's wolves.
 : Ami does. All over the hills, a long way off, wolves answer.
+> cool
 : They're up there until the dew comes. They lose the blanket. A slate comes off, and nobody goes to look for it until Thursday.
 > fade in 900
 
@@ -164,11 +179,13 @@ juni: And where do *I* go?
 : Ami considers the question. She looks at the bed. She looks at Juni. She doesn't move over by one inch.
 ami: You're clever. You'll think of something.
 > fade out 1000 candle
+> hot
 : Juni thinks of something. She starts at the foot of the bed, where there's room, and works her way up.
 : She does one ankle, and then the other. She takes the inside of the knee very seriously. Ami keeps hold of her half of the bed for as long as she can, which is about as far as the thigh.
 ami.look: All right. All right, you can have a side. Have *both* sides...
 juni.warm: No, no. You stay where you are. I'm very comfortable here.
 : She stays there until Ami has pulled every one of the new sheets off its corners, and has said a number of things in Wolf. Then Ami gets her breath back, and turns her over, and there's a use for the width of it after all.
+> cool
 : In the morning they find out that it's an excellent bed, and very well made, and that Hollister, who sold it to them, had been quite wrong about the slats.
 > fade in 900
 
@@ -193,10 +210,12 @@ ami.warm: You're much prettier than most of the horses.
 ami: That... I was settling you.
 juni.warm: I'm settled. Your turn.
 > fade out 1000 candle
+> hot
 : They don't get as far as the bed. There's a rug. Ami's pinned to it by the wrists, not at all hard, by somebody who carries apple crates for a living, and she could get out of it any time she liked. She's a bear, some days.
 ami.warm: I'm not getting out of it.
 juni.warm: I noticed.
 : The thunder comes over the roof. Juni moves against her, slow and heavy, and keeps on, and every bang seems to come up through the floor and through both of them. Ami's got her heels in the small of Juni's back, and she's stopped being quiet. It's a good thing about the noise.
+> cool
 : The storm goes over at about two. They miss it.
 > fade in 900
 
@@ -219,17 +238,20 @@ ami: It's a very nice bath.
 ami: Juni.
 juni: Mm?
 ami.look: It holds one and a *half*.
+> hot
 : It takes four seconds to get out of a pair of overalls, if you don't mind about the buckles.
 : It doesn't hold two. It holds one, with the other one in her lap, and the water right up to the brim. Ami's all slippery, and pink from the heat, with her wet hair stuck to both of them. Juni takes the soap. She's very fair about it. She doesn't leave anywhere out.
 ami.look: You've done there.
 juni.warm: Have I? I'd better make sure.
 : Ami puts her head back on Juni's shoulder and holds on to the copper with both hands. The water starts to rock. It's only small, at first. Then it's going over the side in sheets, and hissing in the hearth, and somebody who isn't Juni is saying *don't stop, don't stop, don't stop.*
 : She doesn't stop.
+> cool
 : The floor's wet till Friday.
 > fade in 900
 
 # ev_tart
 > set ev_tart tired
+> card pear
 > place juni 8 8 right
 > place ami 10 8 left
 : One strawberry tart. Two forks, because one of them has standards.
@@ -245,9 +267,18 @@ ami: And that?
 : It's a bit like strawberry.
 juni.warm: ...I'm going to need you to do that one again.
 : Ami does it again. She's got jam on her thumb, and she draws it slowly along Juni's collarbone, and then goes after it.
-juni: You've missed... there's some gone down...
+juni: You've missed a bit. There's some gone down...
+> hot
 ami.warm: I saw. I'm getting to it.
+> fade out 900 candle
+: It's a sticky business. She follows it down between Juni's breasts, and over the soft part of her belly, and she's extremely thorough. The jam's been gone for some time before either of them mentions it.
+juni.look: Ami. There's no... there can't be any jam down there.
+ami.warm: You can't be sure until you've looked.
+: Juni holds on to the edge of the table, and looks at the ceiling, and tries to remember what ceilings are called. She can taste strawberries. She can taste what Ami tastes. It goes off behind her eyes like a whole summer at once.
+> cool
 : They have the rest of the tart for breakfast. There's a handprint in it.
+> fade in 900
+> card off
 
 # ev_dream
 > set ev_dream tired
