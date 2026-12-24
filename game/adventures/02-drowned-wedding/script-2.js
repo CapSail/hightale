@@ -332,7 +332,17 @@ juni: Is there?
 ami: And here. You're covered.
 juni.warm: It's been an hour. I should think I need some air.
 : There's air all over the kitchen. There's any amount of it. Neither of them brings this up.
-> fade out 900
+> fade out 900 candle
+> hot
+: Salt gets everywhere. It's in the bend of an elbow, and the dip of a throat, and along the underside of a breast, and Ami's got a very careful tongue and no plans for the evening.
+juni.look: You're not... you can't still be finding any.
+ami.warm: I'm nearly sure there's some here.
+: There isn't. She knows there isn't. Juni's legs give out all the same, and they go down on the kitchen floor together, on a heap of wet coats that smell of the sea.
+: It comes in like the sea, too. There's a long pull back, and a hush, and Juni's fingers wound tight in that dark hair. Then it breaks, and it breaks again, and the thread carries every wave over to Ami, who hasn't stopped.
+juni: Come up. Come up here, it's your turn...
+ami.warm: I had mine when you had yours.
+juni.warm: Then have another one.
+> cool
 > wait 500
 > fade in 900
 > card off

@@ -63,8 +63,17 @@ ami: You've taken off your boots.
 juni: That's how it's done!
 ami: And your shirt.
 juni.warm: I don't want to get it wet, Ami.
-> fade out 900
+> fade out 900 moonlit
 : There's one large splash, and then after a bit there's another. The frogs stop to listen.
+> hot
+: The water's black, and silky, and warm on top and cold underneath. Juni's shoulders come up out of it like two moons. Ami swims round her once, the way a fox goes round a henhouse.
+juni.warm: I can feel you deciding.
+ami.warm: I've decided.
+: There's nothing to stand on just there, so they have to hold on to each other. Everything slides. Ami's thigh goes between hers, and the pond takes all their weight, and for a while there's only the small slap of the water, getting quicker.
+juni: Somebody'll... the frogs...
+ami.warm: Let them learn something.
+: The rings go out across the pond and touch the far bank, and come all the way back.
+> cool
 > fade in 900
 : They come home over the grass, in one blanket, walking like something with four legs. Juni has duckweed in her hair. There's a leaf on Ami somewhere, and Juni says it's going to take a very thorough search.
 
@@ -85,7 +94,14 @@ juni.warm: I see it all the time. I've got the best seat in the house.
 : She gets behind her, and puts her chin on Ami's shoulder, by standing on a book. She starts on the top button. Ami watches the hands do it. She watches herself be watched.
 ami: ...I don't know where to look.
 juni.warm: Take your time. Look at all of it.
-> fade out 1000
+> fade out 1000 candle
+> hot
+: The buttons go all the way down. Juni goes slowly, and tells her what she sees, out loud, low, right against her ear: this, and this, and oh, look at this. Her hands follow the words. Ami watches those freckled hands in the glass, on her own bare skin, going lower, and she forgets to be shy. She forgets nearly everything.
+ami.look: Don't stop talking.
+juni.warm: I'd no plans to. Keep your eyes open, love. I want you to see what I see.
+: So she does see it. She sees her own mouth come open, and the red come up from her chest to her throat, and the black ribbon jump with her pulse. She's one hand flat on the glass and the other gripping Juni's wrist, to keep it exactly there.
+: At the very end she does shut her eyes. She can't help it. She sees it anyway, from behind, over her own shoulder, through somebody who thinks she's the loveliest thing in the Vale.
+> cool
 : It's a very good mirror. They hang a shirt over it in the end, because it was *smirking*.
 > fade in 900
 

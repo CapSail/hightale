@@ -472,6 +472,7 @@ ami: There. Now I can see who it is.
 juni: You're not supposed to know my name.
 : Ami leans over and says it anyway, very quietly, right against her ear.
 > fade out 900 candle
+> hot
 juni.warm: I ought to warn you, stranger. I'm spoken for.
 ami.warm: Is she the jealous kind?
 juni: Terribly. She's got teeth.
@@ -479,6 +480,7 @@ juni: Terribly. She's got teeth.
 : So Juni has to tell her. She goes scarlet from the hair to the hips. She tells her all of it, and the stranger does each thing as it's said, exactly that and not one bit more, until Juni's hanging on to the edge of the table and has run out of words with more than one part.
 ami.look: And what's the name of this woman of yours? In case I meet her.
 : Juni tells her that as well. They probably hear it in Sill.
+> cool
 : The hen and the fox are on the floor in the morning, nose to beak.
 > fade in 900
 > card off

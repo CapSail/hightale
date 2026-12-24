@@ -130,6 +130,7 @@ juni: There's one bed.
 ami.warm: There's always one bed. I think they're following us.
 : There's a lamb in it. They come to an arrangement with the lamb.
 > card junicup
+> fade in 900
 > wait 500
 : Then it's dark, and quiet, and they're lying nose to nose, and nothing's coming down the thread at all.
 juni.soft: I've only just thought. I've never done this without the answers.
@@ -496,6 +497,7 @@ juni: It goes round there. And under. And then you have to... Ami. That's my but
 ami: So it is.
 > fade out 1000 candle
 : The thread's as fine as a hair, and warm, and it goes where it's put. Ami puts it round both of Juni's wrists, and over the top of the bedpost, and ties it in a bow.
+> hot
 ami.look: One pull and it's undone. You know that?
 juni.warm: I know that. Why d'you think I'm not pulling?
 : Then Ami takes her time. She's got all night, and a woman with no hands to hurry her. She goes down her with her mouth and the ends of her hair, and stops, and goes back up to be kissed, and starts again. The bedpost creaks. The bow holds.
@@ -503,6 +505,7 @@ juni: Ami. Ami, if you stop there again I'll... I'll...
 ami.warm: You'll what?
 : Juni can't think what. It doesn't matter. This time she doesn't stop.
 : Afterwards it's Ami who pulls the end, and rubs her wrists for her, and kisses both of them where the thread was. Then she holds out her own.
+> cool
 : It's a long piece of thread. There's no telling where it'll have got to by the morning.
 > fade in 900
 > card off

@@ -431,6 +431,8 @@ dorrit: It matters to the cheese, Nan. I bet a cheese.
 : Some time after that there's a small house that leans, and a door shut behind them, and one candle.
 juni: That's the table. That's the chair. That's... I had a whole tour.
 ami.warm: Show me in the morning.
+> card dusk
+> fade in 1200
 : There is nothing between them now but choice. Ami takes the pencils out of Juni's hair, one after another, and puts them on the table in a row. There are five.
 juni.warm: You can *feel* what that does to me.
 ami: Yes.
@@ -440,6 +442,7 @@ ami.warm: Yes.
 > then firstnight
 
 # firstnight
+> hot
 > fade out 1200 candle
 : Juni's overalls have two brass buckles. Ami undoes the first one. She stops, with her thumb on the second.
 ami.look: Tell me if you want me to stop.
@@ -511,7 +514,27 @@ juni: You've got a petal on your... no. Lower. Hold still, I'll get it.
 ami.warm: I thought tree people went in for resting.
 juni.warm: Only in the winter.
 > wait 700
-: The second time they're slower, and they keep their eyes open, and it's nearly too much to look at. The third time is mostly Ami's idea. The candle gives up long before they do.
+: The second time is slow. Ami wants to see. She holds herself up on her arms, with her hair coming down all round them like a tent, and she moves, and she watches Juni's face to find out what each thing does.
+juni.look: You're staring.
+ami.look: Yes.
+: She finds a place in the crook of the hip that makes Juni say her name in two pieces. She finds out what happens if she goes back there, and stays, and doesn't let up. Juni's got one hand wound in the dark hair. The other's hanging on to the bedpost, which was never built for this.
+juni: Ami, I'm... I can't...
+ami.warm: You can. I can feel that you can.
+> flash #ffd9b0
+: She can.
+> wait 900
+: The third time they don't get as far as lying down. It's against the wall, with Ami's legs round Juni's waist, because Juni carries crates all day and Ami weighs about as much as a good harvest. The plaster's cold all down her back. Juni isn't cold anywhere.
+ami.look: Don't put me down. Don't you dare put me down.
+juni.warm: Wasn't going to.
+: They're a good deal too loud for a house with one wall in common with the hens. Ami bites down on a freckled shoulder, to be polite, and it doesn't help in the least.
+> shake 0.5
+> sound blunt 0.3
+: A jar goes off the shelf and rolls away under the bed. There used to be twelve kinds of jam.
+> wait 700
+: The candle gives up long before they do.
+> cool
+> fade out 900 candle
+> card off
 : Much later there's a cold foot on Juni's calf, and a dark head on her shoulder, heavy as a cat. Ami has never fallen asleep first in her life. Juni lies very still, so as not to spoil it.
 > wait 1300
 [home] > set tired
