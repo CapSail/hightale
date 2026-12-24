@@ -20,5 +20,6 @@ export const FIXES = {
 FIXES.bath.icon = 'trough';
 export const SHOPS = {
   pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear', 'honeycake', 'cider', 'tonic', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes'] },
+  pell: { name: 'Mrs Pell, Sundries', note: 'Everything is slightly damp. She has stopped apologising for it.', sells: ['pear', 'honeycake', 'cider', 'tonic'] },
   hesper: { name: 'The Slow Goose', note: 'Hesper pours. You pay.', sells: ['cider', 'honeycake', 'tonic'] },
 };

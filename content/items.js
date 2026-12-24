@@ -8,5 +8,6 @@ export const ITEMS = {
   egg: { name: 'Egg', icon: 'i_egg', crop: true, sell: 5 }, honey: { name: 'Honey', icon: 'i_honey', crop: true, sell: 12 },
   // story things, never used up by hand
   ring: { name: "Linnet's ring", icon: 'f_yellow', key: true, note: 'Plain silver, worn thin on one side by a thumb.' },
+  pearl: { name: 'The one-breath pearl', icon: 'i_egg', key: true, note: 'Holds one breath, about an hour. Passes from mouth to mouth. No other way has been tried.' },
   letters: { name: "Pella's letters", icon: 'w_white', key: true, note: 'Three letters. Two are bills. One smells of soap.' },
 };

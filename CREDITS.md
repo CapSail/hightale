@@ -3,10 +3,10 @@ A free fan-size game made for one person and whoever they hand their phone to. A
 
 # People, beasts and moving pictures
 Ami, Juni and everybody they meet are built from the Universal LPC character parts (github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator), recoloured, reshaped and combined. Drawn by Ahmad3366, Benjamin K. Smith (BenCreating), Durrani, Eliza Wyatt (ElizaWy), Evert, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Mandi Paugh, Manuel Riecke (MrBeast), Matthew Krohn (makrohn), MuffinElZangano, Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), TheraHedwig, bluecarrot16.
-Bear, fox, deer and rat: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
+Bear, fox, deer, rat and shark: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
 Wolf: Stephen Challener (Redshrike) and William.Thompsonj. CC-BY 3.0. opengameart.org/content/lpc-wolf-animation
 Birds, and Ami's owl which is painted over one: bluecarrot16, commissioned by castelonia. opengameart.org/content/lpc-birds
-Bee, worm, eye, ghost, flower and slime: Charles Sanchez (CharlesGabriel), bagzie and bluecarrot16. CC-BY-SA 3.0. opengameart.org/content/lpc-monsters
+Bee, worm, eye, ghost, flower, slime and eel (recoloured): Charles Sanchez (CharlesGabriel), bagzie and bluecarrot16. CC-BY-SA 3.0. opengameart.org/content/lpc-monsters
 The Lady: Stephen Challener (Redshrike), William.ThompsonJ, Svetlana Kushnariova (Cabbit) and Jordan Irwin (AntumDeluge). OGA-BY 3.0. opengameart.org/content/arachne
 Beetle: Stephen Challener (Redshrike), hosted by OpenGameArt.org. opengameart.org/content/lpc-beetle
 Hens and farm things: Daniel Eddeland (daneeklu). CC-BY 3.0 and CC-BY-SA 3.0. opengameart.org/content/lpc-style-farm-animals
