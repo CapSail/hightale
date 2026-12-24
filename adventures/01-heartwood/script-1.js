@@ -28,14 +28,20 @@ juni: Hm.
 juni: I've had sour ones. I've had ones with somebody living in them.
 juni: Margaret, love. Why do you taste *sad*?
 > shake 1
-> spawn bram 44 24 left runner
-> move runner 34 20 run
-> face juni runner
+> spawn bram 44 24 left
+> move bram 34 20 run
+> face bram juni
+> face juni bram
 bram: Juni! There's something in your cellar! It's got into the winter pears and it isn't shy!
 juni: Rats?
 bram: I said good morning to one and it went for my shins!
 > set pear
 > goal orchard 28 35 See what's in the pear cellar
+
+# bram_rats
+bram: I'll keep an eye on things out here.
+juni: On what things?
+bram: The outside ones.
 
 # o_cellar
 [!pear] juni: The cellar can wait. Pear first. There's an order to things.

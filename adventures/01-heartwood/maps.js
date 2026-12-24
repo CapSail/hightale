@@ -12,7 +12,7 @@ map('orchard', { name: 'Fairweather Orchard', w: 48, h: 46, season: 'spring', mu
   m.farm.forEach(([x, y], k) => p.spot(x, y, 1, 1, '@plot:' + k, { touch: true, quiet: true, label: 'Garden bed', if: k > 11 ? 'fix_terrace' : k > 5 ? 'fix_beds' : '' })); p.thing('trough', 21, 27, '@water', { label: 'Water all', quiet: true });
   p.prop('fence', 34, 32, { if: '!fix_coop' }); p.prop('planks', 38, 34, { if: '!fix_coop' }); p.thing('coop', 35, 33, 'o_coop', { label: 'Coop', if: '!fix_coop' }); for (const [i, x, y] of [[1, 33, 34], [2, 32, 32], [3, 33, 30]]) p.foe('hen', x, y, null, { if: 'hensdone fix_coop', sight: 0, id: 'home' + i }); p.thing('coop', 35, 33, '@hens', { label: 'Coop', if: 'fix_coop' }); p.thing('hive', 9, 22, '@hive', { label: 'Beehive', if: 'fix_hives' });
   p.thing('wolfstone', 7, 14, 'stone1', { label: 'Look', once: 'stone1', keep: true }); p.thing('w_blue', 39, 13, 'hs1', { once: 'hs1', label: 'Look' });
-  p.npc('bram', 27, 21, 'left', 'bram1', { if: 'cellar !voted', hot: 'cellar' }); p.npc('bram', 40, 22, 'left', 'bram2', { if: 'voted' }); p.npc('bram', 40, 22, 'left', 'bram0', { if: '!pear' });
+  p.npc('bram', 27, 21, 'left', 'bram1', { if: 'cellar !voted', hot: 'cellar' }); p.npc('bram', 40, 22, 'left', 'bram2', { if: 'voted' }); p.npc('bram', 40, 22, 'left', 'bram0', { if: '!pear' }); p.npc('bram', 34, 20, 'left', 'bram_rats', { if: 'pear !cellar' });
   p.exit(46, 21, 2, 8, 'fernway', 2, 12, { if: 'packed', else: 'notyet', dir: 3 }); p.scatter({ ...GREEN, f_white: 3, f_pink: 3 }, 3);
 });
 map('farmhouse', { name: "Juni's kitchen", w: 15, h: 13, indoors: 'room', floor: 2, music: 'camp', tint: '#8a7868', first: { if: 'ways !home', once: 'visit1', run: 'visit1' } }, (p) => {
