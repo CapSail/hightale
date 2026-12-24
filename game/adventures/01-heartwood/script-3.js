@@ -1,0 +1,501 @@
+export default String.raw`
+# g_return
+> move juni 19 25
+> move ami 21 25
+> face juni up
+> face ami up
+> look 20 21
+: Three white flowers left, low on the bark, so three nights. The other two have fallen.
+juni.look: We've got it, love. We've got her ring. Will you let us in?
+> anim juni spellcast 6
+> burst 20 21 gold
+> shake 0.9
+: Grandmother thinks about it. Then, with a noise like a very old door, two roots draw apart.
+ami: That's a hole.
+juni: That's a welcome.
+ami: It smells like the inside of a coffin.
+juni.warm: You can hold my hand.
+ami: I don't need to hold your hand.
+> wait 400
+: She takes it anyway.
+> set down
+> goal clearing 21 22 Go down under Grandmother's roots
+
+# g_down
+[freed] juni: Let her be. She's sleeping properly, for once.
+[freed] > end
+juni: Everything we need? There's no shops down there.
+? Go under => go
+? Not yet => no
+= no
+ami: Then let's eat something first.
+> end
+= go
+> fade out 500
+> goto under1 20 7 down
+[!u_in] > then u_in
+
+# u_in
+> set u_in
+> title Under the Roots | Nobody has been here for forty years
+juni: It's warm.
+ami: It's breathing.
+: The walls are all root, old as hills, twisted round each other like people asleep. Black water runs down the grain. It sounds very like somebody trying not to be heard.
+juni.look: She's crying. All the way down here, she's just been crying.
+> goal under2 21 10 Find the way down through the roots
+
+# u_wait
+ami: There's something moving behind us. I'd rather it was in front.
+> move juni 23 40
+
+# u_wait2
+juni: They're between us and the door. Both of them. Of course both of them.
+> move juni 21 42
+
+# beetles
+> look 21 28
+: Three beetles, each the size of a barrow, are eating the root wall as if it were toast.
+juni: Stop that! That's somebody's grandmother!
+> fight roots
+> set roots
+> face ami left
+: The last one catches Ami as it goes over. She turns away quickly, with one arm held against her side.
+> face juni ami
+juni: What was that? Something pulled. Under my ribs.
+ami: Nothing. I turned my foot.
+juni: That's not where people keep their feet.
+ami: Come on, Juni.
+: She is holding her breath. She has worked out that if she breathes very small, less of it gets across.
+
+# u1_chest
+: Forty years ago somebody packed this for a journey down. They only ever used the candles.
+> give tonic 2
+> give honeycake 1
+> coins 40
+> set u1_chest
+
+# u2_chest
+: A travelling cloak, folded for two. Under it, a good knife and a bad poem. The poem is signed *L.*
+> heartseed
+> coins 40
+> give cider 2
+> set u2_chest
+
+# wound
+> move ami 21 10
+> move juni 21 8
+> anim ami hurt 8
+> sound oof_f 0.4
+> emote juni !
+juni: Ami!
+> move juni 20 10
+> face juni ami
+> anim ami sit 6
+: There is blood all down her side, under the arm she has been holding there. Quite a lot. Some of it is old.
+juni: That's from the beetles. That was hours ago.
+ami: It's not deep.
+juni: You said you turned your foot.
+ami: I didn't want to stop.
+juni: You lied to me. You lay there in the dark breathing like a mouse so I wouldn't feel it, and you lied.
+ami: Because you stop! You stop for everything! You stopped for a snail!
+juni: He was going the wrong way!
+> wait 500
+ami: I don't... people look after you, and then you owe them. You have to stay where they put you. I've always just... bled on the way.
+? Then owe me nothing => free
+? Do you know why they sent me? => sent
+= free
+juni: Then don't owe me. You can get up straight after and call me names. But you don't get to bleed in private any more. That's my side, too.
+> go on
+= sent
+juni: Do you know why they sent me up here? Because I've got nobody at home. If I fell down a hole it'd be a week before anybody knocked.
+juni.look: You'd know. You're the only person in the whole world who'd know straight away. So don't you dare fall down a hole and tell me it's your foot.
+> go on
+= on
+> emote ami ...
+ami: ...It hurts.
+juni.warm: I know it does, sweetheart. I've had it all day. I thought it was the cheese.
+: She gets out the honey, and the clean cloth, and the glass that was her gran's. Ami lifts her shirt as far as the ribs, and looks hard at the ceiling.
+: Honey is good for a cut. It is cold going on. Juni warms it first, between her fingers.
+: And this is the trouble with the Twining. Ami can feel the wound. She can feel Juni's hand on it. And she can feel what it is like to *be* Juni's hand, going so carefully, and what it is like in there, behind the hand, looking at her.
+> emote ami sweat
+ami.look: You're... it's very loud. What you're feeling.
+juni: Sorry. I can't turn it down.
+ami: No. Don't.
+: The bandage takes a lot longer than a bandage takes.
+> idle ami
+> heal
+ami: I won't do that again.
+juni: Which bit?
+ami: The lying bit.
+> set wound
+> goal under2 21 42 Find the bottom of the dark
+
+# knot1
+> look 30 20
+: The roots here have grown into knots. One of the knots opens, and looks at them.
+ami: I hate that.
+: The other one opens.
+juni: Oh, I hate that as well.
+> fight knot
+> set knot
+> move juni 28 19
+> move ami 29 19
+> face juni ami
+> face ami juni
+juni.warm: We did it! Did you see, I hit it, and then you were the bear, and it went...
+ami.warm: You threw a cabbage at it!
+juni: It was a tactical cabbage!
+: They have got hold of each other. It happened somewhere in the shouting. Neither of them has let go, and now nobody's shouting.
+: Ami's hands are in the back of Juni's shirt. Juni's hands are in Ami's hair. They are both out of breath with the same breath.
+> wait 600
+: Closer, and it doubles. Closer, and it doubles. Juni can feel her own mouth, waiting. She can feel Ami feeling it.
+: There is room between them for one word, if it's a short one.
+ami.look: Juni. Wait.
+> wait 700
+ami: Not because of a thread.
+> emote juni ...
+juni: I want to.
+ami: Somebody does. One of us, or both of us, or it's just gone round and round so many times it's made itself up. I can't find the end of it.
+ami: I've never stayed for anything. If I do this, I want it to be me. I want to know who's doing it.
+: She puts her forehead down against Juni's. She is shaking. They are both shaking. It's impossible to say who began.
+juni.look: All right.
+ami: All right?
+juni: When it's off. When you're only you and I'm only me. You ask me then.
+ami: And if you've gone quiet?
+juni.warm: Ami. When have I ever gone quiet?
+> goal under2 13 29 Rest by the embers. You've been going all day
+
+# camp
+> set camped
+> move juni 12 30
+> move ami 14 30
+> face juni ami
+> face ami juni
+: Somebody made a fire here, forty years ago. The stones still know what to do.
+> anim juni sit 6
+> anim ami sit 6
+juni: Two nights we've slept on roots. I'm going to be this shape for good.
+ami: The moon's full tomorrow. I can feel it from here. Like a hand on my hair.
+juni: So tomorrow she lets us go. Or we lose her, and the thread goes with her.
+ami: Yes.
+juni: Either way it's the last night.
+> wait 500
+ami: Tell me about your house.
+juni: It's small. It leans. There's one chair, because... well, there's one chair. In the morning the sun comes in on the table, and it gets to the jam first.
+ami: What do you do in the evenings?
+juni: Talk to the fire.
+ami: What does it say?
+juni.look: It mostly agrees with me.
+> wait 400
+? Ask her to come and see it => come
+? Ask her where she'll go, after => after
+= come
+juni: You could come and look at it. If you were passing.
+ami.look: I could be passing.
+> go on
+= after
+juni: Where will you go? After?
+: Ami opens her mouth to say *north*. It's what she always says. She looks at it, and it isn't there.
+ami: I'll think of somewhere.
+> go on
+= on
+: She doesn't roll up her blanket. She sees that she hasn't, and she leaves it, just like that, lying out flat like anybody's.
+> fade out 1000
+> wait 700
+> heal
+> fade in 1000
+> goal under2 21 42 Go down to the heartwood. The moon is full tonight
+
+# worms1
+[!camped] ami: Something big, further down. We ought to rest first.
+[!camped] juni: There were embers back there. In the wide bit.
+[!camped] > move juni 13 31
+[!camped] > unset worms
+[!camped] > end
+> look 21 41
+: The floor heaves. The last forty years come up out of it, with teeth.
+juni: *Two* worms.
+ami: You go left.
+juni: You can't tell me to go left, I'm tied to you!
+ami: Then we'll *both* go left!
+> fight worms
+> set worms
+> goal heartwood 15 16 Go in to the Heartwood
+
+# wick1
+> move juni 14 17
+> move ami 16 17
+> face juni up
+> face ami up
+> look 15 12
+> music off
+: At the bottom of the tree there is a room, and in the room there is an old woman. The roots have grown up round her like a blanket somebody keeps tucking in.
+wick: Shh. She's only just gone off.
+> wait 600
+juni: Wick? Wicken Thorne?
+wick: Linnet's sleeping. You'll have to come back in the morning, loves.
+ami.look: She doesn't know.
+juni: She does. That's what the trouble is.
+: Wick lifts her head. She looks at the space between the two of them, where there is nothing to see. She sees it.
+wick: Oh, no. Oh, you poor little fools. Who let you?
+juni: It was sort of an accident.
+wick: You're going to lose her. Do you know that? Not today. But there'll be a day. One of you goes, and the other one's holding the thread. And you'll feel all of it. You'll go down with her as far as they let you, and then they'll make you come back.
+> wait 500
+: Juni feels Ami go cold, right through. It is the thing she has been walking away from, all her life, in every direction. Here it is. It's an old woman in a chair.
+ami: We came to help you.
+wick: I'm the only one who can help *you*. I'll do it quick. It's better now. It's so much better *now* than after.
+> shake 1.2
+> flash #6a2a4a
+wick: Hold still, loves.
+> fight wick
+> set wickdone
+> face juni up
+> face ami up
+> anim wick hurt 7
+: Wick goes down on her knees among the roots. She isn't angry. She was never angry.
+wick: I can't... I can't put it down. I don't know where you put it.
+> look 15 14
+> move juni 14 14
+> move ami 16 14
+> face juni wick
+> face ami wick
+: Juni gets down on the floor beside her. She takes the old hand, and turns it over, and puts the ring in it.
+> take ring 1
+> wait 900
+: A thumb finds the worn place. It goes round, once. It has gone round there ten thousand times.
+> idle wick
+wick: ...Where did you...
+juni.look: The Lady kept it polished.
+wick: I threw it away.
+ami: I know. I'd have thrown it too.
+> wait 600
+juni: Wick, what was she like?
+: And nobody has asked her that. In forty years, whoever got this far came to talk about the tree.
+wick: Loud.
+> wait 500
+wick: She was so loud. She sang in the bath. She got every word wrong. She'd put her cold feet on you, and she'd say, *there, now you've got them.* She'd...
+: She's laughing. It's a terrible noise. It turns into the other thing halfway through.
+ami: Give us some.
+wick: What?
+: Ami holds out her hand. The one who never stays holds out her hand, and sits down on the floor.
+ami: It's too heavy for one. It was always too heavy for one. We're three.
+> glow juni #ffd98a
+> glow ami #bcd0ff
+> glow wick #ffc2cf
+> anim juni spellcast 5
+> anim ami spellcast 5
+> flash #ffffff
+> music camp
+: So they carry it. Just for a minute, the three of them. All the way down. The fever, and the small cold hand, and the morning after, with two cups still on the table.
+: And under that, where nobody had looked for forty years, the *year*. Wet boots by the door. Bad singing. Flour everywhere. A whole year of being known right through, by somebody who liked what she found.
+> wait 900
+> glow juni off
+> glow ami off
+> glow wick off
+> idle juni ami
+wick: There you are. There you are, you noisy thing. I'd lost you under all that.
+> wait 500
+: She looks at the two of them, for a long time, with her own eyes.
+wick: Was I right? What I said? It does end, you know. It always ends.
+? Ami says: I know. I'm staying anyway => stay
+? Juni says: Would you give the year back? => year
+= stay
+ami: I know. I heard you.
+> wait 400
+ami.look: I've left every place I ever loved, so I wouldn't have to find out what it's like to lose it. That's just... losing it early.
+: Juni doesn't say anything. She couldn't if you paid her.
+> go on
+= year
+juni: Would you give it back? The year? If it meant you never had to have the rest?
+: Wick turns the ring round, once.
+wick: Not one *Tuesday* of it.
+> go on
+= on
+> shake 0.8
+> burst 15 9 petal
+> burst 15 9 gold
+: Over their heads, something that has been clenched for forty years lets go.
+> set freed
+> fade out 1400
+> goto clearing 20 25 up dark
+> then loosed
+
+# loosed
+> hush
+> place juni 19 25 up
+> place ami 22 25 up
+> spawn wick 15 27 up
+> look 20 19
+> fade in 1600
+> burst 20 14 petal
+: It is the middle of the night, and the moon is full. And Grandmother is in flower, every branch, right up to the top, all of it at once, with the light coming through.
+> burst 20 16 petal
+wick: She always did show off.
+> move wick 8 25 slow and
+: Wick walks off by herself to the edge of the trees, to have a word with somebody.
+> look 20 24
+juni: She's well. Ami, she's well! We did it, we... Ami?
+> wait 900
+> emote juni ?
+: It's gone quiet.
+: Not out there. Inside. There's a place in her chest where somebody else has been living for five days. It's just a chest. The thread is gone.
+> face juni ami
+> face ami juni
+> wait 700
+: Ami is standing three steps away, with petals in her hair. She could be thinking anything.
+juni.look: I can't tell what you're feeling.
+> wait 1100
+: She could go anywhere now. There's nothing tied to her. There's the whole night, with no doors in it.
+> wait 700
+: Ami takes one step. It's not away.
+> move ami 21 25 slow
+ami: Then ask me.
+> wait 600
+? What are you feeling? => ask
+? Ami. Is it still there? => still
+? Can I kiss you? => kiss
+= ask
+juni.look: What are you feeling?
+ami: Terrified. And it's all *mine*. I've looked everywhere, and there's nobody in here but me.
+ami.look: And I still want to.
+> go on
+= still
+juni.look: Is it still there? Now it's only you?
+ami: I've been standing here looking for where it stops.
+ami.look: It doesn't stop.
+> go on
+= kiss
+juni.look: Can I...
+ami: *Yes*. Juni. Obviously. *Yes.*
+> go on
+= on
+> move ami 20 25 slow
+> hide juni ami
+> card lanterns
+: It isn't doubled. That's what surprises her. It goes just the one way, out from her, and she has to trust that it lands.
+: And then Ami's hand comes up to the side of her face, and she is smiling so hard that it's difficult to kiss her properly, and Juni finds out that it lands.
+: It lands and it lands. It goes on until the petals have to go round them.
+juni.warm: Hello.
+ami.warm: Hello.
+juni: That was you.
+ami: That was *me*.
+juni: Do it again. I wasn't... I need to check.
+: She checks very thoroughly.
+: Down through the wood there are lights coming. It's all of Sill, with every lantern they own, and Pella running ahead of them, shouting that the pears are sweet.
+> card off
+> show juni ami
+> place juni 19 25 up
+> place ami 20 25 up
+> look 20 21
+: And something touches the backs of their hands. It's a twig, very green and new. There's a thread wound round it, gold and silver.
+: It isn't tied to anything. She's just holding it out, the way you'd hold out a plate.
+juni: Oh! She's asking. She's *asking*, this time.
+ami: They asked for it back. Nan said. I thought they must have been mad.
+> face juni ami
+> face ami juni
+juni.look: You don't have to. You know that? I'd want you just the same with my own two eyes. You could be halfway up a mountain, and I'd still want you.
+ami: I know what happens at the end. I was just in it.
+> wait 700
+ami.warm: You go first, though. You're the loud one.
+juni.warm: Yes. *Yes*, please.
+ami: Yes.
+> twine
+> flash #fff0e0
+> burst juni gold
+> burst ami moon
+> burst 20 20 petal
+> wait 700
+: And there she is. There she is. Like somebody coming in from the garden.
+> set kissed
+> set forty
+> music tavern
+> spawn hesper 14 29 up
+> spawn pella 26 28 left
+> spawn nan 11 27 right
+> spawn dorrit 12 28 right
+> look 20 26
+pella: Did it work? Is it over? Did you... oh! *Oh.* Never mind! I can see!
+nan: I said so. I said Thursday.
+dorrit: You said *Friday*.
+nan: Does it matter?
+dorrit: It matters to the cheese, Nan. I bet a cheese.
+> wait 400
+: They dance until the moon goes down. Hesper has brought the good cider and says it's the bad cider. Wick knows all the words, and sings every one of them wrong.
+> fade out 1500
+> unspawn hesper pella nan dorrit wick
+> then nights
+
+# nights
+> goto farmhouse 7 8 up dark
+> title Two Nights | Fairweather Orchard
+: Some time after that there's a small house that leans, and a door shut behind them, and one candle.
+juni: That's the table. That's the chair. That's... I had a whole tour.
+ami.warm: Show me in the morning.
+: There is nothing between them now but choice. Ami takes the pencils out of Juni's hair, one after another, and puts them on the table in a row. There are five.
+juni.warm: You can *feel* what that does to me.
+ami: Yes.
+juni: So you're doing it on purpose.
+ami.warm: Yes.
+: Then her mouth, just below the ear, where the pulse is. And round it goes, round and round, sweeter each time, with nobody at all trying to find the end of it.
+: Somebody laughs. Somebody blows the candle out.
+> wait 1500
+> place juni 10 7 down
+> hide ami
+> fade in 1800
+: Morning.
+: The sun has got as far as the table. It's got to the jam.
+: The other side of the bed is empty.
+> emote juni ...
+juni.look: ...Ami?
+: Her blanket's gone. Her boots are gone. The door's not quite shut.
+> wait 900
+juni.look: Well. That's all right. She stayed one. That's more than... that's all right.
+> wait 1100
+> sound chest 0.3
+> card bread
+ami: You've got no bread.
+> wait 500
+ami: I looked everywhere. You've eleven kinds of jam and not one bit of bread. I had to go to Bram's. He cried on me. I've put the blanket out on the line, it smelled of worm.
+> wait 500
+ami.look: ...What? What is it? You've gone all... I can feel that, you know. What did I do?
+juni.warm: Nothing. You went for bread.
+ami: Somebody had to.
+> card off
+> show ami
+> place ami 8 8 right
+> face juni ami
+juni: Ami. That'll be two nights. If you stop tonight.
+> wait 600
+: Ami thinks about it. She puts the bread down in the middle of the table, where bread goes.
+ami.warm: I'm bad at counting. You'd better keep going, and I'll say when.
+> set home
+> heartseed
+> card orchard
+: The pears come in sweet that year, all down the Row, forty orchards. People say it's the weather.
+: Juni still talks to her trees. She says it helps them grow. But now and then, up the end by the fountain, she stops halfway through and laughs at nothing, because somebody indoors has just burned her tongue on the soup.
+> card off
+> title The Heartwood | The end of the first adventure
+> then credits_end
+
+# credits_end
+> set done1
+> party juni ami
+: The orchard is yours now, and so is the whole Vale. Mend the place up. Finish what you promised people. There are evenings to be had by the hearth, whenever you like.
+> goal none
+> then letter
+
+# letter
+> spawn bram 7 10 up
+> sound blunt 0.3
+bram: Only me! Don't get up! There's a letter come. It's wet.
+juni: It's not raining.
+bram: No. It isn't, is it?
+: The envelope smells of salt. The writing has run. What's left says, *to the two who are tied.*
+: *There is to be a wedding under the sea, on the longest night. The bride does not want it. She says you'll understand. Please bring a strong light.*
+> emote ami !
+ami.warm: We'd better pack.
+juni.warm: Breakfast first. Then the wide world. There's an order to things.
+> unspawn bram
+> set sealetter
+> backup
+`;

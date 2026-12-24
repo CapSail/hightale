@@ -1,0 +1,10 @@
+// Writes game/sw.js: the list of every file, and a version that changes when any of them does.
+import { readdirSync, readFileSync, writeFileSync, statSync } from 'node:fs'; import { createHash } from 'node:crypto';
+const R = new URL('../game/', import.meta.url), l = []; const walk = (d) => { for (const f of readdirSync(new URL(d || '.', R))) { const p = d + f; if (statSync(new URL(p, R)).isDirectory()) walk(p + '/'); else if (p !== 'sw.js') l.push(p); } }; walk('');
+const h = createHash('sha1'); for (const f of l.sort()) h.update(f).update(readFileSync(new URL(f, R))); const v = h.digest('hex').slice(0, 10);
+writeFileSync(new URL('sw.js', R), `// Made by tools/build.mjs. Keeps the whole game on the phone so it plays with no signal.
+const V = 'hightale-${v}', FILES = ${JSON.stringify(['./', ...l])};
+self.addEventListener('install', (e) => e.waitUntil(caches.open(V).then((c) => Promise.all(FILES.map((f) => fetch(f, { cache: 'reload' }).then((r) => { if (!r.ok) throw new Error(f); return c.put(f, r); })))).then(() => self.skipWaiting())));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n.startsWith('hightale-') && n !== V).map((n) => caches.delete(n)))).then(() => self.clients.claim())));
+self.addEventListener('fetch', (e) => { if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return; e.respondWith(caches.open(V).then(async (c) => (await c.match(e.request, { ignoreSearch: true })) || fetch(e.request))); });
+`); console.log(l.length, 'files, version', v);

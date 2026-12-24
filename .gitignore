@@ -1,0 +1,7 @@
+vendor/
+shots/
+node_modules/
+NOTES.md
+BIBLE.md
+CRITIQUE.md
+.claude/
