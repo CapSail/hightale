@@ -29,11 +29,42 @@ BB=S+'Food/Bread B.png'; ME=S+'Food/Meals.png'
 for n,f,a in [('clock',F+'Clock, Grandfather.png',(0,0,1,3)),('planter',F+'Planter.png',(0,1,1,2)),('ladder',F+'Ladder.png',(0,0,1,3)),('mirror',F+'Mirror, Standing.png',(0,0,2,2)),('picture',E+'Objects/Wall Items/Paintings, Landscape.png',(0,3,2.6,1)),('candle',S+'Lighting, Table.png',(4,0,1,1)),('bucket',S+'Buckets.png',(0,0,1,1)),('vase',S+'Flowers.png',(0,2,1,1)),
  ('i_minnow',SF,(0,0,1,1)),('i_trout',SF,(1,0,1,1)),('i_flounder',SF,(2,0,1,1)),('i_bream',SF,(3,0,1,1)),('i_mackerel',SF,(4,0,1,1)),('i_squid',SF,(6,0,1,1)),('i_lobster',SF,(7,0,1,1)),('i_old',SF,(1.4,3,1.5,1)),('i_bread',BB,(2,0,1,1)),('i_chips',BB,(4,4,1,1)),('i_cheese',S+'Food/Cheese A.png',(1,1,1,1)),
  ('i_fishpie',ME,(0,1,1,1)),('i_greens',ME,(3,1,1,1)),('i_red',ME,(2,0,1,1)),('i_cakes',ME,(6,1,1,1)),('i_salad',ME,(2,2,1,1)),('i_badpie',S+'Food/Dessert.png',(1,0,1,1)),('i_goodpie',S+'Food/Dessert.png',(0,0,1,1))]: add(n,cut(f,*a))
-# one table, nine tiles long: the ends of the ordinary one, and its middle repeated
-_t=P['table']; _w,_h=_t.size; _L=Image.new('RGBA',(288,_h)); _e=20; _m=_t.crop((_e,0,_w-_e,_h)); _x=_e
-while _x<288-_e: _L.paste(_m,(_x,0)); _x+=_m.width
-for _q in (0,96,192,288-_e): _L.paste(_t.crop((0,0,_e,_h)) if _q<200 else _t.crop((_w-_e,0,_w,_h)),(_q,0))
-P['longtable']=_L
+# the long table: wide enough for two rows of supper. The planks come from the ordinary one, laid side by side
+def longtable(W,legs,B=3,R=18,G=22):
+    t=P['table0'].convert('RGBA'); w,h=t.size; E=2+B*R; H=E+G; o=Image.new('RGBA',(W,H)); random.seed(5)
+    body=t.crop((6,2,w-6,22)); mir=body.transpose(Image.FLIP_LEFT_RIGHT)
+    for r in range(B):
+        x=-random.randint(0,50); k=r
+        while x<W: o.paste((body if k%2 else mir),(x,2+r*R)); x+=body.width; k+=1
+    px=o.load(); dark=(58,29,26,255); lip=(142,84,62,255); deep=(40,18,20,255); front=(84,43,36,255)
+    for x in range(W):
+        for y in range(E,H): px[x,y]=(0,0,0,0)
+        for r in range(1,B): px[x,2+r*R-1]=dark; px[x,2+r*R]=tuple(min(255,int(c*1.16)) for c in px[x,2+r*R][:3])+(255,)
+        px[x,0]=(0,0,0,0) if x in (0,W-1) else deep; px[x,1]=lip; px[x,E-1]=lip; px[x,E]=deep
+        for y in range(E+1,E+7): px[x,y]=front if y<E+5 else (64,32,28,255)
+        px[x,E+7]=deep
+    for y in range(1,E+8):
+        for x in (0,W-1): px[x,y]=deep
+        if y<E: px[1,y]=lip; px[W-2,y]=dark
+    for q in range(B): # ends of boards, not cut quite level
+        for y in range(2+q*R,2+R+q*R):
+            if q==1: px[0,y]=(0,0,0,0); px[1,y]=deep; px[W-1,y]=(0,0,0,0); px[W-2,y]=deep
+    for lx in legs:
+        for x in range(lx,lx+8):
+            for y in range(E+7,H): px[x,y]=deep if x in(lx,lx+7) or y==H-1 else (96,50,40,255) if x<lx+3 else (70,36,31,255)
+    return o
+def runner(o): # a cloth down the middle, with a red stitch
+    W,_=o.size; q=o.load(); L,R_=14,W-15
+    for x in range(L,R_+1):
+        for y in range(16,43):
+            e=min(y-16,42-y); v=(np.sin(x*.13)+np.sin(x*.041+1))*.5; c=np.array((206,184,146))*(1+.05*v-(.08 if e==0 else 0))
+            if e==3 or (e==5 and (x//3)%2==0): c=np.array((178,62,58))
+            elif e==4 and x%12 in(4,5): c=np.array((214,160,70))
+            if min(x-L,R_-x)<4 and (y%3==0): continue
+            q[x,y]=tuple(int(min(255,k)) for k in c)+(255,)
+        a=q[x,43]; q[x,43]=(int(a[0]*.6),int(a[1]*.6),int(a[2]*.6),255)
+    return o
+P['table0']=P['table']; P['table']=longtable(88,(6,74),2,14,18); P['longtable']=longtable(288,(8,138,272)); P['greattable']=runner(longtable(576,(8,138,282,426,560)))
 # a noticeboard: table planks on two fence posts, with loose papers pinned to it
 _t=im(F+'Table, Rough Wood.png').crop((0,20,86,60)); _b=_t.getbbox(); _t=_t.crop((_b[0]+2,_b[1]+1,_b[0]+66,_b[1]+23)); _q=Image.new('RGBA',(64,72)); _po=P['ladder'].crop((0,0,5,82))
 for _x in (6,53): _q.paste(_po.crop((0,0,5,72)),(_x,0),_po.crop((0,0,5,72)))
@@ -92,6 +123,27 @@ _b=cut(F+'Crate.png',2,2,1,1); _b=_b.crop(_b.getbbox()); _o=Image.new('RGBA',(_b
 _r=cut(ST+'Roofing/Gable Shingle Roof A.png',17,14,2,1); _r=_r.crop(_r.getbbox()); _pl=im(F+'Table, Rough Wood.png').crop((0,20,86,60)); _bb=_pl.getbbox(); _pl=_pl.crop((_bb[0]+2,_bb[1]+1,_bb[0]+66,_bb[1]+23)); _s=cut(F+'Trough.png',2,6,2,.62); _s=_s.crop(_s.getbbox())
 _o=Image.new('RGBA',(68,84)); _po=P['ladder'].crop((0,0,5,82)); [_o.alpha_composite(_po.crop((0,0,5,26)),(x,52)) for x in (4,59)]; _o.alpha_composite(_pl,(2,28)); _o.alpha_composite(_pl,(2,46)); _h=cut(CL,6,9,1,1).crop((3,8,29,32)); _o.alpha_composite(_h,(21,36)); _o.alpha_composite(_s.crop((0,0,_s.width,_s.height)),(34-_s.width//2,60)); [_o.paste(_r,(x,0),_r) for x in (0,4)]; P['coop']=_o.crop(_o.getbbox())
 _m=cut(O+'lpc-caves/caves.png',5,.22,3,2.1); _k=np.array(_m); _k[(_k[...,3]>0)&(_k[...,3]<250)]=(33,29,38,255); P['cavemouth']=Image.fromarray(_k)
+# one light for everything green: a little less neon, a little more afternoon
+def grade(i,sat=.8,val=.97,warm=1.05,cool=.96):
+    a=np.array(i.convert('RGBA')).astype(float); c=a[...,:3]; g=(c[...,1]>c[...,0]*1.04)&(c[...,1]>c[...,2]*1.06); l=(c@np.array([.3,.59,.11]))[...,None]; n=(l+(c-l)*sat)*val*np.array([warm,1,cool]); c[g]=n[g]; a[...,:3]=np.clip(c,0,255); return Image.fromarray(a.astype('uint8'))
+def shift(i,r,g,b,v=1):
+    a=np.array(i).astype(float); a[...,:3]=np.clip(a[...,:3]*np.array([r,g,b])*v,0,255); return Image.fromarray(a.astype('uint8'))
+for n in 'oak oaktall dark darktall pine pinetall bush shrub fern fernbig reeds reedlow cypress lily lilypink topoak topdark cellar'.split(): P[n]=grade(P[n])
+for n,a,b in [('oak',(.86,.9,.98,.95),(1.13,1.0,.84,1)),('dark',(.88,.92,1.05,.94),(1.16,1.04,.84,1.06)),('pine',(.9,.92,1.08,.92),(1.2,1.08,.88,1.05)),('blossom',(1.0,.93,1.0,.95),(1.03,1.06,1.05,1)),('bare',(.9,.92,1.05,.95),(1.08,1.02,.92,1)),('pinetall',(.9,.92,1.08,.92),(1.2,1.08,.88,1.05)),('bush',(1.14,1.02,.8,1),None)]:
+    P[n+'2']=shift(P[n],*a)
+    if b: P[n+'3']=shift(P[n],*b)
+# lamplight in the windows after dark
+def lit(i):
+    a=np.array(i); c=a[...,:3].astype(int); m=(c.max(-1)<9)&(a[...,3]>0); H,W=m.shape; k=np.zeros_like(m)
+    for y in range(3,H-3):
+        for x in range(3,W-3):
+            if m[y,x] and m[y-1:y+2,x-1:x+2].sum()>=5: k[y,x]=1
+    ys,xs=np.where(m&(k|np.roll(k,1,0)|np.roll(k,-1,0)|np.roll(k,1,1)|np.roll(k,-1,1)))
+    for y,x in zip(ys,xs): a[y,x,:3]=(255,214,128) if (x+y)%7 else (255,236,176)
+    return Image.fromarray(a)
+for n in('house1','house2','house3'): P[n+'_lit']=lit(P[n])
+del P['table0']; _a,_b=cut(CR,9,10,1,1),cut(CR,9,11,1,1); _o=Image.new('RGBA',(44,46)); _o.alpha_composite(_a,(10,0)); _o.alpha_composite(_a.transpose(Image.FLIP_LEFT_RIGHT),(0,5)); _o.alpha_composite(_b,(6,14)); P['crystals']=_o.crop(_o.getbbox())
+_v,_f=[i.crop(i.getbbox()) for i in (cut(S+'Flowers.png',3,2,1,1),cut(S+'Flowers.png',0,1,1,1))]; _o=Image.new('RGBA',(32,44)); _o.alpha_composite(_v,(16-_v.width//2,_f.height-4)); _o.alpha_composite(_f,(16-_f.width//2,0)); P['vase']=_o.crop(_o.getbbox())
 def pack():
     it=sorted(P.items(),key=lambda k:-k[1].height); W=1280;x=y=h=0;M={};L=[]
     for n,i in it:
@@ -99,6 +151,6 @@ def pack():
         M[n]=[x,y,i.width,i.height]; L.append((i,x,y)); x+=i.width+1; h=max(h,i.height)
     A=Image.new('RGBA',(W,y+h)); [A.paste(i,(a,b)) for i,a,b in L]; A.save(R+'game/art/props.webp',lossless=True); json.dump(M,open(R+'game/art/props.json','w')); return A
 A=pack(); print(A.size)
-for n in('spring','summer'): im(T+f'terrain_{n}.png').save(R+f'game/art/{n}.webp',lossless=True)
+for n in('spring','summer'): grade(im(T+f'terrain_{n}.png'),.72 if n=='spring' else .78,.95).save(R+f'game/art/{n}.webp',lossless=True)
 cv=Image.new('RGBA',(768,320)); cv.paste(im(CR).crop((0,0,768,192)),(0,0)); cv.paste(im(ST+'Floor/Wood Floor A.png').crop((0,0,160,96)),(0,192)); cv.paste(im(ST+'Walls/Grainy Plain Wall.png').crop((288,0,384,96)),(160,192)); cv.paste(im(ST+'Walls/Half-Wall Paneling A.png').crop((0,0,96,32)),(256,192)); cv.paste(im(T+'tilled_soil.png').crop((0,0,96,96)),(352,192)); cv.save(R+'game/art/caves.webp',lossless=True); print('soil',im(T+'tilled_soil.png').size)
 o=Image.new('RGB',A.size,'#6f8f5f'); o.paste(A,(0,0),A); o.save(R+'shots/props.png')
