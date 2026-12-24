@@ -95,6 +95,12 @@ F['eel']=dict(idle=row(O+'snake.png',64,64,3,[0,1,2,3]),hit=row(O+'snake.png',64
 for k,n in (('deer','deer, light doe.png'),): F[k]=dict(idle=row(A+n,64,96,2,[0]),walk=row(A+n,64,96,2,range(4)))
 F['hen']=dict(idle=row(V+'lpc-style-farm-animals/chicken_eat.png',32,32,3,[0,1,2,3,2,1]),walk=row(V+'lpc-style-farm-animals/chicken_walk.png',32,32,3,range(4)))
 for n,f in (('bluejay','bird_1_bluejay'),('redbird','bird_1_red'),('whitebird','bird_1_white')): F[n]=dict(idle=row(V+f'lpc-birds/{f}.png',32,32,7,[0,0,0,1,2,1]),walk=row(V+f'lpc-birds/{f}.png',32,32,3,range(3)))
+MW=A+'mushroom walker (Sevarihk).png'; MA=A+'mushroom walker, fly amanita (Sevarihk).png'; DG=A+'dog, shiba (Sevarihk).png'; CW=V+'lpc-style-farm-animals/cow_eat.png'
+for n,f in (('mouse',A+'mouse, gray.png'),('mousewhite',A+'mouse, white.png')): F[n]=dict(idle=row(f,32,32,0,[0,0,1,2]),walk=row(f,32,32,1,[0,1,2]),front=row(f,32,32,3,range(4)))
+for n,f in (('inkcap',MW),('amanita',MA)): F[n]=dict(idle=row(f,32,32,0,range(4)),front=row(f,32,32,0,range(4)))
+F['dog']=dict(idle=row(DG,48,48,2,[0,0,0,1]),walk=row(DG,48,48,2,range(4)),front=row(DG,48,48,0,[0,0,0,1]))
+F['cow']=dict(idle=row(CW,128,128,3,[0,1,2,3,2,1]),front=row(CW,128,128,3,[0,0,0,1,2,3,3,2,1]))
+GR=A+'bear, grizzly.png'; F['grizzly']=dict(idle=[(GR,0,128,64,64)],walk=row(GR,64,64,2,range(5)),hit=row(GR,64,64,6,[0,1,2,2]))
 def foes():
     M={}; cells=[]; W=1024; x=y=hh=0; cache={}
     for k,an in F.items():
@@ -105,6 +111,7 @@ def foes():
                 im=cache.setdefault(f,Image.open(f).convert('RGBA')); c=np.array(im.crop((sx,sy,sx+w,sy+h_))); mg=(c[...,0]>240)&(c[...,1]<20)&(c[...,2]>200); c[mg]=0
                 if k=='queen': yl=(c[...,3]>0)&(c[...,1]>c[...,2].astype(int)+45)&(np.arange(c.shape[0])[:,None]>21); lum=c[...,:3].mean(-1)/255; c[yl,0]=(lum[yl]*110).astype(np.uint8); c[yl,1]=(lum[yl]*50).astype(np.uint8); c[yl,2]=(lum[yl]*125).astype(np.uint8)
                 if k=='eel': c[...,:3]=c[...,[2,0,1]]; c[...,2]=np.clip(c[...,2]*1.05+30,0,255); c[...,1]=np.clip(c[...,1]*.6+c[...,2]*.35,0,255)
+                if k=='grizzly': c=c[:,::-1]
                 if x+w>W: x=0;y+=hh;hh=0
                 cells.append((Image.fromarray(c),x,y)); L.append([x,y,w,h_]); x+=w; hh=max(hh,h_)
             M[k][a]=L

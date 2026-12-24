@@ -41,3 +41,10 @@ button{font:22px/1.05 Jer,sans-serif;color:#ffe9c4;border:0;background:none;padd
 .parked{position:fixed;inset:0;background:#0d0907f2;z-index:40;display:grid;place-items:center;text-align:center;padding:20px}.parked h3{font:30px/1 Jer;margin:0}
 #fight .gap{width:4px;height:30px;background:#ffe08a88;margin:0 2px}
 #swap{padding:0;overflow:hidden}#swap i{display:block;width:100%;height:100%;background:center 18%/cover;pointer-events:none}
+
+.scroll{scrollbar-width:thin;scrollbar-color:#8a5a30 #1a0d08}.pg{border-image:none;border:0;padding:16px 18px;background:#cfa968;box-shadow:inset 0 0 0 4px #7a4a22,inset 0 0 0 7px #e2c188}
+/* odd jobs, noticeboard, fishing, minding the Goose */
+#goal.side{font-style:italic}.ask{align-items:flex-start}.ask canvas{width:48px;height:48px;image-rendering:pixelated}.ask .mid{font-size:18px;line-height:1.2}.need{display:block;margin-top:5px;font-style:normal;color:#6a4a2a;font-size:17px}.wide{width:100%;margin-top:8px;min-height:52px}.thanks .mid{font-size:20px}
+.fishbox{position:absolute;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:6;padding:4px;color:#3a2414;touch-action:none;user-select:none;-webkit-user-select:none}.fishbox .ft{margin:2px 2px 8px;font:21px/1.15 Jer;min-height:50px;text-align:center}.fishbox.run .ft{color:#a03a20}.fishbox .big{flex:3;min-height:72px;font:28px/1 Jer;touch-action:none}.fishbox .stopb{flex:1}.fishbox .catch{display:block;margin:0 auto 4px;height:56px;image-rendering:pixelated}
+.bar2{display:flex;align-items:center;gap:8px;margin:4px 2px;height:16px;position:relative;background:#d9bf94;border:2px solid #4a2c14}.bar2[hidden]{display:none}.bar2 em{position:absolute;left:6px;font:15px/12px Jer;color:#2a120a;font-style:normal;z-index:1}.bar2 i{height:100%;background:#6fa0b8}.bar2.strain i{background:#d8a040}.bar2.strain i.hot{background:#c8402a}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.dishes button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:96px;justify-content:center;font-size:18px}

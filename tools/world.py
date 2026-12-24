@@ -24,6 +24,22 @@ for i in range(4): add(f'fire{i}',cut(S+'Fire, Camp.png',i,1,1,1),False); add(f'
 add('embers',cut(S+'Fire, Camp.png',0,0,1,1),False)
 CB=F+'Cabinet.png'; SF=S+'Food/Seafood A.png'
 for n,f,a in [('books',CB,(2,2.95,3,2.35)),('drawers',CB,(0,0,4,2.35)),('desk',F+'Desk, Office.png',(4,2.4,2,1.4)),('bench',F+'Shelf.png',(0,.2,3,.85)),('papers',S+'Loose Paper.png',(0,2,1,1)),('papers2',S+'Loose Paper.png',(2,2,1,1)),('shell',SF,(9,0,1,1)),('shells',SF,(10,0,1,1)),('crab',SF,(11,0,1,1)),*[(f'fish{i}',SF,(c,0,1,1)) for i,c in enumerate((1,3,4,5))]]: add(n,cut(f,*a))
+# for the Long Table: kitchen things, fish, suppers
+BB=S+'Food/Bread B.png'; ME=S+'Food/Meals.png'
+for n,f,a in [('clock',F+'Clock, Grandfather.png',(0,0,1,3)),('planter',F+'Planter.png',(0,1,1,2)),('ladder',F+'Ladder.png',(0,0,1,3)),('mirror',F+'Mirror, Standing.png',(0,0,2,2)),('picture',E+'Objects/Wall Items/Paintings, Landscape.png',(0,3,2.6,1)),('candle',S+'Lighting, Table.png',(4,0,1,1)),('bucket',S+'Buckets.png',(0,0,1,1)),('vase',S+'Flowers.png',(0,2,1,1)),
+ ('i_minnow',SF,(0,0,1,1)),('i_trout',SF,(1,0,1,1)),('i_flounder',SF,(2,0,1,1)),('i_bream',SF,(3,0,1,1)),('i_mackerel',SF,(4,0,1,1)),('i_squid',SF,(6,0,1,1)),('i_lobster',SF,(7,0,1,1)),('i_old',SF,(1.4,3,1.5,1)),('i_bread',BB,(2,0,1,1)),('i_chips',BB,(4,4,1,1)),('i_cheese',S+'Food/Cheese A.png',(1,1,1,1)),
+ ('i_fishpie',ME,(0,1,1,1)),('i_greens',ME,(3,1,1,1)),('i_red',ME,(2,0,1,1)),('i_cakes',ME,(6,1,1,1)),('i_salad',ME,(2,2,1,1)),('i_badpie',S+'Food/Dessert.png',(1,0,1,1)),('i_goodpie',S+'Food/Dessert.png',(0,0,1,1))]: add(n,cut(f,*a))
+# one table, nine tiles long: the ends of the ordinary one, and its middle repeated
+_t=P['table']; _w,_h=_t.size; _L=Image.new('RGBA',(288,_h)); _e=20; _m=_t.crop((_e,0,_w-_e,_h)); _x=_e
+while _x<288-_e: _L.paste(_m,(_x,0)); _x+=_m.width
+for _q in (0,96,192,288-_e): _L.paste(_t.crop((0,0,_e,_h)) if _q<200 else _t.crop((_w-_e,0,_w,_h)),(_q,0))
+P['longtable']=_L
+# a noticeboard: table planks on two fence posts, with loose papers pinned to it
+_t=im(F+'Table, Rough Wood.png').crop((0,20,86,60)); _b=_t.getbbox(); _t=_t.crop((_b[0]+2,_b[1]+1,_b[0]+66,_b[1]+23)); _q=Image.new('RGBA',(64,72)); _po=P['ladder'].crop((0,0,5,82))
+for _x in (6,53): _q.paste(_po.crop((0,0,5,72)),(_x,0),_po.crop((0,0,5,72)))
+_q.paste(_t,(0,6)); _q.paste(_t,(0,27))
+for _n,_x,_y in (('papers',4,10),('papers2',30,8),('papers',36,28),('papers2',6,30),('papers',20,20)): _q.alpha_composite(P[_n],(_x,_y))
+P['board']=_q
 # crops: column and top row, two tiles tall, five stages
 for n,(c,r0) in dict(carrot=(0,0),radish=(8,0),leek=(16,0),pepper=(17,0),pumpkin=(27,0),corn=(30,0),strawberry=(20,10),tomato=(28,10),cabbage=(5,10),grapes=(24,10)).items():
     for s in range(4): P[f'c_{n}{s}']=cut(CP,c,r0+s*2,1,2)
