@@ -1,6 +1,6 @@
 #!/bin/sh
 # Check, build, and put the game live. Work happens on branch dev; notes and the Bible stay off GitHub.
-set -e; cd /d/_work/Hightale; node tools/check.mjs; node tools/build.mjs; git add -A 2>/dev/null; git commit -qm "${1:-Update}
+set -e; cd /d/_work/Hightale; node tools/check.mjs; node tools/paths.mjs; node tools/build.mjs; git add -A 2>/dev/null; git commit -qm "${1:-Update}
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" || true
 T=$(mktemp -d); git worktree add -q "$T/w" main; rm -rf "$T/w/game" "$T/w/tools"; cp -r game tools README.md "$T/w/"; cd "$T/w"

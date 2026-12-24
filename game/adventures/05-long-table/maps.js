@@ -14,10 +14,10 @@ extend('orchard', (p) => {
 extend('farmhouse', (p) => { p.prop('clock', 6, 4, { if: 'fix_clock', soft: true }); p.prop('mirror', 9, 4, { if: 'fix_mirror', soft: true }); });
 extend('millroad', (p) => { p.trail([[15, 48], [7, 50], [0, 50]], 3); p.exit(0, 48, 1, 5, 'mill', 30, 17, { dir: 1, if: 'warmpear', else: 'mill_later' }); });
 extend('fernway', (p) => { p.trail([[22, 16], [22, 25]], 4); p.exit(19, 25, 6, 1, 'ring', 14, 3, { dir: 2, if: 't_ink0', else: 'ring_shut' }); p.prop('oak', 32, 13, { soft: true }); p.spot(32, 13, 1, 1, 't_mark3', { touch: true, label: 'Mark it', if: 't_mark2 !t_mark3 calm' }); p.foe('grizzly', 28, 12, '', { still: true, big: 1.2, id: 'grizzmap', if: 't_mark2 !t_mark3 calm', walk: false }); });
-extend('hills', (p) => { p.spot(16, 32, 2, 1, 't_mark1', { touch: true, label: 'Mark a tree', if: 't_tam0 !t_mark1 calm' }); });
+extend('hills', (p) => { p.prop('pine', 19, 36); p.spot(19, 36, 1, 1, 't_mark1', { touch: true, label: 'Mark a tree', if: 't_tam0 !t_mark1 calm' }); });
 extend('clearing', (p) => { p.prop('bare', 27, 28); p.spot(27, 28, 1, 1, 't_mark2', { touch: true, label: 'Mark it', if: 't_mark1 !t_mark2 calm' }); });
 extend('mere', (p) => { p.spot(22, 33, 2, 1, '@fish:mere', { touch: true, label: 'Fish', if: 'ring calm' }); });
-MAPS.strand.doors = [{ x: 21, y: 34, w: 3, h: 1, to: 'lantry', if: 'd_under', run: 'd_down' }]; MAPS.hills.doors = [{ x: 17, y: 39, w: 2, h: 1, to: 'fell', if: 'n_start', run: 'n_road' }];
+MAPS.strand.doors = [{ x: 21, y: 34, w: 3, h: 1, to: 'lantry', if: 'd_under', run: 'd_down' }];
 extend('strand', (p) => { p.trail([[33, 21], [43, 21]], 4); p.exit(43, 18, 1, 6, 'cove', 3, 18, { dir: 3, if: 'm_done', else: 'cove_shut' }); p.spot(28, 26, 3, 1, '@fish:strand', { touch: true, label: 'Fish', if: 'd_done calm' }); });
 extend('lantry', (p) => { [[25, 29], [34, 29], [40, 24], [34, 19], [18, 24]].forEach(([x, y], i) => p.spot(x, y, 1, 1, 't_l' + (i + 1), { touch: true, label: 'Light it', if: `t_osk0 !t_osk !t_l${i + 1} calm` })); p.spot(38, 41, 1, 1, 't_low', { touch: true, label: 'The low lamp', if: 't_l1 t_l2 t_l3 t_l4 t_l5 !t_osk calm' }); });
 // ---------- the mill ----------

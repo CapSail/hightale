@@ -33,7 +33,9 @@ nan: Under the table, dear. It's a long story. It's the same story as last time.
 # sp_dorrit
 dorrit: That bread's too good. People will expect things.
 # sp_pella
-pella: I've been up since three! I've made ninety loaves! Annis has had two! I've never been so happy in my life, and I can't feel my arms!
+[lettersdone] pella: This is Annis! She makes the soap! She's had two loaves! I've been up since three, and I've never been so happy in my life, and I can't feel my arms!
+[lettersdone] > end
+pella: I've been up since three! I've made ninety loaves! I've never been so happy in my life, and I can't feel my arms!
 # sp_bram
 bram: Only me! And the hens. They wouldn't be left. One of them's in the salad.
 # sp_hesper
@@ -211,7 +213,7 @@ juni: You *found* this one.
 > look 17 17
 > fade in 1200
 : It's past two. People have gone home, or they've gone to sleep where they were. Osk and Mrs Pell are still dancing, very slowly, to nothing at all. The bucket's gone out with the tide. He said thank you eleven times.
-> move ami 17 18 slow
+> move ami 17 19 slow
 > place ami 16.6 17.1 down
 > lift ami 13
 > anim ami sit 6

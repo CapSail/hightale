@@ -111,7 +111,7 @@ juni.soft: It's filling up.
 : Fifteen chairs, and no two the same. A wolf is asleep under the far end.
 
 # mill_later
-: A cart track, going down to some water. Nothing wants eating down there. Yet.
+: A cart track, going down to some water. There's a board by it that says *MILL*, and under that, in chalk, *Stopped. Sorry.*
 # mill_shut
 : The door's stuck. Something on the other side of it is laughing, in a very high voice.
 # mill_chest
@@ -332,7 +332,13 @@ inkcap: If somebody could just get them to sit down.
 > unspawn inkcap
 
 # ring_shut
+[!met] juni.look: There's somebody playing down there. Very small, and very quick.
+[!met] : Her foot has started tapping. She takes hold of her own belt, and turns round.
+[!met] juni: No. Trees first, dancing after.
+[!met] > move juni 22 22
+[!met] > end
 : A little path, going down between the ferns. There's music at the bottom of it, very small and very quick. Juni's foot has started tapping. Ami takes hold of the back of her belt.
+> move juni 22 22
 
 # t_ring
 > look 14 14

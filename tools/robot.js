@@ -1,6 +1,6 @@
 // A pretend player that runs inside the page, on a fast clock. Dev only: served at /dev/robot.js.
 import { battle } from '/engine/battle.js'; import { MOVES } from '/content/moves.js'; import { TREE, canTake } from '/content/tree.js'; import { route, nearest, MAPS } from '/engine/world.js'; import { G, ok } from '/engine/core.js';
-const HT = window.HT, W = HT.W, F = HT.F, rST = window.setTimeout.bind(window), rRAF = window.requestAnimationFrame.bind(window), rNow = performance.now.bind(performance);
+window.HT.W.odd = window.ODD = []; const HT = window.HT, W = HT.W, F = HT.F, rST = window.setTimeout.bind(window), rRAF = window.requestAnimationFrame.bind(window), rNow = performance.now.bind(performance);
 // ---- fast clock ----
 let v = rNow(), id = 1e6, timers = [], rafs = [], fast = false; const mc = new MessageChannel(); 
 export function clock(on) { if (on === fast) return; fast = on; if (on) { v = rNow(); window.setTimeout = (f, ms = 0, ...a) => { timers.push({ id: ++id, t: v + ms, f, a }); return id; }; const ci = window.clearTimeout; window.clearTimeout = (i) => { const k = timers.findIndex((t) => t.id === i); if (k >= 0) timers.splice(k, 1); else ci(i); }; window.requestAnimationFrame = (f) => { rafs.push(f); return ++id; }; performance.now = () => v; mc.port1.onmessage = pump; mc.port2.postMessage(0); } }

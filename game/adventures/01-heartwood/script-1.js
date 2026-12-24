@@ -10,11 +10,6 @@ juni.warm: And up the end there, Margaret. Ninety years old and she still fruits
 juni: One pear off Margaret, then breakfast. That's the rule.
 > goal orchard 31 17 Pick a pear from Old Margaret, by the fountain
 
-# bram0
-bram: You're up early.
-juni: You're leaning on my gate early.
-bram: It's a good gate. Go and get your pear. I'll be here. I'm always here.
-
 # pear
 > face juni up
 juni.look: There you are, gorgeous. Give us one.
@@ -32,16 +27,21 @@ juni: Margaret, love. Why do you taste *sad*?
 > move bram 34 20 run
 > face bram juni
 > face juni bram
-bram: Juni! There's something in your cellar! It's got into the winter pears and it isn't shy!
-juni: Rats?
-bram: I said good morning to one and it went for my shins!
+bram: Juni! Don't eat the pears!
+juni: ...You might have come five minutes ago.
+: Bram has the next orchard along. He's got a bad hip, and he doesn't run for anybody. He's just run the whole length of the Row.
+bram: It's all of us. Every tree. It came up in the night. I've been banging on doors since it got light, and yours is the last one.
+juni: What came up? Bram, breathe.
+> shake 0.8
+> sound blunt 0.5
+: Under their feet, in the pear cellar, something heavy goes over. Then something squeals.
+bram: That did.
+juni: My winter pears are down there!
 > set pear
 > goal orchard 28 35 See what's in the pear cellar
 
 # bram_rats
-bram: I'll keep an eye on things out here.
-juni: On what things?
-bram: The outside ones.
+bram: Go on. I can't do ladders, with this hip. But be quick, and come straight back up. There's worse, and you'll want to hear it.
 
 # o_cellar
 [!pear] juni: The cellar can wait. Pear first. There's an order to things.
@@ -64,26 +64,26 @@ juni: There. Sleep it off.
 : Behind the crates a root as thick as her leg has pushed through the wall. It is black, and it is wet, and it was not there yesterday.
 juni: So it isn't in the pears. It's coming up *into* the pears. From underneath.
 > look off
-> goal orchard 27 21 Tell Bram it's coming up from the roots
+> goal orchard 27 21 Tell Bram it's coming up from underneath
 
 # c_root
 juni: Not one of mine. Mine know better than to come through a wall.
 
 # bram1
 > face bram juni
-juni: It's not my trees, Bram. It's coming up from under them.
-bram: Same at my place. Same at Hollister's. Same all along the Row since Tuesday.
-juni: That's forty orchards. Nothing gets through forty orchards in a week.
+juni: It's not my trees, Bram. There's a root come through the wall, black as a boot. It's coming up from under them.
+bram: Same at my place. Same at Hollister's. All the way down the Row, since about two this morning.
+juni: That's forty orchards. Nothing gets through forty orchards in a night.
 bram: One thing touches all forty. Did your gran ever tell you about Grandmother?
 juni.look: The big tree, up in the old wood. Gran used to say goodnight to it out of the window. I thought she was being sweet.
 bram: She was being polite. That's the oldest tree in the Vale. Every root in the country is holding hands with hers. She gets sick, we get sick. And if she dies...
 > wait 500
 bram: Well. I hope you like carpentry.
-juni: Somebody has to go up there.
-bram: The Row met last night. We had a vote.
-juni: Nobody told me there was a meeting.
+juni: Then somebody has to go up there. Now. Today.
+bram: That's what the Row said. We met at Hollister's, soon as it was light enough to see. Everybody in their nightshirts. There was a vote.
+juni: Nobody knocked for me.
 > emote bram sweat
-bram: No.
+bram: No. They sent me to do it after.
 bram: You're the best grafter in the Vale, Juni. You could stick a branch on a boot. That's most of the reason.
 juni: What's the rest of it?
 bram: Hollister's got the twins. Marrow's got his wife. I've got this hip.
@@ -98,20 +98,21 @@ bram: That's not the joke you think it is.
 > go on
 = asked
 juni: I'd have said yes, you know. If somebody had just come and asked me.
-bram: I know. That's why nobody could look at you.
+bram: I know. So did they. That's why they were all looking at their slippers.
 > go on
 = on
 juni: I'll get my bag. Water my beans.
-bram: I'll water your beans. And Juni? Come back. The gate's no good without you on the other side of it.
+bram: I'll water your beans. Go on, quick, while she's still standing. And Juni? Come back. The gate's no good without you on the other side of it.
 > set voted
 > goal farmhouse 9 7 Pack a bag in the farmhouse
 
 # bram2
 [!met] bram: Grandmother's clearing is east, through the Fernway. Look for the tree that makes you feel short.
 [!met] > end
-[!henquest] bram: You're back! And you've brought... hello.
-[!henquest] ami: Hello.
-[!henquest] bram: Well, now. I've been minding the place. Mostly minding it. I may have left the coop open.
+[!henquest !home] bram: You're back! And you've brought... hello.
+[!henquest !home] ami: Hello.
+[!henquest home] bram: There you both are. I've been meaning to say something, and I've been hoping you wouldn't ask.
+[!henquest] bram: I've been minding the place. Mostly minding it. I may have left the coop open.
 [!henquest] juni: Bram.
 [!henquest] bram: There's three of them out there somewhere. They answer to nothing. They're hens.
 [!henquest] > set henquest
@@ -240,7 +241,13 @@ ami: Wolf Hollow. That's where they den. You don't walk in on them without a rea
 [tamtold !met] > then meet
 [!wolves] ami: Not yet. The wolves first.
 [wolves] ami: I should tell Tam. He'll only follow me otherwise.
-> move ami 39 30
+> move ami 4 26
+
+# h_sheep
+[n_start] > then n_road
+: The old sheep road, going up on to Lantern Fell. There's a hurdle across it, and a sign. *LAMBING. NOT NOW.*
+[!met] > move ami 38 30
+[met] > move juni 38 30
 
 # wolves
 > move ami 20 12
@@ -267,10 +274,10 @@ tam: You're bleeding.
 ami: Grey bit me.
 tam: Grey used to carry your shoes.
 ami: There's something in the water. It comes along the roots, under the hill.
-tam: Then it's true. It's the old tree.
+tam: It's in the stream as well. The elders came down while you were up there. They're all shouting. It's everywhere the old tree's roots go.
 > emote ami ?
-ami: Who's been talking about the old tree?
-tam: Everybody, when you go off by yourself. The elders say she's rotting, and it's running out of her into everything she touches. Somebody has to go tonight and burn it out of her. Right down to the stump, if that's what it takes.
+ami: The old tree? Since when?
+tam: Since the sun went down. She's gone rotten, and it's running out of her into everything she touches. Somebody has to go tonight, now, and burn it out of her. Right down to the stump, if that's what it takes.
 ami: Green comes back after fire.
 tam: Green comes back after fire. So.
 ami: So they said me.
@@ -294,7 +301,7 @@ ami: Never two nights, Tam. That's the rule.
 tam: That's the rule for sleeping. It was never the rule for people.
 : Ami is very busy with a strap on her bag that does not need doing up.
 > set tamtold
-> goal clearing 20 22 Run east to the old tree
+> goal clearing 20 22 Take the road west out of camp, and run to the old tree
 
 # tam2
 tam: Go on, then. Before I say something nice.
