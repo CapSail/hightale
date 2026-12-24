@@ -165,6 +165,10 @@ ami: The Vow. Maris!
 merrow: There's nobody here.
 
 # merrow_after
+[t_done] merrow: I gave the last chip to a crab. We're both rather shy. I think it's going well.
+[t_done] > end
+[t_mer] merrow: I've been thinking about supper. I've practised sitting still. There was hardly any wave.
+[t_mer] > end
 merrow: I'm not late, am I? I said ten past.
 juni.warm: You're very exactly on time.
 merrow: I've been told about chips. I'd like to know more about chips.

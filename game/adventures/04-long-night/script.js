@@ -459,11 +459,13 @@ bram: It's purring.
 > backup
 
 # n_otto2
-[!n_o1] ottoline: She left me a list. *Eat something. Mend the lens. Get a cat.* It's in order of importance, she says, but she's put them all as number one.
-[!n_o1] ami: Did you get a cat?
-[!n_o1] ottoline: A cat has been discussed.
-[!n_o1] > set n_o1
-[!n_o1] > end
+[!n_o1 !t_ott] ottoline: She left me a list. *Eat something. Mend the lens. Get a cat.* It's in order of importance, she says, but she's put them all as number one.
+[!n_o1 !t_ott] ami: Did you get a cat?
+[!n_o1 !t_ott] ottoline: A cat has been discussed.
+[!n_o1 !t_ott] > set n_o1
+[!n_o1 !t_ott] > end
+[t_ott] ottoline: Cat's asleep in the eyepiece. I've been looking at the same whisker since Tuesday. I've made notes.
+[t_ott] > end
 ottoline: It's up at nine tonight. You're welcome to come and look. I've got a new lens, and too many biscuits.
 
 # n_bed_after
