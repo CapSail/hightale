@@ -17,4 +17,4 @@ export default { id: 'longnight', name: 'The Long Night', foes: FOES, fights: FI
     ['n_done', 'Her wife Bess was told she would go when the moon went down. So Ottoline bought it, and kept it in a tub by the bed, and the night never had to end. Bess woke, and asked her to let it go.'],
     ['n_asked', 'On the longest night Juni asked, as she had promised to. The thread came undone. Ami stayed anyway. Then they tied it again themselves, in a bow.'],
     ['n_egg', 'One of the hens has been sitting on something that is not an egg. Or not a hen\'s.'],
-  ], ways: [{ map: 'leads', x: 13, y: 24, icon: 'f_white', name: 'The roof of the world', note: 'A good place to be asked something.', if: 'n_done' }] };
+  ], world: { at: { fell: ['vale', 68, -72], leads: ['vale', 76, -112] } }, ways: [{ map: 'leads', x: 13, y: 24, icon: 'f_white', name: 'The roof of the world', note: 'A good place to be asked something.', if: 'n_done' }] };

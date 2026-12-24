@@ -7,12 +7,12 @@ export const hash = (x, y, s = 0) => { let h = (x * 374761393 + y * 668265263 + 
 export const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
 // Dec 24: Cap asked for everybody to start fresh. New drawer names, and the first drawers are emptied
 const KEY = 'hightale-save-2', BAK = 'hightale-save-2b', OLD = 'hightale-save-2old'; try { for (const k of ['', 'b', 'old']) localStorage.removeItem('hightale-save-1' + k); } catch {}
-export const fresh = () => ({ v: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false } });
+export const fresh = () => ({ v: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false, mini: true, zoom: 1 } });
 export let G = fresh();
 export const setG = (g) => { G = g; };
 export const me = Math.random().toString(36).slice(2);
 export let parked = false; export const park = () => { parked = true; };
-export function save() { if (parked || !G.map) return; try { const s = JSON.stringify(G); localStorage.setItem(KEY, s); } catch {} }
+export function save() { if (parked || !G.map) return; G.at = Date.now(); try { const s = JSON.stringify(G); localStorage.setItem(KEY, s); } catch {} }
 export function backup() { try { const s = localStorage.getItem(KEY); if (s) localStorage.setItem(BAK, s); } catch {} }
 export function load() { for (const k of [KEY, BAK]) try { const s = JSON.parse(localStorage.getItem(k)); if (s && s.v === 1 && s.map) { const f = fresh(); return { ...f, ...s, set: { ...f.set, ...s.set }, farm: { ...f.farm, ...s.farm } }; } } catch {} return null; }
 // a wiped story goes in its own drawer, so it cannot come back by itself but a slip of the thumb can be undone
@@ -36,7 +36,7 @@ export async function snd(n, vol = 0.6, rate = 1) { if (!G.set.sound || !AC || d
 export function note(f, d = 0.5, v = 0.08, type = 'sine', at = 0) { if (!G.set.sound || !AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + d + 0.05); }
 export const chord = (l, gap = 0.09, d = 0.9, v = 0.06) => l.forEach((f, i) => note(f, d, v, 'sine', i * gap));
 export const tap = () => note(520, 0.07, 0.03, 'triangle');
-export function music(n) { if (n === musName) return; musName = n; const old = mus; if (old) { let v = old.volume; const k = setInterval(() => { v -= 0.05; if (v <= 0) { old.pause(); clearInterval(k); } else old.volume = v; }, 40); } mus = null; if (!n) return; mus = new Audio(`snd/m_${n}.mp3`); mus.loop = !['win', 'lose'].includes(n); mus.volume = 0.32; if (G.set.music && !document.hidden) mus.play().catch(() => {}); }
+export function music(n) { if (n === musName) return; musName = n; if (n && G.map) G.seen['m_' + n] = 1; const old = mus; if (old) { let v = old.volume; const k = setInterval(() => { v -= 0.05; if (v <= 0) { old.pause(); clearInterval(k); } else old.volume = v; }, 40); } mus = null; if (!n) return; mus = new Audio(`snd/m_${n}.mp3`); mus.loop = !['win', 'lose'].includes(n); mus.volume = 0.32; if (G.set.music && !document.hidden) mus.play().catch(() => {}); }
 export function musicOn(on) { if (!mus) return; if (on) mus.play().catch(() => {}); else mus.pause(); }
 document.addEventListener('visibilitychange', () => { if (document.hidden) { mus?.pause(); save(); } else if (G.set.music) mus?.play().catch(() => {}); });
 // toast

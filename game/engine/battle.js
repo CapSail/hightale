@@ -27,7 +27,7 @@ export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine =
     let n = from.atk * pow * (0.95 + R() * 0.1), weak = false; if (from === A) n *= SHAPES[A.shape].atk * beast(); if (from.fx.weak) n *= 0.5; if (from.fx.fury) n *= perks.fury; if (from.fx.brave) n *= 1.25; if (from.rage) n *= 1 + from.rage * 0.15;
     if (to.side === 'them') { weak = els.some((e) => (to.weak || []).includes(e)); if (weak) n *= perks.weak; if (els.some((e) => (to.tough || []).includes(e))) n *= 0.5; if (to.fx.seen) n *= 1.33; if (to.fx.rattled) n *= perks.rattled; }
     if (to.fx.guard) n *= 0.5; n *= 20 / (20 + to.def * (to === A ? SHAPES[A.shape].def : 1)); n = lose(to, n, els[0], uid(from));
-    if (weak) { to.known = true; say('weak', { a: uid(to) }); twineUp(6); if (to.hp > 0 && !to.fx.rattled && ++to.rattle >= to.nerve) { to.rattle = 0; to.nerve++; to.fx.rattled = 1; to.wind = null; to.skip = true; say('rattled', { a: uid(to) }); twineUp(12); } }
+    if (weak) { to.known = true; say('weak', { a: uid(to), e: els.filter((e) => to.weak.includes(e)) }); twineUp(6); if (to.hp > 0 && !to.fx.rattled && ++to.rattle >= to.nerve) { to.rattle = 0; to.nerve++; to.fx.rattled = 1; to.wind = null; to.skip = true; say('rattled', { a: uid(to) }); twineUp(12); } }
     if (to.side === 'us') { twineUp(Math.min(12, 3 + (n / to.max) * 30)); const x = other(to); if (x && x.hp > 0 && !o.echo) { const e = Math.round(n * perks.sharePain); if (e > 0 && x.hp > e) { x.hp -= e; say('echo', { a: uid(x), n: e }); } } }
     return n;
   }
