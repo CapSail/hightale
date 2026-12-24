@@ -1,0 +1,24 @@
+import { map, MAPS } from '../../engine/world.js'; import { G } from '../../engine/core.js';
+const F = () => G.flags, gold = '255,205,130', cold = '190,205,255', rose = '255,170,150';
+MAPS.hills.spots.push({ x: 17, y: 39, w: 2, h: 1, run: 'n_road', touch: true, label: 'The old sheep road', if: 'n_start' });
+map('fell', { name: 'Lantern Fell', w: 44, h: 66, season: 'summer', trees: ['pine', 'pinetall', 'pine'], music: 'deep', air: 'fly', tint: '#5a64a8' }, (p) => {
+  p.trail([[22, 64], [22, 56], [12, 50], [12, 42], [26, 38], [32, 30], [22, 24], [14, 18], [22, 10], [22, 0]], 5); p.clear(12, 46, 8, 6); p.clear(30, 32, 9, 7); p.clear(15, 20, 8, 6); p.clear(22, 57, 8, 5); p.water(8, 40, 3, 2); p.clear(36, 40, 5, 4); p.trail([[32, 32], [36, 40]], 3); p.clear(33, 14, 5, 4); p.trail([[22, 14], [33, 14]], 3);
+  for (const [k, x, y] of [['1', 12, 46], ['2', 30, 31], ['3', 15, 19]]) { p.prop('lamp', x, y); p.light(x, y - 2, 8, gold, { if: 'n_l' + k }); p.light(x, y - 2, 1.6, cold, { if: '!n_l' + k }); p.spot(x, y, 1, 1, 'n_lamp' + k, { touch: true, label: 'The dead lamp', if: '!n_l' + k }); p.spot(x, y, 1, 1, 'n_lit', { touch: true, label: 'The lamp', if: 'n_l' + k }); }
+  p.prop('house1', 35, 28); p.light(35, 27, 4, rose); p.spot(34, 28, 3, 1, 'n_fold', { touch: true, label: "The shepherd's fold", if: 'n_l2 !n_slept' });
+  p.spot(3, 40, 40, 1, 'n_wolves0', { if: 'n_l1 !n_wolved', once: 'n_wolved' }); p.foe('wolf', 24, 36, '', { still: true, if: 'n_l1 !n_wolved', walk: false }); p.spot(3, 26, 40, 1, 'n_scraps0', { if: 'n_slept !n_scrapped', once: 'n_scrapped' }); p.foe('ghost', 34, 12, '!n_stray', { if: 'n_l2' }); p.foe('ghost', 10, 53, '!n_stray', { if: 'n_l2' });
+  p.thing('chest', 37, 40, 'n_chest1', { alt: 'chestopen', once: 'n_chest1', label: 'Open' }); p.thing('chest', 35, 13, 'n_chest2', { alt: 'chestopen', once: 'n_chest2', label: 'Open' }); p.thing('w_blue', 6, 44, 'n_seed', { once: 'n_seed', label: 'Look' }); p.thing('wolfstone', 26, 57, 'n_stone', { label: 'Look', keep: true });
+  p.exit(18, 64, 9, 2, 'hills', 17, 37, { dir: 0 }); p.exit(18, 0, 9, 1, 'watch', 13, 24, { dir: 0, if: 'n_l3', else: 'n_toodark' }); p.scatter({ rock: 16, rockbig: 4, fern: 12, reedlow: 14, w_white: 16, bush: 6 }, 44);
+});
+map('watch', { name: 'The Observatory', w: 27, h: 27, indoors: 'room', floor: 1, stage: [['books', 0.16], ['lamp', 0.5], ['books', 0.84]], music: 'deep', tint: () => (F().n_moon ? '#a8a4c0' : '#4c5088') }, (p) => {
+  p.rect(3, 6, 21, 17); p.rect(12, 23, 3, 3); p.props('books', [[6, 6], [9, 6], [18, 6], [21, 6]]); p.props('desk', [[7, 12], [19, 15]]); p.props('papers', [[9, 13], [17, 16], [6, 18]]); p.props('papers2', [[20, 12], [10, 19]]); p.prop('rug', 13, 14); for (const [x, y] of [[5, 10], [21, 10], [5, 20], [21, 20]]) { p.prop('lamp', x, y); p.light(x, y - 2, 4.6, gold); } p.light(13, 6, 5, cold, { if: '!n_moon', glow: 2 });
+  p.npc('ottoline', 13, 9, 'down', 'n_otto', { if: '!n_lens', hot: '!n_otto' }); p.npc('ottoline', 16, 9, 'down', 'n_otto2', { if: 'n_done' }); p.foe('beetle', 10, 17, '', { still: true, if: '!n_brassed', walk: false }); p.foe('beetle', 16, 17, '', { still: true, if: '!n_brassed', walk: false }); p.spot(3, 20, 21, 1, 'n_brass0', { if: '!n_brassed', once: 'n_brassed' });
+  p.thing('papers', 19, 14, 'n_log', { label: 'The log book', keep: true }); p.exit(12, 6, 3, 1, 'dome', 10, 17, { dir: 0, if: 'n_lens', else: 'n_shut' }); p.exit(12, 25, 3, 1, 'fell', 22, 3, { dir: 2 });
+});
+map('dome', { name: 'Under the dome', w: 21, h: 21, indoors: 'room', floor: 2, stage: [['drawers', 0.2], ['bed', 0.52], ['books', 0.86]], music: 'camp', tint: () => (F().n_moon ? '#8c8cb8' : '#7078b0') }, (p) => {
+  p.rect(3, 6, 15, 12); p.rect(9, 18, 3, 2); p.prop('bed', 10, 9); p.prop('stool', 8, 9); p.prop('trough', 14, 9); p.light(14, 9, 7, '215,228,255', { if: '!n_moon', glow: 3.2 }); p.light(10, 8, 4, rose); p.prop('drawers', 5, 7); p.prop('books', 16, 6); p.prop('rug', 10, 12); p.props('f_white', [[12, 9], [6, 9]]);
+  p.spot(3, 13, 15, 1, 'n_dome', { if: '!n_done', once: 'n_done' }); p.spot(10, 9, 1, 1, 'n_bed_after', { touch: true, label: 'The bed', if: 'n_done' }); p.exit(9, 19, 3, 1, 'watch', 13, 8, { dir: 2 });
+});
+map('leads', { name: 'The roof of the world', w: 27, h: 32, season: 'summer', music: 'road', air: 'fly', night: true, tint: '#8f9ad8', sky: 13, fill: '.' }, (p) => {
+  p.rect(0, 0, 27, 13, '~'); p.path([[13, 31], [13, 20], [13, 14]], 3); p.props('rock', [[5, 18], [21, 19]]); p.prop('lamp', 8, 17); p.prop('lamp', 18, 17); p.light(8, 15, 5, gold); p.light(18, 15, 5, gold); p.light(13, 12, 9, '215,225,255'); p.prop('bench', 13, 21);
+  p.spot(9, 14, 9, 1, 'n_leads_after', { touch: true, label: 'Look up' }); p.exit(9, 31, 9, 1, 'fell', 22, 3, { dir: 2 }); p.scatter({ w_white: 24, f_white: 9, w_blue: 0, w_violet: 16, bush: 4 }, 62);
+});

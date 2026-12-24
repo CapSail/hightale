@@ -1,0 +1,520 @@
+export default String.raw`
+# n_start
+> set n_start
+> move ami 14 33
+> move juni 13 34
+> face ami tam
+> face tam ami
+tam: It didn't come up.
+ami: No.
+tam: We howled anyway. It felt stupid. It's like knocking at a house when you can see they're out.
+: All round the fire the wolves are lying with their chins on the ground. The biggest one looks at Ami, and looks at the sky, and sighs through his nose.
+juni: How long has it been dark?
+tam: Nineteen hours. The one before was sixteen. It's the moon that pulls the night along behind it, you see. With nothing to pull it, it just sits there.
+> wait 500
+: Juni reaches along the thread, the way she does forty times a day without noticing. It's still there. It's still tied. But there's nothing coming down it. It's like putting your ear to a shell and hearing a shell.
+> emote juni !
+juni: Ami. What are you feeling?
+ami: Fine. Why?
+juni.look: I don't know if that's true.
+> wait 700
+: Ami puts a hand to her own chest.
+ami.look: I can't hear you.
+tam: Hear what?
+ami: She hums. All the time. On the inside. It's really annoying.
+: It's the first time in the best part of a year that either of them has been alone in there. It's very tidy. Neither of them likes it at all.
+tam: There's one light. Up on Lantern Fell, by the old observatory. It's the wrong colour for a fire. It's the right colour, if you see what I mean.
+juni: Somebody's got it indoors.
+ami: Then we'll go and knock.
+> goal hills 17 39 Take the old sheep road, just below Tam's fire
+
+# n_road
+> goal fell 12 47 Climb Lantern Fell. Look for the first lamp
+> goto fell 22 60 up
+[!n_road] > set n_road
+[!n_road] > title Lantern Fell | The longest night so far
+[!n_road] juni: Say something every now and then. So I know you're there.
+[!n_road] ami: You're holding my hand.
+[!n_road] juni: Say something anyway.
+
+# n_toodark
+: Beyond this the dark is solid. You could lean on it. It leans back.
+ami: Not without a light. There's one lamp we haven't done.
+
+# n_lit
+: It burns without any oil. It's warm on your face, like somebody being honest with you.
+
+# n_lamp1
+> move juni 11 47
+> move ami 13 47
+> face juni ami
+> face ami juni
+: A lamp on a post, as old as the hill. There's no oil in it and no wick. There's a brass plate. *FOR TRAVELLERS. BURNS ON ANYTHING TRUE.*
+ami: That's not how lamps work.
+juni: Two and two is four!
+: The lamp gives a small, embarrassed glow, and goes out.
+ami: I think it wants something that costs a bit more.
+> wait 500
+? I miss you, and you're standing right there. => miss
+? I hate the dark. I always have. => dark
+= miss
+juni.look: I miss you. You're standing right there, and I miss you. I'd got used to knowing. Now I look at you and you've just got a face on, like everybody else.
+> go lit1
+= dark
+juni.look: I hate the dark. I sleep with the shutters open, and I tell people it's for the air. When you're up a hill at night I leave a lamp in the window. That's not for you. It's for me.
+= lit1
+> set n_l1
+> flash #ffe6a8
+> sound chest 0.5
+: The lamp comes on all at once, tall and gold, and the dark gets off the path.
+> wait 500
+ami.look: What face have I got on?
+juni: The one you do for strangers.
+: Ami thinks about that. Then she takes Juni's hand, and puts it flat against her own ribs, under the coat, where it's going very fast.
+ami: That one's not on my face.
+> emote juni heart
+> goal fell 30 32 Climb to the second lamp
+
+# n_wolves0
+> look 24 36
+: There's something on the path, going round and round. It's a wolf. It isn't one of Tam's. It looks up, and opens its mouth, and there's nothing there to sing to.
+ami: Oh, you poor thing. Come here. No. No, don't...
+> fight n_wolves
+> set n_wolved
+> look off
+: They don't run off. They lie down just outside the light, in a row, and wait to be told it's tomorrow.
+
+# n_lamp2
+> move juni 29 32
+> move ami 31 32
+> face juni ami
+> face ami juni
+juni: Your turn.
+ami: The sky's up.
+: Nothing. If a lamp could fold its arms, this one would.
+ami: I like your hair.
+: A flicker.
+juni.warm: It believes you. It just thinks you can do better.
+> wait 500
+? There were nights I nearly left. => left
+? I practise saying your name. => name
+= left
+ami.look: There were nights I nearly left. In the spring. Four of them. I got as far as the gate, and I stood there with my boots on.
+juni: I know.
+ami: You were asleep.
+juni: I was not asleep.
+> wait 600
+juni: What did you do, at the gate?
+ami: I oiled the hinge. So it wouldn't wake you when I came back in.
+> go lit2
+= name
+ami.look: I practise saying your name. Up the hill, when there's nobody about. I say it different ways. Cross. Bored. As if I were asking you to pass the salt.
+juni.soft: What for?
+ami: So it'll come out ordinary. It never comes out ordinary. The sheep have started looking round when I say it.
+= lit2
+> set n_l2
+> flash #ffe6a8
+> sound chest 0.5
+: The lamp goes up like a struck match. Juni has to look at something else for a bit. She picks the lamp.
+juni.warm: That gate used to squeak.
+> wait 500
+: Now there's light enough to see a hut, with a turf roof, and sheep all round it like spilled milk. It's got a door. It's got a chimney. They've been climbing for eleven hours.
+> goal fell 35 29 Rest at the shepherd's fold
+
+# n_fold
+> set n_slept
+> fade out 700
+: The shepherd has gone down to the village to find out what day it is. She's left a note. *Help yourselves. Mind the lamb.*
+: There's a stove, and a shelf, and one bed.
+juni: There's one bed.
+ami.warm: There's always one bed. I think they're following us.
+: There's a lamb in it. They come to an arrangement with the lamb.
+> card junicup
+> wait 500
+: Then it's dark, and quiet, and they're lying nose to nose, and nothing's coming down the thread at all.
+juni.soft: I've only just thought. I've never done this without the answers.
+ami: Without what?
+juni: I always know. When I touch you. I know if it's right before I've done it. Now I'd have to guess.
+> wait 700
+ami.warm: You could ask.
+: It's very warm under the blanket. Outside, a sheep coughs.
+juni: May I put my hand here?
+ami: Yes.
+juni: And here?
+ami.warm: Yes.
+juni: Is that nice, or are you being polite?
+ami: When have I ever been polite?
+: So Juni asks. She asks about the collar, and about the buttons, one at a time. She asks about the place below Ami's ear that she's been sure of for months, and finds out she's been half an inch out. She's thorough. She always was. She asks in a whisper, with her mouth so close that the question and the thing itself are nearly the same.
+ami: Yes. Yes. Juni. You don't have to ask about every...
+juni.warm: Shall I stop asking?
+> wait 700
+ami: No.
+> fade out 1200
+: It turns out Ami has a great many words, when somebody goes looking for them. She uses most of them. She uses some of them twice.
+: The lamb leaves in disgust.
+> wait 1200
+> card off
+> heal
+> give honeycake 2
+> place juni 34 30 down
+> place ami 36 30 down
+> fade in 1200
+: They sleep. When they wake up it's still dark. But there's tea in the pot, and neither of them has the face on.
+ami.warm: Good morning, for the sake of argument.
+> goal fell 15 20 Find the third lamp, higher up
+
+# n_scraps0
+: The light from the second lamp gives out about here. Something's been waiting just past the edge of it, and it isn't sheep.
+juni: Ami. The dark's got *hands*.
+ami: Stay close.
+juni: I'm tied to you.
+ami: Closer than that.
+> fight n_scraps
+> set n_scrapped
+: It comes apart like wet paper, and each bit goes and sulks under a rock.
+ami.warm: You can let go now.
+juni.warm: No, I don't think so.
+
+# n_lamp3
+> move juni 14 20
+> move ami 16 20
+> face juni ami
+> face ami juni
+: The last one. Past it there's a round roof against the sky, with a slot in it, and moonlight coming out of the slot in one straight line, like light under a door.
+juni: Together?
+ami: What's true for both of us?
+> wait 600
+: They think. It takes a while. It isn't that there's nothing. It's that they each keep looking at the other one, and getting distracted.
+juni: The thread's not telling me anything.
+ami: No.
+juni: I've got no idea what you're thinking. You could be thinking anything. There's nothing making me feel how you feel.
+> wait 500
+ami: And?
+juni.look: And it's just the same. I checked. I've been checking all the way up. It's exactly the same.
+> wait 800
+: Ami opens her mouth, and shuts it. Then she says it as if it's been got out of her with pliers.
+ami.look: I thought it might be the thread. All year. I thought, what if it's only the thread?
+juni: And is it?
+ami: No. It's you. I'm afraid it's just you.
+> set n_l3
+> flash #fff0c8
+> shake 0.4
+> sound chest 0.6
+: All three lamps go up together, all the way down the hill, and the dark falls back on both sides like a curtain.
+> burst juni gold
+> burst ami gold
+: They stand there and look at each other, extremely well lit.
+juni.warm: You could've said that in the spring.
+ami.warm: I was oiling a gate.
+> goal watch 13 9 The way is lit. Go up to the observatory and find who has the moon
+
+# n_brass0
+> look 13 16
+: A big round room, full of clocks. Every one has been stopped, by hand. Something under the desk hasn't been told. It ticks, and gets up.
+> fight n_brass
+> set n_brassed
+> look off
+ottoline: Mind the carpet!
+> goal watch 13 9 Speak to the woman at the far end
+
+# n_shut
+: A little door. Moonlight comes out all round the edges. The old woman has moved in front of it, without seeming to.
+
+# n_otto
+> set n_otto
+> move juni 12 11
+> move ami 14 11
+> face juni ottoline
+> face ami ottoline
+ottoline: You'll have come about the moon.
+juni: Yes. Hello. Is it... have you got it?
+ottoline: I have a receipt.
+: She has, too. She holds it out. Her hand's shaking, and she looks at the hand as though it belongs to somebody she'd like a word with.
+ami: The wolves won't get up. There's a tide stuck halfway up a beach.
+ottoline: I'm aware of what the moon does, young woman. I've watched it for sixty-one years. I know every mark on it. I should think I've earned a week.
+juni.soft: A week of what?
+> wait 700
+: Ottoline doesn't answer. She looks at the little door. Only for a moment.
+ottoline: What do you suppose they said to me, the pair of you, when I was seventeen, and I told them I'd be happy looking at something I could never get any closer to?
+ami: What?
+ottoline: They said I'd grow out of it.
+: She takes hold of a brass wheel, taller than she is, and leans on it.
+ottoline: I'm sorry. I really am. You seem very nice.
+: Overhead, the great telescope swings round, and looks down.
+> shake 0.6
+> hide ottoline
+> fight n_lens
+> show ottoline
+> set n_lens
+> flash #dfe6ff
+: The lens cracks from side to side. In the quiet afterwards, somebody coughs. It isn't any of them. It's behind the little door.
+> wait 600
+ottoline: Don't. Please. You'll wake her.
+> goal dome 10 13 Go through the little door, under the dome
+
+# n_log
+: *Night 1. Dr Pym says she will go with the moon. "When it sets," he says. He thinks that is a gentle way to put it.*
+: *Night 8. It will be full, and then it will set. Went to a market.*
+: *Night 9. She breathes. It does not set. I have moved the chair closer.*
+[!n_logged] > set n_logged
+[!n_logged] : After that there aren't any words, just a little mark for every breath. There are pages and pages of them.
+
+# n_dome
+> spawn bess 10 8 down
+> spawn ottoline 8 10 right
+> move juni 9 14
+> move ami 11 14
+> look 11 10
+> face juni up
+> face ami up
+: There's a bed under the open roof. There's a tin bath next to it, with a sheet over it, and the sheet is shining.
+: In the bed there's an old, old woman, with her hair brushed. She's asleep. She's been asleep for eleven nights. Somebody's put a fresh flower on each side.
+ottoline: This is Bess. She's my wife. She's ninety-one.
+> wait 600
+ottoline: They told me she'd go when the moon went down. So I thought, well. I'll see about that.
+> wait 900
+: Nobody says anything. In the bath, very faintly, the moon goes round.
+juni.look: Oh, Ottoline.
+ottoline: She isn't in pain. I asked. It isn't doing anybody any harm.
+ami: It is, though.
+ottoline: Yes. I know it is.
+> wait 500
+: Ami goes over, and crouches down by the chair. She doesn't take Ottoline's hand. She puts her own hand where it could be taken.
+ami: I used to leave before people woke up. I thought that was the kind way to do it. I was wrong. I left about forty people standing at doors.
+ami: You've done the other thing. You've shut the door, and you're standing against it. I don't blame you. But she can't say it with the door shut.
+ottoline: Say what?
+> wait 700
+ami.look: Whatever she says, when she's going out.
+> wait 900
+: Ottoline takes the hand. She holds on to it extremely hard. And with the other one, she gets hold of the corner of the sheet.
+> shake 0.7
+> sound rumble 0.5
+: That's when the dark in the corner stands up.
+> spawn longnight 14 12 left
+longnight: No.
+> face juni longnight
+> face ami longnight
+longnight: You asked me to stay. Nobody asks me to stay. They all lie there and wish I was over.
+ottoline: I only meant...
+longnight: I like it here.
+> fight n_last
+> unspawn longnight
+> flash #e8eeff
+: It doesn't die. It's only a night. It gets smaller, until it's about the size it ought to be, and it stands there with its hands hanging down.
+juni.soft: You were a lovely one. You were. There was a hut, and a lamb.
+ami.warm: Best one I've had.
+juni: But you've got to go home, so there can be another.
+: The night thinks about it. Then it goes out by the roof, quietly, like somebody leaving a party who's been told they were good company.
+> wait 700
+> emote bess !
+bess: Otty.
+> wait 700
+ottoline: I'm here.
+bess: You've got the *moon* in the *bath*.
+> wait 900
+ottoline: ...Yes.
+bess: I've been lying here for eleven nights, listening to you not say it. You daft woman. Take the sheet off.
+ottoline: If I take it off, it'll go up. And if it goes up, it'll come down.
+bess: That's what it's for! Who told me that? Who stood on this roof in her father's trousers, and told me it goes away every single month, and nobody's ever once had to ask for it back?
+> wait 900
+ottoline: I did.
+bess: I thought, I'll have that one. She's a fool about the moon. She'll never notice I can't cook.
+> wait 600
+: Ottoline laughs. It comes out all wrong. She takes hold of the sheet, and Bess puts a hand over hers, and they do it together.
+> flash #ffffff
+> set n_moon
+> set n_done
+> sound faerie 0.6
+> fade out 1400
+> unspawn bess ottoline
+> goto leads 13 18 up dark
+> then n_leads
+
+# n_leads
+> party juni ami
+> music road
+> title Moonrise | The roof of the world
+> place juni 12 17 up
+> place ami 14 17 up
+> spawn bess 15 15 up
+> spawn ottoline 16 15 up
+> look 13 12
+> fade in 1600
+: It goes up like something let go of under water. All down the hill, sixty wolves say the same word at once.
+> wait 1200
+: They've carried Bess out in her blankets. She's in the good chair, with her head on Ottoline's shoulder.
+bess: There. Look at that. Was that so hard?
+ottoline: Yes.
+bess: I know, love. How long have we got?
+ottoline: It sets at ten to seven.
+bess: That's ages.
+> wait 900
+: Juni and Ami go and look at the other side of the sky for a while.
+> move juni 11 19
+> move ami 13 19
+> look 12 18
+> face juni ami
+> face ami juni
+> wait 700
+ami: Juni. Look at the thread.
+: It's coming back. It's like blood into a foot that's gone to sleep. There's the hum. And there's the other thing, under the hum, enormous, the same as it was in the dark. They both get it at once, and they both have to hold on to something, and what there is to hold on to is each other.
+> wait 900
+: Then, very gently, like a bow on a parcel, the thread comes undone.
+> twine off
+> sound faerie 0.4
+> emote juni !
+> emote ami !
+> wait 1200
+: It lies on the grass between them. It's only a bit of red thread. Neither of them has moved.
+juni.look: It's the longest night. That's how long we said.
+ami: It was the longest night by miles.
+juni: So I've got to ask you. I said I would.
+> wait 700
+: She's got a whole speech. She's been working on it since the summer. It had a bit about the plaster.
+juni.look: Stay...
+> wait 1100
+: And Ami doesn't say anything funny. She doesn't look at the path. She stands there, with her hands open, and for the first time in her whole life she waits for the end of the sentence.
+> wait 900
+juni: Stay with me. Not because of a thread. Go up all the hills you like, and come home and tell me about them. Have the side of the bed by the door. I don't want you to promise you won't go. I just want to be where you come back to.
+> wait 1100
+ami.look: Is that the end of it?
+juni: There was some more, about the plaster.
+ami: Ask me the rest at breakfast.
+> wait 600
+ami.warm: Yes.
+> card lanterns
+> music camp
+: There's no thread. There isn't anything to tell either of them what the other one feels. It couldn't matter less.
+> burst juni gold
+> burst ami moon
+> wait 1400
+> card off
+: After a while Ami bends down and picks it up off the grass. She turns it over. She holds one end out.
+ami: Do you want it back?
+juni: Do you?
+ami: I miss the humming.
+: So they tie it again. It takes two hands, one of each. Ami does a knot that would hold a horse. Juni undoes it, and does a bow.
+juni: So that you can.
+ami.warm: I know I can. That's why I won't.
+> twine on
+> emote juni heart
+> emote ami heart
+> set n_asked
+> heartseed
+> heartseed
+> heartseed
+> xp 90
+> wait 700
+: At ten to seven the moon goes down behind the sea, on time, as it always has. Bess goes with it. She'd just said something, and Ottoline was laughing.
+> wait 1600
+: And at seven, because that's what comes after, the sun comes up.
+> wait 900
+> fade out 1400
+> unspawn bess ottoline
+> look off
+> goto farmhouse 7 8 up dark
+> then n_home
+
+# n_home
+> music camp
+> place juni 5 8 right
+> place ami 9 8 left
+> fade in 1200
+: They stay a week on the fell. There's a good deal of washing-up, and a great many casseroles. Ottoline comes down as far as the gate with them.
+: *I shall see her tonight,* she says. *About nine. A little to the left of where she was.* She's got her father's trousers on.
+> wait 900
+: Home. Ami gets the charcoal, and looks for the place on the wall.
+ami: I need to start a new row.
+juni.warm: You've got the whole wall.
+> spawn bram 7 10 up
+bram: Only me! Now, I don't want to worry anybody. But it's about that hen.
+juni: Which hen?
+bram: The cross one. She's been sitting on the same egg right through that long night. She won't shift. And it's got very big. And I don't think it's one of hers.
+> wait 500
+ami: Why not?
+bram: It's purring.
+> emote juni ?
+> emote ami !
+> unspawn bram
+> set n_egg
+> goal none
+> title The Long Night | The end of the fourth adventure
+: *What's in the egg? That's the next story. Until then the moon's back, the Vale's awake, and there are two new evenings by the hearth.*
+> backup
+
+# n_otto2
+[!n_o1] ottoline: She left me a list. *Eat something. Mend the lens. Get a cat.* It's in order of importance, she says, but she's put them all as number one.
+[!n_o1] ami: Did you get a cat?
+[!n_o1] ottoline: A cat has been discussed.
+[!n_o1] > set n_o1
+[!n_o1] > end
+ottoline: It's up at nine tonight. You're welcome to come and look. I've got a new lens, and too many biscuits.
+
+# n_bed_after
+: It's made, with the corners tucked in. There are two dents in it. The bath's been put back where a bath should go.
+
+# n_leads_after
+[!n_sat] > set n_sat
+[!n_sat] : They sit down with their backs against the warm stone. The moon's enormous. It has the look of something that's been in a bath.
+[!n_sat] ami.warm: You had something to say about plaster.
+[!n_sat] juni: I'm still working on it.
+[!n_sat] : Ami moves over, so there's no gap. There wasn't much of one before.
+[!n_sat] > heal
+[!n_sat] > end
+: It's a good place to look up from.
+> heal
+
+# n_chest1
+: A shepherd's tin. String, a whistle, and some money wrapped in a sock.
+> coins 110
+> give tonic 2
+> set n_chest1
+# n_chest2
+: *For whoever's up here in the dark.* It's a flask, and it's still warm. That seems unlikely, but they're not going to argue.
+> give cider 3
+> give honeycake 1
+> set n_chest2
+# n_seed
+: One blue flower, wide open, waiting for a moon. Juni tells it to be patient. It drops something into her palm.
+> heartseed
+> set n_seed
+# n_stone
+: A wolf stone, worn smooth. The old ones say you should tell it where you're going. *Up,* Ami tells it. *With her.*
+
+# ev_bow
+> set ev_bow tired
+> place juni 6 8 right
+> place ami 8 8 left
+> card amicup
+: The bow comes undone when they're not careful. It came undone on Tuesday, over the washing-up. It came undone twice last night.
+juni.warm: I could do you a proper knot.
+ami: No. I like doing it up again.
+: She does it at the table, slowly, with her head bent. She winds the end round Juni's wrist, and then a bit further, and then she seems to lose her place.
+juni: That's not where it goes.
+ami.warm: Isn't it? You'd better show me.
+juni: It goes round there. And under. And then you have to... Ami. That's my button.
+ami: So it is.
+> fade out 1000
+: It's a long piece of thread. There's no telling where it'll have got to by the morning.
+> fade in 900
+> card off
+
+# ev_egg
+> set ev_egg tired
+> place juni 6 8 right
+> place ami 8 8 left
+: They've put it in the log basket, by the fire, with a hot brick. The hen has come too. She's made it clear that she's in charge.
+juni: What do you think it is?
+ami: Big.
+: It purrs. They both put a hand on it. It's warm, and there's something in there turning over, like somebody getting comfortable.
+> wait 600
+juni.soft: It likes your voice.
+ami: It does not.
+juni: Say something to it.
+ami.look: ...Hello, egg.
+: It purrs so hard that the poker falls over.
+> emote ami heart
+juni.warm: Oh, no. Look at your face.
+ami: I haven't got a face.
+: Down the thread there comes something new. It's very large, and quite frightened, and it's already thinking about blankets.
+`;
