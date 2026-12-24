@@ -504,7 +504,11 @@ juni.warm: I know that. Why d'you think I'm not pulling?
 juni: Ami. Ami, if you stop there again I'll... I'll...
 ami.warm: You'll what?
 : Juni can't think what. It doesn't matter. This time she doesn't stop.
+: It's a strange thing, to have nothing to hold on with. All she can do is lie there and be loved, and there's nowhere to put it. So it fills her, and goes on filling her, right out to the ends of her tied hands, until there's no more room, and it all goes up like a lamp.
+: She says thank you. Out loud. She's furious about it later.
 : Afterwards it's Ami who pulls the end, and rubs her wrists for her, and kisses both of them where the thread was. Then she holds out her own.
+ami.warm: Now me. Do it up properly.
+juni.warm: I *offered* you a proper knot.
 > cool
 : It's a long piece of thread. There's no telling where it'll have got to by the morning.
 > fade in 900

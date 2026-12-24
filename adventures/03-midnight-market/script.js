@@ -478,8 +478,11 @@ ami.warm: Is she the jealous kind?
 juni: Terribly. She's got teeth.
 : The stranger seems to have teeth as well. She's got very good hands, too, and she's in no hurry at all, and she wants to be told what Juni likes, out loud, in words, as if she'd never met her.
 : So Juni has to tell her. She goes scarlet from the hair to the hips. She tells her all of it, and the stranger does each thing as it's said, exactly that and not one bit more, until Juni's hanging on to the edge of the table and has run out of words with more than one part.
+: She's got one left. It's *now*. The stranger seems to have been waiting for it.
 ami.look: And what's the name of this woman of yours? In case I meet her.
-: Juni tells her that as well. They probably hear it in Sill.
+: Juni tells her that as well. She tells her four times, each one higher than the last, and the end of it hasn't really got any letters in it. They probably hear it in Sill.
+> wait 600
+ami.warm: Pretty. I'll look out for her.
 > cool
 : The hen and the fox are on the floor in the morning, nose to beak.
 > fade in 900

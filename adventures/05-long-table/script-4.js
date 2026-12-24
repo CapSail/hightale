@@ -25,8 +25,8 @@ ami: I've told her I've stopped.
 
 # ev_bench
 > set ev_bench tired
-> place juni 12 13 down
-> place ami 14 13 down
+> place juni 12 12 down
+> place ami 14 12 down
 : It's a good bench. It's long enough for four. They're using up about a quarter of it.
 juni: I've been wanting a bench here since I was six. I used to sit in the grass, and pretend I'd got somebody to sit with. I called her Margaret.
 ami: You named a tree after her.
@@ -70,8 +70,10 @@ juni.warm: I don't want to get it wet, Ami.
 juni.warm: I can feel you deciding.
 ami.warm: I've decided.
 : There's nothing to stand on just there, so they have to hold on to each other. Everything slides. Ami's thigh goes between hers, and the pond takes all their weight, and for a while there's only the small slap of the water, getting quicker.
+: Down below it's slow, and dark, and there's a warmth coming up through the pair of them like a spring through mud. Juni's got her mouth against Ami's wet shoulder, trying to be quiet. It's going very badly.
 juni: Somebody'll... the frogs...
 ami.warm: Let them learn something.
+: Right at the top of it Juni forgets to swim. So does Ami. They go under together, holding on, and for one long moment there's nothing in the world but two hearts, very loud. Then up, and air, and the two of them gasping and laughing like people who've been rescued.
 : The rings go out across the pond and touch the far bank, and come all the way back.
 > cool
 > fade in 900
@@ -100,7 +102,11 @@ juni.warm: Take your time. Look at all of it.
 ami.look: Don't stop talking.
 juni.warm: I'd no plans to. Keep your eyes open, love. I want you to see what I see.
 : So she does see it. She sees her own mouth come open, and the red come up from her chest to her throat, and the black ribbon jump with her pulse. She's one hand flat on the glass and the other gripping Juni's wrist, to keep it exactly there.
+: She feels it climb, and then she sees it climb, on her own face, half a breath behind. She'd always thought she must look like somebody losing a fight. She looks like somebody being given something.
 : At the very end she does shut her eyes. She can't help it. She sees it anyway, from behind, over her own shoulder, through somebody who thinks she's the loveliest thing in the Vale.
+> wait 900
+ami.look: ...Do I look like that every time?
+juni.warm: Every time. Why d'you think I leave the candle lit?
 > cool
 : It's a very good mirror. They hang a shirt over it in the end, because it was *smirking*.
 > fade in 900

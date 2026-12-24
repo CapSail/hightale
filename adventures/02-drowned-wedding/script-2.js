@@ -338,6 +338,9 @@ juni.warm: It's been an hour. I should think I need some air.
 juni.look: You're not... you can't still be finding any.
 ami.warm: I'm nearly sure there's some here.
 : There isn't. She knows there isn't. Juni's legs give out all the same, and they go down on the kitchen floor together, on a heap of wet coats that smell of the sea.
+: Juni can feel how badly Ami wants this. That's what does for her, in the end. She'd plenty of wanting of her own, and now there's all of Ami's poured in on top of it, right up to the brim, and one more drop would do it.
+ami.look: One more?
+juni.look: *Please.*
 : It comes in like the sea, too. There's a long pull back, and a hush, and Juni's fingers wound tight in that dark hair. Then it breaks, and it breaks again, and the thread carries every wave over to Ami, who hasn't stopped.
 juni: Come up. Come up here, it's your turn...
 ami.warm: I had mine when you had yours.

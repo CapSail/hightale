@@ -15,7 +15,7 @@ map('watch', { name: 'The Observatory', w: 27, h: 27, indoors: 'room', floor: 1,
   p.thing('papers', 19, 14, 'n_log', { label: 'The log book', keep: true }); p.exit(12, 6, 3, 1, 'dome', 10, 17, { dir: 0, if: 'n_lens', else: 'n_shut' }); p.exit(12, 25, 3, 1, 'fell', 22, 3, { dir: 2 });
 });
 map('dome', { name: 'Under the dome', w: 21, h: 21, indoors: 'room', floor: 2, stage: [['drawers', 0.2], ['bed', 0.52], ['books', 0.86]], music: 'camp', tint: () => (F().n_moon ? '#8c8cb8' : '#7078b0') }, (p) => {
-  p.rect(3, 6, 15, 12); p.rect(9, 18, 3, 2); p.prop('bed', 10, 9); p.prop('stool', 8, 9); p.prop('trough', 14, 9); p.light(14, 9, 7, '215,228,255', { if: '!n_moon', glow: 3.2 }); p.light(10, 8, 4, rose); p.prop('drawers', 5, 7); p.prop('books', 16, 6); p.prop('rug', 10, 12); p.props('f_white', [[12, 9], [6, 9]]);
+  p.rect(3, 6, 15, 12); p.rect(9, 18, 3, 2); p.prop('bed', 10, 9); p.prop('stool', 8, 9); p.prop('trough', 14, 9); p.light(14, 9, 7, '215,228,255', { if: '!n_moon', glow: 3.2 }); p.light(10, 8, 4, rose); p.prop('drawers', 5, 6); p.prop('books', 16, 6); p.prop('rug', 10, 12); p.props('f_white', [[12, 9], [6, 9]]);
   p.spot(3, 13, 15, 1, 'n_dome', { if: '!n_done', once: 'n_done' }); p.spot(10, 9, 1, 1, 'n_bed_after', { touch: true, label: 'The bed', if: 'n_done' }); p.exit(9, 19, 3, 1, 'watch', 13, 8, { dir: 2 });
 });
 map('leads', { name: 'The roof of the world', w: 27, h: 32, season: 'summer', music: 'road', air: 'fly', night: true, tint: '#8f9ad8', sky: 13, fill: '.' }, (p) => {

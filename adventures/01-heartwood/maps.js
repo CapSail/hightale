@@ -8,9 +8,9 @@ map('orchard', { name: 'Fairweather Orchard', w: 48, h: 46, season: 'spring', mu
   p.thing('blossomtall', 31, 17, 'pear', { label: 'Pick one', if: '!pear', hot: 1 }); p.prop('blossomtall', 31, 17, { if: 'pear' }); p.spot(31, 17, 1, 1, 'o_margaret', { touch: true, if: 'pear !ways', label: 'Pat her' }); p.spot(31, 17, 1, 1, 'letters1', { touch: true, if: 'pellaquest !gotletters', label: 'Look behind' }); p.spot(31, 17, 1, 1, '@travel', { touch: true, if: 'ways', label: 'Rootway' });
   for (const [x, y, n] of [[8, 11, 'oak'], [12, 10, 'blossom'], [17, 9, 'oak'], [22, 10, 'blossom'], [27, 11, 'oak'], [32, 11, 'blossom'], [35, 14, 'oak'], [36, 19, 'blossom'], [35, 29, 'oak']]) p.prop(n, x, y);
   p.spot(12, 10, 1, 1, 'o_beatrice', { touch: true }); p.spot(17, 9, 1, 1, 'o_tom', { touch: true });
-  p.prop('barrels', 25, 34); p.thing('stump', 28, 35, 'o_cellar', { label: 'Go down', soft: false }); m.doors = [{ x: 28, y: 36, w: 1, h: 1, to: 'cellar' }];
+  p.prop('barrels', 25, 34); p.thing('cellar', 28, 35, 'o_cellar', { label: 'Go down', soft: false }); p.path([[33, 35], [28, 37]], 2); m.doors = [{ x: 28, y: 36, w: 1, h: 1, to: 'cellar' }];
   m.farm.forEach(([x, y], k) => p.spot(x, y, 1, 1, '@plot:' + k, { touch: true, quiet: true, label: 'Garden bed', if: k > 11 ? 'fix_terrace' : k > 5 ? 'fix_beds' : '' })); p.thing('trough', 21, 27, '@water', { label: 'Water all', quiet: true });
-  p.prop('fence', 34, 32, { if: '!fix_coop' }); p.thing('hay', 35, 33, 'o_coop', { label: 'Coop', if: '!fix_coop' }); for (const [i, x, y] of [[1, 33, 34], [2, 37, 34], [3, 36, 31]]) p.foe('hen', x, y, null, { if: 'hensdone fix_coop', sight: 0, id: 'home' + i }); p.thing('hay', 35, 33, '@hens', { label: 'Coop', if: 'fix_coop' }); p.thing('stump', 9, 22, '@hive', { label: 'Beehive', if: 'fix_hives' });
+  p.prop('fence', 34, 32, { if: '!fix_coop' }); p.prop('planks', 38, 34, { if: '!fix_coop' }); p.thing('coop', 35, 33, 'o_coop', { label: 'Coop', if: '!fix_coop' }); for (const [i, x, y] of [[1, 33, 34], [2, 32, 32], [3, 33, 30]]) p.foe('hen', x, y, null, { if: 'hensdone fix_coop', sight: 0, id: 'home' + i }); p.thing('coop', 35, 33, '@hens', { label: 'Coop', if: 'fix_coop' }); p.thing('hive', 9, 22, '@hive', { label: 'Beehive', if: 'fix_hives' });
   p.thing('wolfstone', 7, 14, 'stone1', { label: 'Look', once: 'stone1', keep: true }); p.thing('w_blue', 39, 13, 'hs1', { once: 'hs1', label: 'Look' });
   p.npc('bram', 27, 21, 'left', 'bram1', { if: 'cellar !voted', hot: 'cellar' }); p.npc('bram', 40, 22, 'left', 'bram2', { if: 'voted' }); p.npc('bram', 40, 22, 'left', 'bram0', { if: '!pear' });
   p.exit(46, 21, 2, 8, 'fernway', 2, 12, { if: 'packed', else: 'notyet', dir: 3 }); p.scatter({ ...GREEN, f_white: 3, f_pink: 3 }, 3);
@@ -23,7 +23,7 @@ map('farmhouse', { name: "Juni's kitchen", w: 15, h: 13, indoors: 'room', floor:
 });
 map('cellar', { name: 'The pear cellar', w: 18, h: 17, indoors: 'cave', music: 'deep', tint: '#4a4048' }, (p) => {
   p.rect(3, 5, 12, 10); p.rect(8, 15, 2, 1); p.prop('barrels', 4, 6); p.prop('barrel', 13, 6); p.prop('cratefruit', 7, 6); p.prop('grain', 13, 11); p.prop('basket', 3, 12); p.light(9, 14, 5, '255,230,180'); p.light(4, 10, 3); p.spot(3, 8, 12, 2, 'rats', { if: '!cellar', once: 'cellar' }); p.foe('rat', 7, 8, '', { still: true, if: '!cellar' }); p.foe('rat', 10, 7, '', { still: true, if: '!cellar' });
-  p.thing('trunk', 10, 6, 'c_root', { label: 'Look', if: 'cellar' }); p.exit(8, 15, 2, 1, 'orchard', 28, 37, { dir: 2 });
+  p.prop('roots', 11, 6); p.light(11, 5, 4.4, '255,205,150'); p.spot(10, 5, 3, 1, 'c_root', { touch: true, label: 'Look', if: 'cellar' }); p.exit(8, 15, 2, 1, 'orchard', 28, 37, { dir: 2 });
 });
 map('fernway', { name: 'The Fernway', w: 52, h: 26, season: 'spring', trees: ['oak', 'dark', 'oak'], music: 'road' }, (p) => {
   p.trail([[0, 12], [10, 12], [18, 16], [28, 14], [36, 9], [44, 11], [51, 11]], 6); p.clear(18, 15, 6, 4); p.clear(36, 9, 6, 4); p.clear(26, 7, 4, 3); p.trail([[28, 14], [26, 8]], 3); p.water(14, 19, 3, 1.6); p.thing('chest', 26, 5, 'fw_chest', { alt: 'chestopen', once: 'fw_chest', label: 'Open' }); p.thing('statue', 38, 7, 'fw_saint', { label: 'Look' });
