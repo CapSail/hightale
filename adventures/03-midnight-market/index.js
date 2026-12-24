@@ -18,4 +18,4 @@ export default { id: 'market', name: 'The Midnight Market', foes: FOES, fights: 
     ['m_night', 'They wrote their names on each other, so as not to lose them. In the morning Ami looked at Juni and, for a moment, had no word for her.'],
     ['m_done', 'Juni did not bid. She told the whole room who Ami was, until everybody knew, and a thing everybody has cannot be sold.'],
     ['m_moon', 'There was one more slip in the ledger. Lot 20, the moon. Sold. That night it did not rise.'],
-  ], ways: [] };
+  ], world: { at: { market: ['vale', 172, 122] } }, ways: [] };
