@@ -461,7 +461,8 @@ juni: Forty-one years. And it's exactly the pink she said.
 > set nanflower
 
 # or_grave
-: *Ezra Marl, who planted all this.* The earth in front of it has been dug, over and over. It was dug this morning.
+[!won_gard] : *Ezra Marl, who planted all this.* The earth in front of it has been dug, over and over. It was dug this morning.
+[won_gard] : *Ezra Marl, who planted all this.* The earth in front of it has had time to settle. There's a green shoot in it, as long as a finger.
 
 # gard0
 : An old man made of cold light is digging a hole. When he has finished it he looks at it, and starts another.

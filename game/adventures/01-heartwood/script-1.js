@@ -309,7 +309,8 @@ tam: That's the rule for sleeping. It was never the rule for people.
 tam: Go on, then. Before I say something nice.
 
 # tam3
-[!tamquest !m_tam] tam: You're alive! And you're early. And you're... tied to a farmer?
+[!tamquest !m_tam !freed] tam: You're alive! And you're early. And you're... tied to a farmer?
+[!tamquest !m_tam freed] tam: You're alive! We heard the old tree's well. We heard two people did it. Nobody said you were still... tied to a farmer?
 [!tamquest !m_tam] juni: Orchardist.
 [!tamquest !m_tam] ami: It's a long story.
 [!tamquest !m_tam] tam: You came back. You've never come back.
