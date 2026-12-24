@@ -1,6 +1,6 @@
 // Writes game/sw.js: the list of every file, and a version that changes when any of them does.
 import { readdirSync, readFileSync, writeFileSync, statSync } from 'node:fs'; import { createHash } from 'node:crypto';
-const R = new URL('../game/', import.meta.url), l = []; const walk = (d) => { for (const f of readdirSync(new URL(d || '.', R))) { const p = d + f; if (statSync(new URL(p, R)).isDirectory()) walk(p + '/'); else if (p !== 'sw.js') l.push(p); } }; walk('');
+const R = new URL('../game/', import.meta.url), l = []; const walk = (d) => { for (const f of readdirSync(new URL(d || '.', R))) { const p = d + f; if (statSync(new URL(p, R)).isDirectory()) walk(p + '/'); else if (p !== 'sw.js' && f[0] !== '.') l.push(p); } }; walk('');
 const h = createHash('sha1'); for (const f of l.sort()) h.update(f).update(readFileSync(new URL(f, R))); const v = h.digest('hex').slice(0, 10);
 writeFileSync(new URL('sw.js', R), `// Made by tools/build.mjs. Keeps the whole game on the phone so it plays with no signal.
 const V = 'hightale-${v}', FILES = ${JSON.stringify(['./', ...l])};
