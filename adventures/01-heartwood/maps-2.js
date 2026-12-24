@@ -16,7 +16,7 @@ map('sill', { name: 'Sill', w: 56, h: 46, season: 'summer', music: 'road', tint:
   p.prop('house3', 40, 33); p.spot(41, 33, 2, 1, 's_shut', { touch: true, label: 'Knock' }); p.prop('mushhouse', 9, 34); p.spot(9, 34, 2, 1, 's_mush', { touch: true, label: 'Knock' });
   p.prop('stall', 33, 24); p.npc('pella', 33, 25, 'down', 'pella', {}); p.prop('crateveg', 37, 24); p.prop('grain', 30, 23); p.thing('well', 22, 33, 's_fountain', { label: 'Look' });
   for (const [x, y] of [[24, 14], [30, 14], [24, 25], [30, 30], [18, 29], [38, 29], [24, 38], [30, 38]].map(([x, y]) => (x === 38 ? [36, 29] : [x, y]))) { p.prop('lamp', x, y); p.light(x, y - 2, 4.5); } p.prop('oaktall', 9, 27); p.spot(9, 27, 1, 1, '@travel', { touch: true, label: 'Rootway' });
-  p.prop('logs', 17, 24); p.prop('fence', 36, 36); p.foe('hen', 45, 32, 'hen3', { if: 'henquest !hen3', sight: 0, id: 'hen3' }); p.thing('w_blue', 50, 25, 'hs4', { once: 'hs4', label: 'Look' });
+  p.prop('logs', 17, 24); p.props('fence', [[36, 36], [39, 36], [44, 36]]); p.foe('hen', 45, 32, 'hen3', { if: 'henquest !hen3', sight: 0, id: 'hen3' }); p.thing('w_blue', 50, 25, 'hs4', { once: 'hs4', label: 'Look' });
   p.exit(23, 0, 9, 1, 'millroad', 24, 58, { dir: 0 }); p.exit(23, 45, 9, 1, 'merepath', 20, 3, { dir: 2, if: 'slept', else: 's_notyet' }); p.scatter({ f_red: 6, f_yellow: 7, f_white: 6, w_white: 9, w_yellow: 9, bush: 6, f_violet: 4 }, 31);
 });
 map('inn', { name: 'The Slow Goose', w: 19, h: 15, indoors: 'room', floor: 2, music: 'tavern', tint: '#7d6658' }, (p) => {
