@@ -123,7 +123,7 @@ juni.warm: That gate used to squeak.
 
 # n_fold
 > set n_slept
-> fade out 700
+> fade out 700 candle
 : The shepherd has gone down to the village to find out what day it is. She's left a note. *Help yourselves. Mind the lamb.*
 : There's a stove, and a shelf, and one bed.
 juni: There's one bed.
@@ -149,7 +149,7 @@ ami: Yes. Yes. Juni. You don't have to ask about every...
 juni.warm: Shall I stop asking?
 > wait 700
 ami: No.
-> fade out 1200
+> fade out 1200 candle
 : It turns out Ami has a great many words, when somebody goes looking for them. She uses most of them. She uses some of them twice.
 : The lamb leaves in disgust.
 > wait 1200
@@ -494,7 +494,15 @@ juni: That's not where it goes.
 ami.warm: Isn't it? You'd better show me.
 juni: It goes round there. And under. And then you have to... Ami. That's my button.
 ami: So it is.
-> fade out 1000
+> fade out 1000 candle
+: The thread's as fine as a hair, and warm, and it goes where it's put. Ami puts it round both of Juni's wrists, and over the top of the bedpost, and ties it in a bow.
+ami.look: One pull and it's undone. You know that?
+juni.warm: I know that. Why d'you think I'm not pulling?
+: Then Ami takes her time. She's got all night, and a woman with no hands to hurry her. She goes down her with her mouth and the ends of her hair, and stops, and goes back up to be kissed, and starts again. The bedpost creaks. The bow holds.
+juni: Ami. Ami, if you stop there again I'll... I'll...
+ami.warm: You'll what?
+: Juni can't think what. It doesn't matter. This time she doesn't stop.
+: Afterwards it's Ami who pulls the end, and rubs her wrists for her, and kisses both of them where the thread was. Then she holds out her own.
 : It's a long piece of thread. There's no telling where it'll have got to by the morning.
 > fade in 900
 > card off

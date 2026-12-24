@@ -314,7 +314,7 @@ juni: I know my own name.
 ami.warm: Hold still.
 : Ami has terrible writing. It takes her a long time. She writes where it tickles, and she writes where it doesn't. When the charcoal runs out, she carries on without it.
 > card off
-> fade out 1400
+> fade out 1400 candle
 : Outside, the hill is dark, and there's a place in the howl where nobody sings. In here, somebody says a name. Then she says it again.
 > wait 1200
 > heal
@@ -471,7 +471,14 @@ juni: Five?
 ami: There. Now I can see who it is.
 juni: You're not supposed to know my name.
 : Ami leans over and says it anyway, very quietly, right against her ear.
-> fade out 900
+> fade out 900 candle
+juni.warm: I ought to warn you, stranger. I'm spoken for.
+ami.warm: Is she the jealous kind?
+juni: Terribly. She's got teeth.
+: The stranger seems to have teeth as well. She's got very good hands, too, and she's in no hurry at all, and she wants to be told what Juni likes, out loud, in words, as if she'd never met her.
+: So Juni has to tell her. She goes scarlet from the hair to the hips. She tells her all of it, and the stranger does each thing as it's said, exactly that and not one bit more, until Juni's hanging on to the edge of the table and has run out of words with more than one part.
+ami.look: And what's the name of this woman of yours? In case I meet her.
+: Juni tells her that as well. They probably hear it in Sill.
 : The hen and the fox are on the floor in the morning, nose to beak.
 > fade in 900
 > card off

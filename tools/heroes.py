@@ -28,10 +28,36 @@ def brown(a):
 def over(d,s):
     if s is None: return
     h,w=min(d.shape[0],s.shape[0]),min(d.shape[1],s.shape[1]); m=s[:h,:w,3]>127; d[:h,:w][m]=s[:h,:w][m]; d[:h,:w][m,3]=255
+def widen(row,t):
+    """t>0 adds t pixels each side of the middle, t<0 takes them away"""
+    o=np.zeros_like(row)
+    if t>=0: o[0:32-t]=row[t:32]; o[32+t:64]=row[32:64-t]; o[32-t:32+t]=np.repeat(row[31:33],t,axis=0) if t else o[32:32]
+    else: k=-t; o[k:32]=row[0:32-k]; o[32:64-k]=row[32+k:64]
+    return o
+SHAPE='D'
+SHAPES=dict(D={**{y:1 for y in range(37,41)},**{y:-1 for y in range(43,46)},**{y:1 for y in range(47,50)}})
 def curvy(c):
+    """Bust and hips one pixel fuller each side, waist left slim. The old shape was wide all the way down and read as squat."""
     o=c.copy()
-    for y in range(35,62):
-        t=2 if 37<=y<=56 else 1; o[y]=0; o[y,0:31-t]=c[y,t:31]; o[y,33+t:64]=c[y,33:64-t]; o[y,31-t:33+t]=np.repeat(c[y,31:33],1+t,axis=0)
+    for y,t in SHAPES[SHAPE].items(): o[y]=widen(c[y],t)
+    return o
+LEGS=(52,54,56)
+TRIM=2
+def trim(h,r):
+    """Takes TRIM columns out of the hair on each side that has no face in front of it, so the curls frame her and don't widen her."""
+    if h is None or not TRIM or not h[...,3].any(): return h
+    o=h.copy()
+    for _ in range(TRIM):
+        xs=np.where(o[...,3].any(0))[0]; x0,x1=xs.min(),xs.max(); n=o.copy()
+        if r!=1: k=x0+4; n[:,1:k+1]=o[:,0:k]; n[:,0]=0
+        o=n.copy()
+        if r!=3: k=x1-4; n=o.copy(); n[:,k:63]=o[:,k+1:64]; n[:,63]=0; o=n
+    return o
+def tall(f):
+    """Three pixels more leg: everything above the thigh moves up, three leg rows are repeated."""
+    o=f
+    for y in LEGS:
+        n=o.copy(); n[0:y]=o[1:y+1]; o=n
     return o
 MISS=[]
 def bake(who):
@@ -63,7 +89,7 @@ def bake(who):
             for c in range(nc):
                 s=(slice(r*64,r*64+64),slice(c*64,c*64+64)); f=np.zeros((64,64,4),np.uint8); cut=lambda z:None if z is None or z.shape[0]<r*64+64 or z.shape[1]<c*64+64 else z[s]
                 if not b[s][...,3].any(): continue
-                over(f,cut(bk)); bd=lay[s]; over(f,curvy(bd) if who=='juni' else bd); h=cut(hd); over(f,h); over(f,cut(fc)); over(f,cut(fr))
+                over(f,cut(bk)); bd=lay[s]; over(f,curvy(bd) if who=='juni' else bd); h=cut(hd); over(f,h); over(f,cut(fc)); over(f,trim(cut(fr),r) if who=='juni' and nr==4 else cut(fr))
                 if h is None or not h[...,3].any(): continue
                 ys,xs=np.where(h[...,3]>0); x0,y0,x1,y1=xs.min(),ys.min(),xs.max()+1,ys.max()+1; d=2 if nr==1 else r
                 def dot(x,y,k):
@@ -84,11 +110,11 @@ def bake(who):
                             for i in(0,1):
                                 for j in(0,1):
                                     if tuple(f[py+j,px+i,:3]) in [H(z) for z in MOSS]: dot(px+i,py+j,k)
-                out[s]=f
+                out[s]=tall(f) if who=='juni' and a not in('hurt','sit') else f
         meta[a]=[y,nc,nr]; y+=nr*64; strips.append(out)
     wd=max(s.shape[1] for s in strips); img=np.zeros((y,wd,4),np.uint8); q=0
     for s in strips: img[q:q+s.shape[0],:s.shape[1]]=s; q+=s.shape[0]
     Image.fromarray(img).save(R+f'game/art/{who}.webp',lossless=True); return meta
 if __name__=='__main__':
-    m={k:bake(k) for k in W}; json.dump(m,open(R+'game/art/heroes.json','w')); print({k:{a:v[1:] for a,v in x.items()} for k,x in m.items()}); print('MISSING',MISS); assert not MISS,'a clothing or hair layer is missing'
-    a=[Image.open(R+f'game/art/{k}.webp') for k in m]; o=Image.new('RGB',(a[0].width+a[1].width+20,max(i.height for i in a)),'#6f8f5f'); o.paste(a[0],(0,0),a[0]); o.paste(a[1],(a[0].width+20,0),a[1]); o.save(R+'shots/heroes.png'); print(o.size)
+    m={k:bake(k) for k in W}; m={**json.load(open(R+'game/art/heroes.json')),**m}; json.dump(m,open(R+'game/art/heroes.json','w')); print({k:{a:v[1:] for a,v in x.items()} for k,x in m.items()}); print('MISSING',MISS); assert not MISS,'a clothing or hair layer is missing'
+    a=[Image.open(R+f'game/art/{k}.webp') for k in W]; o=Image.new('RGB',(a[0].width+a[1].width+20,max(i.height for i in a)),'#6f8f5f'); o.paste(a[0],(0,0),a[0]); o.paste(a[1],(a[0].width+20,0),a[1]); o.save(R+'shots/heroes.png'); print(o.size)
