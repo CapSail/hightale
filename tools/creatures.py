@@ -7,7 +7,7 @@ R=h.R; V=R+'vendor/oga/'; raw,swap,rank,over,SKIN,HAIR=h.raw,h.swap,h.rank,h.ove
 BP,HP=h.P['body'],h.P['hair']
 def ramp(c,n=5):
     c=np.array(h.H(c),float); return ['#%02x%02x%02x'%tuple(int(v) for v in np.clip(c*f+a,0,255)) for f,a in ((.28,4),(.55,2),(.8,0),(1,0),(1.16,14))]
-def npc(b,head,skin,hair,hc,parts,anims=('idle','walk','spellcast','slash','hurt','emote'),face='neutral',beard=None):
+def npc(b,head,skin,hair,hc,parts,anims=('idle','walk','spellcast','slash','hurt','emote'),face='neutral',beard=None,hood=None,mask=None):
     sk=BP[skin] if isinstance(skin,str) else skin; out=[]; meta={}; y=0; hr=HP[hc] if hc in HP else ramp(hc,6)+['#ffffff']
     if hc not in HP: r=ramp(hc); hr=[r[0],r[1],r[2],r[2],r[3],r[4]]
     for a in anims:
@@ -24,9 +24,12 @@ def npc(b,head,skin,hair,hc,parts,anims=('idle','walk','spellcast','slash','hurt
         over(L,swap(B,SKIN,sk))
         for p,c in parts:
             v=p.split('|'); im=raw(v[0],a,v[1] if len(v)>1 else ''); assert im is not None,(p,a); over(L,rank(im,ramp(c)))
-        br=h.brown if isinstance(skin,str) else (lambda q:q); over(L,br(swap(raw(f'head/heads/human/{head}',a),SKIN,sk))); f='elderly' if 'elderly' in head else ('male' if b=='male' else 'female'); fc=raw(f'head/faces/{f}/{face}',a); over(L,br(swap(fc,SKIN,sk)))
+        br=h.brown if isinstance(skin,str) else (lambda q:q); over(L,br(swap(raw(f'head/heads/human/{head}',a),SKIN,mask or sk))); f='elderly' if 'elderly' in head else ('male' if b=='male' else 'female'); fc=raw(f'head/faces/{f}/{face}',a); (None if mask else over(L,br(swap(fc,SKIN,sk))))
         if beard: over(L,swap(raw(f'beards/beard/{beard}',a),HAIR,hr))
-        fr=raw(f'hair/{hair}/fg',a); fr=raw(f'hair/{hair}',a) if fr is None else fr; assert fr is not None,(hair,a); over(L,swap(fr,HAIR,hr)); meta[a]=[y,B.shape[1]//64,B.shape[0]//64]; y+=B.shape[0]; out.append(L)
+        fr=raw(f'hair/{hair}/fg',a); fr=raw(f'hair/{hair}',a) if fr is None else fr; assert fr is not None,(hair,a); over(L,swap(fr,HAIR,hr))
+        hd=raw('hat/cloth/hood/adult',a) if hood else None
+        if hd is not None and hd.shape==L.shape: over(L,rank(hd,ramp(hood)))
+        meta[a]=[y,B.shape[1]//64,B.shape[0]//64]; y+=B.shape[0]; out.append(L)
     W=max(o.shape[1] for o in out); I=np.zeros((y,W,4),np.uint8); q=0
     for o in out: I[q:q+o.shape[0],:o.shape[1]]=o; q+=o.shape[0]
     return Image.fromarray(I),meta
@@ -49,6 +52,15 @@ NP.update({
  'osk':dict(b='male',head='male_elderly',skin=PALE,hair='messy1/adult',hc='#cfd8d8',beard='medium',parts=[(BT+'male','#33383f'),('legs/pants/male','#4a4a5c'),(LS+'male','#7a5a4a')]),
  'pell':dict(b='female',head='female_elderly',skin=PALE,hair='bangs_bun/adult',hc='#7f8f98',parts=[(BT+'thin','#33383f'),(SK,'#7a4a6a'),(LS+'female','#b9a8c4')]),
  'vow':dict(b='female',head=None,skin='light',hair='',hc='#f2f6f4',parts=[(SK,'#e8efee'),(LS+'female','#f4f7f5')]),
+})
+BONE=['#4a3a3a','#8a7468','#bfa98f','#e2d2b4','#f4ead2','#fffaf0']; GILT=['#4a2a10','#8a5a1c','#c08a2c','#e6b84a','#f8dc84','#fff4c4']; ROSE=['#3a1424','#6e2a44','#a24a62','#cc7486','#eaa4ac','#ffd8d8']
+NP.update({
+ 'mask1':dict(b='female',head='female',skin='brown',hair='long_straight/adult',hc='#241a24',hood='#5a2a5c',mask=BONE,parts=[(BT+'thin','#241c2c'),(ST,'#3c2048'),(LS+'female','#5a2a5c')]),
+ 'mask2':dict(b='male',head='male',skin='olive',hair='messy1/adult',hc='#241a24',hood='#23405a',mask=GILT,parts=[(BT+'male','#1c1c28'),('legs/pants/male','#22283c'),(LS+'male','#23405a')]),
+ 'mask3':dict(b='female',head='female',skin='light',hair='wavy/adult',hc='#8a3a2a',mask=ROSE,parts=[(BT+'thin','#3a1c24'),(SK,'#8a2a44'),(LS+'female','#d8c8c0')]),
+ 'usher':dict(b='male',head='male',skin='amber',hair='balding/adult',hc='#1c1820',hood='#1c1824',mask=BONE,parts=[(BT+'male','#121018'),('legs/pants/male','#1c1824'),(LS+'male','#2a2434')]),
+ 'auctioneer':dict(b='male',head='male',skin='light',hair='messy1/adult',hc='#e6e2ea',mask=GILT,parts=[(BT+'male','#201018'),('legs/pants/male','#2c1420'),(LS+'male','#9a2436')]),
+ 'hanne':dict(b='female',head='female_elderly',skin='amber',hair='braid/adult',hc='#e4ddd6',parts=[(BT+'thin','#4a3a34'),(SK,'#4a6a5a'),(LS+'female','#c9a26a')]),
 })
 def npcs():
     M={}; ims=[]; y=x=top=0

@@ -15,7 +15,7 @@ map('orchard', { name: 'Fairweather Orchard', w: 48, h: 46, season: 'spring', mu
   p.npc('bram', 27, 21, 'left', 'bram1', { if: 'cellar !voted', hot: 'cellar' }); p.npc('bram', 40, 22, 'left', 'bram2', { if: 'voted' }); p.npc('bram', 40, 22, 'left', 'bram0', { if: '!pear' });
   p.exit(46, 21, 2, 8, 'fernway', 2, 12, { if: 'packed', else: 'notyet', dir: 3 }); p.scatter({ ...GREEN, f_white: 3, f_pink: 3 }, 3);
 });
-map('farmhouse', { name: "Juni's kitchen", w: 15, h: 13, indoors: 'room', floor: 2, music: 'camp', tint: '#8a7868', first: { if: 'ways', once: 'visit1', run: 'visit1' } }, (p) => {
+map('farmhouse', { name: "Juni's kitchen", w: 15, h: 13, indoors: 'room', floor: 2, music: 'camp', tint: '#8a7868', first: { if: 'ways !home', once: 'visit1', run: 'visit1' } }, (p) => {
   p.rect(2, 4, 11, 7); p.rect(7, 11, 1, 1); p.prop('rug', 7, 8); p.prop('hearth', 4, 4); p.light(4, 3, 5); p.prop('fire', 4, 4, { z: 0.1, oy: -6, soft: true }); p.spot(3, 4, 3, 1, 'f_hearth', { touch: true, if: '!visited', label: 'Hearth' }); p.spot(3, 4, 3, 1, 'evening', { touch: true, if: 'visited', label: 'An evening in' });
   p.prop('table', 9, 7); p.spot(8, 7, 3, 1, 'pack', { touch: true, if: 'voted !packed', label: 'Pack' }); p.spot(8, 7, 3, 1, 'f_table', { touch: true, if: '!voted', label: 'Look' }); p.spot(8, 7, 3, 1, '@repair', { touch: true, if: 'packed', label: 'Mend things' }); p.prop('stool', 9, 9); p.prop('stool', 11, 8, { if: 'fix_chair' });
   p.prop('bed', 11, 5, { if: '!fix_bed' }); p.prop('bedred', 11, 5, { if: 'fix_bed' }); p.spot(10, 5, 2, 1, 'f_bed', { touch: true, label: 'Bed' }); p.thing('pot', 7, 4, '@cook', { label: 'Cook' }); p.prop('trough', 3, 10, { if: 'fix_bath' }); p.prop('basket', 2, 7); p.prop('barrel', 12, 10);
