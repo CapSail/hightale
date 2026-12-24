@@ -19,6 +19,18 @@ ami: There. Now you've got two.
 : You can cook at the pot, mend things from the table, and spend an evening by the hearth. The beds outside will grow whatever you plant.
 
 # evening
+[m_pella !m_done] juni: We could just stop in. Bolt the door.
+[m_pella !m_done] ami.look: And in the morning there'd be nobody who knew whose door it was.
+[m_pella !m_done] juni: ...Boots on, then.
+[m_pella !m_done] > end
+[m_moon !n_moon] juni: An evening in?
+[m_moon !n_moon] ami: It's been evening since yesterday. I've had enough of it.
+[m_moon !n_moon] juni: Then let's go and get the moon back.
+[m_moon !n_moon] > end
+[d_quarrel !d_done] : The fire's lit. They sit down at the two ends of the hearth, and look at it. It isn't any good.
+[d_quarrel !d_done] ami: There are people drowning down there.
+[d_quarrel !d_done] juni: Yes. Come on.
+[d_quarrel !d_done] > end
 [tired] juni: Give me a minute to sit down first. We'll do something tomorrow.
 [tired] : *Win a fight or two out in the Vale, then come home for another evening.*
 [tired] > end
@@ -231,7 +243,7 @@ ami: That... I was settling you.
 juni.warm: I'm settled. Your turn.
 > fade out 1000 candle
 > hot
-: They don't get as far as the bed. There's a rug. Ami's pinned to it by the wrists, not at all hard, by somebody who carries apple crates for a living, and she could get out of it any time she liked. She's a bear, some days.
+: They don't get as far as the bed. There's a rug. Ami's pinned to it by the wrists, not at all hard, by somebody who carries pear crates for a living, and she could get out of it any time she liked. She's a bear, some days.
 ami.warm: I'm not getting out of it.
 juni.warm: I noticed.
 : The thunder comes over the roof. Juni moves against her, slow and heavy, and keeps on, and every bang seems to come up through the floor and through both of them. Ami's got her heels in the small of Juni's back, and she's stopped being quiet. It's a good thing about the noise.

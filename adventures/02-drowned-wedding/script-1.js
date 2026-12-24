@@ -61,7 +61,8 @@ corin: You'd have to like each other.
 
 # d_notyet
 : The sea's still in. It's black, and it goes a long way out, and it's in no hurry.
-ami: Dawn, Corin said.
+[d_corin] ami: Dawn, Corin said.
+[!d_corin] juni: There's somebody back there, in a very yellow jumper. Let's ask before we get wet.
 > move juni 22 24
 
 # d_basket
@@ -300,6 +301,9 @@ pell: Mind how you go. Mind you keep going, if it comes to that.
 [d_lamps !d_stamp] > set d_stamp
 [d_lamps !d_stamp] > goal hall 11 14 Take Form 31 to the Hall of Forms, east of the square
 [d_lamps !d_stamp] > end
+[d_osk] osk: Low street, down at the south end. I'd come with you. But I know what'd be looking out at me.
+[d_osk] > end
+> set d_osk
 juni: We've got a Form 31. It needs a stamp from Lamps. And your soup's cold.
 osk: It's always cold. We're under the sea. I'll stamp it, and gladly. But I can't stamp for Lamps with a lamp out. It'd be a lie.
 ami: Which one's out?
@@ -405,6 +409,9 @@ annick: Nobody's allowed. It's in the Hall of Forms, and you need a form. The fi
 [d_done] annick: It's gone quiet. Do you hear it? I believe I could go, now. I might just stay for the music.
 [d_done] : She has uncrossed her fingers. She keeps wiggling them.
 [d_done] > end
+[d_page] annick: Different ink! I knew it. I've had a hundred years to be sure of it.
+[d_page] annick: Go and ask him what he wants. Nobody ever has.
+[d_page] > end
 annick: The Hall of Forms. The first page. Look at the ink.
 
 # d_chest1

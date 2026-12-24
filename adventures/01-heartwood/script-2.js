@@ -149,7 +149,8 @@ juni: That's the same as mine! That's exactly the same as mine. Gran won it off 
 ami: Then who won this one?
 
 # s_shut
-: Nobody in. A note says *Gone to my sister's until the pears stop crying.*
+[!freed] : Nobody in. A note says *Gone to my sister's until the pears stop crying.*
+[freed] : Nobody comes. There's a new note. *Back. The pears have stopped. Having a lie down.*
 
 # s_mush
 : A very small voice says, *No, thank you.*

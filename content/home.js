@@ -16,7 +16,7 @@ export const RECIPES = {
   badpie: { name: "Bess's pie, as bad as you can", icon: 'i_badpie', need: { flour: 1, radish: 1, grapes: 1 }, buff: { hp: 1 }, left: 1, note: 'Both: +1 health. It has to be terrible.', if: 't_ott0 !t_pied' },
 };
 export const FIXES = {
-  coop: { name: 'Mend the hen coop', icon: 'hen', cost: 60, note: 'Somewhere for lost hens to be found to.' },
+  coop: { name: 'Mend the hen coop', icon: 'hen', cost: 60, note: 'Somewhere for lost hens to be found to.', if: 'met' },
   beds: { name: 'Six more beds', icon: 'c_cabbage3', cost: 120, note: 'Vegetable beds. Calm down.' },
   hives: { name: 'Bring back the bees', icon: 'bee', cost: 140, note: 'Honey, every few hours.' },
   chair: { name: 'A second chair', icon: 'stool', cost: 50, note: 'There has only ever been one.' },
@@ -34,7 +34,7 @@ export const FIXES = {
 };
 FIXES.bath.icon = 'trough';
 export const SHOPS = {
-  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear', 'honeycake', 'cider', 'tonic', 'flour?t_pella', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes'] },
+  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear?freed', 'honeycake', 'cider', 'tonic', 'flour?t_pella', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes'] },
   pell: { name: 'Mrs Pell, Sundries', note: 'Everything is slightly damp. She has stopped apologising for it.', sells: ['pear', 'honeycake', 'cider', 'tonic'] },
   hesper: { name: 'The Slow Goose', note: 'Hesper pours. You pay.', sells: ['cider', 'honeycake', 'tonic'] },
 };

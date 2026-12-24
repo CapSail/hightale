@@ -21,7 +21,7 @@ ami: I've told her I've stopped.
 # sit_bench
 : Beatrice drops a petal on each of them, and one on the bench, in case.
 [ev_bench] juni.warm: It still says it. I checked.
-[!ev_bench !tired] > then ev_bench
+[!ev_bench !tired calm] > then ev_bench
 
 # ev_bench
 > set ev_bench tired

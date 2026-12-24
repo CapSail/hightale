@@ -309,6 +309,7 @@ juni: You'd be doing us an awfully big favour.
 : *Oh dear*, says the voice. *Would I? Oh dear.* It sounds like somebody putting a chair against a door.
 > go again
 = again
+> set t_ask3
 ami: Let me.
 > go free
 = free
@@ -319,7 +320,8 @@ ami: You don't have to come. There's a supper, that's all. If you came, you coul
 > spawn inkcap 12 34 down
 inkcap: Is there a hedge?
 juni.soft: There's an excellent hedge.
-inkcap: Nobody's asked me three times before. They generally stop at the one.
+[t_ask3] inkcap: Nobody's asked me three times before. They generally stop at the one.
+[!t_ask3] inkcap: Nobody's ever told me I could go home in the middle. They generally say it's no trouble, and shut the gate.
 > wait 400
 inkcap: I'd like to. I would. But I couldn't go out and enjoy myself. Not with my aunts the way they are.
 ami: What's the matter with your aunts?
