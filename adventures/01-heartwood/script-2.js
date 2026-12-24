@@ -118,6 +118,16 @@ pella: Nobody's ever stayed for the end.
 > goal inn 4 8 Go to the inn, The Slow Goose, and speak to Hesper
 > set pella0
 
+# pella_out
+[fair] : The stall's shut up, with a cloth over it. There's a card. *Gone to look at a fiddler! Back after! Pella!*
+[!fair] : The stall's shut up, with a cloth over it. There's a card. *At the old mill! Come quick! Not you! Well, all right, you! Pella!*
+
+# hesper_out
+: Nobody behind the bar. There's a card propped on the pump. *Gone to the Market. Help yourselves. I'll know.*
+
+# nan_out
+: Two chairs, pushed back. Two cups, both still warm. Two pairs of slippers by the door, where there ought to be boots.
+
 # pella
 [pellaquest gotletters !lettersdone] juni: Three letters, one stall-holder. They'd slid down behind old Margaret, at home.
 [pellaquest gotletters !lettersdone] pella: Bill. Bill. And... oh.
