@@ -78,7 +78,15 @@ export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine =
     if (f.hp > 0) done(f); else { S.queue.shift(); end(); } return flush();
   }
   const dmg = (f, m, u) => Math.max(1, Math.round((f.atk * m.pow * (f.fx.weak ? 0.5 : 1) * (f.rage ? 1 + f.rage * 0.15 : 1) * (u.fx.guard ? 0.5 : 1) * 20) / (20 + u.def * (u === A ? SHAPES[A.shape].def : 1))));
+  // as things stand right now, whose blows this round will come to nothing? Looks ahead only, changes nothing. uid -> { why, safe: [who it will not touch] }
+  function forecast() {
+    let plot = [...S.plot]; const out = {}, dodge = {}; for (const u of live(us())) dodge[uid(u)] = !!u.fx.dodge;
+    for (const f of live(S.foes)) { const i = S.queue.indexOf(f.uid); out[f.uid] = i < 0 ? { spent: !f.wind } : null; }
+    for (const id of new Set(S.queue)) { const f = foe(id); if (!f || f.hp <= 0 || f.skip) continue; const m = f.next; if (!m || (m.wind && !f.wind)) continue; if (m.eat) plot.pop(); if (!m.pow) continue;
+      let l = live(us()); if (m.t !== 'all') { const t = l.find((u) => u.fx.taunt) || l.find((u) => uid(u) === m.at) || l[0]; l = [t]; } const safe = []; let why = null, hp = f.hp; if (!m.sure) for (const u of l.filter(Boolean)) { const k = uid(u), w = plot.find((p) => p.seed === 'thorn' && p.left <= 0); if (hp <= 0) safe.push(k); else if (w) { plot = plot.filter((p) => p !== w); safe.push(k); why = 'wall'; hp -= Math.max(1, Math.round(J.atk * 0.9 * perks.thorn)); } else if (dodge[k]) { dodge[k] = false; safe.push(k); why ||= 'miss'; hp -= Math.max(1, Math.round(u.atk * 0.8)); } }
+      if (safe.length) out[id] = { why, safe, all: safe.length === l.length }; }
+    return out; }
   // roughly what a move would do, using only what the player already knows
   const est = (h, m, f) => { if (!m.pow || !f) return 0; let n = h.atk * (m.pow + (m.perPlant || 0) * S.plot.length + (m.bleed || 0) * (1 - h.hp / h.max)) * (m.hits || 1) * (m.exec && f.fx.rattled ? 2 : 1); if (h === A) n *= SHAPES[A.shape].atk * beast(); if (h.fx.weak) n *= 0.5; if (h.fx.fury) n *= perks.fury; if (h.fx.brave) n *= 1.25; const el = [m.el, m.el2]; if (f.known && el.some((e) => f.weak.includes(e))) n *= perks.weak; if (f.known && el.some((e) => (f.tough || []).includes(e))) n *= 0.5; if (f.fx.seen) n *= 1.33; if (f.fx.rattled) n *= perks.rattled; return Math.round((n * 20) / (20 + f.def)); };
-  return { S, dmg, est, perks, next, menu, act, foeTurn, flush, foe, live: () => ({ us: live(us()), them: live(S.foes) }) };
+  return { S, dmg, est, forecast, perks, next, menu, act, foeTurn, flush, foe, live: () => ({ us: live(us()), them: live(S.foes) }) };
 }
