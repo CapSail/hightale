@@ -64,3 +64,7 @@ opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-
 opengameart.org/content/lpc-expanded-hats-facial-helmets
 opengameart.org/content/lpc-long-straight-hair-with-12-colors
 opengameart.org/content/lpc-roman-armor
+
+# Move pictures
+Painterly Spell Icons, parts 1 to 4, by J. W. Bjerk (eleazzaar), www.jwbjerk.com/art, CC-BY 3.0. Cropped and made smaller.
+opengameart.org/content/painterly-spell-icons-part-1
