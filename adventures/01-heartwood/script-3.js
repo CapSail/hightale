@@ -436,9 +436,90 @@ juni.warm: You can *feel* what that does to me.
 ami: Yes.
 juni: So you're doing it on purpose.
 ami.warm: Yes.
-: Then her mouth, just below the ear, where the pulse is. And round it goes, round and round, sweeter each time, with nobody at all trying to find the end of it.
-: Somebody laughs. Somebody blows the candle out.
-> wait 1500
+: Then her mouth, just below the ear, where the pulse is. Juni's knees go. Ami's nearly go too, because they're tied, and they both have to hold on to the table.
+> then firstnight
+
+# firstnight
+> fade out 1200 candle
+: Juni's overalls have two brass buckles. Ami undoes the first one. She stops, with her thumb on the second.
+ami.look: Tell me if you want me to stop.
+juni.warm: I'll tell you if you do stop. I'll be furious.
+: The second buckle goes. The overalls hit the floor with a clank. There are shears in the pocket, and a trowel.
+ami: Were you expecting trouble?
+juni.warm: I was hoping for some.
+> wait 400
+: The shirt has seven buttons. Ami takes them one at a time, from the top, and puts her mouth to every new inch as it comes out into the candlelight.
+: Juni has freckles where the sun has never been. Ami wasn't ready for that. She starts to count them.
+juni: How... how many is it?
+ami.warm: You keep moving. I'll have to start again.
+: She starts again. This time she starts from lower down.
+> wait 500
+juni: Wait. Wait, it's my turn. Turn round.
+: The red dress laces up the back. Juni grows trees from pips, and she has never hurried anything in her life. She draws the lace out hole by hole, and kisses her way down the gap as it opens.
+: By the last hole Ami has both hands flat against the wall, and her forehead between them.
+ami: You're doing that slowly to be cruel.
+juni.warm: I'm doing it slowly to be thorough.
+: The dress goes down round her feet. The black ribbon at her throat stays where it is. Juni has had thoughts about that ribbon since Tuesday.
+juni.look: Oh, look at you.
+: Ami has been looked at before. It's never gone in. This time she feels it from the other side as well, exactly what Juni sees and what it does to her, and she goes hot all the way down to her feet.
+ami.look: Is that... is that what I look like?
+juni.warm: Come here, and I'll show you.
+> wait 600
+: It's a narrow bed, and the sheets are freezing. They both yelp. Then there's skin, all of it, warm from the shoulder to the ankle, and nobody minds about the sheets.
+: Here's what no one told them about the thread. Juni runs her palm down the whole long curve of Ami's side, over the hip, and along the thigh. She feels the thigh under her hand. She feels the hand.
+: She puts her mouth to Ami's breast, and it's Juni who cries out.
+ami.warm: Oh, that's not fair. That's not fair on either of us.
+juni: Shall I stop?
+ami: If you stop, I'll bite you.
+juni.warm: And if I don't?
+: Ami thinks about it.
+ami.warm: I'll bite you nicely.
+> wait 400
+? Make her wait for it => slow
+? Let her have her way => fast
+= slow
+: So Juni takes the long way. The inside of a wrist. The back of a knee. She learns her like a new piece of ground, on her hands and knees, with great attention, and wherever the breath catches she goes back and does it twice.
+ami: Juni. *Please*.
+: She's never said that word to anybody. They both feel it land, low down, like a dropped coal.
+juni.warm: Since you ask.
+> go on
+= fast
+: So Juni lies back in her own hair, and lets herself be run down. Ami doesn't hunt like a wolf. She hunts like a fox. She keeps nearly arriving. There are teeth at the hip, very light, and breath where there ought to be a mouth, and then, a long time after it stopped being bearable, the mouth.
+juni: Ami... *please*, you horrible woman...
+ami.warm: There. That's all you had to say.
+> go on
+= on
+: After that it's hands. Freckled ones with earth in the creases, and quick brown ones that shake a little. They hardly have to look for anything. Each of them can feel exactly when the other gets it right.
+juni: There...
+ami: I know. I know, I've got it too...
+: They find the pace of it together, hip against hip. The bed joins in. It's a very old bed, and it has opinions. Juni starts to laugh, and then she's got no breath to laugh with.
+: Whatever one of them gives, the other one feels, and gives it back with something added. It goes round, and round again, and it's higher every time. Ami's nails are in her back. Juni has her face in that dark hair, saying her name, over and over, and she can't tell now whose heart it is or whose mouth.
+ami.look: Don't let go.
+juni.look: I won't. I've got you. Go on, love. Go on.
+> twine
+> flash #ffd9b0
+> shake 0.6
+: And Ami goes, all at once, with her back like a drawn bow. Juni feels it coming the way you'd feel a wave through the floor of a boat, and has time to say *oh*, and it takes her too.
+> wait 1300
+: Outside, all down the hill, every pear tree in the row lets go of its blossom at once. Bram will put it down to frost.
+> wait 900
+: For a good while there's only breathing.
+juni.warm: I think I can hear the sea.
+ami.warm: That's you. That's your ears.
+juni: You've got a petal on your... no. Lower. Hold still, I'll get it.
+: She doesn't use her hands.
+ami.warm: I thought tree people went in for resting.
+juni.warm: Only in the winter.
+> wait 700
+: The second time they're slower, and they keep their eyes open, and it's nearly too much to look at. The third time is mostly Ami's idea. The candle gives up long before they do.
+: Much later there's a cold foot on Juni's calf, and a dark head on her shoulder, heavy as a cat. Ami has never fallen asleep first in her life. Juni lies very still, so as not to spoil it.
+> wait 1300
+[home] > set tired
+[home] > fade in 1200
+[home] > end
+> then firstmorning
+
+# firstmorning
 > place juni 10 7 down
 > hide ami
 > fade in 1800

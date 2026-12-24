@@ -298,7 +298,7 @@ ami: Yes. Good. Night. Yes.
 = on
 : So they lie down, back to back, with a hand's width of cold sheet between them that both of them know the exact size of.
 > card off
-> fade out 1200
+> fade out 1200 candle
 : Ami has never slept in the same place twice. She lies and listens to somebody else's heart going, inside her own chest, slowing down.
 : Neither of them sleeps. Each of them knows it. Neither of them says so.
 > set slept
@@ -486,7 +486,7 @@ ami: I can. They're awful. Come on, there's dry ground round to the west.
 juni: We're soaked. We have to get out of these. I'm not being forward, I'm being a farmer.
 ami: There's one blanket.
 juni: Of course there's one blanket.
-> fade out 900
+> fade out 900 moonlit
 : So the clothes hang steaming on a branch. And there is one blanket, and two druids inside it, back to back, with their knees up, not looking.
 : Along the whole length of her spine Juni has somebody else's spine. It is very warm. It goes on for ages.
 ami: Don't turn round.

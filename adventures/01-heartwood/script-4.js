@@ -39,16 +39,25 @@ ami: There. Now you've got two.
 [!ev_all !fix_bed] ami: It needs a bed my feet fit in.
 [!ev_all !fix_chair] juni: We could mend that second chair.
 [!ev_all !ate_tart] ami: You said there'd be a tart. You said strawberries.
+: The fire's lit, and the door's shut, and nobody wants them for anything till morning.
 ? Just sit together => sit
 ? Turn in early => early
+? Remember the first night => again
 = sit
 : Ami lies with her head in Juni's lap. Juni reads aloud from a book about soil. It's the best book in the world.
 > set tired
 > end
+= again
+juni: I was thinking about that first night.
+ami.warm: I know you were. You've been stirring an empty pot.
+> then firstnight
 = early
 juni: It's not even dark.
 ami.warm: No.
-> fade out 900
+> fade out 900 candle
+: They leave a trail. One boot, one boot, an apron, a red dress over the back of the good chair. Ami gets as far as the bedpost, and is held up there for some time.
+juni.warm: I've been looking at the back of your neck since breakfast.
+ami.warm: I know. It's been very hard to chop onions.
 : It gets dark eventually. Neither of them could tell you when.
 > set tired
 > fade in 900
@@ -100,8 +109,9 @@ juni: ...I'm making it up. But closer.
 : Ami leads. She's never followed anybody in her life. Then Juni puts her lips against her throat, still humming, and Ami finds she's quite willing to be led.
 ami.look: That's cheating. I can feel the tune.
 juni.warm: Where?
-: Ami shows her where.
-> fade out 1000
+: Ami takes her hand, and shows her where. It's just under the breastbone. Then it's a good way further down.
+juni.warm: And you call *me* loud.
+> fade out 1000 candle
 : The dance never does get finished. Bram, going by with a lantern, sees two shadows on the curtain turn into one. He goes home the long way round, whistling.
 > music map
 > fade in 900
@@ -125,7 +135,7 @@ ami.warm: And I'll use it. When you're out.
 > set ev_moon tired
 > place juni 6 8 up
 > place ami 7 8 up
-> fade out 900
+> fade out 900 moonlit
 : Ami takes her outside, up on the shed roof, with the blanket. The slates are still warm from the day.
 ami: When the moon's full it pulls. It goes up the backs of my legs. I've never been able to tell anybody what it's like.
 juni: You don't have to tell me.
@@ -134,6 +144,10 @@ juni.look: Oh. Oh, my God. Is it always like that?
 ami: Only when I let it.
 : She's never let it with somebody there. She's shaking a bit. Juni gets an arm across her, to keep her on the roof.
 juni.warm: I've got you. Go as high as you like. I'll be the bit that stays down.
+: So she goes. Juni kisses her throat while the moon has hold of the rest of her, and gets her hands inside the red dress, on skin that's silver and shivering and hot as a stove. The pull comes in like a tide, each one further up than the last. Juni can feel where the next one will break, and she's waiting for it there, with her mouth.
+ami: They'll hear me in the village...
+juni.warm: Then howl. They'll think it's wolves.
+: Ami does. All over the hills, a long way off, wolves answer.
 : They're up there until the dew comes. They lose the blanket. A slate comes off, and nobody goes to look for it until Thursday.
 > fade in 900
 
@@ -149,8 +163,12 @@ ami.warm: Mine.
 juni: And where do *I* go?
 : Ami considers the question. She looks at the bed. She looks at Juni. She doesn't move over by one inch.
 ami: You're clever. You'll think of something.
-> fade out 1000
-: Juni thinks of something.
+> fade out 1000 candle
+: Juni thinks of something. She starts at the foot of the bed, where there's room, and works her way up.
+: She does one ankle, and then the other. She takes the inside of the knee very seriously. Ami keeps hold of her half of the bed for as long as she can, which is about as far as the thigh.
+ami.look: All right. All right, you can have a side. Have *both* sides...
+juni.warm: No, no. You stay where you are. I'm very comfortable here.
+: She stays there until Ami has pulled every one of the new sheets off its corners, and has said a number of things in Wolf. Then Ami gets her breath back, and turns her over, and there's a use for the width of it after all.
 : In the morning they find out that it's an excellent bed, and very well made, and that Hollister, who sold it to them, had been quite wrong about the slats.
 > fade in 900
 
@@ -174,7 +192,11 @@ ami.warm: You're much prettier than most of the horses.
 : Another bang. Juni doesn't jump. She's busy. She's found out that if she kisses her just there, then all that lovely slow breathing goes straight to pieces.
 ami: That... I was settling you.
 juni.warm: I'm settled. Your turn.
-> fade out 1000
+> fade out 1000 candle
+: They don't get as far as the bed. There's a rug. Ami's pinned to it by the wrists, not at all hard, by somebody who carries apple crates for a living, and she could get out of it any time she liked. She's a bear, some days.
+ami.warm: I'm not getting out of it.
+juni.warm: I noticed.
+: The thunder comes over the roof. Juni moves against her, slow and heavy, and keeps on, and every bang seems to come up through the floor and through both of them. Ami's got her heels in the small of Juni's back, and she's stopped being quiet. It's a good thing about the noise.
 : The storm goes over at about two. They miss it.
 > fade in 900
 
@@ -187,7 +209,7 @@ juni: You first. You've got leaves in places.
 ami: And you'll just sit there?
 juni: I'll be a gentleman. I'll face the wall.
 > face juni right
-> fade out 900
+> fade out 900 candle
 : So Juni looks at the wall. She looks at it very hard. Behind her there's a long, low, slithering splash, and then heat goes up through her from the soles of her feet, slowly, all the way, as if she'd been poured.
 juni: ...That's not fair.
 ami.warm: What isn't?
@@ -197,6 +219,12 @@ ami: It's a very nice bath.
 ami: Juni.
 juni: Mm?
 ami.look: It holds one and a *half*.
+: It takes four seconds to get out of a pair of overalls, if you don't mind about the buckles.
+: It doesn't hold two. It holds one, with the other one in her lap, and the water right up to the brim. Ami's all slippery, and pink from the heat, with her wet hair stuck to both of them. Juni takes the soap. She's very fair about it. She doesn't leave anywhere out.
+ami.look: You've done there.
+juni.warm: Have I? I'd better make sure.
+: Ami puts her head back on Juni's shoulder and holds on to the copper with both hands. The water starts to rock. It's only small, at first. Then it's going over the side in sheets, and hissing in the hearth, and somebody who isn't Juni is saying *don't stop, don't stop, don't stop.*
+: She doesn't stop.
 : The floor's wet till Friday.
 > fade in 900
 
@@ -216,12 +244,16 @@ ami: And that?
 : That isn't strawberry.
 : It's a bit like strawberry.
 juni.warm: ...I'm going to need you to do that one again.
+: Ami does it again. She's got jam on her thumb, and she draws it slowly along Juni's collarbone, and then goes after it.
+juni: You've missed... there's some gone down...
+ami.warm: I saw. I'm getting to it.
+: They have the rest of the tart for breakfast. There's a handprint in it.
 
 # ev_dream
 > set ev_dream tired
 > place juni 9 7 down
 > place ami 10 7 down
-> fade out 900
+> fade out 900 candle
 : Juni wakes in the dark with her heart going like a rabbit's. It isn't her heart.
 juni.look: Ami. Ami, love. You're here. You're all right.
 ami: I was... we were camped, and I woke up, and everybody had gone on. There were just the marks on the ground.
