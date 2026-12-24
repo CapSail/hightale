@@ -134,7 +134,7 @@ hanne: Sit. There's a pot on. There's always a pot on.
 juni: ...and it's everybody. So it's you, first of all.
 hanne: No.
 > emote juni !
-hanne: I came the once. I walked four days, I shouted, and I had some tea. I'm not walking into a room full of people with nothing in my hands. I'm a net maker. I'd bring a net. And I haven't got one.
+hanne: I came the once. I walked all night, I shouted, and I had some tea. I'm not walking into a room full of people with nothing in my hands. I'm a net maker. I'd bring a net. And I haven't got one.
 ami: You've got nine. They're on the line.
 hanne: Those are other people's. *My* net. The blue one.
 > wait 600

@@ -234,7 +234,7 @@ ami: Then we'll *both* go left!
 : At the bottom of the tree there is a room, and in the room there is an old woman. The roots have grown up round her like a blanket somebody keeps tucking in.
 wick: Shh. She's only just gone off.
 > wait 600
-juni: Wick? Wicken Thorne?
+juni: Wick? You're Wick, aren't you?
 wick: Linnet's sleeping. You'll have to come back in the morning, loves.
 ami.look: She doesn't know.
 juni: She does. That's what the trouble is.
