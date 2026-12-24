@@ -9,7 +9,7 @@ const PORT = { juni: { warm: 'juni_warm', look: 'juni_look', soft: 'juni_look' }
 export const LOOKS = {};
 function face(who, mood) { who = LOOKS[who] || who; const d = el('div', 'face'); if (PORT[who]) { d.style.backgroundImage = `url(art/p_${PORT[who][mood] || who}.webp)`; return d; } if (J.npcs[who]) { const c = el('canvas', 'pix', '', d); c.width = c.height = 30; const [im, x, y] = person(who, 'idle', 0, 2); c.getContext('2d').drawImage(im, x + 17, y + 11, 30, 30, 0, 0, 30, 30); d.classList.add('npc'); return d; } if (J.foes[who]) { const c = el('canvas', 'pix', '', d), b = (J.foes[who].front || J.foes[who].idle)[0]; c.width = b[2]; c.height = b[3]; c.getContext('2d').drawImage(IMG.foes, ...b, 0, 0, b[2], b[3]); d.classList.add('npc'); return d; } return null; }
 const fmt = (t) => esc(t).replace(/\*([^*]+)\*/g, '<i>$1</i>');
-// `> hot` to `> cool` is a love scene: it can be skipped from a button, or switched off in Settings
+// `> hot` to `> cool` is a love scene: it only plays if Spice is on in Settings (off to begin with), and then a button can still skip it
 let skip = false, optFn = null; const isDo = (s, c) => s.k === 'do' && s.a[0] === c;
 function coolAt(S, i) { let h = -1; for (let q = 0; q <= i && q < S.length; q++) { if (isDo(S[q], 'hot')) h = q; if (isDo(S[q], 'cool')) h = -1; } return h < 0 ? -1 : S.findIndex((s, q) => q >= i && isDo(s, 'cool')); }
 let tapFn = null; const tapped = () => new Promise((r) => (tapFn = r));
@@ -65,7 +65,7 @@ export async function play(name, trace) { // trace = the steps already seen, whe
   try {
     if (trace?.length) { for (const j of trace.slice(0, -1)) if (S[j]?.k === 'do') await doCmd(S[j].a, true); tr.push(...trace.slice(0, -1)); i = trace[trace.length - 1]; if (was) G.sc.b = [was[0], i - 1, was[2]]; } if (trace) { G.sc.dk = dk; if (dk) { await wait(500); lit(dk); await fade(true, 200); } }
     while (i < S.length) {
-      const cool = coolAt(S, i); $('#skip').hidden = cool < 0 || skip || !!G.set.mild; if (cool >= 0 && (skip || G.set.mild)) i = cool; skip = false;
+      const cool = coolAt(S, i); $('#skip').hidden = cool < 0 || skip || !G.set.spice; if (cool >= 0 && (skip || !G.set.spice)) i = cool; skip = false;
       const s = S[i]; if (s.k !== 'opt') { const b = G.sc.b; if (!s.c) G.sc.b = null; else if (!b || b[0] !== s.c || b[1] !== i - 1) G.sc.b = [s.c, i, ok(s.c)]; else b[1] = i; if (s.c && !G.sc.b[2]) { i++; continue; } } /* a run of lines with one condition is decided once */ tr.push(i); if (s.k === 'say') { save(); await say(s.who, s.t, s.m); i++; } else if (s.k === 'lab') i++;
       else if (s.k === 'opt') { const o = []; while (S[i]?.k === 'opt') { if (ok(S[i].c)) o.push(S[i]); i++; } save(); const c = await choose(o); if (!c) continue; i = S.findIndex((x) => x.k === 'lab' && x.l === c.l); if (i < 0) throw new Error(`${name}: no label ${c.l}`); }
       else if (s.a[0] === 'go') { i = S.findIndex((x) => x.k === 'lab' && x.l === s.a[1]); if (i < 0) throw new Error(`${name}: no label ${s.a[1]}`); } else if (s.a[0] === 'end') break; else if (s.a[0] === 'then') { S = SCENES[(name = s.a[1])]; if (!S) throw new Error('no scene ' + name); running = name; tr.length = 0; Object.assign(G.sc, { b: null, n: name, m: G.map, x: G.x, y: G.y, d: G.dir, lead: G.lead, party: G.party.slice() }); i = 0; }

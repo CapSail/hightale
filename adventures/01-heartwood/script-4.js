@@ -54,7 +54,7 @@ ami: There. Now you've got two.
 : The fire's lit, and the door's shut, and nobody wants them for anything till morning.
 ? Just sit together => sit
 ? Turn in early => early
-? Remember the first night => again
+[spice] ? Remember the first night => again
 = sit
 : Ami lies with her head in Juni's lap. Juni reads aloud from a book about soil. It's the best book in the world.
 > set tired
@@ -327,6 +327,7 @@ ami.warm: You can't be sure until you've looked.
 juni.look: Was that me, or was that you?
 ami.warm: Yes.
 > cool
+[!spice] > fade out 900 candle
 : They have the rest of the tart for breakfast. There's a handprint in it.
 > fade in 900
 > card off

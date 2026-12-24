@@ -159,6 +159,8 @@ juni: And here?
 ami.warm: Yes.
 juni: Is that nice, or are you being polite?
 ami: When have I ever been polite?
+[!spice] : So Juni asks. She asks before everything. And Ami, who has never liked saying things, says them.
+> hot
 : So Juni asks. She asks about the collar, and about the buttons, one at a time. She asks about the place below Ami's ear that she's been sure of for months, and finds out she's been half an inch out. She's thorough. She always was. She asks in a whisper, with her mouth so close that the question and the thing itself are nearly the same.
 ami: Yes. Yes. Juni. You don't have to ask about every...
 juni.warm: Shall I stop asking?
@@ -166,6 +168,8 @@ juni.warm: Shall I stop asking?
 ami: No.
 > fade out 1200 candle
 : It turns out Ami has a great many words, when somebody goes looking for them. She uses most of them. She uses some of them twice.
+> cool
+[!spice] > fade out 1200 candle
 : The lamb leaves in disgust.
 > wait 1200
 > card off
@@ -513,8 +517,8 @@ ami.warm: Isn't it? You'd better show me.
 juni: It goes round there. And under. And then you have to... Ami. That's my button.
 ami: So it is.
 > fade out 1000 candle
-: The thread's as fine as a hair, and warm, and it goes where it's put. Ami puts it round both of Juni's wrists, and over the top of the bedpost, and ties it in a bow.
 > hot
+: The thread's as fine as a hair, and warm, and it goes where it's put. Ami puts it round both of Juni's wrists, and over the top of the bedpost, and ties it in a bow.
 ami.look: One pull and it's undone. You know that?
 juni.warm: I know that. Why d'you think I'm not pulling?
 : Then Ami takes her time. She's got all night, and a woman with no hands to hurry her. She goes down her with her mouth and the ends of her hair, and stops, and goes back up to be kissed, and starts again. The bedpost creaks. The bow holds.
