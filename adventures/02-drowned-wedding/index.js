@@ -16,5 +16,5 @@ export default { id: 'drowned', name: 'The Drowned Wedding', foes: FOES, fights:
     ['d_done', 'They beat the Vow. Then Ami made a promise: till the next longest night, and then ask me again. The sea took it. Maris climbed a hill.'],
     ['d_card', 'A card has come. The Midnight Market is on its way to Sill, and somebody there is selling their names.'],
   ],
-  world: { sheets: [{ id: 'sea', name: 'Undersea' }], at: { strand: ['vale', 108, 232], hilltop: ['vale', 176, -60], lantry: ['sea', 0, 0], kelp: ['sea', -52, 4], deep: ['sea', 22, 58], chapel: ['sea', 16, -34] } },
+  world: { sheets: [{ id: 'sea', name: 'Undersea' }], at: { strand: ['vale', 108, 232], hilltop: ['vale', 126, -60], lantry: ['sea', 0, 0], kelp: ['sea', -52, 4], deep: ['sea', 22, 58], chapel: ['sea', 16, -34] } },
   ways: [{ map: 'strand', x: 33, y: 20, icon: 'reeds', name: 'Lantry Strand', note: 'The sea, and a long way down.' }, { map: 'hilltop', x: 13, y: 22, icon: 'w_yellow', name: 'The top of a hill', note: 'Nothing on top of you.', if: 'd_done' }] };

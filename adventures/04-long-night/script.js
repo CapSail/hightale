@@ -2,7 +2,7 @@ export default String.raw`
 # n_start
 > set n_start
 > move ami 14 33
-> move juni 13 34
+> move juni 14 34
 > face ami tam
 > face tam ami
 tam: It didn't come up.
@@ -26,11 +26,11 @@ ami: She hums. All the time. On the inside. It's really annoying.
 tam: There's one light. Up on Lantern Fell, by the old observatory. It's the wrong colour for a fire. It's the right colour, if you see what I mean.
 juni: Somebody's got it indoors.
 ami: Then we'll go and knock.
-> goal hills 17 39 Take the old sheep road, just below Tam's fire
+> goal hills 42 30 Take the old sheep road, east of the camp
 
 # n_road
 > goal fell 12 47 Climb Lantern Fell. Look for the first lamp
-> goto fell 22 60 up
+> goto fell 3 57 right
 [!n_road] > set n_road
 [!n_road] > title Lantern Fell | The longest night so far
 [!n_road] juni: Say something every now and then. So I know you're there.

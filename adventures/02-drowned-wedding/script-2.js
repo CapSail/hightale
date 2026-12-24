@@ -202,7 +202,7 @@ vow: *To have. To hold. To keep. To KEEP.*
 : Then the lamps go down to blue, all of them together. The water in the chapel turns cold, and heavy, and wet.
 > emote maris !
 maris: The low street. It's stopped. There's nothing holding it up!
-juni: It wants the promise. It's the longest night. It's got to be now. It's got to be true!
+juni: It wants the promise. It isn't going to wait for tomorrow. It's got to be now, and it's got to be true!
 maris: Then I'll do it. I'll say it. I'll try to...
 ami: No.
 > look off

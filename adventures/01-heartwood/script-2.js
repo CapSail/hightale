@@ -119,7 +119,7 @@ pella: Nobody's ever stayed for the end.
 > set pella0
 
 # pella
-[pellaquest gotletters !lettersdone] juni: Three letters, one stall-holder. They'd slid down behind the root of the big oak at home.
+[pellaquest gotletters !lettersdone] juni: Three letters, one stall-holder. They'd slid down behind old Margaret, at home.
 [pellaquest gotletters !lettersdone] pella: Bill. Bill. And... oh.
 [pellaquest gotletters !lettersdone] : Pella smells the third envelope before opening it. It smells of soap. Pella goes a remarkable colour.
 [pellaquest gotletters !lettersdone] pella: It's from Annis, who makes the soap. I asked her to walk out with me. In *April!* And she says... she says yes.
@@ -132,17 +132,18 @@ pella: Nobody's ever stayed for the end.
 [pellaquest gotletters !lettersdone] > end
 [slept !pellaquest] pella: You came from the orchards, didn't you? Did you see any post? I'm three letters short since spring. The post boy says a tree ate them.
 [slept !pellaquest] juni: Which tree?
-[slept !pellaquest] pella: One of the big old ones you can walk through, he said, but he drinks.
-[slept !pellaquest] ami: I'd look behind old Margaret, at home.
+[slept !pellaquest] pella: The big old pear, he said, up on the Row. But he drinks.
+[slept !pellaquest] juni: That's Margaret! She would.
+[slept !pellaquest] ami: Then we'll have a look behind her, next time we're at home.
 [slept !pellaquest] : At home, says Ami. Then she hears herself, and goes pink.
 [slept !pellaquest] > set pellaquest
-[!slept] pella: Best table's by the fire! Don't sit in Dorrit's chair!
+[!slept] pella: Best table's by the fire! Don't sit in Dorrit's chair! You'll know which! She'll tell you!
 [lettersdone] pella: I'm seeing her on Sunday. I've washed the stall.
 > shop pella
 
 # s_fountain
-juni: That's the same as mine! That's exactly the same as mine.
-ami: Your gran played cards with *two* dukes?
+juni: That's the same as mine! That's exactly the same as mine. Gran won it off a duke, at cards.
+ami: Then who won this one?
 
 # s_shut
 : Nobody in. A note says *Gone to my sister's until the pears stop crying.*
@@ -179,7 +180,8 @@ ami: Your gran played cards with *two* dukes?
 [won_cel !celpaid] > set celpaid
 [won_cel !celpaid] > end
 [slept !cellarjob] hesper: You two hit things. I've rats in the cellar, the wrong sort. I'd pay.
-[slept !cellarjob] juni: We're rather busy with the end of the world.
+[slept !cellarjob !freed] juni: We're rather busy with the end of the world.
+[slept !cellarjob freed] juni: We only came in for a cider.
 [slept !cellarjob] hesper: It's only the one flight of stairs.
 [slept !cellarjob] > set cellarjob
 [slept !cellarjob] > end
@@ -196,7 +198,7 @@ ami: Do you know all the rats?
 juni: Socially.
 
 # nan0
-[!inn_in] nan: We're having a private argument, dear. Come back when you've seen Hesper.
+[!inn_in] nan: We're having a private argument, dear. Come back when you've seen Hesper, at the bar.
 [!inn_in] > end
 [nanstory] dorrit: Bed. Go on. You look like two halves of a bad night.
 [nanstory] > end

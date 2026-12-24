@@ -42,11 +42,11 @@ map('deep', { name: 'Where it stops being shallow', w: 40, h: 44, indoors: 'cave
   p.clear(20, 6, 6, 4); p.rect(17, 2, 7, 4); p.path([[20, 6], [20, 14], [28, 22], [18, 30], [20, 38]], 6, '.'); p.clear(20, 36, 12, 5); p.clear(29, 22, 6, 5); p.clear(9, 20, 5, 5); p.path([[9, 20], [22, 17]], 3, '.'); p.water(33, 24, 1.8, 1.6);
   for (const [x, y] of [[16, 9], [24, 13], [31, 18], [15, 27], [10, 35], [30, 35], [7, 17]]) { p.prop('crystals', x, y); p.light(x, y, 4, '140,190,255'); } p.props('statue', [[15, 34], [25, 34]]); p.props('reeds', [[24, 8], [33, 21], [13, 32], [27, 39]]); bubbles(p, 16, 6, 'd_air3');
   p.foe('shark', 9, 20, 'd_aunt0', { still: true, if: '!won_aunt', id: 'aunt', walk: false }); p.thing('w_blue', 6, 21, 'hs10', { once: 'hs10', label: 'Look', if: 'won_aunt' }); p.npc('merrow', 20, 37, 'down', 'merrow', { if: '!d_done' }); p.prop('rockbig', 20, 39); p.light(20, 37, 6, '120,255,220'); p.spot(12, 32, 17, 1, 'd_merrow', { if: '!d_deep', once: 'd_deep' });
-  p.scatter({ shells: 12, rock: 8, crab: 5, reedlow: 6 }, 73); p.exit(17, 2, 7, 1, 'lantry', 41, 42, { dir: 2 });
+  p.scatter({ shells: 12, rock: 8, crab: 5, reedlow: 6 }, 73); p.exit(17, 2, 7, 1, 'lantry', 41, 42, { dir: 0 });
 });
 map('hilltop', { name: 'The top of a hill', w: 27, h: 36, season: 'spring', music: 'road', air: 'petal', tint: '#ffe6d0', sky: 13, fill: '.' }, (p) => {
   p.rect(0, 0, 27, 13, '~'); p.path([[13, 35], [13, 24], [15, 19], [13, 14]], 2); p.props('rock', [[5, 17], [21, 20]]); p.prop('rockbig', 22, 27); p.prop('oaktall', 4, 30); p.spot(8, 14, 11, 1, 'hill_after', { touch: true, label: 'Sit a while' });
-  p.exit(9, 35, 9, 1, 'hills', 12, 30, { dir: 2 }); p.scatter({ w_white: 26, w_yellow: 22, f_pink: 8, f_yellow: 7, f_white: 8, bush: 5, w_blue: 0 }, 81);
+  p.exit(9, 35, 9, 1, 'hills', 12, 30, { dir: 3 }); p.scatter({ w_white: 26, w_yellow: 22, f_pink: 8, f_yellow: 7, f_white: 8, bush: 5, w_blue: 0 }, 81);
 });
 map('chapel', { name: 'The Drowned Chapel', w: 27, h: 28, indoors: 'cave', wall: 'moon', sea: true, music: () => (F().d_done ? 'camp' : 'deep'), air: 'bubble', tint: () => (F().d_done ? '#8fc4c8' : '#5a80a8') }, (p) => {
   p.rect(5, 6, 17, 16); p.rect(12, 22, 3, 5); p.rect(12, 8, 3, 18, ','); for (const y of [11, 13, 15, 17]) { p.prop('bench', 8, y); p.prop('bench', 18, y); } for (const x of [10, 16]) for (const y of [9, 20]) { p.prop('lamp', x, y); p.light(x, y - 2, 4.6, '255,225,170'); } p.props('statue', [[7, 8], [19, 8]]); p.props('f_white', [[11, 11], [15, 11], [11, 15], [15, 15], [11, 18], [15, 18]]); p.light(13, 7, 6, '210,240,255');

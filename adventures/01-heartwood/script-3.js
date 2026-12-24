@@ -180,17 +180,19 @@ juni: So tomorrow she lets us go. Or we lose her, and the thread goes with her.
 ami: Yes.
 juni: Either way it's the last night.
 > wait 500
-ami: Tell me about your house.
+[!visited] ami: Tell me about your house.
+[visited] ami: Tell me about your house. Go on. As if I hadn't seen it.
 juni: It's small. It leans. There's one chair, because... well, there's one chair. In the morning the sun comes in on the table, and it gets to the jam first.
 ami: What do you do in the evenings?
 juni: Talk to the fire.
 ami: What does it say?
 juni.look: It mostly agrees with me.
 > wait 400
-? Ask her to come and see it => come
+? Ask her to come home with you => come
 ? Ask her where she'll go, after => after
 = come
-juni: You could come and look at it. If you were passing.
+[!visited] juni: You could come and look at it. If you were passing.
+[visited] juni: You could come back to it. If you were passing.
 ami.look: I could be passing.
 > go on
 = after
@@ -429,7 +431,8 @@ dorrit: It matters to the cheese, Nan. I bet a cheese.
 > goto farmhouse 7 8 up dark
 > title Two Nights | Fairweather Orchard
 : Some time after that there's a small house that leans, and a door shut behind them, and one candle.
-juni: That's the table. That's the chair. That's... I had a whole tour.
+[!visited] juni: That's the table. That's the chair. That's... I had a whole tour.
+[visited] juni: So that's the table, still. And the chair. I've tidied. I had a whole tour.
 ami.warm: Show me in the morning.
 > card dusk
 > fade in 1200
@@ -469,7 +472,7 @@ juni.look: Oh, look at you.
 ami.look: Is that... is that what I look like?
 juni.warm: Come here, and I'll show you.
 > wait 600
-: It's a narrow bed, and the sheets are freezing. They both yelp. Then there's skin, all of it, warm from the shoulder to the ankle, and nobody minds about the sheets.
+: The sheets are freezing. They both yelp. Then there's skin, all of it, warm from the shoulder to the ankle, and nobody minds about the sheets.
 : Here's what no one told them about the thread. Juni runs her palm down the whole long curve of Ami's side, over the hip, and along the thigh. She feels the thigh under her hand. She feels the hand.
 : She puts her mouth to Ami's breast, and it's Juni who cries out.
 ami.warm: Oh, that's not fair. That's not fair on either of us.
@@ -602,6 +605,7 @@ ami.warm: I'm bad at counting. You'd better keep going, and I'll say when.
 > then letter
 
 # letter
+: Spring goes over into summer, and summer into pears, and the pears into jars. Then, one morning near the end of the year, there's a bang on the door.
 > spawn bram 7 10 up
 > sound blunt 0.3
 bram: Only me! Don't get up! There's a letter come. It's wet.

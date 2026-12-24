@@ -3,7 +3,7 @@ export default String.raw`
 > set d_charm
 > goto lair 13 15 up
 > look 13 9
-queen: Back already. And hand in hand. I did wonder.
+queen: Visitors. And hand in hand. I did wonder.
 juni: We've had a letter. It's still wet.
 queen: Give it here.
 : She doesn't read it. She smells it, from one end to the other.
@@ -65,7 +65,9 @@ ami: Dawn, Corin said.
 > move juni 22 24
 
 # d_basket
-[!d_basket] : Letters. Dozens of them, dried flat, with the ink run to blue. Corin has kept every one.
+[!d_basket] : Letters. Dozens of them, dried flat, with the ink run to blue.
+[!d_basket d_corin] : Corin has kept every one.
+[!d_basket !d_corin] : Somebody has kept every one.
 [!d_basket] : *Dear Shore. Is it true about hills? Do they just go up? How does one know when to stop?*
 [!d_basket] juni.soft: Oh, I like her already.
 [!d_basket] > set d_basket
@@ -367,8 +369,8 @@ ami: Things grow in what gets left. They'd been sleeping in it.
 > goal kelp 23 36 Go on through the kelp to where Annick is buried
 
 # d_annick
-> move juni 26 38
-> move ami 26 40
+> move juni 26 37
+> move ami 26 39
 > look 30 37
 : Three graves, and three women made of cold light, sitting on them with their hands in their laps. They look up all together.
 ghost: Is it her? Is it the next?
