@@ -1,0 +1,512 @@
+export default String.raw`
+# bees
+> look 15 17
+> face ami juni
+ami: Don't move.
+juni: Why?
+ami: There's a bee on you.
+juni: There's always a bee on me. I'm very well thought of.
+ami: It's the size of a cat, Juni.
+> emote juni !
+> fight bees
+> set bees
+> face juni ami
+> face ami juni
+juni: They don't mean it. They've been drinking out of the wrong flowers, that's all.
+ami: You said sorry to every single one.
+juni: I hit them with a stick!
+ami: You said sorry while you hit them with a stick.
+juni.warm: It's called manners.
+: Something that is not Juni's amusement goes through Juni, warm and quick, like a swallow of hot cider.
+juni: You think I'm funny.
+ami: I don't.
+juni: I just felt you think I'm funny.
+ami: Walk faster.
+> goal sill 27 14 Keep on south to Sill
+
+# warmpear
+> move juni 23 32
+> move ami 26 32
+> face juni ami
+> face ami juni
+juni: Stop, stop. Sit. Lunch.
+ami: We've got five days to save the world.
+juni: And I'm no use to it hungry. Here. One good pear. I've had it down my shirt since breakfast.
+ami: *Why?*
+juni.warm: So it'd be warm.
+> anim juni thrust 6
+: It is ripe right through. The juice runs down her wrist, and she closes her eyes.
+> emote ami !
+> anim ami sit 7
+: Ami, eating nothing, six feet away, sits down on the ground.
+ami: What. Is that.
+> idle juni
+juni: It's a pear.
+ami.look: Is that what it's like? For you?
+juni: Don't you like pears?
+ami: I like pears. I've had pears. Nobody ever told me about pears.
+: There is juice on the inside of Juni's wrist. She goes to lick it off, and sees Ami's face, and stops.
+juni: ...Oh.
+ami: Yes.
+juni: So if I...
+ami: I'd feel it. Yes.
+? Lick it off anyway, slowly => slow
+? Hold out the other half => half
+= slow
+juni.warm: Well. I can't walk about sticky.
+: She takes her time. She has never in her life been so aware of her own wrist.
+> emote ami sweat
+: Ami looks at a tree. It is an ordinary tree. She looks at it as if there will be questions.
+ami: Are you finished?
+juni.warm: Nearly.
+> go on
+= half
+juni: Fair's fair. Come here.
+> idle ami
+> move ami 24 32
+> face ami juni
+: Ami does not take the pear. She takes the hand with the pear in it, and bends her head, and bites.
+: It goes round twice, Juni tasting Ami tasting it. Somebody makes a small sound. Afterwards they both blame the pear.
+ami: ...Good pear.
+juni.warm: I grew that.
+> go on
+= on
+> idle ami juni
+> face ami right
+> face juni left
+: Nobody says anything at all for the next quarter of a mile.
+> set warmpear
+
+# or_sign
+: *Old Row. Twelve orchards, planted by hand.* Somebody has scratched underneath, *Sorry.*
+
+# or_later
+juni: That's the way to Old Row. Gran wouldn't walk past it. Not today.
+> move juni 6 34
+
+# mr_chest
+: Under the lid there are dried flowers, and under the flowers, sensibly, lunch.
+> give honeycake 1
+> give s_strawberry 2
+> coins 20
+> set mr_chest
+
+# sill0
+> set sill0
+> move juni 27 14
+> move ami 28 13
+> look 32 24
+juni: There. Sill. You see? Lamps. Gardens. An inn.
+ami.look: Doors.
+juni: You say it like other people say bears.
+ami: I like bears.
+> look off
+> move juni 32 26
+> move ami 33 27
+> face juni up
+> face ami up
+pella: Hello! Welcome! You look terrible! Are you together?
+juni: No.
+ami: Yes.
+juni: Not *together*. Attached.
+pella: That's what my mum calls it. Seeds, cakes, cider, news?
+ami: News. Has anybody here heard of the Twining?
+> emote pella !
+pella: *Oh.* Oh, that's a Nan and Dorrit question. They're the oldest people we've got. They're in the Goose every night at the table by the fire, having the same argument.
+juni: What about?
+pella: Nobody's ever stayed for the end.
+> goal inn 4 8 Go to the inn, The Slow Goose, and speak to Hesper
+> set pella0
+
+# pella
+[pellaquest gotletters !lettersdone] juni: Three letters, one stall-holder. They'd slid down behind the root of the big oak at home.
+[pellaquest gotletters !lettersdone] pella: Bill. Bill. And... oh.
+[pellaquest gotletters !lettersdone] : Pella smells the third envelope before opening it. It smells of soap. Pella goes a remarkable colour.
+[pellaquest gotletters !lettersdone] pella: It's from Annis, who makes the soap. I asked her to walk out with me. In *April!* And she says... she says yes.
+[pellaquest gotletters !lettersdone] ami.warm: Then what are you doing talking to us?
+[pellaquest gotletters !lettersdone] pella: Take this! Take anything! Mind the stall!
+[pellaquest gotletters !lettersdone] > take letters 1
+[pellaquest gotletters !lettersdone] > coins 70
+[pellaquest gotletters !lettersdone] > heartseed
+[pellaquest gotletters !lettersdone] > set lettersdone
+[pellaquest gotletters !lettersdone] > end
+[slept !pellaquest] pella: You came from the orchards, didn't you? Did you see any post? I'm three letters short since spring. The post boy says a tree ate them.
+[slept !pellaquest] juni: Which tree?
+[slept !pellaquest] pella: One of the big old ones you can walk through, he said, but he drinks.
+[slept !pellaquest] ami: I'd look behind old Margaret, at home.
+[slept !pellaquest] : At home, says Ami. Then she hears herself, and goes pink.
+[slept !pellaquest] > set pellaquest
+[!slept] pella: Best table's by the fire! Don't sit in Dorrit's chair!
+[lettersdone] pella: I'm seeing her on Sunday. I've washed the stall.
+> shop pella
+
+# s_fountain
+juni: That's the same as mine! That's exactly the same as mine.
+ami: Your gran played cards with *two* dukes?
+
+# s_shut
+: Nobody in. A note says *Gone to my sister's until the pears stop crying.*
+
+# s_mush
+: A very small voice says, *No, thank you.*
+
+# cot_shut
+: No answer. There is a light on in the inn, and somebody in there is losing an argument with great enjoyment.
+
+# s_notyet
+[!nanstory] ami: That's the Mere road. We don't even know what we're looking for yet.
+[nanstory] juni: In the dark? With no sleep? Hesper's holding a room.
+> move juni 27 41
+
+# hesper
+[!inn_in] hesper: Evening. Two of you.
+[!inn_in] juni: Two rooms, please.
+[!inn_in] ami: We can't. Forty steps.
+[!inn_in] juni: Two rooms *very close together*, please.
+[!inn_in] hesper: I've one room. It's got one bed in it. I could tell you a story about a cheese fair, but the truth is I've only ever had the one.
+[!inn_in] > emote juni sweat
+[!inn_in] hesper: You'll be wanting Nan and Dorrit, by the fire. The tied ones always do.
+[!inn_in] ami: You can tell?
+[!inn_in] hesper: You both sneezed, love. Only one of you had a cold.
+[!inn_in] > set inn_in
+[!inn_in] > goal inn 12 8 Ask Nan and Dorrit about the Twining
+[!inn_in] > end
+[inn_in !slept] hesper: Room's up the stairs. Mind the third one, it's older than I am.
+[inn_in !slept] > end
+[won_cel !celpaid] hesper: It's gone quiet down there. I'd got used to the noise. Here, that's what I'd have paid a cat.
+[won_cel !celpaid] > coins 50
+[won_cel !celpaid] > give cider 2
+[won_cel !celpaid] > set celpaid
+[won_cel !celpaid] > end
+[slept !cellarjob] hesper: You two hit things. I've rats in the cellar, the wrong sort. I'd pay.
+[slept !cellarjob] juni: We're rather busy with the end of the world.
+[slept !cellarjob] hesper: It's only the one flight of stairs.
+[slept !cellarjob] > set cellarjob
+[slept !cellarjob] > end
+[freed !hes_end] hesper: The room's free, if you want it.
+[freed !hes_end] ami: We've got a bed.
+[freed !hes_end] hesper: We've, she says. I'll put it on the board.
+[freed !hes_end] > set hes_end
+hesper: What can I get you?
+> shop hesper
+
+# cel_done
+juni: Sleep it off, you lot. Same as your cousins.
+ami: Do you know all the rats?
+juni: Socially.
+
+# nan0
+[!inn_in] nan: We're having a private argument, dear. Come back when you've seen Hesper.
+[!inn_in] > end
+[nanstory] dorrit: Bed. Go on. You look like two halves of a bad night.
+[nanstory] > end
+> move juni 11 10
+> move ami 13 10
+> face juni up
+> face ami up
+nan: It was a Tuesday.
+dorrit: It was a *Thursday*. You were wearing the hat.
+nan: I wore that hat on Tuesdays.
+juni: Excuse me. Sorry. We've got... ow, don't, she's pinching herself to make me go faster.
+> emote nan !
+> emote dorrit !
+nan: Oh, Dorrit. Look at them.
+dorrit: I'm looking.
+nan: They've Twined.
+ami: How do we get it off?
+nan: You don't, love. She does. The old tree. When she's well, she lets you go. That's how it was the last time.
+juni: There was a last time?
+> wait 400
+dorrit: Forty-one years back. Two druids, about the age you are now, and married that spring. Linnet was all talk, and Wick wasn't. Grandmother took sick, and they Twined, and they mended her. She let go of them, after.
+nan: And they asked for it back.
+> emote ami ?
+ami: They asked for this? On purpose?
+nan: They liked the company.
+> emote ami ...
+dorrit: They had a year. Then Linnet caught a fever, and it was quick, and Wick was tied to her for all of it. Every bit. All the way down, and out the other side.
+: The fire pops. Nobody at the table is arguing now.
+nan: Wick threw her wedding ring in the Moonmere that same night, because she couldn't look at it. Then she walked in under Grandmother's roots and lay down, and she's never come up.
+juni.look: Forty years. She's been grieving down there for forty years. Into the roots.
+ami: That's what's in the pears.
+juni: A house the day after a funeral. I said that. I said it tasted like that.
+ami: So we don't burn it out.
+juni: And I can't graft round it.
+nan: Somebody has to go down there and get her to put it down.
+dorrit: She won't hear you. People have tried. She hasn't heard a living soul since. But she'd know that ring in the pitch dark.
+ami: Then we fetch the ring.
+nan: The Lady has it. The one who lives out in the Mere. She keeps whatever people let go of.
+dorrit: She only takes callers after dark. But not tonight. Sit down. You're asleep on your feet, the pair of you, and you've a long walk tomorrow.
+> set nanstory
+> goal innroom 8 6 Go up to the room. It has one bed
+
+# onebed
+> move juni 7 7
+> move ami 9 7
+> face juni up
+> face ami up
+: It is a perfectly good bed. There is one of it.
+juni: I'll take the floor.
+ami: Then I'll feel the floor.
+juni: *You* take the floor.
+ami: Then you will.
+> face juni ami
+> face ami juni
+juni: ...This is a very badly designed curse.
+ami: I sleep on the outside. By the door.
+juni: So you can get away?
+ami: So whatever comes in gets me first.
+: She says it as if it were nothing, and she is already taking off her boots.
+> card junicup
+juni: I have to do my hair. If I don't do it at night then in the morning there are twigs.
+: Juni sits on the edge of the bed with a wooden comb and starts at the ends. She tugs. Behind her there is a sharp little breath.
+juni: Sorry. Does it pull?
+ami.look: No. It... no.
+juni: It's just I can't ever get the back.
+> wait 500
+ami: Give it here.
+: The bed dips. Knees, either side of her. Ami gathers all that hair up in one hand, off the nape of her neck, and the air is cold there, and then it is not.
+: She starts slowly. She has done this for horses, and wolves, and never once for this.
+: The comb goes through, crown to ends, and Juni feels it, and Ami feels Juni feel it, and it comes back round to Juni sweeter than it left.
+juni.warm: *Oh,* that's not fair.
+ami: Hold still.
+juni: I'm trying to hold still.
+ami: You're shivering.
+juni: One of us is.
+: The hand stops. It stays where it is, thumb just under her ear, over the place where the pulse is. There are two pulses there. They are keeping time.
+? Lean back into her hand => lean
+? Say her name => name
+? Say good night, while you still can => night
+= lean
+: Juni leans back. An inch. It is the longest inch in the Vale.
+: For one breath there is all of Ami against all of her back, warm through two thin shirts, and nobody pretending it's about hair.
+ami.look: Juni.
+juni: Mm.
+ami: I can't tell if that's you or me.
+juni.look: No. Me neither.
+> go on
+= name
+juni.look: Ami.
+ami: Don't say it like that.
+juni: Like what?
+ami: Like it's got *corners*. Like you're going to keep something in it.
+> go on
+= night
+juni: Good night, Ami.
+ami: Yes. Good. Night. Yes.
+: Ami gives her back the comb by the wrong end.
+> go on
+= on
+: So they lie down, back to back, with a hand's width of cold sheet between them that both of them know the exact size of.
+> card off
+> fade out 1200
+: Ami has never slept in the same place twice. She lies and listens to somebody else's heart going, inside her own chest, slowing down.
+: Neither of them sleeps. Each of them knows it. Neither of them says so.
+> set slept
+> heal
+> place juni 8 7 down
+> place ami 9 7 down
+> then morning
+
+# morning
+> title Four Nights | Sill, in the morning
+> fade in 1000
+> card amicup
+: When Juni opens her eyes the bed is warm, and there is an arm over her, and it is not hers.
+: It is there for exactly as long as it takes Ami to wake up.
+> card off
+> emote ami !
+ami: I was cold.
+juni.warm: You weren't, you know. I'd have noticed.
+ami: *You* were cold.
+juni: I've never been warmer in my life.
+> sound blunt 0.4
+hesper: It's gone eight! There's eggs! And you'll want this, for the Mere. She likes a light. She likes to see what she's getting.
+: Hesper's lantern is on the mat outside. So are two plates and one fork.
+> give honeycake 1
+> give tonic 2
+> goal mere 27 34 Take the south road out of Sill to the Moonmere
+
+# bed_after
+ami: Somebody's made it.
+juni.look: Shame.
+
+# bog
+> look 24 24
+juni: Is that path or pond?
+ami: Yes.
+> face ami juni
+ami: Walk where I walk. If you sink, I'll know.
+juni: Because you'll be watching?
+ami: Because I'll have wet feet.
+> shake 0.7
+juni.look: Ami. The pond's got up.
+> fight bog
+> set bog
+juni: It's in my boots. It's in my ears.
+ami: I know. I can feel your ears.
+> goal mere 27 29 Cross the causeway in the middle of the Moonmere
+
+# mp_chest
+: A box somebody hid from the Lady. It didn't work. She has left a receipt.
+> give cider 1
+> give s_pumpkin 2
+> coins 30
+> set mp_chest
+
+# mp_stone
+: *Here lies Tobias Fenn, who said it was only ankle deep.*
+
+# cold
+> look 27 26
+: The causeway is under water for the last twenty yards. Black water, and very still, with the whole sky lying in it.
+ami: It's not deep. It's just cold.
+juni: How cold?
+> anim ami hurt 6
+> wait 300
+: Ami puts one foot in. On the bank, in dry boots, Juni says a word her gran did not teach her.
+> idle ami
+juni: You could have warned me!
+ami.warm: I did. Just then. That was the warning.
+? Take her hand => hand
+? Run at it, yelling => run
+= hand
+> move juni 27 34
+> move ami 28 34
+: Juni gets hold of her hand. It is a sensible thing to do. The heat goes up both their arms and sits there, unreasonably, all the way across.
+ami: That's better.
+juni: That's only so we don't slip.
+ami: I know what it's for.
+> go on
+= run
+> move juni 27 33 run
+juni: *Aaaaaaaah!*
+ami: *Aaaaah*, why, *why?*
+juni: It's worse if you're slow!
+ami: It's worse because there are *two of us!*
+> go on
+= on
+> set cold
+
+# sorrow
+> look 27 26
+: There are people standing on the water. They are made of the sort of light that gets in round a door.
+juni: Who are they?
+ami.look: Not who. What. It's things people never said. They drop them in here so as not to carry them home.
+: The nearest one turns its face to Juni. It has no face.
+ghost: I left a lamp on for you. Every night. I left a lamp on.
+> emote juni ...
+: The next one is looking at Ami.
+ghost: You could have stayed. You only had to say.
+> wait 500
+: It hits Ami somewhere under the ribs. Juni feels it land. She puts herself in front.
+juni: Right. That's enough of that.
+> fight sorrow
+> set sorrow
+> face juni ami
+> face ami juni
+juni: Who was that one? That was talking to you?
+ami: Nobody. Everybody. I've left a lot of places.
+juni: Before they could ask you to stay.
+ami: Before I could find out if they would.
+> wait 500
+juni.look: That's the saddest clever thing I ever heard.
+> goal mere 27 15 Find the Lady, on the island
+
+# lair_in
+juni: Knock first.
+ami: On what?
+juni: Hello? We've come about a ring!
+> goal lair 13 15 Speak to the Lady
+> goto lair 13 21 up
+
+# lair_after
+juni: She said come back any time.
+ami: She said it with a lot of legs.
+
+# lady
+> move juni 12 14
+> move ami 14 14
+> face juni up
+> face ami up
+> look 13 9
+queen: Mind the hats.
+: There are a thousand things in here, in rows. Hats. Keys. A cradle. One dancing shoe. Every one of them has been dusted.
+queen: Two callers on one thread. How economical. What have you come to let go of?
+juni: Nothing. We'd like something back. It's a ring. Silver. Somebody threw it in here forty years ago. Her name's Wick.
+queen: It belongs to *me*. She opened her hand. That is how it works. People open their hands, and then they are so surprised.
+ami: She was out of her mind. You don't keep what somebody drops when they're falling.
+queen: You're the one who leaves things. I have a whole shelf of you.
+> emote ami ...
+juni: What do you want for it?
+queen: Oh, I'm not unkind. I'll give it to you. And I'll do you a kindness besides.
+> wait 300
+: One long leg comes down between them, very gently. The thread lies across it, gold and silver, humming.
+queen: I could cut this. Here. Now. It wouldn't hurt a bit. You'd feel nothing but yourselves, ever again. Shall I?
+: It is what they came here wanting. All either of them has to say is *yes*.
+> wait 1300
+> emote juni ...
+> wait 900
+> emote ami ...
+> wait 700
+: Nobody says it.
+queen: Well, well. That was a very long silence.
+ami: If you cut it, the tree dies.
+juni: That's right. The tree. That's why. Because of the tree.
+queen.warm: Of course it is, my darlings. How lovely. I don't believe I have one of those.
+> shake 0.8
+queen: I think I'll keep you both.
+> fight queen
+> flash #dfe6ff
+queen: Stop! Stop. Mind the hats.
+: She has drawn in all her legs. She looks a good deal smaller. She looks like somebody who has been alone with a lot of shoes for a long time.
+queen: Nobody ever fights me for a thing. They come here to be rid of it. They cry a little and they go home lighter. You wouldn't let go of it even to hit me.
+juni.look: You could have visitors, you know. If you didn't eat them.
+queen: ...Could I?
+juni: People like a museum.
+> sound chest 0.5
+> give ring 1
+> set ring
+: Plain silver. It is worn thin on one side, where a thumb used to turn it.
+queen: Tell her I kept it polished.
+> goal mere 14 37 Get dry. There's a fire on the west shore
+> fade out 700
+> goto mere 27 17 down
+> then drynow
+
+# drynow
+juni: We've got it. We've got it! We've got... I can't feel my feet.
+ami: I can. They're awful. Come on, there's dry ground round to the west.
+
+# dryoff
+> move juni 13 38
+> move ami 15 38
+> face juni ami
+> face ami juni
+> set dried
+juni: We're soaked. We have to get out of these. I'm not being forward, I'm being a farmer.
+ami: There's one blanket.
+juni: Of course there's one blanket.
+> fade out 900
+: So the clothes hang steaming on a branch. And there is one blanket, and two druids inside it, back to back, with their knees up, not looking.
+: Along the whole length of her spine Juni has somebody else's spine. It is very warm. It goes on for ages.
+ami: Don't turn round.
+juni: I'm not turning round.
+ami: You're thinking about turning round. I can feel it.
+juni: That's not me.
+> wait 600
+: The fire settles. A long way out on the water, a fish thinks better of it.
+ami: ...It's not me.
+juni.look: Somebody in this blanket is thinking about it.
+: There is a wanting in there with them. Juni can feel it. It is low and slow and golden, like the last of the light coming down an orchard. It has no name on it. It could be anybody's.
+juni: Doesn't it frighten you? Not knowing which of us it is?
+ami: Yes.
+juni: What if it's only the thread doing it?
+ami: Then in three nights it'll be gone, and we'll be very embarrassed.
+juni: And if it isn't?
+: Ami does not answer that. But she lets her head tip back, slowly, until it is resting against Juni's. And she leaves it there.
+> wait 500
+: *She's leaving it there,* thinks Juni. *She's not even near the door.*
+> fade in 1200
+> heal
+> goal clearing 21 22 Take the ring to Grandmother. The Rootway by the shore will get you there
+`;

@@ -1,0 +1,62 @@
+# Hightale
+A free fan-size game made for one person and whoever they hand their phone to. A side story, not part of the novel. Ami, Juni, their faces and their world belong to the author of Hightale. The paintings are not free to reuse.
+
+# People, beasts and moving pictures
+Ami, Juni and everybody they meet are built from the Universal LPC character parts (github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator), recoloured, reshaped and combined. Drawn by Ahmad3366, Benjamin K. Smith (BenCreating), Durrani, Eliza Wyatt (ElizaWy), Evert, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Mandi Paugh, Manuel Riecke (MrBeast), Matthew Krohn (makrohn), MuffinElZangano, Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), TheraHedwig, bluecarrot16.
+Bear, fox, deer and rat: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
+Wolf: Stephen Challener (Redshrike) and William.Thompsonj. CC-BY 3.0. opengameart.org/content/lpc-wolf-animation
+Birds, and Ami's owl which is painted over one: bluecarrot16, commissioned by castelonia. opengameart.org/content/lpc-birds
+Bee, worm, eye, ghost, flower and slime: Charles Sanchez (CharlesGabriel), bagzie and bluecarrot16. CC-BY-SA 3.0. opengameart.org/content/lpc-monsters
+The Lady: Stephen Challener (Redshrike), William.ThompsonJ, Svetlana Kushnariova (Cabbit) and Jordan Irwin (AntumDeluge). OGA-BY 3.0. opengameart.org/content/arachne
+Beetle: Stephen Challener (Redshrike), hosted by OpenGameArt.org. opengameart.org/content/lpc-beetle
+Hens and farm things: Daniel Eddeland (daneeklu). CC-BY 3.0 and CC-BY-SA 3.0. opengameart.org/content/lpc-style-farm-animals
+
+# The Vale
+Land, trees, houses, furniture and food: Eliza Wyatt (ElizaWy, DeathsDarling), with Lanea Zimmerman (Sharm), bluecarrot16, Hyptosis, Richard Kettering (Jetrel), YuriNikolai, Thekingphoenix and Demetrius. OGA-BY 3.0. github.com/ElizaWy/LPC
+Caves: Tuomo Untinen (Reemax), Lanea Zimmerman (Sharm) and Hyptosis. CC-BY-SA 3.0. opengameart.org/content/lpc-cavern-and-ruin-tiles
+Crops: bluecarrot16, Daniel Eddeland (daneeklu), Joshua Taylor and Richard Kettering (Jetrel), commissioned by castelonia. CC-BY-SA 3.0. opengameart.org/content/lpc-crops
+Mushroom house: Baŝto. CC-BY-SA 3.0. opengameart.org/content/lpc-big-mushroom
+
+# Licence of the pixel art
+The pixel art in this game was cut up, recoloured and packed from the work above. It is shared again under CC-BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0). That does not cover the paintings of Ami and Juni.
+
+# Sound and music
+From The Battle for Wesnoth (wesnoth.org), under the GNU GPL v2 or later. Every sound and who made it is listed in snd/CREDITS.md.
+
+# Letters
+Alegreya by Juan Pablo del Peral. Jersey 15 by Sarah Cadigan-Fried. Both under the SIL Open Font License 1.1.
+
+# Where the parts came from
+opengameart.org/content/lpc-clothing-updates
+opengameart.org/content/lpc-revised-character-basics
+github.com/ElizaWy/LPC/blob/main/Characters/Hair
+github.com/ElizaWy/LPC/tree/main/Characters/Clothing
+github.com/ElizaWy/LPC/tree/main/Characters/Hair
+github.com/ElizaWy/LPC/tree/main/Characters/Head
+gitlab.com/vagabondgame/lpc-characters
+opengameart.org/content/
+opengameart.org/content/3-hairs-for-lpc
+opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+opengameart.org/content/lpc-7-womens-shirts
+opengameart.org/content/lpc-be-seated
+opengameart.org/content/lpc-character-bases
+opengameart.org/content/lpc-clothes-and-hair
+opengameart.org/content/lpc-dress-in-combat-poses
+opengameart.org/content/lpc-expanded-hair
+opengameart.org/content/lpc-expanded-pants
+opengameart.org/content/lpc-expanded-simple-shirts
+opengameart.org/content/lpc-expanded-sit-run-jump-more
+opengameart.org/content/lpc-expanded-socks-shoes
+opengameart.org/content/lpc-expanded-xlong-hair
+opengameart.org/content/lpc-hair
+opengameart.org/content/lpc-jump-expanded
+opengameart.org/content/lpc-ladies
+opengameart.org/content/lpc-male-jumping-animation-by-durrani
+opengameart.org/content/lpc-medieval-fantasy-character-sprites
+opengameart.org/content/lpc-revised-character-basics
+opengameart.org/content/lpc-revised-elders
+opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads
+opengameart.org/content/lpc-wings-new-animations
+opengameart.org/content/puck-overland
+opengameart.org/content/ulpc-expanded-expressions
