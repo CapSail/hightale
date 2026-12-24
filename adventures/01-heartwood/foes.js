@@ -40,7 +40,7 @@ export const FIGHTS = {
   weeds: { xp: 60, foes: ['bud', 'bee', 'bee'], lv: 4 },
   gardener: { xp: 110, foes: ['gardener'], lv: 5, mul: [1.1, 1.3], boss: true, tint: '#7c88b8', hint: 'He pulls up whatever Juni plants. Moonlight and thorns get through to him.' },
   alpha: { xp: 110, foes: ['alpha'], lv: 5, mul: [1.2, 1.2], boss: true, hint: 'Snare her before she goes for the throat. Moonlight hurts what is in her.' },
-  grubs: { xp: 70, foes: ['beetle', 'beetle'], lv: 6, mul: [1.2, 1.35] },
+  grubs: { xp: 70, foes: ['beetle', 'beetle'], lv: 6, mul: [1.35, 1.6] },
   grubs2: { xp: 80, foes: ['worm', 'beetle'], lv: 6 },
   deep: { xp: 90, foes: ['worm', 'eye'], lv: 7 },
 };

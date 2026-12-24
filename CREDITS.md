@@ -3,7 +3,7 @@ A free fan-size game made for one person and whoever they hand their phone to. A
 
 # People, beasts and moving pictures
 Ami, Juni and everybody they meet are built from the Universal LPC character parts (github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator), recoloured, reshaped and combined. Drawn by Ahmad3366, Benjamin K. Smith (BenCreating), Durrani, Eliza Wyatt (ElizaWy), Evert, thecilekli, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Mandi Paugh, Manuel Riecke (MrBeast), Matthew Krohn (makrohn), MuffinElZangano, Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), TheraHedwig, bluecarrot16.
-Bear, fox, deer, rat and shark: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
+Bears, fox, deer, rats, mice, dog, walking mushrooms and shark: tapatilorenzo, adapted from Sevarihk. CC-BY 4.0. opengameart.org/content/lpc-bears-deer-lions-and-more
 Wolf: Stephen Challener (Redshrike) and William.Thompsonj. CC-BY 3.0. opengameart.org/content/lpc-wolf-animation
 Birds, and Ami's owl which is painted over one: bluecarrot16, commissioned by castelonia. opengameart.org/content/lpc-birds
 Bee, worm, eye, ghost, flower, slime and eel (recoloured): Charles Sanchez (CharlesGabriel), bagzie and bluecarrot16. CC-BY-SA 3.0. opengameart.org/content/lpc-monsters

@@ -6,6 +6,14 @@ export const RECIPES = {
   chowder: { name: 'Corn chowder', icon: 'i_chowder', need: { corn: 2, leek: 1 }, buff: { hp: 15, breath: 6 }, left: 4, note: 'Both: +15 health, +6 breath.' },
   tart: { name: 'Strawberry tart, two forks', icon: 'i_tart', need: { strawberry: 2, honey: 1 }, buff: { atk: 3, breath: 6 }, left: 4, note: 'Both: +3 strength, +6 breath.' },
   stew: { name: 'Everything stew', icon: 'i_stew', need: { tomato: 1, corn: 1, cabbage: 1, pepper: 1 }, buff: { hp: 30, atk: 4, def: 2 }, left: 5, note: 'Both: +30 health, +4 strength, +2 toughness.' },
+  bread: { name: 'Bread, still warm', icon: 'i_bread', need: { flour: 2, egg: 1 }, buff: { hp: 24 }, left: 4, note: 'Both: +24 health.', if: 't_pella' },
+  pancakes: { name: 'Pancakes in bed', icon: 'i_cakes', need: { flour: 1, egg: 1, strawberry: 1, honey: 1 }, buff: { atk: 5, breath: 8 }, left: 4, note: 'Both: +5 strength, +8 breath.', if: 't_pella' },
+  chips: { name: 'Carrot chips', icon: 'i_chips', need: { carrot: 3 }, buff: { breath: 12 }, left: 4, note: 'Both: +12 breath. Share them.', if: 't_mer0' },
+  notmush: { name: 'Not mushroom soup', icon: 'i_greens', need: { leek: 2, milk: 1 }, buff: { hp: 16, def: 4 }, left: 4, note: 'Both: +16 health, +4 toughness. Nobody you know is in it.', if: 't_ink' },
+  hotpot: { name: "Hanne's pot", icon: 'i_red', need: { mackerel: 1, tomato: 1, leek: 1 }, buff: { hp: 32, breath: 8 }, left: 5, note: 'Both: +32 health, +8 breath.', if: 't_net' },
+  fishpie: { name: 'Bream pie', icon: 'i_fishpie', need: { bream: 1, leek: 1, milk: 1 }, buff: { hp: 28, def: 5 }, left: 5, note: 'Both: +28 health, +5 toughness.', if: 'fish_first' },
+  lobster: { name: 'Lobster, with bibs', icon: 'i_lobster', need: { lobster: 1, pepper: 1 }, buff: { atk: 7 }, left: 4, note: 'Both: +7 strength.', if: 'fish_first' },
+  badpie: { name: "Bess's pie, as bad as you can", icon: 'i_badpie', need: { flour: 1, radish: 1, grapes: 1 }, buff: { hp: 1 }, left: 1, note: 'Both: +1 health. It has to be terrible.', if: 't_ott0 !t_pied' },
 };
 export const FIXES = {
   coop: { name: 'Mend the hen coop', icon: 'hen', cost: 60, note: 'Somewhere for lost hens to be found to.' },
@@ -15,11 +23,18 @@ export const FIXES = {
   compost: { name: 'A proper compost heap', icon: 'hay', cost: 160, note: 'One more of everything you pick.' },
   bed: { name: 'A wider bed', icon: 'bedred', cost: 220, note: 'For stretching out. Obviously.', if: 'kissed' },
   bath: { name: 'A copper bath by the fire', icon: 'cauldron', cost: 260, note: 'Big enough for one and a half people.', if: 'kissed' },
+  lamps: { name: 'Lamps down the lane', icon: 'lamp', cost: 150, note: 'Ami says it is so the post can find the gate. The post comes at noon.', if: 'home' },
+  bench: { name: 'A bench under Beatrice', icon: 'bench', cost: 90, note: 'Beatrice has agreed to it.', if: 'home' },
+  pond: { name: 'A stool by the pond', icon: 'i_trout', cost: 80, note: 'For fishing. Two could share it.', if: 'home' },
+  boxes: { name: 'Window boxes', icon: 'planter', cost: 70, note: 'So that the house looks pleased to see you.', if: 'home' },
+  clock: { name: "Gran's clock, mended", icon: 'clock', cost: 160, note: 'It has said twenty past four for nine years.', if: 'home' },
+  mirror: { name: 'A long mirror', icon: 'mirror', cost: 210, note: 'Hollister swears it has only had one owner.', if: 'kissed' },
+  cow: { name: 'A cow', icon: 'cow', cost: 380, note: 'She is called Duchess. She was already called Duchess. Milk, every few hours.', if: 'home' },
   terrace: { name: 'The lower terrace', icon: 'c_corn3', cost: 300, note: 'Six more beds, facing south.', if: 'kissed' },
 };
 FIXES.bath.icon = 'trough';
 export const SHOPS = {
-  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear', 'honeycake', 'cider', 'tonic', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes'] },
+  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear', 'honeycake', 'cider', 'tonic', 'flour?t_pella', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes'] },
   pell: { name: 'Mrs Pell, Sundries', note: 'Everything is slightly damp. She has stopped apologising for it.', sells: ['pear', 'honeycake', 'cider', 'tonic'] },
   hesper: { name: 'The Slow Goose', note: 'Hesper pours. You pay.', sells: ['cider', 'honeycake', 'tonic'] },
 };

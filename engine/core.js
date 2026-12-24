@@ -5,8 +5,8 @@ export const wait = (ms) => new Promise((r) => setTimeout(r, G.set.still && ms >
 export const clamp = (n, a, b) => Math.max(a, Math.min(b, n)), lerp = (a, b, t) => a + (b - a) * t;
 export const hash = (x, y, s = 0) => { let h = (x * 374761393 + y * 668265263 + s * 2147483647) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 export const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
-const KEY = 'hightale-save-1', BAK = 'hightale-save-1b';
-export const fresh = () => ({ v: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false } });
+const KEY = 'hightale-save-1', BAK = 'hightale-save-1b', OLD = 'hightale-save-1old';
+export const fresh = () => ({ v: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false } });
 export let G = fresh();
 export const setG = (g) => { G = g; };
 export const me = Math.random().toString(36).slice(2);
@@ -14,7 +14,9 @@ export let parked = false; export const park = () => { parked = true; };
 export function save() { if (parked || !G.map) return; try { const s = JSON.stringify(G); localStorage.setItem(KEY, s); } catch {} }
 export function backup() { try { const s = localStorage.getItem(KEY); if (s) localStorage.setItem(BAK, s); } catch {} }
 export function load() { for (const k of [KEY, BAK]) try { const s = JSON.parse(localStorage.getItem(k)); if (s && s.v === 1 && s.map) { const f = fresh(); return { ...f, ...s, set: { ...f.set, ...s.set }, farm: { ...f.farm, ...s.farm } }; } } catch {} return null; }
-export const wipe = () => { backup(); localStorage.removeItem(KEY); };
+// a wiped story goes in its own drawer, so it cannot come back by itself but a slip of the thumb can be undone
+export const wipe = () => { try { const s = localStorage.getItem(KEY) || localStorage.getItem(BAK); if (s) localStorage.setItem(OLD, s); } catch {} localStorage.removeItem(KEY); localStorage.removeItem(BAK); };
+export const oldStory = () => { try { const s = JSON.parse(localStorage.getItem(OLD)); return !!(s && s.map); } catch { return false; } }; export const bringBack = () => localStorage.setItem(KEY, localStorage.getItem(OLD));
 // art
 export const IMG = {}, J = {};
 const FILES = ['juni', 'ami', 'owl', 'npcs', 'foes', 'props', 'spring', 'summer', 'caves', 'fx'];
@@ -40,5 +42,5 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) { mus
 export function toast(h, ms = 2600) { const t = el('div', 'toast', h, $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
 export const give = (id, n = 1) => { G.bag[id] = (G.bag[id] || 0) + n; if (G.bag[id] <= 0) delete G.bag[id]; };
 export const has = (id) => G.bag[id] || 0;
-// is a condition true? "a !b lv3 item:pear" all must hold
-export const ok = (c) => !c || c.split(/\s+/).every((w) => { if (w[0] === '!') return !ok(w.slice(1)); if (w.startsWith('item:')) return has(w.slice(5)) > 0; if (/^lv\d/.test(w)) return G.lv >= +w.slice(2); return !!G.flags[w]; });
+// is a condition true? "a !b lv3 item:pear item:leek:2 calm" all must hold. calm = nobody is forgetting anybody, and there is a moon
+export const ok = (c) => !c || c.split(/\s+/).every((w) => { if (w[0] === '!') return !ok(w.slice(1)); if (w.startsWith('item:')) { const [, i, n] = w.split(':'); return has(i) >= +(n || 1); } if (w === 'calm') return !(G.flags.m_pella && !G.flags.m_done) && !(G.flags.m_moon && !G.flags.n_moon); if (/^lv\d/.test(w)) return G.lv >= +w.slice(2); return !!G.flags[w]; });
