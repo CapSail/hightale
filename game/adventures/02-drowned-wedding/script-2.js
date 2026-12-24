@@ -1,0 +1,362 @@
+export default String.raw`
+# d_clerks0
+> move juni 8 14
+> move ami 8 15
+: The Hall is all shelves. The shelves go up into the dark. Two thin grey men get to their feet at exactly the same moment.
+juni: We've got a Form 31!
+: *A Form 31,* says the first one, *must be accompanied by a Form 30.*
+: *There is no Form 30,* says the second one, with tremendous satisfaction.
+ami: Juni. Can I?
+juni: Oh, go on.
+> fight d_clerks
+> set d_clerks
+: Paper comes down like snow for some time afterwards.
+> goal hall 25 14 Read the first page of the Vow, at the far desk
+
+# registrar
+: He has his back to them. He's stamping something, over and over, that's already been stamped.
+
+# d_page0
+> move juni 28 14
+> move ami 30 15
+> look 32 11
+registrar: You have a Form 31.
+juni: We have. It's stamped.
+registrar: So I see. Then you may read the Vow. It's a public document. It has always been a public document. Nobody has ever asked.
+: He takes down a book as long as his arm. He opens it to the last page.
+ami: The first page.
+registrar: The first page is not in use.
+ami.look: The first page.
+> wait 500
+registrar: I have kept this town alive for three hundred years, young woman. Three hundred. On my own. I have not slept. I would like you to leave.
+> shake 0.6
+> fight d_registrar
+> set d_page
+: He sits down on the floor among his papers. He's a very old man, and he has ink on his cuffs.
+: Juni picks up the book. She turns back, and back, to the front. The first page is brown, and the writing on it is plain.
+juni: "The sea asks one true promise, freely made, once in a hundred years. Let two people make it, and let them mean it." That's all. That's all there is.
+ami: And then?
+juni: Then it's different ink. "The two to be a Bride of Lantry and the Tide. The Bride to be chosen by lot. The Bride to be *fetched*."
+> wait 600
+registrar: They asked me to make it tidy. "Two people." Which two? Who would come? What if nobody did? I was a clerk. I thought, if I wrote it down properly, it would be sure to happen.
+juni.look: And it was.
+registrar: It got up, one night. The Vow. It got up off this desk and walked out. It has been running things since. I only do the stamping.
+registrar: Three of them. I sent three of them up that aisle for a mistake in the minutes.
+: Nobody can think of anything to say. In the end it's Ami who sits down on the floor next to him.
+ami: There's one you haven't sent.
+registrar: It'll come for her tomorrow night, whether I send her or not.
+ami: Then we'd better find the Tide and ask what he wants. Has anybody done that?
+registrar: ...There isn't a form for it.
+> goto lantry 47 24 left
+> then d_quarrel
+
+# registrar2
+[d_done] registrar: I slept. Eleven hours. I'd forgotten that one's arm goes dead.
+[d_done] > end
+registrar: Past the low street, the sea floor drops away. He'll be out there. He's always out there. He sends his regards every year. I file them.
+
+# d_quarrel
+> place juni 46 24 left
+> place ami 48 24 left
+juni: One true promise. Two people who mean it.
+ami: Mm.
+juni: It doesn't have to be Maris. It doesn't have to be the Tide. It only has to be two people.
+> face juni ami
+juni: Ami. It could be us.
+> emote ami !
+> wait 600
+: Ami goes away. She doesn't move. But Juni feels her go, all down the length of the thread, like a door closing at the far end of a house.
+ami: No.
+juni: I'm not asking you to marry me. It says a promise. Any promise! You could promise to do the washing-up!
+ami: It has to be true. If I say it, and it isn't true, it leaks. You heard her. People drown.
+juni: So it wouldn't be true.
+ami: I didn't say that.
+juni: What did you say?
+ami: I said I don't know! I don't know what I'll be like in a year! Nobody does! You just say you do, and everybody claps!
+> emote juni anger
+juni: I know what I'll be like in a year! I'll be there! I'll be in the orchard, same as always, wondering if you've counted the doors again!
+> wait 500
+: And that was true as well, and it goes down the thread like a dropped plate, and they both stand there and hear it break.
+ami.look: You said you didn't mind.
+juni.look: Well. I do.
+> wait 900
+: A shoal of small fish comes round the corner, sees them, and goes back.
+juni: ...Ami.
+ami: What.
+juni: I'm out of air.
+> wait 700
+ami: You are not.
+juni: It's been an hour! I was busy shouting!
+: They look at each other. They're both still furious. There's really only one way to do it.
+> move juni 47 24 run
+> sound faerie 0.4
+> burst juni moon
+: It's not a kind one. It's got teeth in it, and most of the argument. Ami has two fistfuls of green dress. Juni pulls her in by the ribbon and gives as good as she gets. It goes on for a good deal longer than air.
+> emote juni heart
+> emote ami anger
+> wait 500
+juni: I'm still cross with you.
+ami: Good. So am I.
+juni: Fine.
+ami: You've got my ribbon.
+juni: I know I've got your ribbon.
+: She doesn't give it back.
+> set d_quarrel
+> goal deep 20 33 Go south past the low street, into the deep, and find the Tide
+
+# d_aunt0
+: There's something lying on the sand, long and grey, the size of a cart. It has one eye open.
+? Leave her be => no
+? Go closer => go
+= go
+: She isn't angry. She's just old, and very large, and somebody's come too near her flower.
+> fight d_aunt
+> set won_aunt
+: She has a good look at the pair of them. Then she goes off into the dark, with great dignity, like an aunt leaving a party.
+> xp 40
+> end
+= no
+ami: Sensible.
+
+# d_merrow
+> move juni 18 34
+> move ami 22 34
+> look 20 36
+: Beyond this the sand stops. There's no bottom to it. There's a rock at the edge, and somebody's trying to stand behind it. He's too tall.
+juni: Hello?
+merrow: There's nobody here.
+juni.soft: Are you the Tide?
+> wait 400
+> face merrow up
+merrow: ...I'm called Merrow. I made myself small, to be polite. Is it small enough? I'm not certain how big you are.
+juni: It's very good. It's nearly right.
+merrow: Is it tomorrow? I know it's tomorrow. I've been trying to be ill.
+ami: You don't want to get married.
+merrow: I've never even met her! I never met any of them! They come down the aisle crying, and everybody looks at me, and I didn't do anything! I only ever wanted somebody to say sorry to.
+juni: What for?
+merrow: For the town. I was very young. I tripped.
+> wait 700
+: He sits down on the sand and puts his arms round his knees. Out past him, something the size of the world breathes in, and stops, and breathes out.
+ami.look: You're doing that. Aren't you? In and out.
+merrow: Twice a day. I go all the way out. Then I come back.
+: Ami sits down across from him. She's got her counting face on.
+ami: Doesn't anybody mind? When you go?
+merrow: Why would they mind? They know when I'll be back. Corin has it written on a board.
+> wait 900
+> emote ami ...
+ami: Say that again.
+merrow: I go away every single day. Nobody's ever called it *leaving*. I say when I'll be back, and then I am.
+: Juni looks at Ami. She can feel something going on down there, slowly, like furniture being moved. She has the sense, for once in her life, to keep quiet.
+ami: Merrow. If it wasn't a wedding. If somebody made you a promise that they meant. Would it be enough?
+merrow: It would be lovely. Would it be to me?
+ami.look: No. But you could listen.
+merrow: I'm good at that.
+> shake 1.2
+: Behind them, a long way up, a bell begins to ring. It's not a cheerful bell.
+merrow: That's early. It isn't supposed to be till tomorrow. It must have heard you reading.
+ami: The Vow. Maris!
+> set d_deep
+> xp 60
+> goal chapel 13 20 Run! The Vow has come for Maris, in the chapel north of the square
+
+# merrow
+[d_deep !d_done] merrow: The chapel! I'd come, but I'd fill it. I'll be right outside. I'm always right outside.
+[d_deep !d_done] > end
+merrow: There's nobody here.
+
+# merrow_after
+merrow: I'm not late, am I? I said ten past.
+juni.warm: You're very exactly on time.
+merrow: I've been told about chips. I'd like to know more about chips.
+
+# d_chapel
+> spawn maris 13 9 down
+> move juni 11 17
+> move ami 15 17
+> look 13 13
+: Every lamp is lit. There's nobody in the seats. Maris is standing at the altar with her hands in fists.
+maris: I didn't walk here! My feet did!
+> music off
+> sound wail 0.4
+> wait 700
+: The doors open behind them.
+> spawn vow 13 21 up
+: It comes up the aisle by itself. A white dress, a white veil, and nobody in it. It got tired, a long time ago, of waiting for somebody to put it on.
+> move ami 15 18 and
+> move juni 12 18
+> move ami 13 18
+> face juni down
+> face ami down
+vow: *Dearly beloved.*
+juni: She said no.
+vow: *It is not a question. It has not been a question for three hundred years.*
+ami.look: That's what's wrong with it.
+vow: *To have. To hold. To keep. To KEEP.*
+> shake 1
+> fight d_vow
+> flash #eaf6ff
+> unspawn vow
+: It comes down slowly, all that white, with nothing in it. It settles on the floor. It's only a dress. Somebody sewed it once, and took trouble over the cuffs.
+> wait 800
+> shake 1.4
+: Then the lamps go down to blue, all of them together. The water in the chapel turns cold, and heavy, and wet.
+> emote maris !
+maris: The low street. It's stopped. There's nothing holding it up!
+juni: It wants the promise. It's the longest night. It's got to be now. It's got to be true!
+maris: Then I'll do it. I'll say it. I'll try to...
+ami: No.
+> look off
+> wait 500
+: Ami's standing in the aisle with her hands at her sides. She's as white as the dress. She's looking at the door. There's one door. She's counted it.
+: Then she turns her back on it.
+> face ami juni
+> face juni ami
+> music camp
+ami: I can't do for ever. I've tried to say it, in my head, all the way up from the deep. It doesn't come out true. I don't know anybody it's true for.
+juni.soft: Ami, you don't have to...
+ami: Shut up a minute. I'm being brave.
+> wait 500
+ami: Till the next longest night. That's what I've got. I'll go off up a hill, some days. I'll be a wolf about things. But I'll say when I'll be back, and then I'll be back. One year. I promise.
+> burst ami moon
+ami.look: And then ask me again.
+> wait 1200
+: Nobody breathes. Juni has a good reason, and it isn't that.
+juni.look: What if I ask you, and you say no?
+ami: Then you'll have had a year where I never once lied to you.
+> wait 700
+juni: I promise to ask. Next longest night. And the one after. And every one there is. I'll be a hundred and four. I'll bang on the wall with a stick.
+> burst juni gold
+ami.warm: Not yet, then. For the other thing.
+juni.warm: I heard the *yet*.
+> wait 500
+> card lanterns
+: She still has the ribbon. She ties it round both their wrists. She's never been able to do a neat bow and it isn't one now.
+: It isn't for air. There's plenty of air. They've quite forgotten about the air.
+: The thread between them goes gold, and then silver, and then a colour there isn't a word for. It goes out through the walls, and down the low street, under every door, and into the dark where somebody very large is standing on tiptoe to hear.
+> sound holy 0.4
+: And the sea breathes in. It takes the promise the way you'd take an egg, in two hands. It was only ever hungry for one that was fresh.
+> card off
+> flash #fff2cc
+: Down in the low street, somebody stops in the middle of a cough. After a moment, they start to laugh.
+> face maris down
+maris: Is that... is that it? Do I have to do anything?
+ami: No. That's the idea.
+maris: Nothing? For a hundred years?
+> set d_done
+juni.warm: You could go and look at a hill.
+> heartseed
+> heartseed
+> xp 60
+> fade out 1200
+> unspawn maris
+> party juni ami
+> goto hilltop 12 27 up dark
+> spawn maris 13 24 up
+> then d_hill
+
+# d_hill
+> music road
+> fade in 1200
+> title Morning | The Pale Hills
+: They bring her up at sunrise. She stops every few steps to look at the ground, and check it's still going up.
+> move juni 11 17 slow and
+> move ami 12 17 slow and
+> move maris 14 14 slow
+> look 13 13
+: Then it stops going up. And she's just standing there. With nothing on top of her.
+> wait 1400
+maris: ...Oh.
+> wait 900
+maris: Nobody *said*.
+: The wind gets hold of her sleeves. She laughs out loud, and puts both arms out, and lets it.
+juni.soft: Look at her.
+: Ami isn't. Ami's looking at Juni, in the first light, with salt in her hair and her nose gone pink. Juni feels it, and doesn't turn round, and goes pinker.
+ami.warm: Three hundred and sixty-five.
+juni: What's that?
+ami: Just counting.
+> then d_home
+
+# d_home
+> fade out 900
+> unspawn maris
+> goto farmhouse 7 8 up
+: Home. The kettle's where they left it. So's the washing-up.
+: Ami takes a bit of charcoal out of the hearth, and makes a mark on the wall by the door, quite low down, where you'd only see it if you were looking. One mark. There's a lot of wall.
+juni: You know that's my mother's good plaster.
+ami: Yes.
+: Juni goes and gets a jug, and puts it on the shelf underneath, with pear twigs in it, so that nobody will move the shelf.
+> spawn bram 7 10 up
+bram: Only me! There's two for you. This one's wet.
+: *FORM 1. Registration of a True Promise. Renewable yearly. No fee. (signed) The Registrar.* Under *Relationship to one another*, somebody has crossed out *Luggage*, and left it blank for them to fill in.
+juni.warm: What shall we put?
+ami.warm: Put "See attached."
+bram: And there's this. It wasn't in the post. It was in my hat.
+: A black card, with silver edges. *The Midnight Market is coming to Sill. All things bought, all things sold. Lot 19: two names, tied. Going cheap.*
+> emote juni ?
+> emote ami !
+ami: Those are our names.
+juni: Who's selling our names?
+> unspawn bram
+> set d_card
+> goal none
+> title The Drowned Wedding | The end of the second adventure
+: *The Midnight Market is still to come. Until then the Vale is yours, and so is Lantry, and there are two new evenings by the hearth.*
+> backup
+
+# hill_after
+[!d_hillsat] > set d_hillsat
+[!d_hillsat] : They sit down where Maris stood. There's a flat place in the grass, already. She's been back.
+[!d_hillsat] juni: Nothing on top of us.
+[!d_hillsat] ami.warm: I could fix that.
+[!d_hillsat] juni.warm: *Ami!* There are sheep!
+[!d_hillsat] : The sheep, on the whole, are very decent about it.
+[!d_hillsat] > heal
+[!d_hillsat] > end
+: The wind goes by. It isn't for anything.
+> heal
+
+# d_altar
+: Somebody has folded the dress and put it on the altar. There's a ticket pinned to it. *To be made into curtains.*
+
+# ev_salt
+> set ev_salt tired
+> place juni 6 8 right
+> place ami 8 8 left
+> card amicup
+: There's still salt on them. It's in everything. Ami finds some behind Juni's ear, and there's only one polite way to deal with it.
+juni: You could use a cloth.
+ami: I could.
+: She doesn't. She goes on along the jaw, taking her time, like somebody reading a long letter from the beginning.
+ami.warm: There's some here, too.
+juni: Is there?
+ami: And here. You're covered.
+juni.warm: It's been an hour. I should think I need some air.
+: There's air all over the kitchen. There's any amount of it. Neither of them brings this up.
+> fade out 900
+> wait 500
+> fade in 900
+> card off
+: In the morning there's one clean plate, two burned pears, and a pearl in the sugar bowl.
+
+# ev_year
+> set ev_year tired
+> place juni 6 8 right
+> place ami 8 8 left
+: Ami's gone up the hills since breakfast. She said she'd be back by dark. It's nearly dark.
+> hide ami
+: Juni isn't watching the door. She's just sitting where the door is.
+> wait 900
+: The thread gives a small tug, like a hand on a sleeve. Then there are boots on the step.
+> show ami
+> place ami 7 10 up
+> move ami 8 8
+ami: By dark. I said.
+juni.warm: I wasn't worried.
+: They both feel how untrue that was. They both feel it getting truer.
+> card bread
+ami: I got you something. It's a stone.
+juni: It's a lovely stone.
+ami: It's not a lovely stone. I just picked it up at the top, and I thought, I'll be back by dark, and I can give her this.
+> card off
+: Juni puts it on the shelf under the mark on the wall. By the spring there'll be forty of them, and the shelf will come down, and neither of them will mind that at all.
+`;

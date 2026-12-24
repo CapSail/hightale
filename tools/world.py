@@ -22,6 +22,8 @@ for n,f,a in [('bed',F+'Beds/Beds, Double C.png',(8,12,2,2)),('bedred',F+'Beds/B
  ('logs',FF,(0,0,2.6,2)),('sacks',FF,(3,2,2,2)),('grain',FF,(0,4,2.6,2)),('stall',FF,(5,3,3,5)),('crateveg',FF,(8,10,3,1.2)),('cratefruit',FF,(11,10,4,1.2)),('crystal',CR,(10,10,1,2)),('crystals',CR,(9,10,1,2)),('grave',CR,(20,13,2.7,2)),('statue',CR,(17,7,1,2)),('house1',ST+'Structures/Brick House A.png',(0,0,8,7)),('house2',ST+'Structures/Brick House B.png',(0,0,6,6)),('house3',ST+'Structures/Paneled House A.png',(0,0,5,5)),('mushhouse',O+'lpc-big-mushroom/big_mushroom_1.png',(0,0,2,2)),('well',ST+'Misc/Fountain A.png',(0,0,3,3))]: add(n,cut(f,*a))
 for i in range(4): add(f'fire{i}',cut(S+'Fire, Camp.png',i,1,1,1),False); add(f'pot{i}',cut(F+'Cauldron.png',0,1+i,1,1),False)
 add('embers',cut(S+'Fire, Camp.png',0,0,1,1),False)
+CB=F+'Cabinet.png'; SF=S+'Food/Seafood A.png'
+for n,f,a in [('books',CB,(2,2.95,3,2.35)),('drawers',CB,(0,0,4,2.35)),('desk',F+'Desk, Office.png',(4,2.4,2,1.4)),('bench',F+'Shelf.png',(0,.2,3,.85)),('papers',S+'Loose Paper.png',(0,2,1,1)),('papers2',S+'Loose Paper.png',(2,2,1,1)),('shell',SF,(9,0,1,1)),('shells',SF,(10,0,1,1)),('crab',SF,(11,0,1,1)),*[(f'fish{i}',SF,(c,0,1,1)) for i,c in enumerate((1,3,4,5))]]: add(n,cut(f,*a))
 # crops: column and top row, two tiles tall, five stages
 for n,(c,r0) in dict(carrot=(0,0),radish=(8,0),leek=(16,0),pepper=(17,0),pumpkin=(27,0),corn=(30,0),strawberry=(20,10),tomato=(28,10),cabbage=(5,10),grapes=(24,10)).items():
     for s in range(4): P[f'c_{n}{s}']=cut(CP,c,r0+s*2,1,2)

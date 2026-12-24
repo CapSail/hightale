@@ -11,7 +11,7 @@ export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIG
     ['nanstory', 'Forty years ago two other druids were Twined: Linnet and Wick. Linnet died. Wick felt all of it, threw her wedding ring in the Moonmere, and lay down under Grandmother. Her grief is the rot.'],
     ['nanstory', 'Wick has not heard anybody since. She would know her ring.'],
     ['ring', 'The Lady of the Mere had the ring. She offered to cut the thread for nothing. Neither of them said yes.'],
-    ['wound', 'Ami hid a wound so that Juni would not stop for it. She has promised not to do that again.'],
+    ['wound', 'Ami hid a wound so that Juni would not stop for it. She has said she will not do that again.'],
     ['knot', 'They nearly kissed. Ami wants to wait until the thread is gone, to be sure whose feeling it is.'],
     ['freed', 'They gave Wick her ring, and helped her carry it. Grandmother is well, and let them go.'],
     ['kissed', 'It was not the thread. Then Grandmother offered the thread again, and this time they both said yes.'],

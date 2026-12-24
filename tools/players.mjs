@@ -1,5 +1,5 @@
 // Pretend players for testing fights.
-import { battle } from '../game/engine/battle.js'; import { FOES, FIGHTS, START } from '../game/adventures/01-heartwood/foes.js'; import { MOVES } from '../game/content/moves.js';
+import { battle } from '../game/engine/battle.js'; import { FOES as F1, FIGHTS as G1, START } from '../game/adventures/01-heartwood/foes.js'; import { FOES as F2, FIGHTS as G2 } from '../game/adventures/02-drowned-wedding/foes.js'; const FOES = { ...F1, ...F2 }, FIGHTS = { ...G1, ...G2 }; import { MOVES } from '../game/content/moves.js';
 const known = { 1: [['staff', 'snare', 'thornwall'], ['dagger', 'moonlance', 'maul', 'roar'], ['woman', 'bear']], 2: [['burstpod', 'graft'], ['bite', 'feint', 'hush', 'gust'], ['fox', 'owl']], 4: [['peartree'], ['hug', 'see']], 5: [['timber'], ['lull', 'pickpocket']] };
 export const team = (lv, only) => ['juni', 'ami'].filter((k) => !only || k === only).map((k) => { const s = START[k], i = k === 'juni' ? 0 : 1, mv = [], sh = []; for (const l in known) if (+l <= lv) { mv.push(...known[l][i]); if (i) sh.push(...(known[l][2] || [])); } return { ...s, max: s.max + (lv - 1) * (i ? 7 : 9), breath: s.breath + (lv - 1) * 2, atk: s.atk + (lv - 1) * 1.6, def: s.def + (lv - 1) * 0.8, moves: mv, ...(i ? { shapes: sh } : {}) }; });
 const low = (l) => [...l].sort((a, b) => a.hp - b.hp)[0];

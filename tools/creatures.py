@@ -11,11 +11,20 @@ def npc(b,head,skin,hair,hc,parts,anims=('idle','walk','spellcast','slash','hurt
     sk=BP[skin] if isinstance(skin,str) else skin; out=[]; meta={}; y=0; hr=HP[hc] if hc in HP else ramp(hc,6)+['#ffffff']
     if hc not in HP: r=ramp(hc); hr=[r[0],r[1],r[2],r[2],r[3],r[4]]
     for a in anims:
-        B=raw(f'body/bodies/{b}',a); L=np.zeros_like(B); bk=raw(f'hair/{hair}/bg',a); over(L,swap(bk,HAIR,hr)) if bk is not None else None
+        B=raw(f'body/bodies/{b}',a); L=np.zeros_like(B)
+        if head is None: # clothes with nobody in them
+            veil=ramp(hc); bg=raw('cape/solid/bg',a)
+            if bg is not None and bg.shape==L.shape: over(L,rank(bg,ramp('#9fb4c4')))
+            for p,c in parts:
+                v=p.split('|'); im=raw(v[0],a,v[1] if len(v)>1 else ''); assert im is not None,(p,a); over(L,rank(im,ramp(c)))
+            hd=raw('hat/cloth/hood/adult',a)
+            if hd is not None and hd.shape==L.shape: over(L,rank(hd,veil))
+            meta[a]=[y,B.shape[1]//64,B.shape[0]//64]; y+=B.shape[0]; out.append(L); continue
+        bk=raw(f'hair/{hair}/bg',a); over(L,swap(bk,HAIR,hr)) if bk is not None else None
         over(L,swap(B,SKIN,sk))
         for p,c in parts:
             v=p.split('|'); im=raw(v[0],a,v[1] if len(v)>1 else ''); assert im is not None,(p,a); over(L,rank(im,ramp(c)))
-        over(L,h.brown(swap(raw(f'head/heads/human/{head}',a),SKIN,sk))); f='elderly' if 'elderly' in head else ('male' if b=='male' else 'female'); fc=raw(f'head/faces/{f}/{face}',a); over(L,h.brown(swap(fc,SKIN,sk)))
+        br=h.brown if isinstance(skin,str) else (lambda q:q); over(L,br(swap(raw(f'head/heads/human/{head}',a),SKIN,sk))); f='elderly' if 'elderly' in head else ('male' if b=='male' else 'female'); fc=raw(f'head/faces/{f}/{face}',a); over(L,br(swap(fc,SKIN,sk)))
         if beard: over(L,swap(raw(f'beards/beard/{beard}',a),HAIR,hr))
         fr=raw(f'hair/{hair}/fg',a); fr=raw(f'hair/{hair}',a) if fr is None else fr; assert fr is not None,(hair,a); over(L,swap(fr,HAIR,hr)); meta[a]=[y,B.shape[1]//64,B.shape[0]//64]; y+=B.shape[0]; out.append(L)
     W=max(o.shape[1] for o in out); I=np.zeros((y,W,4),np.uint8); q=0
@@ -31,10 +40,23 @@ NP={
  'tam':dict(b='male',head='male',skin='amber',hair='messy1/adult',hc='#1c1820',parts=[(BT+'male','#2f2a30'),('legs/pants/male','#3a3a4a'),(LS+'male','#8b93a8')]),
  'pella':dict(b='female',head='female',skin='light',hair='ponytail/adult',hc='#d9b25a',parts=[(BT+'thin','#5a3a2a'),('legs/pants/thin','#6a6a4a'),(LS+'female','#c46a4a')]),
 }
+SEA=['#12303a','#1d4a52','#2f6e70','#4f9a92','#7cc4b0','#b4e6cf']; PALE=['#2a2c44','#4a5272','#7280a0','#9fb0c8','#c4d4e2','#e8f2f6']
+NP.update({
+ 'corin':dict(b='female',head='female',skin='brown',hair='curly_short/adult',hc='#8f8a88',parts=[(BT+'thin','#2c2a34'),('legs/pants/thin','#3c4a5a'),(LS+'female','#c8a03c')]),
+ 'maris':dict(b='female',head='female',skin=PALE,hair='xlong_wavy/adult',hc='#c9d8d2',parts=[(BT+'thin','#8fa6ac'),(SK,'#dfe9ea'),(LS+'female','#dfe9ea')]),
+ 'registrar':dict(b='male',head='male_elderly',skin=PALE,hair='balding/adult',hc='#8fa0a8',parts=[(BT+'male','#1c1c26'),('legs/pants/male','#23242f'),(LS+'male','#2d2f3e')]),
+ 'merrow':dict(b='male',head='male',skin=SEA,hair='curly_long/adult',hc='#1f4a4a',parts=[('legs/pants/male','#244a58'),(LS+'male','#3a7478')]),
+ 'osk':dict(b='male',head='male_elderly',skin=PALE,hair='messy1/adult',hc='#cfd8d8',beard='medium',parts=[(BT+'male','#33383f'),('legs/pants/male','#4a4a5c'),(LS+'male','#7a5a4a')]),
+ 'pell':dict(b='female',head='female_elderly',skin=PALE,hair='bangs_bun/adult',hc='#7f8f98',parts=[(BT+'thin','#33383f'),(SK,'#7a4a6a'),(LS+'female','#b9a8c4')]),
+ 'vow':dict(b='female',head=None,skin='light',hair='',hc='#f2f6f4',parts=[(SK,'#e8efee'),(LS+'female','#f4f7f5')]),
+})
 def npcs():
-    M={}; ims=[]; y=0
-    for k,v in NP.items(): im,m=npc(**v); M[k]={a:[t[0]+y,t[1],t[2]] for a,t in m.items()}; ims.append((im,y)); y+=im.height
-    I=Image.new('RGBA',(max(i.width for i,_ in ims),y)); [I.paste(i,(0,q)) for i,q in ims]; I.save(R+'game/art/npcs.webp',lossless=True); json.dump(M,open(R+'game/art/npcs.json','w')); return I
+    M={}; ims=[]; y=x=top=0
+    for k,v in NP.items():
+        im,m=npc(**v)
+        if y+im.height>16000: top=max(top,y); y=0; x+=576
+        M[k]={a:[t[0]+y,t[1],t[2],x] for a,t in m.items()}; ims.append((im,x,y)); y+=im.height
+    I=Image.new('RGBA',(x+576,max(top,y))); [I.paste(i,(p,q)) for i,p,q in ims]; I.save(R+'game/art/npcs.webp',lossless=True); json.dump(M,open(R+'game/art/npcs.json','w')); return I
 O=V+'lpc-monsters/lpc-monsters/'; A=V+'animals/lpc animals 2022 v1.1/individual creature spritesheets/'
 def row(f,w,hh,r,cs): return [(f,c*w,r*hh,w,hh) for c in cs]
 F={
@@ -51,6 +73,8 @@ F={
  'fox':dict(idle=row(A+'fox, woods.png',64,64,2,[0]),walk=row(A+'fox, woods.png',64,64,2,range(4)),front=row(A+'fox, woods.png',64,64,0,[0,1])),
  'bear':dict(idle=[(A+'bear, black.png',0,64*2,64,64)],walk=row(A+'bear, black.png',64,64,2,range(5)),hit=row(A+'bear, black.png',64,64,6,[0,1,2,2]),die=row(A+'bear, black.png',64,64,10,range(4))),
 }
+F['shark']=dict(idle=row(A+'shark (Sevarihk).png',160,160,2,[0,1,2,3]),hit=row(A+'shark (Sevarihk).png',160,160,2,[1,3,1,3]),front=row(A+'shark (Sevarihk).png',160,160,2,[0]))
+F['eel']=dict(idle=row(O+'snake.png',64,64,3,[0,1,2,3]),hit=row(O+'snake.png',64,64,3,[4,5,6]),front=row(O+'snake.png',64,64,2,[0,1]))
 for k,n in (('deer','deer, light doe.png'),): F[k]=dict(idle=row(A+n,64,96,2,[0]),walk=row(A+n,64,96,2,range(4)))
 F['hen']=dict(idle=row(V+'lpc-style-farm-animals/chicken_eat.png',32,32,3,[0,1,2,3,2,1]),walk=row(V+'lpc-style-farm-animals/chicken_walk.png',32,32,3,range(4)))
 for n,f in (('bluejay','bird_1_bluejay'),('redbird','bird_1_red'),('whitebird','bird_1_white')): F[n]=dict(idle=row(V+f'lpc-birds/{f}.png',32,32,7,[0,0,0,1,2,1]),walk=row(V+f'lpc-birds/{f}.png',32,32,3,range(3)))
@@ -63,6 +87,7 @@ def foes():
             for (f,sx,sy,w,h_) in fr:
                 im=cache.setdefault(f,Image.open(f).convert('RGBA')); c=np.array(im.crop((sx,sy,sx+w,sy+h_))); mg=(c[...,0]>240)&(c[...,1]<20)&(c[...,2]>200); c[mg]=0
                 if k=='queen': yl=(c[...,3]>0)&(c[...,1]>c[...,2].astype(int)+45)&(np.arange(c.shape[0])[:,None]>21); lum=c[...,:3].mean(-1)/255; c[yl,0]=(lum[yl]*110).astype(np.uint8); c[yl,1]=(lum[yl]*50).astype(np.uint8); c[yl,2]=(lum[yl]*125).astype(np.uint8)
+                if k=='eel': c[...,:3]=c[...,[2,0,1]]; c[...,2]=np.clip(c[...,2]*1.05+30,0,255); c[...,1]=np.clip(c[...,1]*.6+c[...,2]*.35,0,255)
                 if x+w>W: x=0;y+=hh;hh=0
                 cells.append((Image.fromarray(c),x,y)); L.append([x,y,w,h_]); x+=w; hh=max(hh,h_)
             M[k][a]=L

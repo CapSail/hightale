@@ -1,8 +1,8 @@
 import { G, setG, fresh, load, save, wipe, loadArt, $, el, wait, wake, snd, note, chord, music, musicOn, tap, toast, give, has, ok, pic, me, park, parked, IMG, J, person, esc, lerp, clamp } from './engine/core.js';
 import { W, setup, size, enter, refresh, tick, nearest, use, at, actor, MAPS, burst } from './engine/world.js';
-import { SCENES, CAST, HOOK, initTalk, play, resume, running, fade, emote } from './engine/story.js';
+import { SCENES, CAST, LOOKS, HOOK, initTalk, play, resume, running, fade, emote } from './engine/story.js';
 import * as Fight from './engine/fight.js'; import { openTree } from './engine/tree.js'; import * as Home from './engine/home.js'; import { ITEMS } from './content/items.js'; import { TREE, canTake } from './content/tree.js'; import { MOVES, SHAPES } from './content/moves.js'; import { ADVENTURES } from './adventures/index.js';
-const F = Fight.F; Fight.canvas($('#c')); for (const a of ADVENTURES) { Object.assign(Fight.DATA.foes, a.foes); Object.assign(Fight.DATA.fights, a.fights); Object.assign(CAST, a.cast || {}); for (const w of a.ways || []) WAYS().push(w); }
+const F = Fight.F; Fight.canvas($('#c')); for (const a of ADVENTURES) { Object.assign(Fight.DATA.foes, a.foes); Object.assign(Fight.DATA.fights, a.fights); Object.assign(CAST, a.cast || {}); Object.assign(LOOKS, a.looks || {}); for (const w of a.ways || []) WAYS().push(w); }
 function WAYS() { return (WAYS.l ||= []); }
 let blocked = false; const hud = $('#hud');
 // ---------- running things from the map ----------
@@ -25,7 +25,7 @@ const badge = () => { const b = $('#bmenu'), can = TREE.some((t) => canTake(t, G
 function swapB() { const b = $('#swap'), two = G.party.length > 1; b.hidden = !two; if (two) b.innerHTML = `<i style="background-image:url(art/p_${G.lead}.webp)"></i>`; }
 $('#swap').onclick = () => { if (W.busy) return; const o = G.party.find((p) => p !== G.lead), a = W.actors[G.lead], b = W.actors[o]; if (!o || !a || !b) return; G.lead = o; const [x, y, d] = [Math.round(a.x), Math.round(a.y), a.dir]; [a.x, a.y] = [b.x, b.y]; b.x = x; b.y = y; b.dir = d; W.path = []; W.trail = []; swapB(); tap(); note(o === 'ami' ? 660 : 392, 0.3, 0.05); save(); };
 // ---------- goal, arrow ----------
-function goal(isNew) { const g = $('#goal'); g.hidden = !G.goal; if (G.goal) { g.textContent = G.goal.t; if (isNew) { g.classList.remove('new'); void g.offsetWidth; g.classList.add('new'); note(587, 0.4, 0.05); note(784, 0.6, 0.05, 'sine', 0.12); } } hint.for = null; badge(); swapB(); }
+function goal(isNew) { if (!G.goal && !G.sc) for (const a of ADVENTURES) if (a.open && ok(a.open.if)) G.goal = a.open.goal; const g = $('#goal'); g.hidden = !G.goal; if (G.goal) { g.textContent = G.goal.t; if (isNew) { g.classList.remove('new'); void g.offsetWidth; g.classList.add('new'); note(587, 0.4, 0.05); note(784, 0.6, 0.05, 'sine', 0.12); } } hint.for = null; badge(); swapB(); }
 $('#goal').onclick = () => { if (!G.goal || W.busy) return; const h = hint(); if (h) toast(h.same ? 'It is on this map. Follow the arrow.' : `That way leads to ${MAPS[h.next].name}.`); };
 const ways2 = (m) => [...m.exits, ...m.spots.filter((s) => s.run?.exit).map((s) => ({ x: s.x, y: s.y + 1, w: s.w, h: 1, to: s.run.exit.to, if: s.if })), ...(m.doors || [])];
 function hint() { if (!G.goal || !W.m) return null; if (G.goal.map === W.m.id) return { x: G.goal.x, y: G.goal.y, same: true }; const key = W.m.id + G.goal.map + Object.keys(G.flags).length; if (hint.for === key) return hint.v; hint.for = key; const q = [[W.m.id, null]], seen = new Set([W.m.id]); while (q.length) { const [id, f] = q.shift(); for (const e of ways2(MAPS[id])) { if (seen.has(e.to) || (e.if && !ok(e.if) && !(e.via && ok(e.via)))) continue; const first = f || { x: e.x + (e.w - 1) / 2, y: e.y + (e.h - 1) / 2, next: e.to }; if (e.to === G.goal.map) return (hint.v = first); seen.add(e.to); q.push([e.to, first]); } } return (hint.v = null); }

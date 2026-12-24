@@ -1,0 +1,2 @@
+// node tools/rate.mjs <fight> [n]   how pretend players do, without any help from the Tree
+import { rate } from './players.mjs'; const [id, n = 16] = process.argv.slice(2), f = (x) => `${Math.round(x.win * 100)}% win, ${x.rounds.toFixed(1)} rounds, ${Math.round(x.hp * 100)}% hp`; console.log(id.padEnd(12), 'planner', f(rate(id, 'planner', +n)), '| rusher', f(rate(id, 'rusher', 60)), '| masher', f(rate(id, 'masher', 60)));

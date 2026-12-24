@@ -11,3 +11,7 @@ A side story, not canon. Plain web page, no build step, works offline once opene
 
 ## Licences
 The paintings, the characters Ami and Juni, and the writing: all rights reserved by their author. Pixel art, sound, music and fonts: free licences, see `game/CREDITS.md`.
+
+## Adventures
+1. The Heartwood
+2. The Drowned Wedding
