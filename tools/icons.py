@@ -1,0 +1,17 @@
+# Bakes the little move pictures (Painterly Spell Icons, J. W. Bjerk, CC-BY 3.0) into one sheet. python -I tools/icons.py
+from PIL import Image,ImageEnhance
+import glob,os
+R='D:/_work/Hightale/';M=dict(staff='rock-orange-2',thornwall='vines-acid-3',peartree='leaf-acid-2',burstpod='fireball-acid-3',snare='vines-eerie-2',graft='heal-jade-2',timber='rock-acid-3',mulch='wind-grasp-acid-2',cider='fog-orange-2',bark='protect-orange-2',brier='needles-acid-2',windfall='leaf-orange-3',oldgrowth='vines-jade-3',
+tide='light-sky-3',moonbath='heal-sky-2',packsong='wild-eerie-2',dagger='enchant-royal-2',moonlance='beam-sky-3',lull='wind-grasp-magenta-2',bite='slice-orange-2',pickpocket='wind-grasp-air-2',feint='air-burst-magenta-2',pounce='wild-orange-3',vanish='fog-sky-2',hush='light-blue-3',see='evil-eye-eerie-2',gust='wind-sky-3',talons='slice-sky-3',feather='heal-royal-2',rend='rip-water-2',maul='rip-magenta-3',roar='horror-red-3',hug='link-spirit-2',
+hands='link-royal-3',thicket='vines-eerie-3',trade='runes-royal-2',harvest='light-royal-3',heart='explosion-magenta-3',guard='protect-sky-2',reach='link-royal-2',owl='haste-sky-2')
+def find(n):
+    b=n[:-2]
+    for k in (n[-1],'3','2','1'):
+        g=glob.glob(R+f'vendor/icons/*/{b}-{k}.png')
+        if g: return g[0]
+    raise SystemExit('no '+n)
+C=8;K=list(M);S=Image.new('RGB',(C*72,-(-len(K)//C)*72))
+for i,k in enumerate(K): S.paste(Image.open(find(M[k])).convert('RGB').crop((8,8,248,248)).resize((72,72),Image.LANCZOS),(i%C*72,i//C*72))
+S.save(R+'game/art/icons.webp',quality=88);S.save(R+'shots/icons.png')
+open(R+'game/content/icons.js','w',newline='\n').write("// made by tools/icons.py: where each move's picture sits on art/icons.webp\nexport const ICONS = '"+' '.join(K)+"'.split(' ');\nconst C = "+str(C)+", ROWS = Math.ceil(ICONS.length / C);\nexport const icon = (id) => { const i = Math.max(0, ICONS.indexOf(id)); return `<i class=\"ic\" style=\"background-position:${((i % C) * 100) / (C - 1)}% ${(Math.floor(i / C) * 100) / (ROWS - 1)}%;background-size:${C * 100}% ${ROWS * 100}%\"></i>`; };\n")
+print(len(K),S.size,os.path.getsize(R+'game/art/icons.webp')//1024,'KB')
