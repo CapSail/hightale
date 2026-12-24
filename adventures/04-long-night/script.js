@@ -39,7 +39,9 @@ ami: Then we'll go and knock.
 
 # n_toodark
 : Beyond this the dark is solid. You could lean on it. It leans back.
-ami: Not without a light. There's one lamp we haven't done.
+[!n_l1] ami: Not without a light. Let's find that lamp.
+[n_l1 !n_l2] ami: Not without a light. There must be more lamps than one.
+[n_l2] ami: Not without a light. There's one lamp we haven't done.
 
 # n_lit
 : It burns without any oil. It's warm on your face, like somebody being honest with you.
@@ -62,6 +64,7 @@ juni.look: I miss you. You're standing right there, and I miss you. I'd got used
 > go lit1
 = dark
 juni.look: I hate the dark. I sleep with the shutters open, and I tell people it's for the air. When you're up a hill at night I leave a lamp in the window. That's not for you. It's for me.
+juni: And I can't tell what you think about that. You've just got a face on, like everybody else.
 = lit1
 > set n_l1
 > flash #ffe6a8
@@ -73,7 +76,7 @@ juni: The one you do for strangers.
 : Ami thinks about that. Then she takes Juni's hand, and puts it flat against her own ribs, under the coat, where it's going very fast.
 ami: That one's not on my face.
 > emote juni heart
-> goal fell 30 32 Climb to the second lamp
+[!n_l2] > goal fell 30 32 Climb to the second lamp
 
 # n_wolves0
 > look 24 36
@@ -83,6 +86,15 @@ ami: Oh, you poor thing. Come here. No. No, don't...
 > set n_wolved
 > look off
 : They don't run off. They lie down just outside the light, in a row, and wait to be told it's tomorrow.
+
+# n_early
+[!n_l1] : A dead lamp. It has the look of something that's waiting its turn.
+[!n_l1] ami: There was one lower down. We walked straight past it.
+[!n_l1] > end
+[!n_l2] ami: There's one before this. By the hut.
+[!n_l2] > end
+juni: I can't feel my knees. I can't feel yours, either.
+ami: There's a hut back there, with a chimney. Sleep first. Then this.
 
 # n_lamp2
 > move juni 29 32
@@ -99,6 +111,7 @@ juni.warm: It believes you. It just thinks you can do better.
 ? There were nights I nearly left. => left
 ? I practise saying your name. => name
 = left
+> set n_gate
 ami.look: There were nights I nearly left. In the spring. Four of them. I got as far as the gate, and I stood there with my boots on.
 juni: I know.
 ami: You were asleep.
@@ -116,7 +129,8 @@ ami: So it'll come out ordinary. It never comes out ordinary. The sheep have sta
 > flash #ffe6a8
 > sound chest 0.5
 : The lamp goes up like a struck match. Juni has to look at something else for a bit. She picks the lamp.
-juni.warm: That gate used to squeak.
+[n_gate] juni.warm: That gate used to squeak.
+[!n_gate] juni.warm: So *that's* what's wrong with the sheep.
 > wait 500
 : Now there's light enough to see a hut, with a turf roof, and sheep all round it like spilled milk. It's got a door. It's got a chimney. They've been climbing for eleven hours.
 > goal fell 35 29 Rest at the shepherd's fold
@@ -206,7 +220,8 @@ ami: No. It's you. I'm afraid it's just you.
 > burst ami gold
 : They stand there and look at each other, extremely well lit.
 juni.warm: You could've said that in the spring.
-ami.warm: I was oiling a gate.
+[n_gate] ami.warm: I was oiling a gate.
+[!n_gate] ami.warm: I was practising. On sheep.
 > goal watch 13 9 The way is lit. Go up to the observatory and find who has the moon
 
 # n_brass0

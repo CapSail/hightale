@@ -130,12 +130,15 @@ pella: Nobody's ever stayed for the end.
 [pellaquest gotletters !lettersdone] > heartseed
 [pellaquest gotletters !lettersdone] > set lettersdone
 [pellaquest gotletters !lettersdone] > end
-[slept !pellaquest] pella: You came from the orchards, didn't you? Did you see any post? I'm three letters short since spring. The post boy says a tree ate them.
+[slept !pellaquest !freed] pella: You came from the orchards, didn't you? Did you see any post?
+[slept !pellaquest freed] pella: You're up at the orchards! Have you ever seen any post up there?
+[slept !pellaquest] pella: I'm three letters short since last spring. The post boy says a tree ate them.
 [slept !pellaquest] juni: Which tree?
 [slept !pellaquest] pella: The big old pear, he said, up on the Row. But he drinks.
 [slept !pellaquest] juni: That's Margaret! She would.
-[slept !pellaquest] ami: Then we'll have a look behind her, next time we're at home.
-[slept !pellaquest] : At home, says Ami. Then she hears herself, and goes pink.
+[slept !pellaquest !freed] ami: Then we'll have a look behind her, next time we're at home.
+[slept !pellaquest freed] ami: We'll have a look behind her when we get home.
+[slept !pellaquest !freed] : At home, says Ami. Then she hears herself, and goes pink.
 [slept !pellaquest] > set pellaquest
 [!slept] pella: Best table's by the fire! Don't sit in Dorrit's chair! You'll know which! She'll tell you!
 [lettersdone] pella: I'm seeing her on Sunday. I've washed the stall.
@@ -308,6 +311,10 @@ ami: Yes. Good. Night. Yes.
 > place juni 8 7 down
 > place ami 9 7 down
 > then morning
+
+# stairs_wait
+[!inn_in] juni: We can't just walk upstairs. We'd better speak to Hesper, at the bar.
+[inn_in] ami: Not yet. Nan and Dorrit first. We didn't walk all this way for a bed.
 
 # morning
 > title Four Nights | Sill, in the morning

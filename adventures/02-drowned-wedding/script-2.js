@@ -91,7 +91,7 @@ juni: It's been an hour! I was busy shouting!
 > move juni 47 24 run
 > sound faerie 0.4
 > burst juni moon
-: It's not a kind one. It's got teeth in it, and most of the argument. Ami has two fistfuls of green dress. Juni pulls her in by the ribbon and gives as good as she gets. It goes on for a good deal longer than air.
+: It's not a kind one. It's got teeth in it, and most of the argument. Ami has a brass buckle in each fist. Juni pulls her in by the ribbon and gives as good as she gets. It goes on for a good deal longer than air.
 > emote juni heart
 > emote ami anger
 > wait 500
@@ -282,7 +282,7 @@ ami: Just counting.
 > goto farmhouse 7 8 up
 : Home. The kettle's where they left it. So's the washing-up.
 : Ami takes a bit of charcoal out of the hearth, and makes a mark on the wall by the door, quite low down, where you'd only see it if you were looking. One mark. There's a lot of wall.
-juni: You know that's my mother's good plaster.
+juni: You know that's my gran's good plaster.
 ami: Yes.
 : Juni goes and gets a jug, and puts it on the shelf underneath, with pear twigs in it, so that nobody will move the shelf.
 > spawn bram 7 10 up

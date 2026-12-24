@@ -30,7 +30,7 @@ juni: Margaret, love. Why do you taste *sad*?
 bram: Juni! Don't eat the pears!
 juni: ...You might have come five minutes ago.
 : Bram has the next orchard along. He's got a bad hip, and he doesn't run for anybody. He's just run the whole length of the Row.
-bram: It's all of us. Every tree. It came up in the night. I've been banging on doors since it got light, and yours is the last one.
+bram: It's all of us. Every tree. It came up in the night. I've come straight from Hollister's, and that's the far end.
 juni: What came up? Bram, breathe.
 > shake 0.8
 > sound blunt 0.5
@@ -120,7 +120,8 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 [hen1 hen2 hen3 !hensdone] juni: Three hens, Bram. One of them bit Ami.
 [hen1 hen2 hen3 !hensdone] ami: We came to an understanding.
 [hen1 hen2 hen3 !hensdone] bram: You found them! Here, take this, I've been saving it for somebody clever.
-[hen1 hen2 hen3 !hensdone] bram: And I'll walk them home to your coop myself. Once it's got a door.
+[hen1 hen2 hen3 !hensdone !fix_coop] bram: And I'll walk them home to your coop myself. Once it's got a door.
+[hen1 hen2 hen3 !hensdone fix_coop] bram: And I'll walk them home to your coop myself. I saw it's got a door. I'll shut it, this time.
 [hen1 hen2 hen3 !hensdone] > coins 60
 [hen1 hen2 hen3 !hensdone] > heartseed
 [hen1 hen2 hen3 !hensdone] > set hensdone
@@ -139,7 +140,7 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 juni.look: Twine. Pencil. Other pencil. Grafting knife. Cheese.
 > anim juni thrust 8
 > sound chest 0.4
-juni: Gran's glass, so I can see what I'm doing. Six pears that aren't haunted.
+juni: Gran's glass, so I can see what I'm doing. Three pears that aren't haunted.
 > give pear 3
 > give tonic 1
 juni.warm: Back by Friday. Don't have a party without me.
@@ -173,7 +174,8 @@ juni.warm: Beatrice. Good girl. Never any trouble, Beatrice.
 juni: Stand up, Tom.
 
 # o_coop
-[!henquest] juni: Empty. Bram said he'd watch them. Bram.
+[!met] : Three hens, in a row, in the straw. One of them opens an eye, sees that it's only Juni, and shuts it.
+[met !henquest] juni: Empty. Bram said he'd watch them. Bram.
 [henquest] juni: It needs a new door before anybody moves back in. I can mend it from the kitchen table.
 
 # fw_chest
@@ -307,12 +309,13 @@ tam: That's the rule for sleeping. It was never the rule for people.
 tam: Go on, then. Before I say something nice.
 
 # tam3
-[!tamquest] tam: You're alive! And you're early. And you're... tied to a farmer?
-[!tamquest] juni: Orchardist.
-[!tamquest] ami: It's a long story.
-[!tamquest] tam: You came back. You've never come back.
-[!tamquest] ami: I was passing.
-[!tamquest] tam: You were passing. Up a hill. Listen, Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. I can't get near her.
+[!tamquest !m_tam] tam: You're alive! And you're early. And you're... tied to a farmer?
+[!tamquest !m_tam] juni: Orchardist.
+[!tamquest !m_tam] ami: It's a long story.
+[!tamquest !m_tam] tam: You came back. You've never come back.
+[!tamquest !m_tam] ami: I was passing.
+[!tamquest !m_tam] tam: You were passing. Up a hill. Listen, Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. I can't get near her.
+[!tamquest m_tam] tam: I'm glad it's you two. Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. She won't come down to the fire. I can't get near her.
 [!tamquest] > set tamquest
 [!tamquest] > end
 [tamquest !won_alpha] tam: She's up in Wolf Hollow, past the north rise. Be kind. Be quick, but be kind.
@@ -379,7 +382,7 @@ ami: Moon, see the hurt and cut it out.
 > glow juni #ffd98a
 juni: Root, find the living and hold on.
 : Two druids put their hands on one frightened tree, one of them to cut and one of them to mend.
-: Grandmother has had a terrible week. She grabs hold of both of them.
+: Grandmother has had a terrible time of it. She grabs hold of both of them.
 > flash #ffffff
 > shake 1.4
 > burst juni gold

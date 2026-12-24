@@ -411,10 +411,10 @@ juni: Home, madam. *Now*.
 [stone1 stone2 stone3] > then stones
 
 # nan1
-[freed !nanend] nan: There they are. Did you ask for it back?
-[freed !nanend] ami: How did you know?
-[freed !nanend] nan: You're holding hands, dear. You've been holding hands since the gate.
-[freed !nanend] > set nanend
+[freed !d_done !nanend] nan: There they are. Did you ask for it back?
+[freed !d_done !nanend] ami: How did you know?
+[freed !d_done !nanend] nan: You're holding hands, dear. You've been holding hands since the gate.
+[freed !d_done !nanend] > set nanend
 [slept !flowerquest] nan: Shh. Come over here. Dorrit's not to hear this.
 [slept !flowerquest] juni: Hear what?
 [slept !flowerquest] nan: It's forty-one years on Sunday. The day we met, I had a pink flower off the trees in Old Row, behind my ear. There's not been one there since the place died. I'd so like to have one. Just to see her face.
@@ -432,7 +432,7 @@ juni: Home, madam. *Now*.
 [nanflower !nandone] > coins 60
 [nanflower !nandone] > heartseed
 [nanflower !nandone] > set nandone
-[nandone] nan: She's worn that same silly smile since Sunday.
+[nandone] nan: She's had that same silly smile on ever since.
 [nandone] > end
 nan: Old Row. West off the Mill Road. A pink one, mind.
 

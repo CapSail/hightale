@@ -96,7 +96,8 @@ juni.warm: Ha! Very good. We're not meant to know each other. I forgot.
 pella: No, love. I'm asking.
 > wait 700
 : She isn't playing. She has a nice, helpful, empty look, the one she keeps for people off the coach.
-ami: You sell her pears. Every week. You carried her post for three years.
+[lettersdone] ami: You sell her pears. Every week. You found her post.
+[!lettersdone] ami: You sell her pears. Every week. She shouts your name across the green.
 pella: I get my pears off a lady on Orchard Row. I'd know her anywhere. She's got...
 : Pella stops. She holds up a hand, near her own hair, as if something used to go there.
 pella: Isn't that funny? It's gone.
@@ -159,7 +160,7 @@ mask3: I've one here that's just the word "bother." It's very moving, in context
 [!m_s4] > end
 mask1: You'll be back. It's always the left.
 # stall_shadow
-[!m_s5] mask2: Shadows, sir, madam. Shorten them, lengthen them. This one belonged to a very tall man.
+[!m_s5] mask2: Shadows, madam, madam. Shorten them, lengthen them. This one belonged to a very tall man.
 [!m_s5] juni: Doesn't he want it back?
 [!m_s5] mask2: He says it's a weight off.
 [!m_s5] > set m_s5
@@ -167,7 +168,7 @@ mask1: You'll be back. It's always the left.
 mask2: Stand in the light a moment. Lovely. You've a good long one.
 # stall_apology
 [!m_s6] mask1: Apologies. This one's sincere. That one's cheaper.
-[!m_s6] ami: I could've used one of those, the first night we met.
+[!m_s6] ami: I could've used one of those, the morning we met.
 [!m_s6] juni.warm: You called me a gardener.
 [!m_s6] ami.warm: You are a gardener. I just said it in the wrong voice.
 [!m_s6] > set m_s6
@@ -430,7 +431,7 @@ bram: Only me! There's a lady. She's walked from the coast. She wouldn't wait.
 hanne: You're late.
 > wait 900
 : Ami can't speak.
-hanne: You said by spring. It's been sixteen springs. I came over all cross, yesterday, in the middle of a net. I thought, where's that child got to?
+hanne: You said by spring. It's been sixteen springs. I came over all cross, last night, in the middle of a net. I thought, where's that child got to?
 ami.look: I'm sorry. I'm so sorry. I thought it'd be easier for you.
 hanne: Easier? What did I want with easier? I kept your peg.
 > wait 600
