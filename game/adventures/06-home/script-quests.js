@@ -1,6 +1,7 @@
 export default String.raw`
 # q_dog0
 > set q_dog0
+> see dog
 : There's a dog at the gate. He's yellow, and rather thin, and he's sitting bolt upright with his back to them. He's looking down the lane.
 juni.warm: Hello, you! Whose are you?
 : He looks round. He's very polite about it. Then he goes back to looking at the lane.
@@ -12,6 +13,7 @@ ami.look: Where's he going?
 
 # q_dog1
 > set q_dog1
+> see dogroad
 : He's sitting at the bend in the Mill Road, where you can see furthest. He's sitting in exactly the same way.
 : There's a worn place in the grass just there. It's the size of one dog.
 juni.sad: He's waiting for the cart.
@@ -66,6 +68,7 @@ juni.warm: Pudding. He will be, when I've finished feeding him.
 
 # q_holl0
 [!q_holl0] fen: Don't step on the wardrobe!
+[!q_holl0] > see cart
 [!q_holl0] : There's a cart in the ditch. It's got a wardrobe on it, and four chairs, and what looks like every seed packet in the world. It's only got three wheels.
 [!q_holl0 !home] juni.shock: Hollister! What are you doing out here? Everybody's meant to be indoors!
 [!q_holl0 !home] fen: So was the wheel.
@@ -94,6 +97,7 @@ fen: That's the quietest they've been since Easter. Right. I'm going to set up b
 : *Hollister sells seeds by the orchard gate now. Some of them come from a long way off.*
 
 # q_wheel
+> see wheelslime
 : There's a cartwheel by the pond. Something large and green has got it, and is wearing it like a hat.
 juni.grave: Excuse me. That's somebody's wheel.
 : It wobbles at them. Two bees come out of the spokes.
@@ -113,11 +117,13 @@ juni.grave: You take that side. If we roll it, it'll only get ideas again.
 
 # q_gard0
 > set q_gard0
+> see seedbox
 : It's a tin box. It was under the last spadeful the old man ever dug. You'd never have found it if he hadn't stopped.
 : It's full of paper packets, folded by hand, with the names in pencil. *TURNIP, LATE. BEET, GOOD. MELON. Never got it to take. Try again.*
 juni.soft: He's saved his seed. All of it. Every year. Look, there's a date on each one.
 > wait 500
 ami.look: There's a letter.
+> note
 : It's never been posted. *To my boy, in Slate. You say nothing grows there, and you're too busy to come. I expect that's right. I've put you by some seed, all the same. You only want a crack to start in. Your father, E. Marl.*
 > wait 800
 juni.sad: He never sent it.
@@ -140,6 +146,7 @@ juni.grave: Then we'll make it work. One of each. We'll grow them, and bring the
 > take beet
 > take melon
 > set q_gard
+> see threeveg
 : Juni sets them out along the end of the row, in order, where he could see them if he looked. The melon rolls a bit. She wedges it with a stone.
 juni.warm: There. It took, Mr Marl. It wanted more water than you'd think, and somebody to be cross with it. Ami did that part.
 > wait 700
@@ -156,7 +163,9 @@ ami.look: What'll we do with the letter?
 
 # q_duke0
 > set q_duke0
+> see twohearts
 : It's a playing card, face down on the bank, and it's soaking wet. It's the two of hearts. There are tooth marks in it. They're very small.
+> note
 : Somebody has written across it, with a good deal of trouble, in mud: *DOUBLE OR QUITS.*
 juni.shock: Who plays cards in a *pond?*
 > wait 400
@@ -166,6 +175,7 @@ ami.dry: Didn't you say that your gran won the well off a duke?
 : *Fish in the pond at home. After a couple of ordinary ones, he won't be able to bear it.*
 
 # q_duke1
+> see duke
 : He comes up out of the water like a bank manager getting out of a bath. He's a carp. He's the size of a sheep. He's got a gold ring through his lip, and a moustache, and he's furious.
 : *Unhand me, madam,* says the fish.
 > emote juni !
@@ -187,6 +197,7 @@ juni.sad: No. She died. It's nine years.
 ami.dry: You've got a pack down there?
 : *...I have forty-nine cards, and a beer mat.*
 ami.dry: Deal.
+> see cards
 : He deals with his lips. It takes a very long time. He holds up a fan of soggy cards, and looks at them over the top of his moustache.
 : *If I win I should like to be a duke again. If you win, I stay a carp. Those are the stakes. I warn you, madam, I have been practising.*
 ? Play to win => win
@@ -238,9 +249,11 @@ tam: I'm leaving it alone.
 juni.worry: You're poking it.
 tam: I'm leaving it alone with a *stick*.
 > wait 700
+> see panfire
 : It catches fire. Nobody knows how. It's only an egg.
 > flash #ffb060
 > wait 500
+> see blackpan
 : They look at what's left. Sixty wolves look at what's left. It's black all over, and it's in the shape of the pan, because it *is* the pan.
 tam.look: I'll tell him it's next week.
 > wait 500
@@ -272,6 +285,7 @@ maris.warm: You can get it OUT of things?
 > take violet 2
 > set q_col
 : It takes a whole afternoon, and all the buckets. Merrow washes the brushes. He goes a bit pink round the edges, and says that it's lovely.
+> see painthut
 : By the end of it the door's red, and the shutters are green, and there's a violet stripe that goes right round the hut and across a chicken who was standing in the way.
 corin: What have you done to my house?
 > wait 800
@@ -307,10 +321,12 @@ dorrit: Now listen. She's judged that fair for thirty-six years, and nobody's ev
 # q_rib1
 > take prize 2
 > set q_rib
+> see hidveg
 : One goes behind the shed, in the dark, with a sack over it. One goes under the stairs. Ami carries both of them, because she's the only one who can.
 > fade out 700
 > wait 600
 > fade in 700
+> see twocloths
 : The fair's on the green, with bunting. There's a cloth over each one. Nan takes the cloth off the first, and it's the size of a hen, and the card says *DORRIT*.
 nan: Oh, my. Well, I'm afraid there's no question. First prize.
 : Dorrit has the look of a woman who's never seen that vegetable before in her life. She takes the other cloth off. It's the same size exactly. The card says *NAN*.
@@ -322,6 +338,7 @@ dorrit: No.
 : They both turn round, very slowly, and look at Juni and Ami.
 juni.shy: We ought to go and see to the hens.
 > wait 500
+> see ribbons
 : Nan's laughing so hard that somebody fetches her a chair. Dorrit takes the ribbon off one, and the ribbon off the other, and she ties the two of them together, and puts the whole thing round Nan's neck.
 dorrit: Thirty-six years. You could have just *said*.
 nan: So could you!
@@ -360,6 +377,7 @@ tam: It's any butter. It's just got to have come a long way, for somebody. That'
 
 # q_hes4
 > set q_hes
+> see onionpot
 : They cook it at the Goose, after closing, with the shutters down. Onions, and the same again. Hesper sits on her hands. An hour goes by. It's the longest anybody's ever seen her sit.
 : She puts some in a bowl. She tastes it. She puts the spoon down.
 hesper: No.
@@ -389,6 +407,7 @@ nan: It sent us a letter, dear. We've been *conquered*.
 : *Go and see the King, in Old Row.*
 
 # q_pump1
+> see pumpking
 : He's sitting under the blossom, on a heap of leaves. He's enormous, and orange, and he's made himself a crown out of a fork.
 : *KNEEL,* says King Pumpkin.
 juni: We've come about Dorrit's fork.
@@ -405,6 +424,7 @@ juni.warm: It was a very good heap.
 : *I thought that if I was king, nobody would make me into anything.*
 > wait 500
 ami.look: Nobody's going to make you into anything. You can sit there. It's a nice row. There's an old man at the end who'd like the company.
+> see fork
 : He thinks it over. He takes off the crown, and holds it out, and it's just a fork.
 : *COULD I STILL BE CALLED YOUR MAJESTY?*
 juni.warm: On Sundays.

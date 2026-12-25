@@ -132,10 +132,17 @@ def cellar():
     for q,n in enumerate((10,7,5,4,3,2,2,1,1)): a[q,:n]=0; a[q,W-n:]=0 # soft shoulders
     o=Image.fromarray(a); door=cut(ST+'Doors/32x48px Doors/12 Panel Door A.png',9,0,1,2); door=door.crop(door.getbbox()); o.alpha_composite(door,(71,106-door.height-3)); return o
 P['cellar']=cellar()
-def roots(flip=False,h=93): # a bare tree, upside down, coming out of a crack
-    b=P['bare'].transpose(Image.FLIP_TOP_BOTTOM); b=b.crop((0,b.height-h,b.width,b.height)); b=b.transpose(Image.FLIP_LEFT_RIGHT) if flip else b
-    k=np.array(cut(CR,8,11,1,1)); k[...,3]=np.where(k[...,:3].max(axis=2)<34,255,0); k=Image.fromarray(k); o=Image.new('RGBA',(b.width,h+10)); o.alpha_composite(k,(b.width//2-17,0)); o.alpha_composite(b.crop((0,0,b.width,h)),(0,10)); return o
-P['roots']=roots(); P['roots2']=roots(True,82)
+def blackroot(w=78,f='art_blackroot',top=0): # painted by our own painter on flat pink, then shrunk to the same pixel size as everything else: black, wet, thick as a leg, out of a hole in the wall
+    a=np.array(Image.open(f'D:/_work/Hightale/tools/{f}.png').convert('RGB')).astype(int); r,g,b=a[...,0],a[...,1],a[...,2]; pink=(r-g>60)&(b-g>50); o=np.dstack([a,np.where(pink,0,255)]).astype('uint8'); i=Image.fromarray(o); i=i.crop(i.getbbox())
+    pm=np.array(i).astype(float); pm[...,:3]*=pm[...,3:]/255; s=Image.fromarray(pm.astype('uint8')).resize((w,round(i.height*w/i.width)),Image.BOX); q=np.array(s).astype(float); al=q[...,3:]; q[...,:3]=np.where(al>0,q[...,:3]*255/np.maximum(al,1),0); q[...,3]=np.where(q[...,3]>120,255,0)
+    from scipy.ndimage import label; lb,n=label(q[...,3]>0,np.ones((3,3))); big=np.argmax(np.bincount(lb[lb>0])); q[lb!=big,3]=0 # no crumbs hanging in the air
+    q=np.clip(q,0,255).astype('uint8'); c=Image.fromarray(q[...,:3]).quantize(14,dither=0).convert('RGB'); q[...,:3]=np.array(c)
+    if top: q[:top,:,3]=(q[:top,:,3]*(np.arange(top)/top)[:,None]).astype('uint8') # it comes down out of the dark overhead
+    return Image.fromarray(q)
+P['blackroot']=blackroot()
+def tone(i,lo,hi,flip=False): # the same root in another wood: dark parts lo, wet lights hi; the hole behind it stays black
+    a=np.array(i).astype(float); l=(a[...,:3]@np.array([.3,.59,.11]))/255; k=np.clip((l-.05)/.55,0,1)[...,None]; H=l<.035; n=np.array(lo)*(1-k)+np.array(hi)*k; n[H]=(10,8,14); a[...,:3]=n; o=Image.fromarray(a.astype('uint8')); return o.transpose(Image.FLIP_LEFT_RIGHT) if flip else o
+P['roots']=tone(blackroot(76),(62,42,38),(196,150,112)); P['roots2']=tone(blackroot(64),(56,38,40),(180,132,104),True); P['archroot']=blackroot(100,'art_archroot'); P['hangroot']=tone(blackroot(58,'art_hangroot',34),(52,38,40),(170,130,106)); P['newroot']=tone(blackroot(70),(150,84,66),(255,226,196)); P['sign']=blackroot(54,'art_sign'); P['plate']=blackroot(46,'art_plate')
 add('stairs',cut(ST+'Stairs/Wood Interior Stairs A.png',1,8,1,3)); add('hatch',cut(CR,14,9,1,1)); add('planks',cut(S+'Lumber.png',0,2,4,1))
 _b=cut(F+'Crate.png',2,2,1,1); _b=_b.crop(_b.getbbox()); _o=Image.new('RGBA',(_b.width,_b.height+15)); _o.alpha_composite(_b,(0,15)); _o.alpha_composite(_b,(0,0)); P['hive']=_o
 _r=cut(ST+'Roofing/Gable Shingle Roof A.png',17,14,2,1); _r=_r.crop(_r.getbbox()); _pl=im(F+'Table, Rough Wood.png').crop((0,20,86,60)); _bb=_pl.getbbox(); _pl=_pl.crop((_bb[0]+2,_bb[1]+1,_bb[0]+66,_bb[1]+23)); _s=cut(F+'Trough.png',2,6,2,.62); _s=_s.crop(_s.getbbox())

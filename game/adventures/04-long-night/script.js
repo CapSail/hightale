@@ -8,6 +8,7 @@ export default String.raw`
 tam: It didn't come up.
 ami.grave: No.
 tam: We howled anyway. It felt stupid. It's like knocking at a house when you can see they're out.
+> see sadwolves
 : All round the fire the wolves are lying with their chins on the ground. The biggest one looks at Ami, and looks at the sky, and sighs through his nose.
 juni.worry: How long has it been dark?
 tam: Nineteen hours. The one before was sixteen. It's the moon that pulls the night along behind it, you see. With nothing to pull it, it just sits there.
@@ -38,6 +39,7 @@ ami.grave: Then we'll go and knock.
 [!n_road] juni.worry: Say something anyway.
 
 # n_toodark
+> see soliddark
 : Beyond this the dark is solid. You could lean on it. It leans back.
 [!n_l1] ami.grave: Not without a light. Let's find that lamp.
 [n_l1 !n_l2] ami.look: Not without a light. There must be more lamps than one.
@@ -51,6 +53,7 @@ ami.grave: Then we'll go and knock.
 > move ami 13 47
 > face juni ami
 > face ami juni
+> see deadlamp
 : A lamp on a post, as old as the hill. There's no oil in it and no wick. There's a brass plate. *FOR TRAVELLERS. BURNS ON ANYTHING TRUE.*
 ami.dry: That's not how lamps work.
 juni.laugh: Two and two is four!
@@ -69,6 +72,7 @@ juni.sad: And I can't tell what you think about that. You've just got a face on,
 > set n_l1
 > flash #ffe6a8
 > sound chest 0.5
+> see litlamp
 : The lamp comes on all at once, tall and gold, and the dark gets off the path.
 > wait 500
 ami.worry: What face have I got on?
@@ -80,6 +84,7 @@ ami.soft: That one's not on my face.
 
 # n_wolves0
 > look 24 36
+> see lostwolf
 : There's something on the path, going round and round. It's a wolf. It isn't one of Tam's. It looks up, and opens its mouth, and there's nothing there to sing to.
 ami.worry: Oh, you poor thing. Come here. No. No, don't...
 > fight n_wolves
@@ -132,16 +137,19 @@ ami.shy: So it'll come out ordinary. It never comes out ordinary. The sheep have
 [n_gate] juni.warm: That gate used to squeak.
 [!n_gate] juni.laugh: So *that's* what's wrong with the sheep.
 > wait 500
+> see foldhut
 : Now there's light enough to see a hut, with a turf roof, and sheep all round it like spilled milk. It's got a door. It's got a chimney. They've been climbing for eleven hours.
 > goal fell 35 29 Rest at the shepherd's fold
 
 # n_fold
 > set n_slept
 > fade out 700 candle
+> note
 : The shepherd has gone down to the village to find out what day it is. She's left a note. *Help yourselves. Mind the lamb.*
 : There's a stove, and a shelf, and one bed.
 juni: There's one bed.
 ami.warm: There's always one bed. I think they're following us.
+> see lambbed
 : There's a lamb in it. They come to an arrangement with the lamb.
 > card junicup
 > fade in 900
@@ -199,6 +207,7 @@ juni.warm: No, I don't think so.
 > move ami 16 20
 > face juni ami
 > face ami juni
+> see observatory
 : The last one. Past it there's a round roof against the sky, with a slot in it, and moonlight coming out of the slot in one straight line, like light under a door.
 juni: Together?
 ami.look: What's true for both of us?
@@ -219,6 +228,7 @@ ami.soft: No. It's you. I'm afraid it's just you.
 > flash #fff0c8
 > shake 0.4
 > sound chest 0.6
+> see threelamps
 : All three lamps go up together, all the way down the hill, and the dark falls back on both sides like a curtain.
 > burst juni gold
 > burst ami gold
@@ -230,6 +240,7 @@ juni.warm: You could've said that in the spring.
 
 # n_brass0
 > look 13 16
+> see clocks
 : A big round room, full of clocks. Every one has been stopped, by hand. Something under the desk hasn't been told. It ticks, and gets up.
 > fight n_brass
 > set n_brassed
@@ -238,6 +249,7 @@ ottoline: Mind the carpet!
 > goal watch 13 9 Speak to the woman at the far end
 
 # n_shut
+> see littledoor
 : A little door. Moonlight comes out all round the edges. The old woman has moved in front of it, without seeming to.
 
 # n_otto
@@ -260,6 +272,7 @@ ami.look: What?
 ottoline: They said I'd grow out of it.
 : She takes hold of a brass wheel, taller than she is, and leans on it.
 ottoline: I'm sorry. I really am. You seem very nice.
+> see telescope
 : Overhead, the great telescope swings round, and looks down.
 > shake 0.6
 > hide ottoline
@@ -267,16 +280,21 @@ ottoline: I'm sorry. I really am. You seem very nice.
 > show ottoline
 > set n_lens
 > flash #dfe6ff
+> see crackedlens
 : The lens cracks from side to side. In the quiet afterwards, somebody coughs. It isn't any of them. It's behind the little door.
 > wait 600
 ottoline: Don't. Please. You'll wake her.
 > goal dome 10 13 Go through the little door, under the dome
 
 # n_log
+> note
 : *Night 1. Dr Pym says she will go with the moon. "When it sets," he says. He thinks that is a gentle way to put it.*
+> note
 : *Night 8. It will be full, and then it will set. Went to a market.*
+> note
 : *Night 9. She breathes. It does not set. I have moved the chair closer.*
 [!n_logged] > set n_logged
+[!n_logged] > see marks
 [!n_logged] : After that there aren't any words, just a little mark for every breath. There are pages and pages of them.
 
 # n_dome
@@ -287,6 +305,7 @@ ottoline: Don't. Please. You'll wake her.
 > look 11 10
 > face juni up
 > face ami up
+> see moonbath
 : There's a bed under the open roof. There's a tin bath next to it, with a sheet over it, and the sheet is shining.
 : In the bed there's an old, old woman, with her hair brushed. She's asleep. She's been asleep for eleven nights. Somebody's put a fresh flower on each side.
 ottoline: This is Bess. She's my wife. She's ninety-one.
@@ -360,6 +379,7 @@ bess: I thought, I'll have that one. She's a fool about the moon. She'll never n
 > spawn ottoline 16 15 up
 > look 13 12
 > fade in 1600
+> see moonrise
 : It goes up like something let go of under water. All down the hill, sixty wolves say the same word at once.
 > wait 1200
 : They've carried Bess out in her blankets. She's in the good chair, with her head on Ottoline's shoulder.
@@ -379,6 +399,7 @@ bess: That's ages.
 ami.soft: Juni. Look at the thread.
 : It's coming back. It's like blood into a foot that's gone to sleep. There's the hum. And there's the other thing, under the hum, enormous, the same as it was in the dark. They both get it at once, and they both have to hold on to something, and what there is to hold on to is each other.
 > wait 900
+> see undone
 : Then, very gently, like a bow on a parcel, the thread comes undone.
 > twine off
 > sound faerie 0.4
@@ -413,6 +434,7 @@ ami.warm: Yes.
 ami.soft: Do you want it back?
 juni.soft: Do you?
 ami.shy: I miss the humming.
+> see redbow
 : So they tie it again. It takes two hands, one of each. Ami does a knot that would hold a horse. Juni undoes it, and does a bow.
 juni.soft: So that you can.
 ami.warm: I know I can. That's why I won't.
@@ -427,6 +449,7 @@ ami.warm: I know I can. That's why I won't.
 > wait 700
 : At ten to seven the moon goes down behind the sea, on time, as it always has. Bess goes with it. She'd just said something, and Ottoline was laughing.
 > wait 1600
+> see sunrise
 : And at seven, because that's what comes after, the sun comes up.
 > wait 900
 > fade out 1400
@@ -443,6 +466,7 @@ ami.warm: I know I can. That's why I won't.
 : They stay a week on the fell. There's a good deal of washing-up, and a great many casseroles. Ottoline comes down as far as the gate with them.
 : *I shall see her tonight,* she says. *About nine. A little to the left of where she was.* She's got her father's trousers on.
 > wait 900
+> see onemark
 : Home. Ami gets the charcoal, and looks for the place on the wall.
 ami: I need to start a new row.
 juni.warm: You've got the whole wall.
@@ -487,16 +511,19 @@ ottoline: It's up at nine tonight. You're welcome to come and look. I've got a n
 > heal
 
 # n_chest1
+> see sheptin
 : A shepherd's tin. String, a whistle, and some money wrapped in a sock.
 > coins 110
 > give tonic 2
 > set n_chest1
 # n_chest2
+> note
 : *For whoever's up here in the dark.* It's a flask, and it's still warm. That seems unlikely, but they're not going to argue.
 > give cider 3
 > give honeycake 1
 > set n_chest2
 # n_seed
+> see heartseed
 : One blue flower, wide open, waiting for a moon. Juni tells it to be patient. It drops something into her palm.
 > heartseed
 > set n_seed
@@ -539,6 +566,7 @@ juni.warm: I *offered* you a proper knot.
 > set ev_egg tired
 > place juni 6 8 right
 > place ami 8 8 left
+> see egg
 : They've put it in the log basket, by the fire, with a hot brick. The hen has come too. She's made it clear that she's in charge.
 juni: What do you think it is?
 ami.dry: Big.

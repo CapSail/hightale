@@ -59,6 +59,22 @@ def tall(f):
     for y in LEGS:
         n=o.copy(); n[0:y]=o[1:y+1]; o=n
     return o
+def thighs(f):
+    """Seen from the front or back her thighs touch: the see-through slot between the legs is filled down to the knee, with one seam line. (Cap, Dec 25: no thigh gap.)"""
+    o=f.copy(); moss=[H(z) for z in MOSS]; hole={}
+    for y in range(38,63):
+        x=np.where(f[y,:,3]>0)[0]
+        for l,r in zip(x[:-1],x[1:]):
+            if 1<r-l<=6 and 27<=l and r<=37 and tuple(f[y,l,:3]) in moss and tuple(f[y,r,:3]) in moss: hole[y]=(l,r)
+    if not hole: return f
+    top,end=min(hole),max(hole); knee=top+round((end-top+1)*.62)
+    for y,(l,r) in hole.items():
+        if y>=knee: continue
+        m=(l+r)//2
+        for x in range(l-1,r+2):
+            if x in(l-1,r+1) and tuple(f[y,x,:3])!=moss[0]: continue
+            o[y,x]=(*moss[1 if x==m else 2],255)
+    return o
 MISS=[]
 def bake(who):
     w=W[who]; meta={}; strips=[]; y=0
@@ -110,7 +126,7 @@ def bake(who):
                             for i in(0,1):
                                 for j in(0,1):
                                     if tuple(f[py+j,px+i,:3]) in [H(z) for z in MOSS]: dot(px+i,py+j,k)
-                out[s]=tall(f) if who=='juni' and a not in('hurt','sit') else f
+                f=tall(f) if who=='juni' and a not in('hurt','sit') else f; out[s]=thighs(f) if who=='juni' and nr==4 and r in(0,2) else f
         meta[a]=[y,nc,nr]; y+=nr*64; strips.append(out)
     wd=max(s.shape[1] for s in strips); img=np.zeros((y,wd,4),np.uint8); q=0
     for s in strips: img[q:q+s.shape[0],:s.shape[1]]=s; q+=s.shape[0]

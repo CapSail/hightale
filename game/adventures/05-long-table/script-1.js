@@ -1,9 +1,11 @@
 export default String.raw`
 # board_shut
+[!slept] > note
 [!slept] : A noticeboard. *Lost, one hat. Found, one hat, not that one.* Pella's calling from the stall, and it's nearly dark.
 [!slept] > end
 [m_pella !m_done] : There are cards on it for everybody in Sill. There used to be some for the two of them. Somebody's taken them down, and left the pins.
 [m_pella !m_done] > end
+> note
 : It's too dark to read. Somebody has pinned up one new card, very large. *IS IT JUST ME.*
 
 # board0
@@ -20,6 +22,7 @@ juni.warm: They pay you, and then they tell you about their knees.
 juni.shock: Oops.
 ami: There's one at the bottom. It's gone brown.
 : It's the first card anybody ever pinned there. The writing is big and round, and it slopes uphill, like somebody running.
+> note
 : *SUPPER. EVERYBODY. BRING A CHAIR.*
 > wait 600
 juni.look: There's a name.
@@ -61,8 +64,10 @@ nan: Oh, you never know, dear. That's why you bring one.
 > place juni 24 28 down
 > place ami 27 28 down
 > goal none
+> see ivytable
 : It was under the ivy behind the cellar, in three pieces, and Juni had been stacking pots on it for nine years.
 juni.shock: I thought it was a wall.
+> see carved
 : They wash it. It's oak. All the way along there are rings from cups, and in one place somebody's cut *L + W*, and somebody else has cut underneath, *STOP CUTTING THE TABLE*.
 ami.warm: That'll be Wick.
 > move juni 23 28
@@ -111,10 +116,12 @@ juni.soft: It's filling up.
 : Fifteen chairs, and no two the same. A wolf is asleep under the far end.
 
 # mill_later
+> note
 : A cart track, going down to some water. There's a board by it that says *MILL*, and under that, in chalk, *Stopped. Sorry.*
 # mill_shut
 : The door's stuck. Something on the other side of it is laughing, in a very high voice.
 # mill_chest
+> note
 : A tin box, with *Flour money, do not tell Dad* on the lid.
 > coins 60
 > give flour 2
@@ -152,6 +159,7 @@ pella: ...No! I'll hold the door!
 
 # t_mice0
 > look 8 6
+> see flourmice
 : Flour on everything, like snow indoors. And sitting in the flour, in rows, washing their faces, mice.
 juni.warm: Oh, they're tiny. Hello. We've just come to...
 : Two hundred faces turn round.
@@ -168,6 +176,7 @@ ami.dry: She says you've been claimed.
 > place juni 7 8 up
 > place ami 9 8 up
 chaff: Get out.
+> see nestrat
 : She's as big as a sheepdog, and as old as the door. She has got herself into the works of the mill, right in under the wheel, and pulled half a ton of straw in after her.
 ami.grave: She's jammed the gear. We'll have to smoke her out.
 juni: Or we could ask her what she wants!
@@ -195,6 +204,7 @@ chaff: Not one step nearer!
 > wait 700
 juni.soft: Oh. How many?
 chaff: ...Eleven.
+> see babyrats
 : Eleven, bald as thumbs, and the whole nest packed in round the axle, because that's the warmest place in the building.
 ami.look: You stopped the wheel.
 chaff: I put my back against it. Since April.
@@ -204,9 +214,11 @@ juni.soft: It's warm by our stove.
 ami.look: She won't leave. I wouldn't. But the flour store's dry, and it's behind the chimney. It's six feet away. I could carry them.
 > wait 500
 ami.soft: I'd carry them very carefully. You could keep hold of my sleeve.
+> see foxrat
 : A fox carries things in its mouth. It takes eleven trips. Mother Chaff walks next to her every time, holding on to one ear.
 > flash #fff3d6
 > sound rumble 0.5
+> see millwheel
 : And the wheel says something long and rusty, and thinks about it, and goes round.
 pella: It's going! I can hear it going! What did you DO?
 juni.warm: You've got a tenant. The rent's one sack a month, and she'll keep the weevils out.
@@ -257,6 +269,7 @@ hesper: Take your time. I've been here nineteen years.
 
 # t_hes1
 > set t_hes
+[serve_good] > see jar
 [serve_good] : The last one goes home singing. There's money in the jar, and nothing's on fire.
 [!serve_good] : Nobody got what they asked for. By nine o'clock they were all swapping plates, and by ten it was the best night the Goose has had since the cheese fair.
 hesper: Hm.
@@ -292,6 +305,7 @@ hesper: You want another go at it? I'll be in my chair.
 
 # t_ink0
 > set t_ink0
+> see mushdoor
 : It's a small red door, in a large red mushroom. Juni knocks with one finger.
 : A very small voice says, *No, thank you.*
 juni.shock: I haven't asked you anything!
@@ -316,6 +330,7 @@ ami.soft: Let me.
 : Ami sits down on the step, with her back to the door, so as not to be looking at it.
 ami.soft: You don't have to come. There's a supper, that's all. If you came, you could stand at the end, by the hedge. You could go home in the middle and nobody would make a fuss. I always want to know that, when people ask me places.
 > wait 900
+> see mushajar
 : Click. Click. The door opens, about as wide as a letterbox.
 > spawn inkcap 12 34 down
 inkcap: Is there a hedge?
@@ -346,6 +361,7 @@ inkcap: If somebody could just get them to sit down.
 > look 14 14
 > place juni 13 11 down
 > place ami 15 11 down
+> see ringdance
 : Two very large toadstools are going round and round in the middle of a ring. They've got hold of each other. They look dreadful.
 aunt1: And *one*, and two, and... good evening, dears... three!
 aunt2: We'd stop! We'd love to stop! It never gets to the end!
@@ -406,6 +422,7 @@ aunt1: We're just sitting, dear. It's marvellous. You should try it.
 aunt2: She's humming, you know. She's humming it. Agaric, stop it.
 
 # hs11
+> see heartseed
 : A blue flower, just outside the ring. It has been keeping time.
 > heartseed
 > set hs11

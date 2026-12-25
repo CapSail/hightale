@@ -10,6 +10,7 @@ ami.dry: I had a radish.
 
 # cow1
 > set cow1
+> see cow
 : Duchess looks them over. She's been told there would be staff.
 juni.warm: Hello, your ladyship.
 ami.dry: She says the grass is adequate.
@@ -19,6 +20,7 @@ ami.warm: She likes *you*. She says I walk like somebody who's about to be somew
 ami.soft: I've told her I've stopped.
 
 # sit_bench
+> see petals
 : Beatrice drops a petal on each of them, and one on the bench, in case.
 [ev_bench] juni.warm: It still says it. I checked.
 [!ev_bench !tired calm] > then ev_bench
@@ -32,6 +34,7 @@ juni.look: I've been wanting a bench here since I was six. I used to sit in the 
 ami.soft: You named a tree after her.
 juni.shy: I named *three*.
 > wait 500
+> see benchcut
 : Ami turns the knife over in her pocket. She doesn't take it out. Then she does take it out, and leans over, and cuts something in the arm of the bench, very small, with her shoulder in the way.
 juni: What does it say?
 ami.shy: It doesn't say anything.
@@ -47,6 +50,7 @@ juni.warm: So, the lamps. For the post.
 ami.dry: Yes.
 juni.warm: He comes at noon.
 ami.shy: It might be a dark noon.
+> see lanelamps
 : They're down the lane, four of them, burning away at nobody. You can see them from the hill. You can see them from a good long way up the hill, in fact. Juni went up and looked.
 juni.soft: You used to find your way by stars. You told me. You said, they're good, because they don't mind if you're coming or not.
 ami.look: They are good.
@@ -57,6 +61,7 @@ ami.soft: I just thought I'd like some that did mind.
 > set ev_pond tired
 > place juni 6 8 right
 > place ami 8 8 left
+> see frogs
 : They were only going to fish until dark. But then there were the frogs. And then it was warm, and nobody was about, and the pond's just about as deep as Juni.
 juni.shy: I'm only putting my feet in.
 ami.dry: You've taken off your boots.
@@ -83,6 +88,7 @@ ami.warm: Let them learn something.
 > set ev_mirror tired
 > place juni 8 6 up
 > place ami 10 6 up
+> see mirror
 : It's as tall as the door. It's the first time either of them has ever seen the two of them.
 juni.shock: Oh! Look how short I am next to you!
 : Ami doesn't say anything. She's never owned a mirror. She knows her own face from ponds, and it's always been moving.
@@ -115,6 +121,7 @@ juni.warm: Every time. Why d'you think I leave the candle lit?
 > set ev_clock tired
 > place juni 6 8 right
 > place ami 8 8 left
+> see clock
 : It's ticking. Neither of them can get used to it. It stopped the night Juni's gran died, at twenty past four, and Juni's never liked to touch it.
 juni.look: I thought it'd be sad.
 ami.worry: Is it?
@@ -133,21 +140,25 @@ juni.soft: Oh, well done.
 juni.worry: Well?
 ami.soft: It's hot. It's got bits in it. Somebody cut up the bits.
 juni.warm: That's how it gets to be soup.
+> see soup
 : Up in the hills you eat things in the order you find them. Ami has a third bowl, in case she's got it wrong.
 
 # ck_eggs
+> see hoteggs
 : The peppers are the hot sort. Juni has always been able to eat them. Ami, it turns out, hasn't.
 ami.grave: I'm fine.
 juni.laugh: Your ears have gone red.
 ami.dry: They're *your* ears. I'm only wearing them.
 
 # ck_slaw
+> see slaw
 : It's so sharp that they both shut one eye. It's the same eye.
 juni.shock: That's horrible.
 ami.dry: Is there any more?
 
 # ck_pie
 juni.warm: My gran used to say you could tell if somebody was going to stay by whether they ate the crust.
+> see crust
 : Ami has eaten the middle. She looks at the crust for quite a long time. It's only a crust.
 : She eats the crust.
 
@@ -159,6 +170,7 @@ ami.dry: I've been using my teeth.
 juni.shock: ...For the whole pot?
 
 # ck_tart
+> see tart
 : One tart, and two forks. The second fork has never been used. It's out for the look of the thing.
 
 # ck_stew
@@ -167,6 +179,7 @@ ami.dry: Has it got a button in it?
 juni.shy: It *might* have a button in it.
 
 # ck_bread
+> see loaf
 : The first loaf comes out of the oven, and the smell goes through the house like good news.
 juni.worry: You've got to let it cool. It'll be better if you let it cool. Ami. It'll give you a stomach ache.
 : It gives them both a stomach ache. It's worth it.
@@ -174,6 +187,7 @@ juni.worry: You've got to let it cool. It'll be better if you let it cool. Ami. 
 # ck_pancakes
 > place juni 9 7 up
 > place ami 10 7 up
+> see pancakes
 : You can't really eat pancakes in bed. There's nowhere to put anything. There's honey on the pillow, and the jug's gone over, and somebody's got a strawberry down her front.
 juni: I'll get a cloth.
 ami.warm: Don't get a cloth.
@@ -183,6 +197,7 @@ ami.warm: Don't get a cloth.
 # ck_chips
 > place juni 6 10 down
 > place ami 7 10 down
+> see chips
 : They were going to save some. They take the paper out on the back step, just to see if they're done.
 juni.shock: Hot! Hot, hot, hot...
 ami.dry: Then put it down.
@@ -196,20 +211,24 @@ juni.warm: ...Well, that's just sensible.
 
 # ck_notmush
 juni.warm: Leeks, milk, a bit of butter. No friends of anybody.
+> see redhat
 : Through the window, down by the gate, a small red hat goes by. It slows down. It sniffs. It goes on again, looking relieved.
 
 # ck_hotpot
+> see hotpot
 : You never wash the pot. Hanne's quite clear about that. There's a bit of every supper in it that she ever made.
 ami.soft: It tastes like being eleven.
 > wait 500
 : She doesn't go on. But she's got her foot on top of Juni's, under the table, and she leaves it there until it goes numb.
 
 # ck_fishpie
+> see fishpie
 : Juni's done the pastry with a little fish on the top. It's got eyelashes.
 ami.worry: I can't eat it now. It's looking at me.
 : She turns it round. Now it's looking at Juni.
 
 # ck_lobster
+> see lobster
 : Dorrit's lent them two bibs. They've got ducks on.
 juni.worry: How do you get in?
 ami.dry: You hit it.
@@ -218,6 +237,7 @@ ami.dry: You hit it.
 
 # tl_bud
 : Hesper puts another log on, and drops her voice.
+> see blight
 hesper: The way *I* heard it, it was as big as a church. It had teeth in its leaves. It had eaten a horse, and it was wearing the hat.
 juni.dry: It was about so high.
 hesper: Who's telling this?

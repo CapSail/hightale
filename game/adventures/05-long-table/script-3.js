@@ -18,6 +18,7 @@ ami.grave: That's everybody.
 > wait 700
 juni.shock: Oh.
 > wait 500
+> see supper
 : It's full. All eleven yards of it. There are lamps in the pear trees, and somebody's got a fiddle, and everybody's talking at once, with their mouths full of Pella's bread.
 ami.shock: They *came*.
 juni.soft: You're squeezing my hand.
@@ -45,6 +46,7 @@ hesper: Nobody's asked me for anything in forty minutes. I keep getting up. And 
 hanne: That's my net they've got the lamps hung on. I said they could. That stargazer they've put next to me says the soup's wrong. She's right. I like her.
 # sp_ottoline
 ottoline: The woman on my left has said four words to me, and all of them were *no*. I'm having a perfectly nice time.
+> see whitemouse
 : There's a white mouse asleep in her cuff.
 # sp_osk
 osk: I've been sat down an hour. I keep thinking it's dark somewhere. And then I look up, and there's that.
@@ -69,6 +71,7 @@ inkcap: I've been here an hour and ten minutes. I'd planned on four.
 aunt1: We're not dancing, dear. We're only swaying.
 aunt2: It starts with swaying, Agaric!
 # sp_merrow
+> see bucket
 : The bucket's in the good spot, by the fire. There's a paper of chips balanced on the rim. A small wave comes up, and takes one, and goes back down.
 > wait 400
 : Next to it the Registrar is sitting very straight on a folding chair. He's got a form on his knee. It says *Reason for attending*, and he's been looking at it since six o'clock.
@@ -103,6 +106,7 @@ dorrit: You're making a speech.
 nan: I'm not making a speech!
 > wait 500
 : They take the sheets off.
+> see twochairs
 : They're only kitchen chairs. One's been painted yellow, badly, by somebody in a hurry. The other's plain, and it's very well made, and it's been mended at the back with one neat peg.
 > wait 900
 juni.sad: Those are Linnet's. That's Linnet's and Wick's.
@@ -217,6 +221,7 @@ juni.laugh: You *found* this one.
 > place ami 16.6 17.1 down
 > lift ami 13
 > anim ami sit 6
+> see onechip
 : They're sitting on the end of the table, with their feet on Linnet's chair and Wick's. There's one chip left in the paper.
 juni: You have it.
 ami: You have it.
@@ -236,6 +241,7 @@ juni.soft: No.
 : The card's on the table, under a cup. Juni finds a pencil behind her ear. She thinks for a bit. She writes something under Linnet's chicken.
 ami: What have you put?
 > wait 500
+> note
 : *EVERY YEAR.*
 ami.laugh: You've drawn a chicken.
 juni.cross: That's a wolf!
@@ -256,6 +262,7 @@ ami.warm: You'd better put out the lamp, then.
 > coins 200
 > xp 200
 > fade out 1400
+> note
 : In the morning there's a new line cut in the wood, under all the others. *STOP IT, YOU TWO.* It's Dorrit's writing. Nobody can work out when.
 > goto orchard 25 33 up dark
 > fade in 1200

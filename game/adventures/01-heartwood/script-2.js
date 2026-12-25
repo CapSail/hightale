@@ -78,6 +78,7 @@ juni.shy: I grew that.
 > set warmpear
 
 # or_sign
+> note
 : *Old Row. Twelve orchards, planted by hand.* Somebody has scratched underneath, *Sorry.*
 
 # or_later
@@ -85,6 +86,7 @@ juni.look: That's the way to Old Row. Gran wouldn't walk past it. Not today.
 > move juni 6 34
 
 # mr_chest
+> see lunchbox
 : Under the lid there are dried flowers, and under the flowers, sensibly, lunch.
 > give honeycake 1
 > give s_strawberry 2
@@ -119,18 +121,23 @@ pella: Nobody's ever stayed for the end.
 > set pella0
 
 # pella_out
+[fair] > note
 [fair] : The stall's shut up, with a cloth over it. There's a card. *Gone to look at a fiddler! Back after! Pella!*
+[!fair] > note
 [!fair] : The stall's shut up, with a cloth over it. There's a card. *At the old mill! Come quick! Not you! Well, all right, you! Pella!*
 
 # hesper_out
+> note
 : Nobody behind the bar. There's a card propped on the pump. *Gone to the Market. Help yourselves. I'll know.*
 
 # nan_out
+> see twocups
 : Two chairs, pushed back. Two cups, both still warm. Two pairs of slippers by the door, where there ought to be boots.
 
 # pella
 [pellaquest gotletters !lettersdone] juni.warm: Three letters, one stall-holder. They'd slid down behind old Margaret, at home.
 [pellaquest gotletters !lettersdone] pella: Bill. Bill. And... oh.
+[pellaquest gotletters !lettersdone] > see envelopes
 [pellaquest gotletters !lettersdone] : Pella smells the third envelope before opening it. It smells of soap. Pella goes a remarkable colour.
 [pellaquest gotletters !lettersdone] pella: It's from Annis, who makes the soap. I asked her to walk out with me. In *April!* And she says... she says yes.
 [pellaquest gotletters !lettersdone] ami.warm: Then what are you doing talking to us?
@@ -159,7 +166,9 @@ juni.shock: That's the same as mine! That's exactly the same as mine. Gran won i
 ami.dry: Then who won this one?
 
 # s_shut
+[!freed] > note
 [!freed] : Nobody in. A note says *Gone to my sister's until the pears stop crying.*
+[freed] > note
 [freed] : Nobody comes. There's a new note. *Back. The pears have stopped. Having a lie down.*
 
 # s_mush
@@ -262,6 +271,7 @@ dorrit: She only takes callers after dark. But not tonight. Sit down. You're asl
 > move ami 9 7
 > face juni up
 > face ami up
+> see onebed
 : It is a perfectly good bed. There is one of it.
 juni: I'll take the floor.
 ami.dry: Then I'll feel the floor.
@@ -343,6 +353,7 @@ ami.cross: *You* were cold.
 juni.warm: I've never been warmer in my life.
 > sound blunt 0.4
 hesper: It's gone eight! There's eggs! And you'll want this, for the Mere. She likes a light. She likes to see what she's getting.
+> see onefork
 : Hesper's lantern is on the mat outside. So are two plates and one fork.
 > give honeycake 1
 > give tonic 2
@@ -369,6 +380,7 @@ ami.dry: I know. I can feel your ears.
 > goal mere 27 29 Cross the causeway in the middle of the Moonmere
 
 # mp_chest
+> see receipt
 : A box somebody hid from the Lady. It didn't work. She has left a receipt.
 > give cider 1
 > give s_pumpkin 2
@@ -376,10 +388,12 @@ ami.dry: I know. I can feel your ears.
 > set mp_chest
 
 # mp_stone
+> note
 : *Here lies Tobias Fenn, who said it was only ankle deep.*
 
 # cold
 > look 27 26
+> see causeway
 : The causeway is under water for the last twenty yards. Black water, and very still, with the whole sky lying in it.
 ami.dry: It's not deep. It's just cold.
 juni.worry: How cold?
@@ -411,6 +425,7 @@ ami.cross: It's worse because there are *two of us!*
 
 # sorrow
 > look 27 26
+> see onwater
 : There are people standing on the water. They are made of the sort of light that gets in round a door.
 juni.worry: Who are they?
 ami.look: Not who. What. It's things people never said. They drop them in here so as not to carry them home.
@@ -452,6 +467,7 @@ ami.worry: She said it with a lot of legs.
 > face ami up
 > look 13 9
 queen: Mind the hats.
+> see thousand
 : There are a thousand things in here, in rows. Hats. Keys. A cradle. One dancing shoe. Every one of them has been dusted.
 queen: Two callers on one thread. How economical. What have you come to let go of?
 juni.grave: Nothing. We'd like something back. It's a ring. Silver. Somebody threw it in here forty years ago. Her name's Wick.
@@ -462,6 +478,7 @@ queen: You're the one who leaves things. I have a whole shelf of you.
 juni.grave: What do you want for it?
 queen: Oh, I'm not unkind. I'll give it to you. And I'll do you a kindness besides.
 > wait 300
+> see legthread
 : One long leg comes down between them, very gently. The thread lies across it, gold and silver, humming.
 queen: I could cut this. Here. Now. It wouldn't hurt a bit. You'd feel nothing but yourselves, ever again. Shall I?
 : It is what they came here wanting. All either of them has to say is *yes*.
@@ -488,6 +505,7 @@ juni.warm: People like a museum.
 > sound chest 0.5
 > give ring 1
 > set ring
+> see ring
 : Plain silver. It is worn thin on one side, where a thumb used to turn it.
 queen: Tell her I kept it polished.
 > goal mere 14 37 Get dry. There's a fire on the west shore
@@ -509,6 +527,7 @@ juni.shy: We're soaked. We have to get out of these. I'm not being forward, I'm 
 ami.dry: There's one blanket.
 juni.dry: Of course there's one blanket.
 > fade out 900 moonlit
+> see drying
 : So the clothes hang steaming on a branch. And there is one blanket, and two druids inside it, back to back, with their knees up, not looking.
 : Along the whole length of her spine Juni has somebody else's spine. It is very warm. It goes on for ages.
 ami.shy: Don't turn round.

@@ -1,0 +1,217 @@
+04-long-night|All round the fire the wolves are lying|sadwolves|looking down from above at a ring of grey wolves lying with their chins on the dark grass all round one small campfire, everything beyond the firelight pitch black
+04-long-night|Beyond this the dark is solid|soliddark|a hill path ending at a solid wall of black darkness like a curtain, a few blades of grass lit in front
+04-long-night|A lamp on a post, as old as the hill|deadlamp|one cold rusty iron lamp on top of one old wooden post in the middle of the picture, its glass panes dark and empty, dark grass at its foot, pitch black night behind it
+04-long-night|The lamp comes on all at once|litlamp|a very old iron lamp on a post on a hill burning tall and gold, darkness pulled back from the path
+04-long-night|There's something on the path, going round|lostwolf|a lone thin grey wolf on a pitch dark hill path looking up at an empty black sky
+04-long-night|Now there's light enough to see a hut|foldhut|a small stone shepherd's hut with a turf roof and a chimney on a dark hill, white sheep all round it, one gold lamp
+04-long-night|She's left a note|note|
+04-long-night|There's a lamb in it|lambbed|a small white lamb lying in the middle of the only bed in a shepherd's hut, looking very settled, little stove
+04-long-night|The last one. Past it there's a round roof|observatory|a round observatory dome on a dark hilltop with a slot in its roof and one straight beam of moonlight coming out
+04-long-night|All three lamps go up together|threelamps|three gold lamps on posts burning all the way down a long dark hill path
+04-long-night|A big round room, full of clocks|clocks|a round room whose walls are covered in old clocks all stopped, a brass telescope, dim blue light
+04-long-night|A little door. Moonlight comes out|littledoor|a small wooden door in a stone wall with brilliant white moonlight shining out all round its edges
+04-long-night|the great telescope swings round|telescope|a gigantic brass telescope swung round to point its great glass lens straight at us like an eye
+04-long-night|The lens cracks from side|crackedlens|a great round brass-rimmed telescope lens with one crack across it from side to side
+04-long-night|Night 1. Dr Pym|note|
+04-long-night|Night 8. It will be full|note|
+04-long-night|Night 9. She breathes|note|
+04-long-night|just a little mark for every breath|marks|an old open notebook whose pages are covered in rows and rows of tiny ink tally marks
+04-long-night|There's a tin bath next to it|moonbath|a tin bath under a white sheet at the bedside, the full moon itself lying in the water in it and shining through the sheet
+04-long-night|the thread comes undone|undone|a thin red thread lying in loose curls on night grass, a faint last glow of gold and silver on it
+04-long-night|It goes up like something let go|moonrise|the enormous full moon rushing up into the night sky over a hilltop observatory, wolves on the hill howling
+04-long-night|the sun comes up|=sunrise|
+04-long-night|looks for the place on the wall|=onemark|
+04-long-night|So they tie it again|redbow|a thin red thread tied in a neat small bow, glowing gold and silver, on night grass
+04-long-night|A shepherd's tin|sheptin|an open tin with a coil of string, a whistle and coins wrapped in a sock
+04-long-night|For whoever's up here|note|
+04-long-night|One blue flower, wide open|=heartseed|
+04-long-night|They've put it in the log basket|egg|one big speckled egg in a log basket on a blanket by a cottage hearth with a brown hen sitting guard beside it
+05-long-table/script-1|A noticeboard. *Lost|note|
+05-long-table/script-1|IS IT JUST ME|note|
+05-long-table/script-1|SUPPER. EVERYBODY. BRING A CHAIR|note|
+05-long-table/script-1|It was under the ivy behind|ivytable|a very long old oak table top in three dusty pieces leaning under ivy against a cellar wall with flower pots stacked on it
+05-long-table/script-1|All the way along there are rings from cups|carved|the scrubbed top of an old oak table with many cup rings and two carved initials L and W joined by a plus sign
+05-long-table/script-1|A cart track, going down|note|
+05-long-table/script-1|A tin box, with *Flour money|note|
+05-long-table/script-1|Flour on everything, like snow|flourmice|the inside of an old mill with everything white with flour and rows of small mice sitting in it washing their faces
+05-long-table/script-1|She's as big as a sheepdog|nestrat|a huge old grey mother rat curled fiercely round a nest of straw in the wooden works under a mill wheel
+05-long-table/script-1|Eleven, bald as thumbs|babyrats|a nest of straw with eleven tiny pink baby rats asleep in a heap round a wooden axle
+05-long-table/script-1|A fox carries things|foxrat|a small red fox gently carrying a tiny baby rat in its mouth past a mill door
+05-long-table/script-1|goes round.|millwheel|a big wooden mill wheel turning again, bright water flying off it in the sun
+05-long-table/script-1|There's money in the jar|jar|a glass jar full of coins on an inn bar at closing time, empty mugs, low fire
+05-long-table/script-1|It's a small red door|mushdoor|a large red spotted mushroom house in a wood with a tiny round-topped red front door and a doormat
+05-long-table/script-1|about as wide as a letterbox|mushajar|a tiny red door in a mushroom stalk open just a crack with two small round eyes looking out from the dark
+05-long-table/script-1|Two very large toadstools|ringdance|two big red toadstools dancing round in the middle of a ring of small mushrooms in a dark wood
+05-long-table/script-1|A blue flower, just outside|=heartseed|
+05-long-table/script-2|There's a scratch on it at about|scratches|rough grey pine bark seen very close and filling the whole picture, three slanting knife scratches cut into it one above another, the top one fresh and pale, the lower ones old and dark, blue night light
+05-long-table/script-2|The old mark says|cutmark|rough brown tree bark filling the whole picture edge to edge, with one long pale fresh knife slash across it from corner to corner, sap in the cut
+05-long-table/script-2|And a shadow falls over the tree|bigbear|a truly gigantic brown bear standing up on his hind legs over a woodland path beside a marked tree
+05-long-table/script-2|there's a second bear sitting|twobears|two bears, one gigantic and one smaller and darker, sitting face to face in the middle of a woodland road
+05-long-table/script-2|Ami cuts it. She takes|doorpost|a freshly painted cottage doorpost with one clean new wolf-mark cut in it at shoulder height
+05-long-table/script-2|with a hook by the door|hook|one empty black iron hook on a bare rough plank wall inside a dim fisherman's hut, coils of rope on the floor below, a small window with grey sea light
+05-long-table/script-2|And up he comes. He's as long|dukefish|an enormous dignified old grey scarred fish rising from the sea with a blue fishing net round his shoulders like a shawl pinned with a small crab
+05-long-table/script-2|Juni's got a scarf|scarf|a green knitted scarf with one mistake in the pattern
+05-long-table/script-2|It's a tin whistle|whistle|a small slender plain silver tin whistle with six little round finger holes, lying on wet sand tangled in a corner of blue fishing net
+05-long-table/script-2|There's one bed, one bowl, and a hook|stones|a very tidy small hut window sill with a long row of flat sea stones on it
+05-long-table/script-2|Osk hands over the pole|pole|a long wooden pole with a small brass hook at its top end leaning on a plain dark green stone wall, its handle worn pale and smooth, warm yellow lamp light on it, a few small bubbles
+05-long-table/script-2|The low lamp's the last one|=bluelamp|
+05-long-table/script-2|It lights. All the way back|=yellowlamp|
+05-long-table/script-2|looking very hard at a chart|chart|a large old chart of the southern stars on an observatory wall
+05-long-table/script-2|Bess left the recipe in a tin|note|
+05-long-table/script-2|The first pie comes out golden|goodpie|a perfect golden pie steaming on a kitchen table
+05-long-table/script-2|It's grey. It's got a radish in it|badpie|a dreadful lopsided grey pie with one whole radish sticking out of it
+05-long-table/script-2|Something small and white comes up|whitemouse|a tiny white mouse sitting on the rim of an empty china plate looking up
+05-long-table/script-3|It's full. All eleven yards|supper|a very long wooden table laid for a feast under blossoming pear trees at night, lanterns hanging in the branches, soup bowls, loaves, pies, no two chairs alike, seen from the end, people only as tiny blurred shapes far away
+05-long-table/script-3|There's a white mouse asleep|=whitemouse|
+05-long-table/script-3|There's a paper of chips balanced|bucket|a polished tin bucket full of sea water standing by a fire, a paper cone of thick golden fried potato sticks propped on its rim, a tiny wave curling out of the water
+05-long-table/script-3|They're only kitchen chairs. One's|twochairs|two kitchen chairs side by side under lantern light, one badly painted bright yellow, the other plain wood mended at the back with a peg
+05-long-table/script-3|There's one chip left|onechip|one last thick golden fried potato stick in a sheet of crumpled greasy paper on an old oak table among crumbs, night, low lantern
+05-long-table/script-3|EVERY YEAR.|note|
+05-long-table/script-3|STOP IT, YOU TWO|note|
+05-long-table/script-4|cuts something in the arm of the bench|benchcut|the top plank of an old empty wooden garden bench seen close, a small arrow shape carved into the wood with a knife, pale fresh cut, pink petals scattered on the plank
+05-long-table/script-4|They're down the lane, four of them|lanelamps|four street lamps glowing warm along a village lane at night seen from a hill above
+05-long-table/script-4|But then there were the frogs|frogs|a moonlit pond at the edge of an orchard, frogs on lily pads, two pairs of boots left on the bank
+05-long-table/script-4|It's as tall as the door|mirror|a tall old standing mirror in a cottage bedroom reflecting an empty room and firelight
+05-long-table/script-4|It's ticking. Neither of them|clock|a tall old grandfather clock with a brass face standing alone against a dark plaster wall, warm firelight on its wooden case
+05-long-table/script-4|It's so sharp that|slaw|a bowl of bright purple and green cabbage slaw with a fork
+05-long-table/script-4|The peppers are the hot sort|hoteggs|a pan of eggs with very red hot peppers steaming
+05-long-table/script-4|Ami has a third bowl|soup|a steaming wooden bowl of vegetable soup beside an iron pot
+05-long-table/script-4|She looks at the crust|crust|one empty ring of pie crust left on a plate
+05-long-table/script-4|One tart, and two forks|tart|one strawberry tart on a plate with two forks beside it
+05-long-table/script-4|The first loaf comes out|loaf|a golden round loaf of bread steaming just out of a brick oven
+05-long-table/script-4|You can't really eat pancakes|pancakes|a stack of pancakes with honey and strawberries spilled on a rumpled patchwork quilt, a jug tipped over
+05-long-table/script-4|They were going to save some|chips|a sheet of paper heaped with thick golden fried potato sticks on a stone back step
+05-long-table/script-4|a small red hat goes by|redhat|a small red mushroom cap going past a cottage garden gate at dusk, seen through a kitchen window over a bowl of soup
+05-long-table/script-4|You never wash the pot|hotpot|a very old black iron cooking pot of fish stew over a fire
+05-long-table/script-4|Juni's done the pastry with|fishpie|a pie with a little pastry fish with eyelashes on top
+05-long-table/script-4|Dorrit's lent them two bibs|lobster|a big red cooked lobster on a plate with a dish of butter, two cloth bibs with ducks on
+05-long-table/script-4|it was as big as a church|=blight|
+05-long-table/script-4|drops a petal on each|petals|an old wooden bench under a flowering tree with pink petals falling on it
+05-long-table/script-4|Duchess looks them over|cow|a very grand brown and white cow looking down her nose over a farm gate
+06-home/script-cook|Juni makes a well in the top|mash|a mound of mashed potato with a well of melted butter in the top
+06-home/script-cook|They're both crying. It started|onions|chopped onions on a board beside a bowl of brown onion soup with toasted cheese
+06-home/script-cook|The top's gone gold|gratin|a dish of potato gratin golden and bubbling
+06-home/script-cook|Ami shuts her mouth|peas|a bowl of bright green peas with mint
+06-home/script-cook|They've got little squares|waffles|a golden square waffle covered in blackberries, one blackberry sitting in every single square hole in neat rows
+06-home/script-cook|They're meant to be moons|crescents|a baking tray of crescent-shaped pastries, one of them lumpy like a cloud
+06-home/script-cook|There are two plates out already|nutcake|a walnut cake on a kitchen table with two plates set out
+06-home/script-cook|She has another slice, slowly|beetcake|a dark red beetroot chocolate cake with slices cut, beetroot peelings beside it
+06-home/script-cook|Blue teeth. Blue lips|slab|a tray of blueberry slab pie, blue juice everywhere
+06-home/script-cook|Over, under, through. Ami|knots|six neat knotted bread rolls in a row on a board and one very tiny one by a plate
+06-home/script-cook|Ami's already got it on|ringbread|a braided ring-shaped loaf of bread
+06-home/script-cook|You put it all in, and you go away|rockpot|a covered clay baking pot on hot stones by a hearth
+06-home/script-cook|One plate, two forks|steak|one big plate with a grilled swordfish steak and two forks meeting over it
+06-home/script-cook|leaning over, with it running|melon|slices of ripe orange melon on the grass in summer sun, pips scattered
+06-home/script-cook|It's perfect. They stand there|upside|a whole round flat golden sponge cake on a plate, its top covered with a neat ring of shining caramelised pear slices
+06-home/script-cook|They take it out under the hedge|plough|bread, cheese, one apple and a knife on a cloth in the shade under a hedge
+06-home/script-days|and it's been holding up|almanac|a fat old green book wedged under the short leg of a wooden stool
+06-home/script-days|Inside there are eight pages|pages|an old green almanac lying open, five empty square frames on the page, pressed leaves beside it
+06-home/script-days|Press one of each thing|note|
+06-home/script-days|Carrots want a light hand|note|
+06-home/script-days|Everything in a hedge is free|note|
+06-home/script-days|There's an old fellow in the pond|note|
+06-home/script-days|She burns. Nose first|note|
+06-home/script-days|What keeps: potatoes|note|
+06-home/script-days|Top shelf's for anything|note|
+06-home/script-days|I never got her to the sea|note|
+06-home/script-days|I've left this till last|note|
+06-home/script-days|It's a pocket, sewn shut|pocket|a cloth pocket sewn shut with small cross stitches inside the back cover of an old green book, with a lump in it
+06-home/script-days|To whoever she brings home|note|
+06-home/script-days|I don't know who you are|note|
+06-home/script-days|She'll say she's got one of everything|note|
+06-home/script-days|You'll be wanting it now|note|
+06-home/script-days|It's a spoon. It's quite|spoon|two old matching wooden spoons side by side, each with the same small dent
+06-home/script-days|If you're not kind to her|note|
+06-home/script-days|There's a frog in Juni's boot|frogboot|a small green frog sitting very comfortably in a leather boot lined with moss
+06-home/script-days|Something is standing on Juni's chest|=proudhen|
+06-home/script-days|Ami's drawn a line on the door frame|heights|the edge of an old pale wooden door frame seen very close, three short pencil lines drawn across the wood, two of them near the top close together, one far down near the floor
+06-home/script-days|She's got her head in at the kitchen window|cowwindow|a brown and white cow with her head in through a cottage kitchen window, a scrap of curtain in her mouth
+06-home/script-days|That's also egg|burntegg|a plate with something black and something yellow on it that might be egg
+06-home/script-days|The dog's on the bed|dogbed|a thin yellow dog pretending to be asleep in the middle of a patchwork bed, one ear up
+06-home/script-days|There's a jug of sea water|seajug|a jug of sea water on a cottage doorstep in the rain with a soggy note under it
+06-home/script-days|There's a card come through|blackcard|a small black invitation card with a thin gold rim lying on a doormat by an open farmhouse door, muddy boots beside it, morning light
+06-home/script-days|There's only one star left|onestar|the dark tops of trees against a wide empty pale grey-blue dawn sky, one single tiny bright star low above them
+06-home/script-days|The thing under the hen has moved|=egg|
+06-home/script-days|There's jam on the door handle|jam|a kitchen with jam on the kettle and on an open book, a surprised cat with jam on its nose
+06-home/script-days|Inside there's a leaf|bigleaf|one green leaf as big as a dinner plate, singed at one corner, lying in brown wrapping paper
+06-home/script-friends|There's a drawer in Hanne's|pinecone|a small very old pine cone with a bit of red wool tied round it in a neat knot, lying on a cloth
+06-home/script-friends|The fourth one holds|doughbow|a lopsided bow of raw bread dough on a floured board
+06-home/script-friends|She turns it over. She smells it|oddthing|a mysterious knobbly wrapped bundle at the back of a dusty shop shelf
+06-home/script-friends|It's a very small piece of paper|tinynote|one tiny folded scrap of white paper lying on green moss just in front of a tiny red door in a mushroom stalk, the door open a crack
+06-home/script-friends|The door of the red mushroom is open|=mushajar|
+06-home/script-friends|Hot stone, garlic, one pepper|=steak|
+06-home/script-friends|He's holding a bottle|bottle|a very old green glass bottle crusted with barnacles with a rolled letter in it
+06-home/script-friends|There's a small tidy space|desk|a desk heaped with papers with one perfectly empty tidy square in the middle
+06-home/script-friends|only a brown ring where|mugring|an old open book with empty yellowed pages, one round wet brown tea stain in the shape of a circle soaked into the page, seen from above, a brown mug of tea beside the book
+06-home/script-friends|Something in the wardrobe laughs|wardrobe|a wooden wardrobe roped on a cart with its door open a crack and two pairs of bright eyes low down in the dark
+06-home/script-friends|Mrs Cobb has put a second chair|cobbchair|two chairs on a grey city doorstep, one with a cushion on it, a pot of mint between them
+06-home/script-quests|There's a dog at the gate|dog|a thin yellow dog sitting bolt upright at a garden gate looking away down a lane
+06-home/script-quests|He's sitting at the bend|dogroad|a thin yellow dog sitting alone at the bend of a country road seen from behind, looking far down it
+06-home/script-quests|There's a cart in the ditch|cart|a wooden cart tipped in a ditch with three wheels, loaded with a wardrobe, four chairs and hundreds of seed packets
+06-home/script-quests|Something large and green has got it|wheelslime|a big green pond slime wearing a wooden cartwheel like a hat, two bees
+06-home/script-quests|It's a tin box. It was under|seedbox|an old tin box dug out of the earth full of hand-folded paper seed packets
+06-home/script-quests|To my boy, in Slate|note|
+06-home/script-quests|Juni sets them out along|threeveg|one turnip, one beetroot and one melon in a row on the earth of an old orchard, a stone wedging the melon
+06-home/script-quests|It's a playing card, face down|twohearts|one wet white card lying on mud beside a pond, on the card only two big red heart shapes, one above the other, a torn nibbled corner
+06-home/script-quests|DOUBLE OR QUITS|note|
+06-home/script-quests|He's a carp. He's the size|duke|an enormous furious carp rising out of a pond with a moustache and a gold ring in his lip
+06-home/script-quests|He holds up a fan of soggy|cards|a fan of five soggy bent playing cards with red hearts and black spades and one plain round brown cork mat, lying on a wet green lily pad
+06-home/script-quests|It catches fire|panfire|a frying pan with one egg in it on fire at a campfire
+06-home/script-quests|It's black all over|blackpan|a round black burnt thing in the exact shape of a frying pan on a plate, by a campfire, a grey wolf's nose sniffing it
+06-home/script-quests|By the end of it the door's red|painthut|a small fishing hut freshly painted with a red door, green shutters and one violet stripe running right round it and across a chicken
+06-home/script-quests|One goes behind the shed|hidveg|one enormous round orange pumpkin lying in dark wet grass at night, a brown sack cloth thrown over the top half of it
+06-home/script-quests|There's a cloth over each one|twocloths|a village fair table with bunting: on the left a very tall narrow pointed thing hidden under a checked red cloth, on the right a wide low lumpy thing hidden under a blue cloth, a small wooden number sign before each
+06-home/script-quests|ties the two of them together|ribbons|one blue rosette ribbon and one red rosette ribbon tied together by their tails in a knot, lying on an old wooden table in a dark cottage
+06-home/script-quests|Onions, and the same again|onionpot|a big pot of onion soup on an inn stove late at night, shutters closed
+06-home/script-quests|He's enormous, and orange|pumpking|a gigantic orange pumpkin with a grumpy carved face wearing a bent garden fork as a crown on a heap of leaves under blossom
+06-home/script-quests|and it's just a fork|fork|a bent old garden fork lying on leaves
+07-slate/script-1|TO: ANY DRUID|note|
+07-slate/script-1|Dear Druid,|note|
+07-slate/script-1|I am a clerk, third class|note|
+07-slate/script-1|We have not had a tree|note|
+07-slate/script-1|Please could you come|note|
+07-slate/script-1|They're standing in two straight lines|treelines|hundred-year-old elm trees in two perfectly straight lines in a wood with rusty leaning street lamps between them, one tree with an iron railing round it
+07-slate/script-1|Two of the bare ones have lifted|elmroots|two bare old elm trees with their roots lifted out of the ground like feet across a woodland path
+07-slate/script-1|THIS TREE WAS PLANTED|note|
+07-slate/script-1|It's a very well-kept grey|slate|a huge tidy grey stone city, endless identical slate roofs, wide empty paved street, not one tree or plant
+07-slate/script-1|next to a bucket. The bucket|bucketroad|an upturned bucket in the exact middle of a very wide grey paved street
+07-slate/script-1|It's as long as a finger|sprout|a tiny green shoot with two leaves folded together coming up between two grey paving stones
+07-slate/script-1|opens both its leaves|sproutopen|a tiny green shoot between two grey paving stones with both its leaves wide open, sunlight on it
+07-slate/script-1|It comes round the corner of the Great|sweeper|a monstrous brass street-sweeping machine like a beetle with many brass legs and great whirling brushes filling a grey street
+07-slate/script-1|It goes over on its back|sweeperdown|a brass beetle-shaped sweeping machine lying on its back in a grey street, legs in the air, one spring rolling away
+07-slate/script-1|There's a slot, with a sign|note|
+07-slate/script-1|There's a pot of mint on the step|mint|a pot of mint on a grey city doorstep with a paper label
+07-slate/script-1|It's got a small fence round it|rulerfence|a small green seedling with four leaves in a grey street inside a little fence made of wooden rulers, many folded notes tied to it
+07-slate/script-2|There's a desk with a man behind|paperdesk|a wooden desk buried in towers of white paper piled up to the ceiling, a grey bowler hat resting on top of the tallest pile, dusty grey office
+07-slate/script-2|It's full of enquiries, going back|drawer|a deep desk drawer crammed with layers of old notes and at the very bottom one brown leaf
+07-slate/script-2|It's a narrow bed with a dip|dipbed|a narrow bed with a dip in the middle in a small grey room, one window over slate roofs
+07-slate/script-2|Gone down early|note|
+07-slate/script-2|The soot looks round|sootbats|inside a dark sooty attic under black roof beams, rows of small fluffy black bats hanging upside down with bright round eyes
+07-slate/script-2|When it comes up, it's a crocus|crocus|one yellow crocus just opened in a wooden box of earth
+07-slate/script-2|He's looking at the canal|canal|a still grey city canal at evening, one bench
+07-slate/script-2|the queue goes all the way down|queue|a queue of tiny grey figures winding all the way down a very long wide grey street and round the corner, seen from high above
+07-slate/script-2|It's brown to the elbow|barkarm|a branch of young rough brown bark with one new green leaf opening on it, close
+07-slate/script-2|Her feet have gone down between|rootstones|thick new brown roots spreading down between lifted grey paving stones in lamplight
+07-slate/script-2|There's a hatch, along there|hatch|a round iron hatch in a grey pavement beside a street lamp, slightly open, dark below
+07-slate/script-3|Something fat and green slides|drainslime|a fat green slime squeezing out of a brick drain pipe with a small bat sitting on top of it
+07-slate/script-3|HOW ARE YOU.* It's|note|
+07-slate/script-3|*HOW ARE YOU*|note|
+07-slate/script-3|Juni's roots. They've got|redroots|a dark brick tunnel, many thin pale pinkish roots hanging down through cracks in the brick ceiling, lantern light
+07-slate/script-3|And there's writing on the wall|wallwords|a long dark brick tunnel wall covered with rows of pressed marks like old writing too worn to read, lantern light
+07-slate/script-3|SHADE PLEASE|note|
+07-slate/script-3|There's a single note, on the wet floor|notefloor|a single white folded note lying on a wet tunnel floor
+07-slate/script-3|the trees have turned round|treesturn|two rows of ancient elm trees at dawn in a misty wood all leaning in toward the middle as if listening
+07-slate/script-3|and it's got a long pale coat on|papercoat|a very tall figure in a long pale hooded coat made entirely of paper notes, nothing but darkness in the hood, in a grey street
+07-slate/script-3|And her roots let go|rootsup|roots coming up out of lifted paving stones all by themselves, dust and morning light
+07-slate/script-3|For a whole minute it snows paper|papersnow|thousands of paper notes falling like snow over a grey city street at dawn, an empty paper coat on the ground
+07-slate/script-3|She's carrying a kitchen chair|onechair|one plain wooden kitchen chair standing alone in the middle of a wide grey street at dawn, paper all round it
+07-slate/script-3|It puts out one branch, and then forty|bigtree|a gigantic green tree bursting up in the middle of a grey city street, higher than the roofs, leaves in the wind and sunlight
+07-slate/script-3|They come down the city road in two|treewalk|a double line of great old trees walking quietly down a grey city road in the evening
+07-slate/script-3|It's a small envelope, folded|envelope|a small old hand-folded envelope with faded silver pencil on it
+07-slate/script-3|goes round and round in a washing-up|carpbowl|an appalled looking carp in a washing-up bowl with a paper party hat beside it
+07-slate/script-3|There's a *cat*|cat|a large severe grey cat sitting in an armchair
+07-slate/script-3|Somebody has left a picnic|picnic|a sixty-year-old picnic hamper under a tree overgrown with moss, a bottle of cider
+07-slate/script-3|LOST PROPERTY|umbrellas|a wooden box full of old umbrellas and one glove
+07-slate/script-3|It's nearly all keys|keys|a heap of hundreds of old keys in a drain, one of them very big and brass with a label
+07-slate/script-3|A blue flower, and a heartseed|=heartseed|
+07-slate/script-3|It's the dog's blanket|floordog|a yellow dog asleep on half of a blanket on a kitchen floor by a fire, a cushion and a biscuit on the other half

@@ -15,7 +15,7 @@ bram: I've got something to say, and I'd be glad if you'd not look at me while I
 : They both look at a hedge.
 bram: That morning. The vote. It was me that said, send Juni. Everybody thinks it was the Row. It was me. I put my hand up first, and I've been sick about it ever since.
 juni.soft: Bram.
-bram: You could have been killed. You nearly were. I sat by that gate for five nights with my hat in my hands.
+bram: You could have been killed. You nearly were. I sat by that gate for five nights with my boots on.
 > wait 600
 juni.warm: If you hadn't put your hand up, I'd have had breakfast, and pruned something. I'd still have one chair.
 ami.dry: I'd be up a hill. On my own. Being right about everything.
@@ -52,6 +52,7 @@ dorrit: Give me your hands. No. Not like that. You're holding them as if you'd s
 ami.dry: It's come undone.
 dorrit: So tie it again. It's bread. It's not going to think less of you.
 > wait 400
+> see doughbow
 : The fourth one holds. It's lopsided, and Ami looks at it as though somebody had handed her a baby.
 : *Bread, in a bow, can be made at the pot, at home.*
 
@@ -72,6 +73,7 @@ dorrit: Hm. You'll do.
 pella: Can I tell you a secret? I don't know what half of this stuff IS!
 juni.shock: You sell it!
 pella: I know! There's a thing at the back there that people keep buying and saying *thank goodness!* I've sold nine! I'm too frightened to ask!
+> see oddthing
 : Ami goes and looks at the thing at the back. She turns it over. She smells it.
 ami.dry: It's a door stop.
 pella: Oh! Oh, I'm so glad! I thought it was *medical!*
@@ -139,12 +141,14 @@ ami.soft: You did. You took your time.
 
 # fr_inkcap1
 inkcap: I've written something down that I'd like to say. I practised it on the kettle.
+> see tinynote
 : There's a rustle. It's a very small piece of paper, and it's shaking.
 inkcap: "Dear both. I used to be frightened of the door. Now I'm only frightened of what's outside it." That's all. I thought it was quite good progress.
 juni.soft: Mr Inkcap, that's enormous progress.
 inkcap: The kettle thought so too.
 
 # fr_inkcap2
+> see mushajar
 : The door of the red mushroom is open. It's open about an inch. Nobody has seen it do that before.
 inkcap: Don't say anything about it.
 juni.worry: About what?
@@ -159,6 +163,7 @@ ami.soft: No. But it gets friendlier.
 
 # fr_corin1
 corin: You've brought me nothing that swims. I've noticed. So I'll tell you how to do a swordfish, since I'm never going to eat another as long as I live.
+> see steak
 : Hot stone, garlic, one pepper. Turn it once. Corin says the secret's to look away at the right moment, and she won't tell them which moment.
 corin: And one plate. Two forks if you must.
 : *Swordfish, one plate, can be cooked at the pot, at home.*
@@ -205,6 +210,7 @@ merrow: I've got a bit of me in every bay from here to the ice. I used to mind i
 
 # fr_merrow2
 merrow: I did something. I don't know if it was all right.
+> see bottle
 : He's holding a bottle. It has a letter in it. It's very old, and it's been in the sea a long time.
 merrow: People throw them in. I've got hundreds. I always thought, they're not addressed to me, so I shouldn't look. But then I thought, there's nobody else *in* here. So they must be.
 juni.worry: What did you do?
@@ -255,6 +261,7 @@ ami.worry: And?
 registrar: I find that I have two. I have written your names down. You need not do anything. It is only for my records.
 
 # fr_registrar2
+> see desk
 : There's a small tidy space on the Registrar's desk. There's nothing in it. He's looking at it with some pride.
 registrar: That is where the Vow used to stand. I dusted it for thirty years. I believed that if I kept every paper straight, then nobody would ever be hurt, because there would be a rule, and the rule would see to it.
 juni.soft: And it didn't.
@@ -274,6 +281,7 @@ hanne: I was looking at *you*, you great goose. You were on the other side of it
 : *Everything off the rocks can be cooked at the pot, at home.*
 
 # fr_hanne2
+> see pinecone
 : There's a drawer in Hanne's hut that sticks. She hits it, and it opens, and she takes out something wrapped in a cloth.
 hanne: That was in your coat, the winter you were here. I took it out to do the lining. You said you'd always had it, and you didn't know who from. I put it by, to give you back in the spring. And then you'd gone.
 : It's a pine cone. A small one, very old. Somebody has tied a bit of red wool round it.
@@ -298,6 +306,7 @@ ami.warm: That's a good one. You could use that every night.
 
 # fr_ottoline2
 ottoline: I want to show you a mistake.
+> see mugring
 : It's the log book. She's turned back a long way. There's a page with no numbers on it at all, only a brown ring where somebody put down a mug.
 ottoline: She did that forty years ago. I was so angry. It was the only clear night that whole winter, and I had left the page ready, and she'd used it as a *table*. I didn't speak to her until lunch.
 > wait 600
@@ -310,6 +319,7 @@ ottoline: I've got sixty-one years of stars, and they are all exactly where they
 fen: Do you know what I had to eat yesterday? The ends of things. I had four crusts, and the outside of a banana.
 juni.worry: Where are the twins?
 fen: One's asleep in the wardrobe. The other one's telling him about it.
+> see wardrobe
 : Something in the wardrobe laughs. The whole cart shakes.
 fen.warm: They're awful. I'd die for them. I'd just like to do it sitting down.
 
@@ -347,6 +357,7 @@ ami.dry: We're not sorry about anything.
 cobb: No. I've noticed that. It's very restful.
 
 # fr_cobb2
+> see cobbchair
 : Mrs Cobb has put a second chair out on the step. She's put a cushion on it. She's pretending that it's always been there.
 cobb: Fifty-one years I've let rooms. I've had hundreds of people sleep under this roof, and I've never known what one of them looked like laughing. I used to say it was manners.
 juni.worry: And now?

@@ -1,0 +1,130 @@
+# file part | words in the told line | picture name | what to paint ("note" = show the writing on paper; "=name" = use a picture that exists already)
+01-heartwood/script-1|The pear is black all the way|blackpear|one ripe golden pear with a big bite out of it, and inside the bite the flesh is black and wet as tar, a drop of black juice falling, on a wooden orchard fence post, spring blossom out of focus behind
+01-heartwood/script-1|Behind the crates a root as thick|blackroot|a thick wet black tree root, thick as a leg, bursting in through a cracked cellar wall behind wooden crates of pears, black slime dripping, dim lantern light
+01-heartwood/script-1|One bowl. One spoon. One chair|onebowl|a plain kitchen table laid for one: one wooden bowl, one spoon, one empty chair, a jug with a sprig of blossom, morning light, lonely
+01-heartwood/script-1|Three hens, in a row|henrow|three plump brown hens asleep in a row in golden straw inside a wooden coop, one of them with one eye open
+01-heartwood/script-1|Somebody left this for travellers|note|
+01-heartwood/script-1|A little stone figure, worn soft|saint|a small old grey stone figure like a worn garden statue on a low plinth beside a woodland path, robed, its head and face rubbed completely smooth with no features at all, moss on its shoulders, trees all round
+01-heartwood/script-1|From the ridge you can see|ridge|wide view from a ridge over an old dark wood, and one single gigantic tree standing up out of it as big as a hill, half of its branches bare and dead, the other half still in leaf, spring sky
+01-heartwood/script-1|The old sheep road, going up|note|
+01-heartwood/script-1|His eyes are black, right across|blackwolf|close portrait of an old grey wolf at night whose two eyes are solid jet black holes with no white, no iris and no shine, black water dripping from the corner of his mouth, dark night behind
+01-heartwood/script-1|There is black water round his mouth|blackspring|a dark grassy hillside at night where one great black tree root breaks up out of the torn ground, with oily black water welling up round it and trickling down through the grass
+01-heartwood/script-1|A tin box, half buried|tinbox|a dented tin box half buried in hillside grass at night, lid open, a honey cake and a small bottle wrapped in a cloth inside
+01-heartwood/script-1|A branch the size of a barn|bigbranch|one enormous dead tree branch crashing down through old trees in a dark wood, splinters, dust and dry leaves flying
+01-heartwood/script-1|Behind them the ground splits|blight|a monstrous rotten thorny flower on wet black vines pushing up out of split earth between huge old tree trunks in a gloomy wood
+01-heartwood/script-1|Low on the bark, five white flowers|fiveflowers|the huge rough upright trunk of an ancient tree seen close, five single small white flowers in one straight row across the bark, evenly spaced, and at the end of the row one closed white bud
+01-heartwood/script-1|A round stone with a wolf|wolfone|a round grey standing stone in the grass with a simple sitting wolf carved into it, warm light on one side
+01-heartwood/script-1|A wolf, cut in stone, looking up|wolftwo|a grey standing stone on a hill at night carved with a wolf looking up at the moon
+01-heartwood/script-1|Under the blue flower there is a seed|heartseed|one wide open blue flower growing in dark ground and lying in the soil under it one smooth round seed, like a large bean, glowing warm red gold from inside, darkness behind
+01-heartwood/script-1|A blue flower, on its own in the dark|=heartseed|
+01-heartwood/script-1|The hen looks at you|proudhen|close portrait of one very dignified brown hen looking straight at us, unimpressed
+01-heartwood/script-2|Old Row. Twelve orchards|note|
+01-heartwood/script-2|Under the lid there are dried flowers|lunchbox|an open wooden chest by a road with dried flowers on top, and under them a honey cake and strawberries wrapped in a cloth
+01-heartwood/script-2|Gone to look at a fiddler|note|
+01-heartwood/script-2|At the old mill! Come quick|note|
+01-heartwood/script-2|Gone to the Market. Help|note|
+01-heartwood/script-2|Two chairs, pushed back|twocups|inside a cosy cottage sitting room, two empty armchairs pushed back from a small table with two steaming teacups, two pairs of old slippers side by side on the rug
+01-heartwood/script-2|Pella smells the third envelope|envelopes|three folded letters tied with string on a wooden market stall counter, a small pressed flower on the top one, plain dark background
+01-heartwood/script-2|Gone to my sister|note|
+01-heartwood/script-2|There's a new note|note|
+01-heartwood/script-2|It is a perfectly good bed. There is one|onebed|a small inn bedroom with exactly one narrow bed with a patchwork quilt, one candle lantern, a window with night sky
+01-heartwood/script-2|Hesper's lantern is on the mat|onefork|on a doormat in a dim inn corridor outside a closed wooden bedroom door: one brass lantern, exactly two plates of breakfast side by side and one single fork
+01-heartwood/script-2|A box somebody hid from the Lady|receipt|an open wooden box by dark water holding two pumpkins, a flask of cider and a curly paper receipt
+01-heartwood/script-2|Here lies Tobias Fenn|note|
+01-heartwood/script-2|The causeway is under water|causeway|a narrow flat old stone path running straight out into a still black lake at night and sinking under the water, the starry sky reflected in the lake
+01-heartwood/script-2|There are people standing on the water|onwater|faint hooded figures made of pale cold light standing far apart on the surface of a wide black lake at night, featureless
+01-heartwood/script-2|There are a thousand things in here|thousand|dark cave shelves in long rows crowded with lost things, all dusted: hats, keys, a cradle, one red dancing shoe, clocks, umbrellas, violet crystal light
+01-heartwood/script-2|One long leg comes down|legthread|a giant black spider leg, long, jointed and hairy, coming in from the upper left corner of a violet cave and resting its pointed tip on a thin glowing golden thread stretched across the picture
+01-heartwood/script-2|Plain silver. It is worn thin|ring|a plain thin silver wedding ring lying on dark cloth, worn thinner on one side, close up, darkness behind
+01-heartwood/script-2|So the clothes hang steaming|drying|a red dress and green overalls hanging over a tree branch steaming beside a small campfire on a lake shore at night, two pairs of boots below
+01-heartwood/script-3|Three white flowers left|threeflowers|close view of the huge rough bark of an ancient tree with three small white blossoms growing out of the bark itself in a row, and two fallen white blossoms lying on moss at the bottom, nothing but bark behind
+01-heartwood/script-3|two roots draw apart|rootdoor|two gigantic tree roots at the foot of an ancient tree pulled apart from each other, leaving a gap with a dark tunnel going down into the earth between them, dim woodland light
+01-heartwood/script-3|The walls are all root, old as hills|rootwall|a tunnel whose walls are twisted old tree roots like sleeping people, black water running down the grain, one warm lantern
+01-heartwood/script-3|Three beetles, each the size|beetles|three huge shining black beetles as big as barrows chewing holes in a wall of twisted roots underground
+01-heartwood/script-3|Forty years ago somebody packed this|candlebox|an old travelling chest standing open in a dark root cave, a few burned-down candle stubs and many neat little parcels tied with string inside, seen by lantern light
+01-heartwood/script-3|A travelling cloak, folded for two|cloak|a folded dark green travelling cloak in an old wooden chest with a good knife and one handwritten page lying on it, dark root cave, lantern light
+01-heartwood/script-3|There is blood all down her side|bandage|strips of clean white linen cloth folded in a small pile, beside a little glass jar of golden honey with a wooden spoon in it, on a flat stone in a dark cave, warm lantern light
+01-heartwood/script-3|One of the knots opens, and looks|knoteye|a big round knot in a wall of dark twisted roots that has opened into a staring living eye
+01-heartwood/script-3|Somebody made a fire here, forty years ago|oldfire|an old ring of blackened stones in an underground root cave with a small new fire just lit in it, two bedrolls
+01-heartwood/script-3|She doesn't roll up her blanket|blanket|one grey wool blanket spread out flat on the floor of a dark cave of twisted tree roots beside a small campfire
+01-heartwood/script-3|The floor heaves. The last forty|worms|huge pale worms with round toothed mouths bursting up out of the black earth floor of a dark underground cave of roots
+01-heartwood/script-3|At the bottom of the tree there is a room|wickroom|a round underground room walled with tree roots, an old white-haired woman seen small and from behind sitting in a chair, roots grown up over her like a blanket, dim blue light
+01-heartwood/script-3|and puts the ring in it|=ring|
+01-heartwood/script-3|Grandmother is in flower|inflower|one gigantic ancient tree at night in full white blossom on every branch, full moon behind it, petals falling, glowing
+01-heartwood/script-3|Down through the wood there are lights|lanterns_wood|many tiny warm lantern lights in a long winding line far away between the black trees of a wood at night, coming down a hill, white petals in the air
+01-heartwood/script-3|It's a twig, very green and new|twig|one fresh green twig with two new leaves and a thread of gold and silver wound round it, night behind
+01-heartwood/script-3|The envelope smells of salt|note|
+01-heartwood/script-3|There is to be a wedding under|note|
+01-heartwood/script-4|One bowl, and one spoon|=onebowl|
+01-heartwood/script-4|The second chair stands by|secondchair|a newly mended wooden chair standing at a kitchen table beside an old one, glue pot and clamp on the floor
+01-heartwood/script-4|Ami lies down in the exact middle|bigbed|a very big new wooden bed with a red quilt filling a small cottage bedroom
+01-heartwood/script-4|The rain's coming in sideways|storm|inside a dark cottage kitchen at night, rain running down the window panes, an iron cooking pot on the floorboards catching drips from the ceiling, red firelight
+01-heartwood/script-4|It takes nineteen kettles|bath|a round copper bath full of steaming water in front of a kitchen hearth, a row of kettles, a folded towel, empty room
+01-heartwood/script-4|She's got one boot on|oneboot|one brown leather boot standing alone on bedroom floorboards in moonlight beside a bed
+01-heartwood/script-4|It's an old iron key, on a ribbon|key|an old heavy iron key on a dark red ribbon lying on a wooden table
+01-heartwood/script-4|This hen is standing in the middle|=proudhen|
+01-heartwood/script-4|The third hen has moved into|gardenhen|a brown hen sitting very comfortably in a cottage flower garden beside a watering can
+01-heartwood/script-4|Behind the pond, a blue flower|=heartseed|
+01-heartwood/script-4|A blue flower among the ordinary|=heartseed|
+01-heartwood/script-4|growing out of a crack in the cellar|=heartseed|
+01-heartwood/script-4|On the wet edge of the Mere|=heartseed|
+01-heartwood/script-4|Down here there's no sun|=heartseed|
+01-heartwood/script-4|Everything in Old Row died|=heartseed|
+01-heartwood/script-4|The third wolf. This one|wolfthree|a mossy standing stone carved with a sleeping wolf lying curled up
+01-heartwood/script-4|One pink flower, right at the end|pinkflower|a single pink blossom open at the very end of a bare dead branch, soft misty morning orchard behind
+01-heartwood/script-4|It was dug this morning|note|
+01-heartwood/script-4|There's a green shoot in it|shoot|a small green shoot coming up out of the earth in front of an old mossy gravestone
+01-heartwood/script-4|Tools, oiled and wrapped|tools|old garden tools, oiled and wrapped in cloth in an open wooden box: pruning knife, trowel, twine
+01-heartwood/script-4|She's white, or she was|whitewolf|close portrait of an enormous white wolf at night with black water running from her eyes, sick and sad
+01-heartwood/script-4|Then the wolf sneezes|wolfsings|an enormous clean white wolf on a hill at night howling at the moon
+01-heartwood/script-4|Things wolves have stolen|shoes|a wooden box full of odd chewed old shoes and boots
+02-drowned-wedding/script-1|something the size of a pea, shining|pearl|one tiny glowing pearl lying in an open oyster shell, dark violet cave light
+02-drowned-wedding/script-1|Letters. Dozens of them, dried flat|letters|dozens of old letters dried flat and pegged on a net in a fishing hut, the blue ink run by sea water
+02-drowned-wedding/script-1|Dear Shore. Is it true|note|
+02-drowned-wedding/script-1|Dear Shore. What is wind|note|
+02-drowned-wedding/script-1|The bunk is exactly as wide|bunk|one very narrow wooden bunk with a wool blanket in a fishing hut, nets and a small stove
+02-drowned-wedding/script-1|The water has gone out and left a stair|stair|an ancient green stone stair going down and down into the sea at dawn between two tall smooth walls of standing sea water, fish inside the water walls
+02-drowned-wedding/script-1|There are streets. There are lamps lit|lantry|a whole little town at the bottom of the sea: crooked streets, warm lamps in windows, smoke from a chimney rising as slow bubbles, washing on a line among fish
+02-drowned-wedding/script-1|The door says|note|
+02-drowned-wedding/script-1|He brings it down on Form 31|stamp|a big brass rubber stamp with a wooden handle standing on a blank sheet of paper beside one round smudged red ink mark, on an old desk, green underwater light, small bubbles
+02-drowned-wedding/script-1|The lamp's burning blue|bluelamp|an old iron street lamp under the sea burning with a cold blue flame, dark shut doors behind
+02-drowned-wedding/script-1|It comes up yellow|yellowlamp|an old iron street lamp under the sea burning warm yellow, windows opening along the street
+02-drowned-wedding/script-1|Something white is moving between|lace|yards of old white lace winding like an eel between tall green kelp stems, with a small mouth of sharp teeth
+02-drowned-wedding/script-1|Three graves, and three women|threegraves|three old gravestones on the sea floor, and on each one a faint seated veiled figure of pale cold light
+02-drowned-wedding/script-1|Somebody's savings, and a note|note|
+02-drowned-wedding/script-1|A hatbox, with a hundred years|hatbox|an old round hatbox full of sand on the sea floor, with a small oilcloth packet of coins in it
+02-drowned-wedding/script-1|Lost property|gloves|a wooden box of odd left-hand gloves and one purse, under the sea
+02-drowned-wedding/script-1|Blue petals, open under water|=heartseed|
+02-drowned-wedding/script-1|It's growing in the sand where|=heartseed|
+02-drowned-wedding/script-2|The Hall is all shelves|hall|a vast dark hall of endless shelves stuffed with paper forms going up out of sight, under the sea, one green lamp
+02-drowned-wedding/script-2|The first page is brown|firstpage|a very old big book open at its first brown page, faded handwriting too small to read, ink bottle beside it
+02-drowned-wedding/script-2|There's something lying on the sand, long|aunt|a very old enormous grey shark lying on the sea floor with one eye open, a small blue flower beside her
+02-drowned-wedding/script-2|Out past him, something the size|edge|the edge of an undersea cliff over endless dark, and far out in it one enormous soft shape breathing, a faint glow
+02-drowned-wedding/script-2|A white dress, a white veil, and nobody|emptydress|an empty white wedding dress and veil standing up by itself in the aisle of a dark undersea chapel, nobody inside
+02-drowned-wedding/script-2|It settles on the floor. It's only a dress|dressfloor|an empty white wedding dress lying collapsed on a stone chapel floor
+02-drowned-wedding/script-2|Then the lamps go down to blue|=bluelamp|
+02-drowned-wedding/script-2|goes gold, and then silver|thread|a glowing thread twisted of gold and silver, tied in a clumsy bow, light streaming from it through dark water
+02-drowned-wedding/script-2|They bring her up at sunrise|sunrise|sunrise over the sea seen from the top of a grassy hill, sheep, wind in the grass
+02-drowned-wedding/script-2|makes a mark on the wall by the door|onemark|a plain white cottage wall seen close, and on it one single short vertical black charcoal line drawn by hand, a dark wooden door frame at the left edge
+02-drowned-wedding/script-2|FORM 1. Registration|note|
+02-drowned-wedding/script-2|A black card, with silver edges|note|
+02-drowned-wedding/script-2|Somebody has folded the dress|note|
+02-drowned-wedding/script-2|a pearl in the sugar bowl|sugarbowl|a pearl sitting in a bowl of sugar on a breakfast table, two burned pears on a plate
+03-midnight-market|There's a stall at the end of the lane|curtain|an empty wooden market stall at the end of a village lane at night with a black velvet curtain behind it, red light leaking under the curtain
+03-midnight-market|He has a tray of masks|masks|a tray of painted wooden animal masks by red lantern light, a red fox mask and a white hen mask in front
+03-midnight-market|AUCTION. The last night|note|
+03-midnight-market|Somebody's grandfather laughs|laughjar|an open glass jar on a market stall with golden light and sparks bubbling out of it
+03-midnight-market|Juni finds one of hers|sock|one green knitted sock with a yellow pear on it, held up by a clothes peg over a heap of odd socks
+03-midnight-market|A tin of buttons, a tin of teeth|tins|three open old tins side by side: one of buttons, one of false teeth, one of coins
+03-midnight-market|Unsold.|note|
+03-midnight-market|The shelves go back a long way|jars|endless dark shelves of small glass jars each glowing faintly in a different colour, paper labels too small to read
+03-midnight-market|Lot 19. Two names, tied|lot19|one small brown honey jar with a paper tag alone on a dark shelf, two tiny lights, one gold and one silver, circling inside
+03-midnight-market|puts the coat round her shoulders|coat|a heavy old brown coat with a fur collar lying folded over a fallen log, empty, nobody there, small campfire glowing beside it at night
+03-midnight-market|takes a bit of charcoal|charcoal|a stick of charcoal and one lit lantern on a kitchen table at night, smudges of black on the wood
+03-midnight-market|and on every pin there's something small|pins|a sleeve of deep purple velvet stuck all over with pins, and on every pin a small stolen thing: a button, a key, a ring, a thimble
+03-midnight-market|The hammer hits the floor|redcoat|an empty red tailcoat and a gold mask lying on a wooden stage beside a dropped auction hammer
+03-midnight-market|The jar breaks|brokenjar|a small brown jar breaking open with gold and silver light bursting out of it
+03-midnight-market|a great many socks|socks|a ring of flattened grass at the end of a village lane in the morning, a great many odd socks lying about
+03-midnight-market|It's only a peg|peg|one plain wooden coat peg beside a cottage door above a small charcoal mark, a coat hanging on it
+03-midnight-market|there was a page from the ledger|note|
+03-midnight-market|They kept the masks|twomasks|a red fox mask and a white hen mask lying side by side on a wooden kitchen table by lamplight

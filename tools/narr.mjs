@@ -1,0 +1,6 @@
+// The told parts of every scene, short: what is said to happen, what the stage does about it, and lines that point at something. node tools/narr.mjs <file part> [all]
+import fs from 'fs'; import path from 'path';
+const [want = '', all] = process.argv.slice(2), R = 'game/adventures/';
+for (const d of fs.readdirSync(R)) for (const f of fs.existsSync(R + d) && fs.statSync(R + d).isDirectory() ? fs.readdirSync(R + d) : []) { if (!/^script/.test(f) || !(d + '/' + f).includes(want)) continue; console.log('=== ' + d + '/' + f);
+  let head = '', out = []; const flush = () => { if (out.some((l) => l[0] !== '>')) console.log('#' + head + '\n' + out.join('\n')); out = []; };
+  fs.readFileSync(R + d + '/' + f, 'utf8').split(/\r?\n/).forEach((l, i) => { if (l.startsWith('# ')) { flush(); head = l.slice(2); return; } const c = l.replace(/^\[[^\]]*\] /, ''); if (c.startsWith(': ')) out.push((i + 1) + c); else if (c.startsWith('> ')) { if (/^> (card|see|spawn|fight|goto|hot|cool)/.test(c)) out.push('>' + c.slice(2)); } else if (all || /\b(look at|this is|that's a|there's a|holding|wearing|your (hat|hair|hands?|coat|boots?)|here[,.]|take this|see (that|this)|what's that|what is that|smell)/i.test(c)) out.push((i + 1) + ' ' + c); }); flush(); }

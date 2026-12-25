@@ -2,6 +2,7 @@ export default String.raw`
 # d_clerks0
 > move juni 8 14
 > move ami 8 15
+> see hall
 : The Hall is all shelves. The shelves go up into the dark. Two thin grey men get to their feet at exactly the same moment.
 juni: We've got a Form 31!
 : *A Form 31,* says the first one, *must be accompanied by a Form 30.*
@@ -33,6 +34,7 @@ registrar: I have kept this town alive for three hundred years, young woman. Thr
 > fight d_registrar
 > set d_page
 : He sits down on the floor among his papers. He's a very old man, and he has ink on his cuffs.
+> see firstpage
 : Juni picks up the book. She turns back, and back, to the front. The first page is brown, and the writing on it is plain.
 juni.look: "The sea asks one true promise, freely made, once in a hundred years. Let two people make it, and let them mean it." That's all. That's all there is.
 ami.grave: And then?
@@ -105,6 +107,7 @@ juni.cross: I know I've got your ribbon.
 > goal deep 20 33 Go south past the low street, into the deep, and find the Tide
 
 # d_aunt0
+> see aunt
 : There's something lying on the sand, long and grey, the size of a cart. It has one eye open.
 ? Leave her be => no
 ? Go closer => go
@@ -136,6 +139,7 @@ merrow: I've never even met her! I never met any of them! They come down the ais
 juni.worry: What for?
 merrow: For the town. I was very young. I tripped.
 > wait 700
+> see edge
 : He sits down on the sand and puts his arms round his knees. Out past him, something the size of the world breathes in, and stops, and breathes out.
 ami.look: You're doing that. Aren't you? In and out.
 merrow: Twice a day. I go all the way out. Then I come back.
@@ -185,6 +189,7 @@ maris: I didn't walk here! My feet did!
 > wait 700
 : The doors open behind them.
 > spawn vow 13 21 up
+> see emptydress
 : It comes up the aisle by itself. A white dress, a white veil, and nobody in it. It got tired, a long time ago, of waiting for somebody to put it on.
 > move ami 15 18 and
 > move juni 12 18
@@ -200,9 +205,11 @@ vow: *To have. To hold. To keep. To KEEP.*
 > fight d_vow
 > flash #eaf6ff
 > unspawn vow
+> see dressfloor
 : It comes down slowly, all that white, with nothing in it. It settles on the floor. It's only a dress. Somebody sewed it once, and took trouble over the cuffs.
 > wait 800
 > shake 1.4
+> see bluelamp
 : Then the lamps go down to blue, all of them together. The water in the chapel turns cold, and heavy, and wet.
 > emote maris !
 maris: The low street. It's stopped. There's nothing holding it up!
@@ -236,6 +243,7 @@ juni.laugh: I heard the *yet*.
 > card lanterns
 : She still has the ribbon. She ties it round both their wrists. She's never been able to do a neat bow and it isn't one now.
 : It isn't for air. There's plenty of air. They've quite forgotten about the air.
+> see thread
 : The thread between them goes gold, and then silver, and then a colour there isn't a word for. It goes out through the walls, and down the low street, under every door, and into the dark where somebody very large is standing on tiptoe to hear.
 > sound holy 0.4
 : And the sea breathes in. It takes the promise the way you'd take an egg, in two hands. It was only ever hungry for one that was fresh.
@@ -262,6 +270,7 @@ juni.warm: You could go and look at a hill.
 > music road
 > fade in 1200
 > title Morning | The Pale Hills
+> see sunrise
 : They bring her up at sunrise. She stops every few steps to look at the ground, and check it's still going up.
 > move juni 11 17 slow and
 > move ami 12 17 slow and
@@ -285,16 +294,19 @@ ami.shy: Just counting.
 > unspawn maris
 > goto farmhouse 7 8 up
 : Home. The kettle's where they left it. So's the washing-up.
+> see onemark
 : Ami takes a bit of charcoal out of the hearth, and makes a mark on the wall by the door, quite low down, where you'd only see it if you were looking. One mark. There's a lot of wall.
 juni.dry: You know that's my gran's good plaster.
 ami.dry: Yes.
 : Juni goes and gets a jug, and puts it on the shelf underneath, with pear twigs in it, so that nobody will move the shelf.
 > spawn bram 7 10 up
 bram: Only me! There's two for you. This one's wet.
+> note
 : *FORM 1. Registration of a True Promise. Renewable yearly. No fee. (signed) The Registrar.* Under *Relationship to one another*, somebody has crossed out *Luggage*, and left it blank for them to fill in.
 juni.warm: What shall we put?
 ami.warm: Put "See attached."
-bram: And there's this. It wasn't in the post. It was in my hat.
+bram: And there's this. It wasn't in the post. It was in my boot.
+> note
 : A black card, with silver edges. *The Midnight Market is coming to Sill. All things bought, all things sold. Lot 19: two names, tied. Going cheap.*
 > emote juni ?
 > emote ami !
@@ -320,6 +332,7 @@ juni.cross: Who's selling our names?
 > heal
 
 # d_altar
+> note
 : Somebody has folded the dress and put it on the altar. There's a ticket pinned to it. *To be made into curtains.*
 
 # ev_salt
@@ -353,6 +366,7 @@ juni.warm: Then have another one.
 > wait 500
 > fade in 900
 > card off
+> see sugarbowl
 : In the morning there's one clean plate, two burned pears, and a pearl in the sugar bowl.
 
 # ev_year
