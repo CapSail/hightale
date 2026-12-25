@@ -17,7 +17,7 @@ export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIG
     ['knot', 'They nearly kissed. Ami wants to wait until the thread is gone, to be sure whose feeling it is.'],
     ['freed', 'They gave Wick her ring, and helped her carry it. Grandmother is well, and let them go.'],
     ['kissed', 'It was not the thread. Then Grandmother offered the thread again, and this time they both said yes.'],
-    ['sealetter', 'A wet letter has come from under the sea: a wedding on the longest night, and a bride who does not want it.'],
+    ['sealetter', 'A wet letter has come, about a wedding under the sea on the longest night, and a bride who does not want it.'],
   ],
   world: { // where each land lies on the map: [sheet, x, y] in tiles. Leave one out and it finds its own place
     sheets: [{ id: 'vale', name: 'The Vale' }, { id: 'under', name: 'Underground' }], at: { orchard: ['vale', 0, 0], fernway: ['vale', 54, 10], clearing: ['vale', 112, 0], hills: ['vale', 156, -6], hollow: ['vale', 159, -42], millroad: ['vale', 110, 48], sill: ['vale', 106, 118], oldrow: ['vale', 56, 73], merepath: ['vale', 114, 172], mere: ['vale', 48, 178], under1: ['under', 40, 0], under2: ['under', 40, 54], heartwood: ['under', 92, 66], lair: ['under', 4, 60], cellar: ['under', 12, 0], inncellar: ['under', 12, 24] } },

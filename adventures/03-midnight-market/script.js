@@ -371,7 +371,7 @@ juni.soft: This is Ami. She'll tell you she isn't cold. She's always cold. She c
 > wait 500
 [won_alpha] juni.soft: She sat all night on a hill with a wolf the size of a pony, and held its head.
 [!won_alpha] juni.soft: She sat on a cold hill with an old wolf, and counted him breathing till she was sure of him.
-juni.soft: She gave me the last of her air at the bottom of the sea, and told me it was my turn. She's got my best ribbon. She can't cook. She came back. Every time she said she would, she came back.
+juni.soft: She gave me the last of her air at the bottom of the sea, and told me it was my turn. I've got her best ribbon, and she's never once asked for it back. She can't cook. She came back. Every time she said she would, she came back.
 > wait 600
 > emote pella ?
 pella: She... she tipped me. For a cake. She gave me a whole silver piece, and pretended it was a mistake.

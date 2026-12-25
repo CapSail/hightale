@@ -93,7 +93,8 @@ ami.soft: Nothing.
 = on
 > move ami 27 27
 > face ami down
-: And she sits down. She sits on the road, with her back against what used to be Juni's shins. She did it once before, with a chair, on a stone floor, on the first night she ever slept under a roof and wasn't sorry.
+: And she sits down. She sits on the road, with her back against what used to be Juni's shins.
+[visit1] : She did it once before, against the leg of a chair, the first time she ever saw Juni's kitchen.
 > wait 1000
 juni.worry: ...What do you need?
 ami.soft: I don't need anything.
@@ -166,7 +167,7 @@ juni.sad: I can't do it. I'm sorry. I thought that I could, and I can't. I can't
 : Juni sits.
 city4: How are you, dear?
 > wait 1200
-: And that does it. She's been wonderful for five days. She puts both hands over her face, and howls.
+: And that does it. She's been wonderful for days. She puts both hands over her face, and howls.
 > wait 700
 : Nobody asks her to stop. A man goes away, and comes back with another chair. The baker's got a tray. Someone's put a blanket on her. And then they all just... stand about. They've got nowhere to be. It's six in the morning. They start, rather shyly, to say hello to each other.
 > wait 900
@@ -189,7 +190,7 @@ sprig: Nobody ever *asked!* I'm very well, thank you! I'm *enormous!* How are *y
 > wait 1000
 > fade out 900
 : They come in that evening. They come down the city road in two straight lines, as quiet as cows. Nobody sent for them.
-: *We're not stopping,* says Alder. *We've not come to* do *anything. We've only come to sit.* And he looks sideways at the chairs.
+: *We walked about for fifty years,* says Alder, *looking for a field where nobody would ask us for anything. There was only a cow in it. It was very dull. We're not stopping, mind. We've not come to* do *anything. We've only come to sit.* And he looks sideways at the chairs.
 : Six of them have stopped, at any rate. The rest say they'll think about it. It'll take them about a year.
 > wait 900
 > fade in 1200
@@ -321,7 +322,8 @@ ami.dry: *Now* you tell us.
 > set ev_floor tired
 > place juni 8 9 down
 > place ami 9 9 left
-: Juni's lying on the kitchen floor. She's been there since noon. She's got a cushion, and a biscuit, and the dog's blanket.
+: Juni's lying on the kitchen floor. She's been there since noon. She's got a cushion, and a biscuit, and a blanket.
+[q_dog] : It's the dog's blanket. The dog's on the other half of it.
 ami.dry: How's it going?
 juni.worry: I keep thinking of things. There's a pan that wants scrubbing.
 ami.dry: Is it on fire?
