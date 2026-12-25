@@ -1,5 +1,6 @@
 export default String.raw`
 # y_gut0
+> see drainslime
 : Something fat and green slides out of the pipe, and sits down in the way. It's what Slate's been putting down the sink. There's a bat riding on it.
 ami.cross: I'm not in the mood.
 > fight y_gutter
@@ -9,17 +10,22 @@ ami.cross: I'm not in the mood.
 > goal drains 24 29 Follow the roots, further down
 
 # y_wall0
+[y_wall] > note
 [y_wall] : *HOW ARE YOU.* It's the only one that nobody ever answered. It's the only one that isn't a question from *them*.
 [y_wall] > end
 > set y_wall
+> see redroots
 : Here they are. They're down through the roof of the tunnel, pale, and new, and still growing while she looks at them. Juni's roots. They've got that bit of red in them, like her hair.
 : They're growing along the old ones' holes. There are hundreds. Each hole's as wide as a door, and quite clean. Nobody dug these out. Whatever was in them got up, and left.
 > wait 700
+> see wallwords
 : And there's writing on the wall. It isn't chalk. It's been *pressed* there, by something slow, from the other side, for a very long time. It's all the things that people ever said to them.
+> note
 : *SHADE PLEASE. MORE SHADE. LESS SHADE. HOLD THIS. HOLD THIS UP. CAN YOU TAKE A SWING? CAN YOU TAKE A TRAM? DROP FEWER LEAVES. BE TALLER. DON'T BE SO TALL. STAY THERE.*
 : It goes on for about half a mile.
 > wait 700
 : Right at the end, low down, there's one more line. It's in a different hand. It's as if somebody had been trying it out, to see how it would look.
+> note
 : *HOW ARE YOU*
 > wait 900
 ami.sad: Nobody ever asked them.
@@ -27,6 +33,7 @@ ami.sad: Nobody ever asked them.
 : She thinks about a wood in two straight lines. She thinks of an old man with moss in his beard, who'd been asked if he was all right, and hadn't known the word.
 ami.shock: They *walked out*.
 > wait 700
+> see notefloor
 : Behind her there's a rustle, like a drawer full of paper. When she turns round there's nobody there. There's a single note, on the wet floor. It's still warm. *Could you just,* it says.
 : She doesn't pick it up.
 > goal standing 22 18 Alder. He got out. Ask him how
@@ -59,6 +66,7 @@ ami.grave: I was all right. I was, I did nine years of it. I can find my own foo
 > wait 700
 ami.soft: I just like it when she's there.
 > wait 900
+> see treesturn
 : All down the rows, very quietly, one after another, the trees have turned round.
 alder: Say that again.
 ami.soft: I like it when she's there. She needn't be doing anything.
@@ -74,6 +82,7 @@ alder: And mind the thing in the coat. It's been there longer than any of us. It
 > move ami 27 27
 > face ami juni
 : The whole of the Great Street's full, from wall to wall. Nobody's pushing. They've all got their bits of paper. They're very patient.
+> see papercoat
 : There's somebody standing right behind Juni, close, like a tailor. It's tall, and it's got a long pale coat on. The coat's made out of notes. There isn't any face in the hood.
 > spawn asking 28 25 down
 > wait 700
@@ -127,6 +136,7 @@ ami.soft: You don't have to know how. I've got you. I'm not asking.
 > flash #d8ffc0
 > burst 28 26 leaf
 > shake 1
+> see rootsup
 : And her roots let go. They come up out of the Great Street of their own accord, one after the other, as you'd take your hand out of a glove. And she drops. There's somebody sitting exactly there to land on.
 > party juni ami
 > place juni 28 27 down
@@ -153,6 +163,7 @@ juni.grave: *No!*
 > unspawn asking
 > shake 1
 > burst 28 25 gold
+> see papersnow
 : It goes up like a pillow. For a whole minute it snows paper, all down the Great Street, sixty years of it. And when it's done there's a coat on the ground. There's nobody in it. There never was.
 > wait 900
 : People are looking at their hands. They've all got a bit of paper. Nobody can quite remember what it was that they wanted so badly.
@@ -162,6 +173,7 @@ juni.sad: I can't do it. I'm sorry. I thought that I could, and I can't. I can't
 > wait 1000
 : It's awful. You could hear a pin think.
 > wait 700
+> see onechair
 : Then somebody comes out of the front of the crowd. It's the old lady from number nine. She's carrying a kitchen chair. It's nearly as big as she is. She puts it down behind Juni's knees, and pushes.
 > wait 600
 : Juni sits.
@@ -181,6 +193,7 @@ provost: Good morning. I'm the Provost. I ought to have come before. How... how 
 : You'd think that it had been holding its breath for sixty years.
 > spawn sprig 30 25 left
 > wait 700
+> see bigtree
 : It goes up past his nose, and past his hat, if he'd had one. It goes up past the lamps. It puts out one branch, and then forty, and then it can't stop. There's a sound that nobody under sixty has ever heard, and all the rest of them had forgotten. It's wind, in leaves.
 > wait 900
 : And there's a girl standing under it. She's green all over. She's got her arms out to see how long they are.
@@ -189,6 +202,7 @@ sprig: Nobody ever *asked!* I'm very well, thank you! I'm *enormous!* How are *y
 : The Provost starts to answer. He gets as far as *I'm*. And then the Provost of Slate sits down in the road, and tells a tree all about it.
 > wait 1000
 > fade out 900
+> see treewalk
 : They come in that evening. They come down the city road in two straight lines, as quiet as cows. Nobody sent for them.
 : *We walked about for fifty years,* says Alder, *looking for a field where nobody would ask us for anything. There was only a cow in it. It was very dull. We're not stopping, mind. We've not come to* do *anything. We've only come to sit.* And he looks sideways at the chairs.
 : Six of them have stopped, at any rate. The rest say they'll think about it. It'll take them about a year.
@@ -243,6 +257,7 @@ ivy: It dropped a leaf yesterday. I nearly had to sit down. And then I looked it
 # y_letter0
 > set y_letter
 juni.soft: Ivy. We've got something of yours. It's about sixty years late.
+> see envelope
 : It's a small envelope, folded by hand, with the pencil gone silver. *To my boy, in Slate.*
 ivy: That's my grandad's name.
 : She reads it standing up. She reads it again. When she gets to *you only want a crack to start in*, she stops, and looks at the street, and the place between two stones.
@@ -275,6 +290,7 @@ sprig: A pigeon sat on me! It had a *family!*
 > take carp
 > set y_party
 : Four hundred people come. Mrs Cobb brings potatoes. The Provost has a paper hat on, and he's been told that he looks nice in it, and he's had to go and stand behind the tree.
+> see carpbowl
 : The carp goes round and round in a washing-up bowl, in the place of honour, looking appalled. In the end they put him in the canal.
 sprig: Is this what it's like? All the time?
 juni.worry: What, love?
@@ -296,24 +312,29 @@ cobb: Sit down. You look thin. There's a sandwich.
 > shop slate
 
 # provost1
+> see cat
 provost: I closed the Office at five yesterday. I went home. There's a *cat*. I seem to have had one for some time. She was extremely frank with me.
 
 # y_chest1
+> see picnic
 : Somebody has left a picnic here. It was sixty years ago. The cider's still good.
 > give cider 2
 > give honeycake 1
 > set y_chest1
 # y_chest2
+> see umbrellas
 : *LOST PROPERTY.* It's umbrellas, mostly. There's one glove with some money in it.
 > coins 90
 > set y_chest2
 # y_chest3
+> see keys
 : Everything that anybody ever dropped down a grating. It's nearly all keys. One of them's very big, and it's got a label. *SWEEPER NO. 4.*
 ami.dry: *Now* you tell us.
 > coins 110
 > give tonic 2
 > set y_chest3
 # y_seed1
+> see heartseed
 : A blue flower, and a heartseed under it.
 > heartseed
 > set y_seed1
@@ -323,6 +344,7 @@ ami.dry: *Now* you tell us.
 > place juni 8 9 down
 > place ami 9 9 left
 : Juni's lying on the kitchen floor. She's been there since noon. She's got a cushion, and a biscuit, and a blanket.
+[q_dog] > see floordog
 [q_dog] : It's the dog's blanket. The dog's on the other half of it.
 ami.dry: How's it going?
 juni.worry: I keep thinking of things. There's a pan that wants scrubbing.

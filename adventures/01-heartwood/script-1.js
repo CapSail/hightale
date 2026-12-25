@@ -19,6 +19,7 @@ juni.warm: There you are, gorgeous. Give us one.
 > idle juni
 > emote juni ...
 juni.worry: Hm.
+> see blackpear
 : The pear is black all the way through. It tastes of salt, and old coats, and a house the day after a funeral.
 juni.worry: I've had sour ones. I've had ones with somebody living in them.
 juni.sad: Margaret, love. Why do you taste *sad*?
@@ -61,6 +62,7 @@ juni.dry: And now you'd like to eat me. Right.
 > set cellar
 juni.soft: There. Sleep it off.
 > look 10 7
+> see blackroot
 : Behind the crates a root as thick as her leg has pushed through the wall. It is black, and it is wet, and it was not there yesterday.
 juni.worry: So it isn't in the pears. It's coming up *into* the pears. From underneath.
 > look off
@@ -89,7 +91,7 @@ juni.dry: What's the rest of it?
 bram: Hollister's got the twins. Marrow's got his wife. I've got this hip.
 juni.look: And I've got nobody holding supper for me.
 bram: I never said that.
-juni.dry: You're saying it with your hat.
+juni.dry: You're saying it with your ears. They've gone pink.
 ? It's all right. It's even true. => true
 ? You could have asked me yourselves. => asked
 = true
@@ -136,6 +138,7 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 > move juni 43 24
 
 # pack
+> see onebowl
 : One bowl. One spoon. One chair.
 juni.look: Twine. Pencil. Other pencil. Grafting knife. Cheese.
 > anim juni thrust 8
@@ -174,17 +177,20 @@ juni.warm: Beatrice. Good girl. Never any trouble, Beatrice.
 juni.dry: Stand up, Tom.
 
 # o_coop
+[!met] > see henrow
 [!met] : Three hens, in a row, in the straw. One of them opens an eye, sees that it's only Juni, and shuts it.
 [met !henquest] juni.dry: Empty. Bram said he'd watch them. Bram.
 [henquest] juni: It needs a new door before anybody moves back in. I can mend it from the kitchen table.
 
 # fw_chest
+> note
 : Somebody left this for travellers, with a note. *Take one. Leave one when you can.*
 > give honeycake 1
 > give cider 1
 > set fw_chest
 
 # fw_saint
+> see saint
 : A little stone figure, worn soft. Travellers have rubbed its head for luck until it has no face.
 [!ami_rub met] ami.dry: You have to rub it. It's rude not to.
 [!ami_rub met] > set ami_rub
@@ -192,6 +198,7 @@ juni.warm: Morning. Keep an eye on the hens.
 
 # ridge
 > look 46 10
+> see ridge
 : From the ridge you can see the top of the old wood, and one tree standing up out of it like a hill.
 juni.shock: Oh. Oh, you're enormous.
 : Half of her branches are bare.
@@ -247,6 +254,7 @@ ami.grave: Wolf Hollow. That's where they den. You don't walk in on them without
 
 # h_sheep
 [n_start] > then n_road
+> note
 : The old sheep road, going up on to Lantern Fell. There's a hurdle across it, and a sign. *LAMBING. NOT NOW.*
 [!met] > move ami 38 30
 [met] > move juni 38 30
@@ -255,6 +263,7 @@ ami.grave: Wolf Hollow. That's where they den. You don't walk in on them without
 > move ami 20 12
 > look 20 9
 ami.worry: Grey? It's only me.
+> see blackwolf
 : The old wolf lifts his head. His eyes are black, right across, like two holes in the snow.
 ami.worry: You know me. You've had half my dinners.
 > shake 0.6
@@ -265,6 +274,7 @@ ami.sad: Grey. You *know* me.
 > anim ami sit 6
 ami.soft: Easy. Easy, you old rug. I've got you.
 : He is breathing. She counts ten breaths to be sure, and then ten more.
+> see blackspring
 : There is black water round his mouth. It comes out of the ground, just there, where a great root breaks the hill.
 ami.cross: Who's hurting you?
 > idle ami
@@ -330,6 +340,7 @@ tam: Go on, then. Before I say something nice.
 [tamdone] tam: Still counts.
 
 # h_chest
+> see tinbox
 : A tin box, half buried. Inside is somebody's emergency supper.
 > give honeycake 1
 > give tonic 1
@@ -370,6 +381,7 @@ ami.cross: She's not *your* grandmother.
 juni.cross: She's everybody's grandmother! That's what's good about her!
 > shake 1.2
 > burst 20 16 dark
+> see bigbranch
 : High up, something enormous cracks. A branch the size of a barn comes down behind the tree.
 ami.grave: There's no time. Move.
 juni.grave: No.
@@ -423,6 +435,7 @@ ami.dry: That didn't happen.
 > idle juni ami
 > shake 0.8
 > look 20 25
+> see blight
 : Behind them the ground splits. What comes up was a flower, once.
 ami.grave: Can you fight?
 juni.grave: I can garden aggressively.
@@ -440,6 +453,7 @@ ami.soft: It was warm. Right down to my feet.
 > emote ami ...
 ami.shy: It was fine. It was medically fine.
 > look 20 20
+> see fiveflowers
 : Low on the bark, five white flowers have opened in a row. While they watch, a sixth tries, and can't.
 juni.look: Five. The moon's five nights off full.
 ami.worry: She's counting.
@@ -482,11 +496,13 @@ ami.dry: I expect I'll notice.
 juni.soft: Hold on, love.
 
 # stone1
+> see wolfone
 : A round stone with a wolf cut into it. It is warm on one side, as if somebody had just been leaning there.
 > set stone1
 [stone1 stone2 stone3] > then stones
 
 # stone2
+> see wolftwo
 : A wolf, cut in stone, looking up. Ami puts her palm on it without thinking, the way you would touch a doorframe at home.
 > set stone2
 [stone1 stone2 stone3] > then stones
@@ -498,16 +514,19 @@ juni.soft: Hold on, love.
 > set stones
 
 # hs1
+> see heartseed
 : Under the blue flower there is a seed that beats, very slowly, like a heart.
 > heartseed
 > set hs1
 
 # hs2
+> see heartseed
 : A blue flower, on its own in the dark. Under it, a seed with a pulse.
 > heartseed
 > set hs2
 
 # hen1
+> see proudhen
 : The hen looks at you. The hen has been expecting you, and is not impressed.
 > give egg 1
 > set hen1

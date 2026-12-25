@@ -1,6 +1,7 @@
 export default String.raw`
 # m_gate
 > set m_in
+> see curtain
 : There's a stall at the end of the lane that wasn't there yesterday. It has nothing on it. At the back there's a black curtain, and behind the curtain, music.
 > spawn usher 45 28 left
 > face juni usher
@@ -8,6 +9,7 @@ export default String.raw`
 usher: Good evening. No names. No faces. Those are the rules.
 juni: What happens if you break them?
 usher: Then we know what you've got to sell.
+> see masks
 : He has a tray of masks. Juni takes a fox. She does it without thinking, and then she sees what she's done, and goes red behind it.
 ami.warm: That's my fox.
 juni.shy: It's *a* fox. What did you get?
@@ -124,10 +126,12 @@ hesper: It was, wasn't it?
 : There's a rope across, and rows of dark shelves beyond it. Ami looks at the rope as though it were a suggestion.
 juni.grave: Let's find out who we're robbing first.
 # m_wait2
+> note
 : *AUCTION. The last night only.* The doors are locked, and warm.
 
 # stall_laugh
 [!m_s1] mask1: Laughs. All second hand, all in working order. Try one?
+[!m_s1] > see laughjar
 [!m_s1] : She opens a jar. Somebody's grandfather laughs until he has to hold on to a door.
 [!m_s1] juni.sad: Who'd sell that?
 [!m_s1] mask1: Somebody who needed coal.
@@ -153,6 +157,7 @@ mask3: I've one here that's just the word "bother." It's very moving, in context
 [!m_s4] mask1: Socks.
 [!m_s4] ami.dry: Whose?
 [!m_s4] mask1: All of them. The other one of all of them.
+[!m_s4] > see sock
 [!m_s4] : Juni finds one of hers. It's green, with a pear on it. She has been looking for it for six years. She isn't leaving without it.
 [!m_s4] > coins -5
 [!m_s4] > heartseed
@@ -203,11 +208,13 @@ mask2: Most people lose theirs. That's how I get my stock.
 : *I sold my temper,* says the gold mask, *and now I can't get the lids off jars.*
 
 # m_chest1
+> see tins
 : A tin of buttons, a tin of teeth, and a tin of money. Juni closes the middle one quite fast.
 > coins 80
 > give honeycake 2
 > set m_chest1
 # m_chest2
+> note
 : *Unsold.* One brave face. One stiff upper lip. A bottle of something for the nerves.
 > give tonic 2
 > give cider 2
@@ -217,6 +224,7 @@ mask2: Most people lose theirs. That's how I get my stock.
 # m_rows0
 > move juni 25 14
 > move ami 25 15
+> see jars
 : The shelves go back a long way. Every jar has a label. *A first snow. The smell of his coat. What I should have said.*
 mask1: Customers aren't allowed in the back.
 ami.grave: We're not customers. We're stock.
@@ -228,6 +236,7 @@ ami.grave: We're not customers. We're stock.
 > set m_shelf
 > place juni 6 15 up
 > place ami 5 15 up
+> see lot19
 : *Lot 19. Two names, tied.* It's a small brown jar, the kind honey comes in. There's a slip of paper under it, folded very small.
 juni.look: Here's the seller's name. It's a child's writing. It's all in capitals. It says...
 > wait 700
@@ -280,6 +289,7 @@ tam: And there's the howl. We do the names, you know. Everybody's, one after ano
 ami.sad: How long has it been there?
 tam: Always. Sixteen years.
 : Ami doesn't say anything. She's crying, and she's furious about it, and Juni gets it all, the whole sixteen years, straight in the chest.
+> see coat
 : Then Tam, who doesn't know her, puts the coat round her shoulders, and does up the top button.
 tam: I don't know who you are. But I think I've been worried about you.
 > wait 900
@@ -294,7 +304,7 @@ juni.grave: Then we'd better go home and sleep. And write things down.
 > set m_night
 > place juni 6 8 right
 > place ami 8 8 left
-: Bram's on the bench outside. He gets up and takes his hat off to them. *Evening, ladies,* he says. *Are you the new people?*
+: Bram's on the bench outside. He gets up and gives them a very polite little bow. *Evening, ladies,* he says. *Are you the new people?*
 > wait 800
 : Neither of them eats much.
 juni.worry: What if I forget you? What if I wake up, and there's a strange woman in my kitchen, burning something?
@@ -302,6 +312,7 @@ ami.dry: Then I'll introduce myself. I'll say I'm looking for work.
 juni.sad: Don't joke.
 ami.soft: I'm not. I'd do it all again. I'd be rude about your trees.
 > wait 600
+> see charcoal
 : Juni gets up and takes a bit of charcoal out of the hearth.
 juni.grave: Give me your arm.
 > card junicup
@@ -350,6 +361,7 @@ ami.grave: It's time to go and get us back.
 auctioneer: Lot 19! Two names, tied. One old, one nearly new. Some wear. What am I bid?
 collector: Everything I have.
 > spawn mask1 13 13 down
+> see pins
 : It gets up in the front row, and goes on getting up. It has pins all down its sleeves, and on every pin there's something small.
 collector: I have one of everybody. I do not have *two that match.*
 > fight m_collector
@@ -391,8 +403,10 @@ ami.warm: Going once.
 > fight m_auction
 > flash #ffe6a8
 > unspawn auctioneer
+> see redcoat
 : The hammer hits the floor and rolls. Where he was standing there's a red coat, and a gold mask, and nobody's name.
 > sound chest 0.5
+> see brokenjar
 : The jar breaks. It isn't loud.
 > burst ami moon
 > burst ami gold
@@ -419,6 +433,7 @@ dorrit: "Cold feet." Well, that's true.
 > fade in 1200
 > place juni 5 8 right
 > place ami 9 8 left
+> see socks
 : By the morning the stall at the end of the lane has gone. There's a ring of flat grass, and a great many socks.
 : From the hills, very early, comes the howl. All the names, one after another. There isn't a gap in it any more. In the place where the gap was, they've gone up a third, and they hold it for longer than is strictly musical.
 ami.warm: That'll be Tam.
@@ -436,6 +451,7 @@ ami.sad: I'm sorry. I'm so sorry. I thought it'd be easier for you.
 hanne: Easier? What did I want with easier? I kept your peg.
 > wait 600
 > move hanne 8 9
+> see peg
 : She's brought it with her. It's only a peg. She puts it in Ami's hand, and folds her fingers over it.
 > card bread
 : Juni makes too much tea. Everybody pretends not to notice. Later there's a hammer, and some bad language, and then there's a peg by the door, just above the mark on the wall. Ami hangs up her coat on it. She stands and looks at that for some time.
@@ -452,6 +468,7 @@ ami.warm: It was a very good bun.
 > wait 700
 juni.worry: What is it?
 ami.worry: It should be up by now. It's never late.
+> note
 : In the pocket of the red coat there was a page from the ledger. They'd thought it was only their own. There's one more line, underneath. *Lot 20. The moon. SOLD.*
 > set m_moon
 > goal none
@@ -464,6 +481,7 @@ ami.worry: It should be up by now. It's never late.
 > place juni 6 8 right
 > place ami 8 8 left
 > card amicup
+> see twomasks
 : They kept the masks. Juni says it's for the scarecrow.
 ami.dry: Good evening. Do you come here often?
 juni.dry: I live here.

@@ -15,6 +15,7 @@ juni.worry: And this one doesn't want to.
 queen: I don't suppose the other three did either. Nobody wrote to *me* about it.
 ami.worry: How do we breathe down there?
 queen: You don't. You're made for up here. But I have just the thing.
+> see pearl
 : She goes along the shelves, past the hats, and comes back with something the size of a pea, shining.
 queen: A pearl. It holds one good breath. One of you keeps it under her tongue, and she can breathe. When the other one wants air, she passes it across.
 juni.look: Passes it how?
@@ -68,13 +69,16 @@ corin: You'd have to like each other.
 > move juni 22 24
 
 # d_basket
+[!d_basket] > see letters
 [!d_basket] : Letters. Dozens of them, dried flat, with the ink run to blue.
 [!d_basket d_corin] : Corin has kept every one.
 [!d_basket !d_corin] : Somebody has kept every one.
+[!d_basket] > note
 [!d_basket] : *Dear Shore. Is it true about hills? Do they just go up? How does one know when to stop?*
 [!d_basket] juni.soft: Oh, I like her already.
 [!d_basket] > set d_basket
 [!d_basket] > end
+> note
 : *Dear Shore. What is wind for?*
 
 # d_bunk
@@ -82,6 +86,7 @@ corin: You'd have to like each other.
 > place juni 6 7 right
 > place ami 8 7 left
 > look 7 6
+> see bunk
 : The bunk is exactly as wide as one ferrywoman.
 juni.look: If I lie on my side, and you lie on your side.
 ami.dry: And nobody breathes.
@@ -137,6 +142,7 @@ juni.laugh: We'll mend it!
 > move ami 23 32
 > face juni ami
 > face ami juni
+> see stair
 : The water has gone out and left a stair. It's green, and very old, and it goes down, and the sea stands up on both sides of it like walls.
 juni.shy: So. We ought to practise.
 ami.dry: Practise.
@@ -173,6 +179,7 @@ ami.warm: All right. All *right*.
 > title Lantry | The bottom of the sea
 > move juni 28 38
 > move ami 30 38
+> see lantry
 : There are streets. There are lamps lit, and curtains, and smoke going up from a chimney in slow round bubbles. Somebody's washing swims by on its line.
 juni.soft: Oh. Oh, look at it.
 > spawn registrar 29 33 down
@@ -247,6 +254,7 @@ maris: And the wind! It's not for anything. It just does it!
 # d_wait2
 [!d_brides] : The Hall of Forms. The doors are shut, and there's a notice about the notices.
 [!d_brides] > end
+> note
 : The door says *No Reading Without Form 31.*
 juni.look: Mrs Pell had forms on her stall. By the fountain.
 # d_wait3
@@ -297,6 +305,7 @@ pell: Mind how you go. Mind you keep going, if it comes to that.
 [d_stamp] osk: Forty-four. Look at that. Forty-four.
 [d_stamp] > end
 [d_lamps !d_stamp] osk: You did it! I saw it come on. I've not been able to go down there since the week before last. My sister lives down there.
+[d_lamps !d_stamp] > see stamp
 [d_lamps !d_stamp] : He gets the stamp out of his shirt. He breathes on it. He brings it down on Form 31 like a man killing a wasp.
 [d_lamps !d_stamp] > sound blunt 0.5
 [d_lamps !d_stamp] osk: There. Read whatever you like. Read the lot. Somebody ought to have.
@@ -313,12 +322,14 @@ osk: Low street, down at the south end. It's not out, quite. It's on. It's just 
 > goal lantry 38 42 See to the bad lamp on the low street
 
 # d_lamps0
+> see bluelamp
 : The lamp's burning blue, and it's cold to stand near. All down the low street the doors are shut and the coughing goes on behind them. Then the lamp blinks.
 juni.worry: Osk did say.
 > fight d_lamps
 > set d_lamps
 > burst 38 40 gold
 > sound fire 0.4
+> see yellowlamp
 : Ami holds up the wick, and Juni does the matches. It takes nine. It comes up yellow.
 : One by one, along the street, the coughing stops. Somebody opens a window, and looks at the light, and leaves it open.
 juni.soft: That won't last, will it?
@@ -367,6 +378,7 @@ ami.look: No. That's a plaster. We need to find what's bleeding.
 
 # d_eels0
 > look 28 13
+> see lace
 : Something white is moving between the stems. It's lace. It's yards and yards of old lace, and it has teeth.
 juni.shock: That's somebody's *veil*.
 > fight d_eels
@@ -378,6 +390,7 @@ ami.grave: Things grow in what gets left. They'd been sleeping in it.
 > move juni 26 37
 > move ami 26 39
 > look 30 37
+> see threegraves
 : Three graves, and three women made of cold light, sitting on them with their hands in their laps. They look up all together.
 ghost: Is it her? Is it the next?
 ghost: Oh, let it be the next. Then it needn't be me.
@@ -417,6 +430,7 @@ annick: Nobody's allowed. It's in the Hall of Forms, and you need a form. The fi
 annick: The Hall of Forms. The first page. Look at the ink.
 
 # d_chest1
+> note
 : Somebody's savings, and a note. *For going up, one day.*
 juni.worry: We can't take that.
 : The door behind them opens an inch. *Take it, dear. I'm not going now. You see that she does.*
@@ -424,20 +438,24 @@ juni.worry: We can't take that.
 > give honeycake 1
 > set d_chest1
 # d_chest2
+> see hatbox
 : A hatbox, with a hundred years of sand in it. Under the sand, wrapped in oilcloth, somebody's packed lunch money.
 > coins 55
 > give tonic 2
 > set d_chest2
 # d_chest3
+> see gloves
 : *Lost property.* One left glove. One left glove. One left glove. A purse.
 > coins 70
 > give cider 2
 > set d_chest3
 # hs9
+> see heartseed
 : Blue petals, open under water, and a seed beating like a small drum.
 > heartseed
 > set hs9
 # hs10
+> see heartseed
 : It's growing in the sand where the Aunt was lying. She'd curled round it. She was only keeping it warm.
 juni.sad: Oh, now I feel terrible.
 > heartseed

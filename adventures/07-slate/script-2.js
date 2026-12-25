@@ -8,6 +8,7 @@ export default String.raw`
 > set y_prov
 > move juni 11 10
 > move ami 13 10
+> see paperdesk
 : There's a desk with a man behind it. You have to look quite hard to find him. The paper's as high as his ears.
 provost: Do sit down. Oh. There aren't any chairs. There were. People *sat* in them.
 juni: You're the Provost?
@@ -26,6 +27,7 @@ provost: Mrs Cobb has a back room. Tell her I sent you. She'll be horrible about
 > goal lodge 10 6 Mrs Cobb's, on the Great Street. Get some sleep
 
 # y_drawer
+> see drawer
 : It's full of enquiries, going back sixty years. The ones at the top say *please*. You go down a long way, and then you come to a layer that says *thank you*. And then it's just dust, and one brown leaf.
 
 # y_cobb
@@ -42,6 +44,7 @@ cobb: That girl of yours went out at six. She'd not had her toast. I don't hold 
 > place juni 9 7 down
 > place ami 10 7 down
 > fade out 700 candle
+> see dipbed
 : It's a narrow bed with a dip in the middle. That ought to have been the best thing about it.
 > wait 400
 ami.warm: Come here. You've been on your feet since Tuesday.
@@ -50,6 +53,7 @@ ami.dry: It's eleven o'clock.
 juni.warm: I'll be ten minutes! Keep my side warm!
 > wait 900
 : Ami keeps her side warm. She hears the clock do twelve. She hears it do one. At some point the bed dips, and there are two cold feet, and a sleepy voice that says, *it was four geraniums.*
+> note
 : In the morning Juni's side is empty again. There's a note. *Gone down early!! They're QUEUEING!! xx*
 > fade in 900
 > place juni 8 9 down
@@ -64,6 +68,7 @@ juni.warm: After!
 : The baker's outside, in a tin hat. Every time he opens the loft something comes out of it and bites him.
 juni.worry: What sort of something?
 : *The black sort,* says the baker.
+> see sootbats
 : They go up the ladder. It's a sixty-year-old roof with sixty years of soot in it. The soot looks round.
 > fight y_bats
 > set y_e1
@@ -79,6 +84,7 @@ juni.look: Hm? Sorry. There's a man here who wants to know if I can do chimneys.
 [y_e2] > end
 > set y_e2
 : She's ninety, and she's got a box of earth on her knees. It came from her mother. Nobody's ever told her what's in it.
+> see crocus
 : Juni takes off her glove, and puts her hand flat on the earth, and shuts her eyes. It takes a lot longer than it should. When it comes up, it's a crocus. It's yellow.
 > glow juni #9ad05a
 > wait 600
@@ -99,6 +105,7 @@ juni.warm: It's a damp city! Come on. Who's next?
 [y_done] > end
 [y_e3] city5: I feel a lot better. I might come again tomorrow. Would that be all right? And the day after?
 [y_e3] > end
+[!y_night1] > see canal
 [!y_night1] : He's looking at the canal. You get the feeling that he's been looking at it since about March.
 [!y_night1] > end
 > set y_e3
@@ -117,6 +124,7 @@ juni.warm: I'm fine!
 [y_e1] > goal slate 46 20 See to the lady at number nine
 
 # y_threedone
+> see queue
 : That's three. When they come back round into the Great Street, the queue goes all the way down it, and turns the corner.
 juni.look: I'll just do a few. You go up. I'll be ten minutes.
 > goal lodge 10 6 Go up to bed. She said ten minutes
@@ -163,6 +171,7 @@ ami.grave: No.
 # y_ivy3
 [y_told] ivy: They won't go home. I've asked them. They say that they'll just be a minute.
 [y_told] > end
+[y_rooted] > see hatch
 [y_rooted] ivy: There's a hatch, along there by the second lamp. It goes down to where the old roots were. I've never been. I've got a *plan* of it. I'll stay with her. I won't ask her for anything. I promise.
 [y_rooted] > end
 ivy: I tried to move them. I said that the office was closed. I've never raised my voice before. It didn't come out very *raised*.
@@ -182,11 +191,13 @@ juni.warm: I'll just finish this one.
 > wait 600
 ami.worry: Juni, come to bed.
 juni.warm: In a minute, love. He only wants a small thing.
+> see barkarm
 : Ami takes hold of her wrist. It's rough. It's brown to the elbow, and there are lines in it, and it doesn't bend.
 > wait 700
 : Then she looks down.
 > look 28 28
 > wait 900
+> see rootstones
 : She hasn't got any shoes on. She's gone right through them. Her feet have gone down between the stones, and they've *spread*.
 > look off
 > wait 600

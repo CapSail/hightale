@@ -5,11 +5,13 @@ export default String.raw`
 > face juni up
 > face ami up
 > look 20 21
+> see threeflowers
 : Three white flowers left, low on the bark, so three nights. The other two have fallen.
 juni.soft: We've got it, love. We've got her ring. Will you let us in?
 > anim juni spellcast 6
 > burst 20 21 gold
 > shake 0.9
+> see rootdoor
 : Grandmother thinks about it. Then, with a noise like a very old door, two roots draw apart.
 ami.dry: That's a hole.
 juni.warm: That's a welcome.
@@ -40,6 +42,7 @@ ami: Then let's eat something first.
 > title Under the Roots | Where Wick lay down
 juni.look: It's warm.
 ami.worry: It's breathing.
+> see rootwall
 : The walls are all root, old as hills, twisted round each other like people asleep. Black water runs down the grain. It sounds very like somebody trying not to be heard.
 juni.sad: She's crying. All the way down here, she's just been crying.
 > goal under2 21 10 Find the way down through the roots
@@ -54,6 +57,7 @@ juni.worry: They're between us and the door. Both of them. Of course both of the
 
 # beetles
 > look 21 28
+> see beetles
 : Three beetles, each the size of a barrow, are eating the root wall as if it were toast.
 juni.cross: Stop that! That's somebody's grandmother!
 > fight roots
@@ -68,6 +72,7 @@ ami.grave: Come on, Juni.
 : She is holding her breath. She has worked out that if she breathes very small, less of it gets across.
 
 # u1_chest
+> see candlebox
 : Forty years ago somebody packed this for a journey down. They only ever used the candles.
 > give tonic 2
 > give honeycake 1
@@ -75,6 +80,7 @@ ami.grave: Come on, Juni.
 > set u1_chest
 
 # u2_chest
+> see cloak
 : A travelling cloak, folded for two. Under it, a good knife and a bad poem. The poem is signed *L.*
 > heartseed
 > coins 40
@@ -91,6 +97,7 @@ juni.shock: Ami!
 > move juni 20 10
 > face juni ami
 > anim ami sit 6
+> see bandage
 : There is blood all down her side, under the arm she has been holding there. Quite a lot. Some of it is old.
 juni.worry: That's from the beetles. That was hours ago.
 ami.look: It's not deep.
@@ -132,6 +139,7 @@ ami.shy: The lying bit.
 
 # knot1
 > look 30 20
+> see knoteye
 : The roots here have grown into knots. One of the knots opens, and looks at them.
 ami.worry: I hate that.
 : The other one opens.
@@ -171,6 +179,7 @@ juni.warm: Ami. When have I ever gone quiet?
 > move ami 14 30
 > face juni ami
 > face ami juni
+> see oldfire
 : Somebody made a fire here, forty years ago. The stones still know what to do.
 > anim juni sit 6
 > anim ami sit 6
@@ -201,6 +210,7 @@ juni.worry: Where will you go? After?
 ami.look: I'll think of somewhere.
 > go on
 = on
+> see blanket
 : She doesn't roll up her blanket. She sees that she hasn't, and she leaves it, just like that, lying out flat like anybody's.
 > fade out 1000
 > wait 700
@@ -215,6 +225,7 @@ ami.look: I'll think of somewhere.
 [!camped] > unset worms
 [!camped] > end
 > look 21 41
+> see worms
 : The floor heaves. The last forty years come up out of it, with teeth.
 juni.shock: *Two* worms.
 ami.grave: You go left.
@@ -231,6 +242,7 @@ ami.cross: Then we'll *both* go left!
 > face ami up
 > look 15 12
 > music off
+> see wickroom
 : At the bottom of the tree there is a room, and in the room there is an old woman. The roots have grown up round her like a blanket somebody keeps tucking in.
 wick: Shh. She's only just gone off.
 > wait 600
@@ -261,6 +273,7 @@ wick: I can't... I can't put it down. I don't know where you put it.
 > move ami 16 14
 > face juni wick
 > face ami wick
+> see ring
 : Juni gets down on the floor beside her. She takes the old hand, and turns it over, and puts the ring in it.
 > take ring 1
 > wait 900
@@ -330,6 +343,7 @@ wick: Not one *Tuesday* of it.
 > look 20 19
 > fade in 1600
 > burst 20 14 petal
+> see inflower
 : It is the middle of the night, and the moon is full. And Grandmother is in flower, every branch, right up to the top, all of it at once, with the light coming through.
 > burst 20 16 petal
 wick: She always did show off.
@@ -383,12 +397,14 @@ juni.soft: That was you.
 ami.warm: That was *me*.
 juni.shy: Do it again. I wasn't... I need to check.
 : She checks very thoroughly.
+> see lanterns_wood
 : Down through the wood there are lights coming. It's all of Sill, with every lantern they own, and Pella running ahead of them, shouting that the pears are sweet.
 > card off
 > show juni ami
 > place juni 19 25 up
 > place ami 20 25 up
 > look 20 21
+> see twig
 : And something touches the backs of their hands. It's a twig, very green and new. There's a thread wound round it, gold and silver.
 : It isn't tied to anything. She's just holding it out, the way you'd hold out a plate.
 juni.shock: Oh! She's asking. She's *asking*, this time.
@@ -612,7 +628,9 @@ ami.warm: I'm bad at counting. You'd better keep going, and I'll say when.
 bram: Only me! Don't get up! There's a letter come. It's wet.
 juni.look: It's not raining.
 bram: No. It isn't, is it?
+> note
 : The envelope smells of salt. The writing has run. What's left says, *to the two who are tied.*
+> note
 : *There is to be a wedding under the sea, on the longest night. The bride does not want it. She says you'll understand. Please bring a strong light.*
 > emote ami !
 ami.warm: We'd better pack.

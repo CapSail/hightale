@@ -90,6 +90,7 @@ juni.warm: No.
 > place juni 6 8 right
 > place ami 8 8 left
 > card junicup
+> see onebowl
 : One bowl, and one spoon. They take it in turns. It's only sensible.
 juni.soft: Your go.
 ami.look: It's odd. Tasting it twice. Once when it's mine, and once when it's yours.
@@ -156,6 +157,7 @@ juni.shy: ...I hid it in the tune.
 > set ev_chair tired
 > place juni 6 8 right
 > place ami 10 8 left
+> see secondchair
 : The second chair stands by the table, still smelling of glue.
 juni.warm: Go on, then. It's yours. I did the legs twice.
 : Ami walks all the way round it. She's sat on rocks, and logs, and wolves. She sits down as if it might go off.
@@ -201,6 +203,7 @@ juni.warm: Then howl. They'll think it's wolves.
 juni.shock: Look at the size of it. We'll need a map.
 ami.dry: That's my side.
 juni: Which?
+> see bigbed
 : Ami lies down in the exact middle, and spreads out her arms and legs like a starfish.
 ami.warm: Mine.
 juni.dry: And where do *I* go?
@@ -226,6 +229,7 @@ juni.warm: It's my house.
 > place juni 6 8 right
 > place ami 8 8 left
 > shake 0.6
+> see storm
 : The rain's coming in sideways. There's a drip in the corner, and a pot under it, and they've let the fire do all the light.
 juni.worry: I don't mind it. I just don't like the bangs.
 > shake 1
@@ -265,6 +269,7 @@ juni.shy: Don't you dare go without me.
 > set ev_bath tired
 > place juni 5 9 left
 > place ami 6 9 left
+> see bath
 : It takes nineteen kettles. It's copper, and it's by the fire, and it holds one and a half people.
 juni: You first. You've got leaves in places.
 ami.dry: And you'll just sit there?
@@ -340,6 +345,7 @@ ami.laugh: Yes.
 : Juni wakes in the dark with her heart going like a rabbit's. It isn't her heart.
 juni.soft: Ami. Ami, love. You're here. You're all right.
 ami.sad: I was... we were camped, and I woke up, and everybody had gone on. There were just the marks on the ground.
+> see oneboot
 : She's sitting right on the edge. She's got one boot on.
 ? Hold on to her => hold
 ? Put on the other boot, and go with her => boot
@@ -366,6 +372,7 @@ juni.soft: You're here. You're all right.
 : There's a birthday, in the end. Ami has never told anybody when hers is, so Juni picks one. It's today. It's got lanterns.
 ami.shy: It's not really my...
 juni.warm: It is now. Close your eyes. Hold out your hand.
+> see key
 : It's a key. It's an old iron key, on a ribbon. It's rather heavy.
 ami.look: ...That door doesn't lock.
 juni.shy: No. I thought you'd just like to have it.
@@ -377,6 +384,7 @@ juni.soft: You were very loud.
 > card off
 
 # hen2
+> see proudhen
 : This hen is standing in the middle of the road, as if there were a toll.
 [!met] > end
 ami: I'll do it. I'm good with animals.
@@ -387,37 +395,45 @@ juni.cross: Ow!
 > set hen2
 
 # hen3
+> see gardenhen
 : The third hen has moved into somebody's garden, and appears to have been accepted by the family.
 juni.cross: Home, madam. *Now*.
 > give egg 1
 > set hen3
 
 # hs3
+> see heartseed
 : Behind the pond, a blue flower. Under it, a seed that beats.
 > heartseed
 > set hs3
 # hs4
+> see heartseed
 : A blue flower among the ordinary ones, hoping not to be noticed. Its seed is warm.
 > heartseed
 > set hs4
 # hs5
+> see heartseed
 : It's growing out of a crack in the cellar floor, in the dark, blue as anything.
 > heartseed
 > set hs5
 # hs6
+> see heartseed
 : On the wet edge of the Mere, where nobody would walk, one blue flower and its slow small heart.
 > heartseed
 > set hs6
 # hs7
+> see heartseed
 : Down here there's no sun at all. It's flowering anyway.
 > heartseed
 > set hs7
 # hs8
+> see heartseed
 : Everything in Old Row died, except this.
 > heartseed
 > set hs8
 
 # stone3
+> see wolfthree
 : The third wolf. This one is lying down. Somebody has carved, very small, underneath, *Stay.*
 [met] : Ami reads it twice.
 > set stone3
@@ -457,12 +473,15 @@ nan: Old Row. West off the Mill Road. A pink one, mind.
 dorrit: She's up to something. She's gone quiet. I haven't had a decent argument since breakfast.
 
 # nanflower
+> see pinkflower
 : One pink flower, right at the end of the row, on a branch that was dead last week.
 juni.soft: Forty-one years. And it's exactly the pink she said.
 > set nanflower
 
 # or_grave
+[!won_gard] > note
 [!won_gard] : *Ezra Marl, who planted all this.* The earth in front of it has been dug, over and over. It was dug this morning.
+[won_gard] > see shoot
 [won_gard] : *Ezra Marl, who planted all this.* The earth in front of it has had time to settle. There's a green shoot in it, as long as a finger.
 
 # gard0
@@ -484,6 +503,7 @@ ghost: ...Look at that. Look at that, now. She's taken.
 > xp 40
 
 # or_chest
+> see tools
 : Tools, oiled and wrapped by somebody who meant to come back after lunch.
 > coins 45
 > give s_grapes 3
@@ -491,12 +511,14 @@ ghost: ...Look at that. Look at that, now. She's taken.
 
 # alpha0
 > look 17 10
+> see whitewolf
 : She's white, or she was. She's the size of a pony. Black water runs out of her eyes.
 ami.soft: Hello, my lady. I'm not going to hurt you. I'm going to hurt what's in you.
 > fight alpha
 > set won_alpha
 > anim ami sit 6
 : It takes the whole evening. Ami sits with that great head in her lap, and Juni fetches water, and holds the lantern, and hums.
+> see wolfsings
 : Then the wolf sneezes. She looks up at the hill, and opens her throat, and sings.
 : From all the way across the valley, late, and a bit out of tune, and overjoyed, the others answer.
 ami.soft: They were never late. They were waiting for her.
@@ -508,6 +530,7 @@ ami.soft: They were never late. They were waiting for her.
 juni.laugh: I've been approved.
 
 # ho_chest
+> see shoes
 : Things wolves have stolen, and then felt bad about. Mostly shoes.
 > coins 40
 > give honey 2

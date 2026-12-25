@@ -5,11 +5,16 @@ juni: That's the old city road. Nobody goes that way. There's nothing at the end
 # y_start
 > set y_start
 bram: Only me! And this. It came with the post, and the post boy says that he's not to go home without an answer. It's got a *stamp* on it.
+> note
 : It's a very neat envelope. *TO: ANY DRUID. URGENT (IF CONVENIENT).*
 > wait 400
+> note
 : Dear Druid,
+> note
 : I am a clerk, third class, in the city of Slate. There is something green in the Great Street. It is coming up between two stones. I have looked it up, and I am nearly sure that it is a *tree*.
+> note
 : We have not had a tree for sixty years. I do not know what they eat. I have put a bucket over it, so that nobody will see. The Sweeper comes on Thursday.
+> note
 : Please could you come. I am sorry to bother you. Yours, Ivy Marl.
 > wait 600
 [won_gard] ami.look: *Marl.* Like Ezra Marl? In Old Row?
@@ -34,6 +39,7 @@ juni.laugh: You can't have. Look at the size of them. They're a hundred years ol
 ami.grave: Juni. They're in *rows*.
 > look 28 17
 > wait 900
+> see treelines
 : They are. They're standing in two straight lines, the same distance apart, all the way down. And between them there are street lamps, very rusty, leaning over. One of the trees has got a railing round its middle, like a belt that's got too small.
 > look off
 > wait 700
@@ -44,6 +50,7 @@ ami.grave: Nobody. That's not how you plant a wood. That's how you plant a *road
 # y_elms0
 > move juni 32 22
 > move ami 32 24
+> see elmroots
 : Something creaks. Two of the bare ones have lifted their roots out of the path, and put them down again, right across it. They haven't got any faces. But you can tell that they're asleep.
 : *...no,* says one, very slowly, like somebody turning over. *...no more. It's Sunday. Ask somebody else...*
 juni.worry: We're not asking for anything!
@@ -56,6 +63,7 @@ ami.grave: There's somebody sitting over there.
 > goal standing 22 18 Talk to whoever is sitting under the big one
 
 # y_plate
+> note
 : It's a stone with a brass plate on it, gone green. *THIS TREE WAS PLANTED FOR THE USE OF THE PUBLIC.*
 : Underneath, something's been scratched with a twig. It's a long scratch. It might only be weather. It might say *AND WAS.*
 
@@ -103,6 +111,7 @@ ami.grave: No. I'm not going a step further away from her than I've got to.
 > wait 1400
 > look off
 > wait 700
+> see slate
 : It's grey. It isn't dirty, and it isn't ugly. It's a very well-kept grey. The roofs go on for ever, and every one of them's the same. The people walk quickly, and look at the ground.
 : There's something missing. Juni keeps turning round to see what it is.
 juni.worry: There's no noise. In the air, I mean. There are no leaves.
@@ -119,6 +128,7 @@ juni.look: Nobody's standing *still*.
 [y_ivy] > end
 > set y_ivy
 ivy: Walk past. Walk past, please, and then stop, as if you'd remembered something.
+> see bucketroad
 : She's about twenty, with ink on her cuffs. She's standing in the exact middle of the widest street in the city, next to a bucket. The bucket has a card on it. *OUT OF ORDER.*
 ami.dry: It's a bucket.
 ivy: Yes! I couldn't think what else it might say!
@@ -138,10 +148,12 @@ ivy: Quickly.
 : Juni kneels down in the road. She lifts up the edge of the bucket.
 > sound chest 0.3
 > wait 700
+> see sprout
 : It's as long as a finger. It's got two leaves, folded together like somebody in church. It's come up between two paving stones that a cart couldn't shift.
 > wait 700
 juni.soft: Oh, *hello*.
 > glow juni #9ad05a
+> see sproutopen
 : She puts one fingertip against it. It's only to say good morning. And it leans on her. It leans its whole weight, as a kitten does, and opens both its leaves.
 > burst 28 24 leaf
 > glow juni off
@@ -167,6 +179,7 @@ ivy: Oh, no. Oh, no, it's *early*. It's never early!
 
 # y_swept0
 > shake 2
+> see sweeper
 : It comes round the corner of the Great Street on forty brass legs. It's as wide as the road. Somebody made it to look like a beetle. They must have thought that was friendly.
 ivy: That's Number Four! It does the cracks! It's been wound up for sixty years, and nobody knows where the key is!
 : *KEEP CLEAR,* says the Sweeper. *KEEP CLEAR. KEEP CLEAN. KEEP CLEAR.*
@@ -179,6 +192,7 @@ juni.grave: So do I. Get behind us, love.
 > fight y_sweep
 > set y_swept
 > shake 2
+> see sweeperdown
 : It goes over on its back. The brushes run down, slower and slower. One last spring comes out, and rolls away along the gutter, and falls over with a *ting*.
 > wait 800
 : Nobody in Slate has ever heard the Great Street without that noise in it. It's so quiet that you can hear forty thousand people wondering if it's allowed.
@@ -195,9 +209,11 @@ ivy: The Provost wants to see you. He's sent a note. He's sent *three*. It's tha
 > goal office 12 9 See the Provost, at the Office, at the top of the north street
 
 # y_shut
+> note
 : There's a slot, with a sign over it. *PLEASE PUT YOUR ENQUIRY THROUGH THE SLOT.* You can hear it land on a lot of other enquiries.
 
 # y_door
+[y_done] > see mint
 [y_done] : There's a pot of mint on the step. It's got a label on it. *MINT (ONE). SMELL IT.*
 [y_done] > end
 : Nobody comes. A curtain moves. It's a grey one.
@@ -225,6 +241,7 @@ city4: There were trees here when I was a girl. All down the middle. We had swin
 [y_swept] city4: No, dear. That's what was so odd. There weren't any stumps.
 
 # y_green
+> see rulerfence
 : It's got four leaves now. It's got a small fence round it that somebody's made out of rulers.
 [y_night1] : There are forty-one notes tied to the fence. They all start with *please.*
 `;

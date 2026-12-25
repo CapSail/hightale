@@ -8,6 +8,7 @@ tam: Wolves don't sit.
 ami.dry: They can stand.
 tam: It isn't the standing. They won't go down off the hill to a door. They don't know what one's for. Nobody's ever left them a mark that went to one.
 > wait 500
+> see scratches
 : Ami's stopped smiling. She's looking at the nearest pine. There's a scratch on it at about the height of her shoulder, and older ones under that, going down to the height of a child's.
 ami.sad: They're for leaving. The marks. I taught you that. You cut one when you go, so that whoever's behind knows which way.
 tam: You did teach me that.
@@ -26,6 +27,7 @@ ami.shy: Don't *you* start.
 > sound claw 0.4
 > wait 500
 > idle ami
+> see cutmark
 : The old mark says *gone*. It's one long cut, slanting away downhill. Ami thinks about it for some time. Then she cuts another across the top of it.
 juni: What does it say now?
 ami.shy: *This way*. I think. It might say *cheese*. Nobody's ever done one before.
@@ -49,6 +51,7 @@ ami.worry: Big. It's been behind us since the first tree. It stops when we stop.
 > sound claw 0.4
 > wait 500
 > idle ami
+> see bigbear
 : The third one, on the Fernway. And a shadow falls over the tree, and over Ami, and over Juni, and a good bit of the path.
 > shake 0.7
 juni.worry: Ami. The thing behind us.
@@ -68,6 +71,7 @@ juni.warm: Good afternoon!
 > fight t_grizz
 : He sits down in the road. He isn't really hurt. He looks like somebody who's been told the shop is shut.
 > wait 700
+> see twobears
 : Ami shuts her eyes, and shakes herself, and there's a second bear sitting in the road, a smaller one. For a while they say nothing to each other, in a very low voice.
 > wait 900
 ami.soft: He's old. He's the last one, on this side of the hills. He's been going round looking at the trees every night for years, in case somebody had put something.
@@ -94,6 +98,7 @@ juni.soft: Do the door.
 ami.worry: It won't come off. They don't come off, that's the point of them. Anybody who comes by will be able to see that this is where...
 > wait 600
 juni.soft: Where what?
+> see doorpost
 : Ami cuts it. She takes a long time over it. She does it at the height of her own shoulder.
 > anim ami slash 8
 > sound claw 0.4
@@ -127,6 +132,7 @@ ami.grave: No.
 hanne: You're thin. Is she feeding you?
 juni.worry: I'm trying!
 hanne: Sit. There's a pot on. There's always a pot on.
+> see hook
 : It's a very small hut, with a hook by the door where a peg used to be.
 
 # t_hanne0
@@ -162,6 +168,7 @@ juni.shock: It's him! I've got him! He's got me! Ami!
 > sound squish 0.5
 > burst 16 25 moon
 > wait 500
+> see dukefish
 : And up he comes. He's as long as a door. He's grey, and scarred, and very dignified, and round his shoulders, pinned with a crab, there's a blue net.
 > wait 700
 ami.grave: Hello, sir. That isn't yours.
@@ -172,6 +179,7 @@ ami.grave: Hello, sir. That isn't yours.
 ami.grave: Somebody made that. She sat up all winter over it. I held the ends. I want to give it back to her, because I went off without saying anything, and it's the only thing I can think of to carry in.
 > go give
 = swap
+> see scarf
 : Juni's got a scarf in her pack. It's green, and Dorrit made it, and it has a mistake in it. She holds it out over the water.
 juni.worry: It's wool. It'll be *awful* when it's wet. But it's very you.
 > go give
@@ -181,6 +189,7 @@ juni.worry: It's wool. It'll be *awful* when it's wet. But it's very you.
 juni.laugh: Thank you!
 : He goes down backwards, so as not to turn his back on a lady.
 > wait 500
+> see whistle
 : There's something caught in the blue, right in the corner. It's a tin whistle.
 > give whistle
 > emote ami !
@@ -217,6 +226,7 @@ hanne: Of course it still works. Stupid child. I *said*.
 : Hanne's coming to supper. She's given Juni the secret of the pot, which is that you never wash it.
 
 # cove_door
+> see stones
 : There's one bed, one bowl, and a hook. It's so tidy that it echoes. On the sill there's a row of flat stones, the sort a child would pick. There are a great many of them, and somebody dusts them.
 
 # t_osk0
@@ -229,6 +239,7 @@ juni.look: Couldn't somebody do it for you?
 osk: Who'd want to?
 ami.warm: Show us. We'll do some tonight.
 osk: Well. My knee'd be glad of it. There's five round the square. Mind you say good evening to them. I don't know that it helps. I've just always done it.
+> see pole
 : Osk hands over the pole. It's been held in the same place for so many years that there's a dip where the thumb goes.
 
 # t_l1
@@ -259,6 +270,7 @@ ami.look: Every night for thirty years. In case somebody's out.
 # t_low
 > place juni 37 42 up
 > place ami 39 42 up
+> see bluelamp
 : The low lamp's the last one. It's always been the last one. It's as far from the square as you can get, and past it there isn't any more town.
 > shake 0.4
 ami.grave: Don't light it yet. There's something just the other side of where it reaches.
@@ -270,6 +282,7 @@ ami.grave: They're waiting for *him* to be late.
 > sound faerie 0.5
 > flash #ffe6a8
 > burst 38 41 gold
+> see yellowlamp
 : It lights. All the way back up the hill there are the others, one after another, like buttons on a coat.
 > spawn osk 41 42 left
 > spawn pell 42 43 left
@@ -353,15 +366,18 @@ ottoline: It was the most disgusting thing I've ever put in my mouth.
 > wait 400
 ottoline: She made it every Sunday for sixty years. It was grey. There was a radish in it. It squeaked. I used to tell her it was *better than last week*. And now it's Sunday, and there's toast, and it's perfectly good toast...
 > wait 800
+> see chart
 : She's looking very hard at a chart of the southern stars.
 ottoline: I shouldn't think it can be done.
 ami.warm: She'll do it. She can cook anything.
 juni.worry: ...I can cook anything *nice*.
+> note
 : Bess left the recipe in a tin. It says: *flour, a radish, some grapes, you know.* You can try it at the pot at home. You'll have to do it as badly as you can.
 
 # ck_badpie
 > place juni 6 6 up
 > place ami 8 6 up
+> see goodpie
 : The first pie comes out golden. It smells of butter. Juni looks at it in despair.
 juni.sad: I don't know how it *happened!*
 : For the second one she shuts her eyes. She puts in the radish. At the last moment her hand goes out, all by itself, and adds a pinch of salt, and then it's delicious.
@@ -383,6 +399,7 @@ juni.warm: It isn't helping with the *pie*.
 > fade out 900
 : They forget the pie for an hour and a half. That was the step that Bess had left out.
 > fade in 900
+> see badpie
 : It's grey. It's got a radish in it. When Ami pokes it, it squeaks.
 > give badpie
 > set t_pied
@@ -409,6 +426,7 @@ ottoline: Is she cheerful?
 ami.dry: No.
 ottoline: Good.
 [t_pella] > wait 400
+[t_pella] > see whitemouse
 [t_pella] : Something small and white comes up out of Juni's collar, walks down her arm, and sits on the edge of Ottoline's plate.
 [t_pella] juni.shock: Oh! That's the mouse from the mill. She goes where she likes.
 [t_pella] : The mouse looks at Ottoline. Ottoline looks at the list on the wall. *Eat something. Mend the lens. Get a cat.*
