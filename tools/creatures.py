@@ -67,6 +67,22 @@ NP.update({
  'bess':dict(b='female',head='female_elderly',skin='light',hair='long_straight/adult',hc='#f0ece6',parts=[(SK,'#cfd4e8'),(LS+'female','#e4e6f2')]),
  'longnight':dict(b='male',head='male',skin=['#05060f','#0a0c1c','#10142c','#171c3c','#222a54','#8fa0ff'],hair='messy1/adult',hc='#0c0c18',hood='#141838',mask=['#05060f','#0a0c1c','#10142c','#171c3c','#222a54','#8fa0ff'],parts=[(BT+'male','#0a0c1c'),('legs/pants/male','#0e1128'),(LS+'male','#161a3e')]),
 })
+BARK=['#23160f','#3e2a1c','#5c412b','#7a5a3c','#97764f','#b89a6c']; LEAFY=['#1d3318','#2f5226','#4a7a34','#6b9f48','#94c465','#c8e69a']; NOTE=['#8a8276','#b0a898','#d2cabb','#e8e2d4','#f6f2e8','#fffdf6']
+NP.update({
+ 'fen':dict(b='female',head='female',skin='bronze',hair='curly_short/adult',hc='#6a3a24',parts=[(BT+'thin','#4a3426'),('legs/pants/thin','#7a5a30'),(LS+'female','#4a8a7a')]),
+ 'ivy':dict(b='female',head='female',skin='amber',hair='bangs_bun/adult',hc='#2a2226',parts=[(BT+'thin','#24242c'),(ST,'#4a4e5e'),(LS+'female','#d6d8de')]),
+ 'cobb':dict(b='female',head='female_elderly',skin='brown',hair='half_up/adult',hc='#9a9490',parts=[(BT+'thin','#2c2430'),(SK,'#5c4a5e'),(LS+'female','#5f86a4')]),
+ 'provost':dict(b='male',head='male_elderly',skin='olive',hair='balding/adult',hc='#c8c4c0',beard='medium',parts=[(BT+'male','#1c1c22'),('legs/pants/male','#2c2e3a'),(LS+'male','#7a2c3a')]),
+ 'alder':dict(b='male',head='male_elderly',skin=BARK,hair='messy1/adult',hc='#4a6a30',beard='medium',parts=[(BT+'male','#3a2a1c'),('legs/pants/male','#4c3826'),(LS+'male','#6a4e30')]),
+ 'sprig':dict(b='female',head='female',skin=LEAFY,hair='curly_short/adult',hc='#8ac04a',parts=[(BT+'thin','#5a4228'),(SK,'#7a9a40'),(LS+'female','#a8c860')]),
+ 'city1':dict(b='male',head='male',skin='light',hair='balding/adult',hc='#5a5048',parts=[(BT+'male','#1c1c22'),('legs/pants/male','#3a3e4a'),(LS+'male','#6c7484')]),
+ 'city2':dict(b='female',head='female',skin='bronze',hair='half_up/adult',hc='#3a2a26',parts=[(BT+'thin','#24242c'),(SK,'#3e4250'),(LS+'female','#8a90a0')]),
+ 'city3':dict(b='male',head='male',skin='brown',hair='messy1/adult',hc='#1e1a1c',parts=[(BT+'male','#1c1c22'),('legs/pants/male','#4a4a54'),(LS+'male','#a8aab0')]),
+ 'city4':dict(b='female',head='female_elderly',skin='light',hair='bangs_bun/adult',hc='#b8b4b0',parts=[(BT+'thin','#24242c'),(SK,'#565a68'),(LS+'female','#5e6472')]),
+ 'city5':dict(b='male',head='male_elderly',skin='bronze',hair='balding/adult',hc='#8a8680',parts=[(BT+'male','#24242c'),('legs/pants/male','#4a4038'),(LS+'male','#7a6a5c')]),
+ 'city6':dict(b='female',head='female',skin='brown',hair='bangs_bun/adult',hc='#241c1e',parts=[(BT+'thin','#1c1c22'),(SK,'#4c4654'),(LS+'female','#a89c98')]),
+ 'asking':dict(b='male',head='male',skin=NOTE,hair='messy1/adult',hc='#c8c0b0',hood='#d8d0c0',mask=NOTE,parts=[(BT+'male','#6a6258'),('legs/pants/male','#b8b0a0'),(LS+'male','#e4dccc')]),
+})
 def npcs():
     M={}; ims=[]; y=x=top=0
     for k,v in NP.items():
@@ -101,6 +117,9 @@ for n,f in (('inkcap',MW),('amanita',MA)): F[n]=dict(idle=row(f,32,32,0,range(4)
 F['dog']=dict(idle=row(DG,48,48,2,[0,0,0,1]),walk=row(DG,48,48,2,range(4)),front=row(DG,48,48,0,[0,0,0,1]))
 F['cow']=dict(idle=row(CW,128,128,3,[0,1,2,3,2,1]),front=row(CW,128,128,3,[0,0,0,1,2,3,3,2,1]))
 GR=A+'bear, grizzly.png'; F['grizzly']=dict(idle=[(GR,0,128,64,64)],walk=row(GR,64,64,2,range(5)),hit=row(GR,64,64,6,[0,1,2,2]))
+F['bat']=dict(idle=row(O+'bat.png',64,64,3,[1,2,3,2]),hit=row(O+'bat.png',64,64,3,[4,5,6]),front=row(O+'bat.png',64,64,2,[1,2,3,2]))
+F['pumpking']=dict(idle=row(O+'pumpking.png',64,64,3,[0,1,2,1]),hit=row(O+'pumpking.png',64,64,3,[3,4,5]),front=row(O+'pumpking.png',64,64,2,[0,1,2,1]))
+_TR=R+'vendor/eliza/Terrain/trees_autumn.png'; F['elm']=dict(idle=[(_TR,224,0,96,118)]); F['bareelm']=dict(idle=[(_TR,0,256,96,150)])
 def foes():
     M={}; cells=[]; W=1024; x=y=hh=0; cache={}
     for k,an in F.items():

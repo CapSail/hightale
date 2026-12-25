@@ -16,7 +16,7 @@ juni: I'm very organised.
 : Ami looks at the chair. Then she sits down on the floor beside it, with her back against its leg, as though that had been the idea all along.
 ami: There. Now you've got two.
 > set visited
-: You can cook at the pot, mend things from the table, and spend an evening by the hearth. The beds outside will grow whatever you plant.
+: You can cook at the pot, mend things from the table, and spend an evening by the hearth. The beds outside will grow whatever you plant, and faster if you sleep. There's an old book on the stool that might be worth a look.
 
 # evening
 [m_pella !m_done] juni: We could just stop in. Bolt the door.
@@ -32,7 +32,7 @@ ami: There. Now you've got two.
 [d_quarrel !d_done] juni: Yes. Come on.
 [d_quarrel !d_done] > end
 [tired] juni: Give me a minute to sit down first. We'll do something tomorrow.
-[tired] : *Win a fight or two out in the Vale, then come home for another evening.*
+[tired] : *Turn in at the bed, or win a fight out in the Vale, and there'll be another evening.*
 [tired] > end
 [!home slept !ev_soup] > then ev_soup
 [!home ring !ev_graft] > then ev_graft

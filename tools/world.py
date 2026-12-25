@@ -72,7 +72,7 @@ _q.paste(_t,(0,6)); _q.paste(_t,(0,27))
 for _n,_x,_y in (('papers',4,10),('papers2',30,8),('papers',36,28),('papers2',6,30),('papers',20,20)): _q.alpha_composite(P[_n],(_x,_y))
 P['board']=_q
 # crops: column and top row, two tiles tall, five stages
-for n,(c,r0) in dict(carrot=(0,0),radish=(8,0),leek=(16,0),pepper=(17,0),pumpkin=(27,0),corn=(30,0),strawberry=(20,10),tomato=(28,10),cabbage=(5,10),grapes=(24,10)).items():
+for n,(c,r0) in dict(carrot=(0,0),radish=(8,0),leek=(16,0),pepper=(17,0),pumpkin=(27,0),corn=(30,0),strawberry=(20,10),tomato=(28,10),cabbage=(5,10),grapes=(24,10),potato=(0,0),onion=(13,0),garlic=(12,0),beet=(9,0),turnip=(10,0),peas=(30,10),aubergine=(16,10),melon=(23,0),raspberry=(22,10),blackberry=(21,10),artichoke=(13,10),pineapple=(30,20)).items():
     for s in range(4): P[f'c_{n}{s}']=cut(CP,c,r0+s*2,1,2)
 # Grandmother: a hundred trees grown into one
 def grandmother(top,bright,sat,bald=0):
@@ -144,13 +144,25 @@ def lit(i):
 for n in('house1','house2','house3'): P[n+'_lit']=lit(P[n])
 del P['table0']; _a,_b=cut(CR,9,10,1,1),cut(CR,9,11,1,1); _o=Image.new('RGBA',(44,46)); _o.alpha_composite(_a,(10,0)); _o.alpha_composite(_a.transpose(Image.FLIP_LEFT_RIGHT),(0,5)); _o.alpha_composite(_b,(6,14)); P['crystals']=_o.crop(_o.getbbox())
 _v,_f=[i.crop(i.getbbox()) for i in (cut(S+'Flowers.png',3,2,1,1),cut(S+'Flowers.png',0,1,1,1))]; _o=Image.new('RGBA',(32,44)); _o.alpha_composite(_v,(16-_v.width//2,_f.height-4)); _o.alpha_composite(_f,(16-_f.width//2,0)); P['vase']=_o.crop(_o.getbbox())
+# the homestead and the city of Slate (adventure five): fish, wild things, suppers, street furniture
+_FO=S+'Food/'; _FB=_FO+'Fruit B.png'; _VC=_FO+'Vegetables C.png'; _MU=_FO+'Mushrooms.png'; _NU=_FO+'Nuts.png'; _TE=_FO+'Tea, Coffee, Medicinal Herbs.png'; _DE=_FO+'Dessert.png'; _BC=_FO+'Bread C.png'; _CH=_FO+'Cheese A.png'
+for n,f,a in [('i_perch',SF,(5,0,1,1)),('i_crab',SF,(11,0,1,1)),('i_mussel',SF,(8,0,1,1)),('i_oyster',SF,(10,0,1,1)),('i_whelk',SF,(9,0,1,1)),('i_sword',SF,(4.2,3,1.5,1)),
+ ('i_morel',_MU,(8,0,1,1)),('i_pennybun',_MU,(7,0,1,1)),('i_chanterelle',_MU,(1,0,1,1)),('i_bilberry',_FB,(5,5,1,1)),('i_cherry',_FB,(1,5,1,1)),('i_hazelnut',_NU,(5,0,1,1)),('i_walnut',_NU,(6,0,1,1)),('i_mint',_TE,(5,0,1,1)),('i_peas',_VC,(17,0,1,1)),('i_artichoke',_VC,(2,5,1,1)),('i_raspberry',_FB,(9,10,1,1)),('i_blackberry',_FB,(10,10,1,1)),('i_pineapple',_FB,(13,10,1,1)),
+ ('i_butter',_FO+'Butter.png',(0,0,1,1)),('i_wheel',_CH,(4,1,1,1)),('i_choc',_DE,(2,1,1,1)),('i_slice',_DE,(3,1,1,1)),('i_iced',_DE,(4,0,1,1)),('i_waffle',ME,(4,1,1,1)),('i_gravy',ME,(3,0,1,1)),('i_rice',ME,(1,2,1,1)),('i_roast',ME,(4,2,1,1)),('i_pot',ME,(1,0,1,1)),('i_ring',_BC,(3,3,1,1)),('i_pretzel',_BC,(0,3,1,1)),('i_crescent',_BC,(2,1,1,1)),
+ ('streetlamp',F+'Lighting, Outdoors.png',(0,0,1,3)),('topiary',F+'Planter.png',(1,0,1,2.7)),('workbench',F+'Workbench, Carpentry.png',(.1,0,2.6,2))]: add(n,cut(f,*a))
+def hue(i,r,g,b,sat=0.,lift=0): # the same fish, in another coat
+    a=np.array(i.convert('RGBA')).astype(float); c=a[...,:3]; l=(c@np.array([.3,.59,.11]))[...,None]; a[...,:3]=np.clip((l+(c-l)*sat)*np.array([r,g,b])+lift*(l>40),0,255); return Image.fromarray(a.astype('uint8'))
+for n,o,k in [('goldie','i_minnow',(1.5,1.05,.4,.1,12)),('carp','i_trout',(1.35,1.0,.5,.15,6)),('ghostfish','i_trout',(1.25,1.35,1.5,.05,30)),('snapper','i_bream',(1.7,.62,.55,.15,0)),('moonfish','i_bream',(1.15,1.2,1.7,.1,24)),('inkling','i_squid',(.75,.55,1.35,.1,0)),('bluelob','i_lobster',(.55,.95,2.0,.05,10)),('char','i_mackerel',(1.4,.85,.7,.2,8)),('lampfish','i_perch',(1.25,1.5,.55,.2,26))]: P['i_'+n]=hue(P[o],*k)
+P['i_jam']=hue(P['i_honey'],1.5,.45,.55,.1,6); P['i_pickle']=hue(P['i_honey'],.8,1.25,.5,.1,0)
+def slate(): # the streets of adventure five: worn slabs on the left, herringbone brick on the right
+    B=R+'vendor/eliza/Structure/Floor/'; c=im(B+'Tile C.png'); h=im(B+'Herringbone A.png'); o=Image.new('RGBA',(96,128)); o.paste(c.crop((64,64,128,192)),(0,0)); o.paste(h.crop((0,0,32,96)),(64,0)); o.paste(h.crop((0,0,32,32)),(64,96)); a=np.array(o).astype(float); a[:,:64,:3]*=1.02; a[:,64:,:3]*=.84; Image.fromarray(a.clip(0,255).astype('uint8')).save(R+'game/art/slate.webp',lossless=True)
 def pack():
     it=sorted(P.items(),key=lambda k:-k[1].height); W=1280;x=y=h=0;M={};L=[]
     for n,i in it:
         if x+i.width>W: x=0;y+=h+1;h=0
         M[n]=[x,y,i.width,i.height]; L.append((i,x,y)); x+=i.width+1; h=max(h,i.height)
     A=Image.new('RGBA',(W,y+h)); [A.paste(i,(a,b)) for i,a,b in L]; A.save(R+'game/art/props.webp',lossless=True); json.dump(M,open(R+'game/art/props.json','w')); return A
-A=pack(); print(A.size)
+A=pack(); slate(); print(A.size)
 for n in('spring','summer'): grade(im(T+f'terrain_{n}.png'),.72 if n=='spring' else .78,.95).save(R+f'game/art/{n}.webp',lossless=True)
 cv=Image.new('RGBA',(768,320)); cv.paste(im(CR).crop((0,0,768,192)),(0,0)); cv.paste(im(ST+'Floor/Wood Floor A.png').crop((0,0,160,96)),(0,192)); cv.paste(im(ST+'Walls/Grainy Plain Wall.png').crop((288,0,384,96)),(160,192)); cv.paste(im(ST+'Walls/Half-Wall Paneling A.png').crop((0,0,96,32)),(256,192)); cv.paste(im(T+'tilled_soil.png').crop((0,0,96,96)),(352,192)); cv.save(R+'game/art/caves.webp',lossless=True); print('soil',im(T+'tilled_soil.png').size)
 o=Image.new('RGB',A.size,'#6f8f5f'); o.paste(A,(0,0),A); o.save(R+'shots/props.png')
