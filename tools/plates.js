@@ -1,0 +1,12 @@
+// Every fight at this window size, every foe about to do each of its moves (big ones first): does any warning plate lie on a foe, on one of the two of them, or on another plate? Paste in the console: (await import('/dev/plates.js')).run()
+export async function run() {
+  const Q = HT.Fight, bad = [], cut = (a, b) => { const w = Math.min(a[2], b[2]) - Math.max(a[0], b[0]), h = Math.min(a[3], b[3]) - Math.max(a[1], b[1]); return w > 0 && h > 0 ? (w * h) : 0; }, area = (r) => (r[2] - r[0]) * (r[3] - r[1]); let n = 0, worst = 0;
+  await document.fonts.load('20px Jer');
+  for (const id in Q.DATA.fights) { for (const extra of [0, 1]) { const B = await Q.probe(id, true); const S = Q.scale(); let foes = B.S.foes;
+    if (extra) { const call = foes.flatMap((f) => f.moves || []).find((m) => m.call); if (!call) continue; while (foes.length < 4) foes.push({ side: 'them', fx: {}, rattle: 0, step: 0, ...structuredClone(call.call), uid: 'f' + foes.length, max: call.call.hp }); Q.place(); }
+    for (const p of foes) for (const q of foes) if (p.uid < q.uid) { const a = Q.boxOf(p.uid, Q.scale()), b = Q.boxOf(q.uid, Q.scale()), c = cut(a, b) / Math.min(area(a), area(b)); if (c > 0.2) bad.push(`${id}: ${p.name} stands on ${q.name} ${Math.round(c * 100)}% of ${foes.length}`); }
+    const most = Math.max(...foes.map((f) => (f.moves || []).length)), long = (f) => (f.moves || []).slice().sort((a, b) => b.name.length - a.name.length);
+    for (let k = 0; k <= most + 1; k++) for (const sh of [0, 20]) { Q.F.fc = {}; foes.forEach((f, i) => { const l = long(f), big = l.find((m) => m.big), m = k === most ? big || l[0] : k === most + 1 ? (i % 2 ? big || l[0] : l[l.length - 1]) : l[k % l.length]; f.next = m && { at: i % 2 ? 'ami' : 'juni', ...m }; f.shield = sh; });
+      const T = Q.tags(S); n++; for (const t of T) { for (const u of [...foes.map((f) => f.uid), ...Object.keys(B.S.heroes)]) { if (u === t.f.uid) continue; const r = Q.boxOf(u, S), c = cut(t.box, r) / area(r); worst = Math.max(worst, c); if (c > 0.1) bad.push(`${id}: "${t.rows.map((q) => q.t || q.n).join(' ')}" over ${foes.find((f) => f.uid === u)?.name || u} ${Math.round(c * 100)}%`); } for (const o of T) if (o !== t && cut(o.box, t.box) > area(t.box) * 0.03) bad.push(`${id}: plate on plate ${Math.round(cut(o.box, t.box) / area(t.box) * 100)}% ${foes.length} foes`); if (t.box[0] < 0 || t.box[1] < 0 || t.box[2] > Q.width()) bad.push(id + ': plate off the edge'); } } } }
+  return { size: innerWidth + 'x' + innerHeight, tried: n, worst: Math.round(worst * 100) + '%', bad: [...new Set(bad)] };
+}
