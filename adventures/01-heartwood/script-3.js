@@ -589,6 +589,7 @@ juni: Ami. That'll be two nights. If you stop tonight.
 : Ami thinks about it. She puts the bread down in the middle of the table, where bread goes.
 ami.warm: I'm bad at counting. You'd better keep going, and I'll say when.
 > set home
+> set visited
 > heartseed
 > card orchard
 : The pears come in sweet that year, all down the Row, forty orchards. People say it's the weather.
