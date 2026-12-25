@@ -119,72 +119,73 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
         o2[y][near]=fu[y][near]
     return F(o2).copy()
 def ami_body(b,tp,sk,r,a,k,hx):
-    """b body, tp bodice, sk the pack's skirt (only its place is used). The skirt is hers: close at the hip, open at the side, a leg in the opening."""
-    red=[(*H(z),255) for z in SK]; full=b.copy(); over(full,tp); s=sk[...,3]>127; rows=np.where(s.any(1))[0]
+    """b body, tp bodice, sk the pack's skirt (only its place is used). A short dress in one piece, soft at the waist, bare legs under it (Cap, Dec 25)."""
+    full=b.copy(); over(full,tp); s=sk[...,3]>127; rows=np.where(s.any(1))[0]
+    red=[(*H(z),255) for z in ('#2a0a14','#5a1622','#7d1f2c','#9a2c39','#bd4a55')]; skin=b[...,3]>127
     if not len(rows): return full
-    y0,y1=rows[0],rows[-1]
-    if a in('sit','hurt') and (y1-y0<14 or a=='sit' or k>1): over(full,sk); over(full,tp); return full
-    lo=[runs(s[y]) for y in range(y1-4,y1)]; hi=[runs(s[y]) for y in range(y0+2,y0+5)]; mid=lambda q:float(np.median([(l+r_+1)/2 for l,r_ in q])); c0,c1=mid(hi),mid(lo); c0=max(hx-1.,min(hx+1.,c0)) if r in(0,2) else c0; c1=c0+max(-2.,min(2.,c1-c0))
-    o=full.copy(); d=y0-45; g=(tp[...,3]>127) if tp is not None else np.zeros((64,64),bool)
-    top,end=y0+2,y1-2; n=end-top; arm=np.zeros((64,64),bool)
-    for y in range(top-1,min(64,top+7)):
+    y0,y1=rows[0],rows[-1]; low=a=='sit' or (a=='hurt' and k>1)
+    if a=='sit' and r in(1,3) and k<2: over(full,sk); over(full,tp); return full   # on the ground the skirt drapes over her knees
+    if low:   # sitting or fallen: only her lap is covered
+        q=runs(s[y0:y0+4].any(0)); cx=(q[0]+q[1]+1)/2; o=full.copy()
+        for y in range(y0,y1+1):
+            for x in range(64):
+                if s[y,x] and ((x-cx+.5)**2/64+(y-y0)**2/64<1 or not skin[y,x] and (x-cx+.5)**2/64+(y-y0)**2/64<1.3): o[y,x]=sk[y,x]
+        over(o,tp); return o
+    front=r in(0,2); mid=lambda q:float(np.median([(l+e+1)/2 for l,e in q]))
+    c0=mid([runs(s[y]) for y in range(y0+2,y0+5)]); c0=max(hx-1.,min(hx+1.,c0)) if front else c0
+    top=y0; hem=top+8; g=(tp[...,3]>127) if tp is not None else np.zeros((64,64),bool); arm=np.zeros((64,64),bool); o=full.copy()
+    leg=[runs(skin[y]) for y in range(hem-1,hem+3)]; leg=[q for q in leg if q]; c1=mid(leg) if leg else c0; c1=c0+max(-1.5,min(1.5,c1-c0))
+    c=int(round(c0))
+    if front:
+        up=np.where(g.sum(1)>=9)[0]; e=up[0]-39 if len(up) and abs(up[0]-39)<=4 else top-45
+        for y in range(39+e,hem+1):
+            for x in range(64):
+                if skin[y,x] and not g[y,x] and (abs(x-c+.5)>6 if y<top else (not s[y,x] and y<top+7 and (abs(x-c+.5)>5 or a in('slash','thrust','shoot','spellcast')))) or (a in('slash','thrust','shoot','spellcast') and k>0 and 41+e<=y<top and skin[y,x] and not g[y,x] and not s[y,x] and r==2): arm[y,x]=1
+        prof={39:5,40:6,41:6,42:6,43:6,44:5,45:5,46:5}
+        for y in range(39+e,top):
+            h=prof.get(y-e,5)
+            for x in range(c-9,c+9):
+                if not arm[y,x]: o[y,x]=0
+            for x in range(c-h,c+h):
+                if arm[y,x]: continue
+                u=(x-c+.5)/(h-.5); o[y,x]=red[0] if abs(u)>=1 else red[3] if -.7<u<.1 else red[2]
+            if r==2:
+                if y-e in(40,41):
+                    for x in((c-4,c-3,c+1,c+2) if y-e==40 else (c-4,c+1)):
+                        if not arm[y,x]: o[y,x]=red[4]
+                if y-e==42:
+                    for x in(c-4,c-3,c-2,c+1,c+2,c+3):
+                        if not arm[y,x]: o[y,x]=red[1]
+    else:
+        for y in range(top,top+7):
+            for x in range(64):
+                if skin[y,x] and not s[y,x]: arm[y,x]=1
+    P=[5,6,7,7,8,8,8,9,9] if front else [5,5.5,6,6.5,7,7,7,7.5,7.5]
+    for y in range(top,min(63,hem)+1):
+        t=(y-top)/(hem-top); cc=c0+(c1-c0)*t; h=P[y-top]; L,R=int(round(cc-h)),int(round(cc+h))-1
+        if t>.5:   # it gives when a knee comes up
+            q=runs(skin[y]&~arm[y]); w=(t-.3)*6
+            w=min(w,2)
+            if q: L=int(max(L-w,min(L,q[0]))); R=int(min(R+w,max(R,q[1])))
         for x in range(64):
-            if b[y,x,3]>127 and not s[y,x]: arm[y,x]=1
-    prof=[5,6.5,7.5,8,8,8,8,8,8,8.5,8.5,9,9,9.5,10] if r in(0,2) else [5,6,7,7.5,8,8,8,8,8,8.5,8.5,9,9,9.5,9.5]
-    for y in range(top,end+1):
-        t=(y-top)/n; h=prof[min(14,round(t*14))]; c=c0+(c1-c0)*t; L,R=int(round(c-h)),int(round(c+h))-1
-        if t>.45:   # the hem opens over a wide step
-            q=[runs((b[z,:,3]>127)&~arm[z]) for z in range(max(top+7,y-1),y+1)]; q=[z for z in q if z]; w=(t-.45)/.55*6
-            if q: L=int(max(L-w,min(L,min(z[0] for z in q)-1))); R=int(min(R+w,max(R,max(z[1] for z in q)+1)))
-        for x in range(64):
-            if (x<L or x>R) and not arm[y,x] and (y>=top+7 or L-3<=x<=R+3): o[y,x]=0
+            if (x<L or x>R) and not arm[y,x] and (y>=top+7 or L-4<=x<=R+4) and not (skin[y,x] and y>=hem-1): o[y,x]=0
         for x in range(L,R+1):
-            u=(x-(L+R)/2)/((R-L+1)/2); e=x in(L,R) or y==end
-            pleat=(u*4.2+t*(1.2*u)+.35*((k%4)-1.5)*t)%1.4
-            q=red[0] if e else red[1] if u>.72 else red[3] if pleat<.42 else red[1] if pleat>1.12 and t>.3 else red[2]
-            if not e and abs(u+.34+.1*t)<.1 and .12<t<.7: q=red[4]
-            if r==0: open_=False
-            elif r==2: x0=c+1.2; open_=t>.2 and x0+(1-t)*1.2<=x<=c+2+4.4*min(1,(t-.2)*2.4)
-            else:
-                v=u if r==1 else -u; open_=t>.2 and -.72<v<-.66+1.1*min(1,(t-.2)*2)
-            if open_ and not (e and y!=end):
-                if b[y,x,3]>127: q=tuple(b[y,x])
-                elif y==end: q=(0,0,0,0)
-                else: q=red[1]
-            o[y,x]=q
-    over(o,np.where(g[...,None]&(np.arange(64)[:,None,None]<top+3),tp if tp is not None else 0,0).astype(np.uint8))
-    if r in(0,2) and tp is not None:
-        c=int(round(c0)); gr=np.where(g.sum(1)>=9)[0]
-        if len(gr) and abs(gr[0]-39)<=4:
-            fig=FIG['ami']; e=gr[0]-39; A=np.zeros((64,64),bool)
-            for y in range(39+e,top+1):
-                h=fig.get(y-e,5)
-                for x in range(64):
-                    if full[y,x,3]>127 and not g[y,x] and not c-6<=x<=c+5: A[y,x]=1
-                for x in range(c-9,c+9):
-                    if not A[y,x]: o[y,x]=0
-                for x in range(c-h,c+h):
-                    u=(x-c+.5)/(h-.5); o[y,x]=(*H(RED[0] if abs(u)>=1 else RED[3] if u<.55 else RED[2]),255)
-                if r==2 and y-e in(40,41):
-                    for x in((c-4,c-3,c+2,c+3) if y-e==40 else (c-4,c+2)): o[y,x]=(*H(RED[4]),255)
-                    o[y,c-1]=o[y,c]=(*H(RED[2]),255)
-                if r==2 and y-e==42:
-                    for x in range(c-5,c+5): o[y,x]=(*H(RED[1]),255)
-                if r==2 and y-e>42: o[y,c-1]=o[y,c]=(*H(RED[4 if (y-e)%2 else 2]),255)
-                if r==0: o[y,c-1 if y%2 else c]=(*H(RED[1]),255)
-            o[A]=full[A]
-            # slimmer: her arms hang one pixel closer
-            n=o.copy()
-            for y in range(34+e,64):
-                q=[x for x in range(0,c-6) if o[y,x,3]>127 and (A[y,x] or arm[y,x] or y<39+e)]; w=[x for x in range(c+6,64) if o[y,x,3]>127 and (A[y,x] or arm[y,x] or y<39+e)]
-                if q and q[-1]>=c-10:
-                    for x in q: n[y,x]=0
-                    for x in q: n[y,x+1]=o[y,x]
-                if w and w[0]<=c+9:
-                    for x in w: n[y,x]=0
-                    for x in w: n[y,x-1]=o[y,x]
-            return n
-    o[arm]=full[arm]
+            if arm[y,x]: continue
+            u=(x-(L+R)/2)/((R-L+1)/2); fold=t>.4 and x-L in(int((R-L)*.3)+(k%4==1),int((R-L)*.62)-(k%4==3))
+            o[y,x]=red[0] if x in(L,R) or y==hem else red[1] if u>.72 or fold or y==top else red[3] if -.65<u<-.05 else red[2]
+        if y==hem:   # the hem dips in the middle
+            for x in(L,R): o[y,x]=0 if not skin[y,x] else o[y,x]
+            for x in range(L+1,R): o[y,x]=red[1] if L+1<x<R-1 else red[0]
+    if front:   # slimmer legs, a little closer together
+        for y in range(hem+1,64):
+            for sd in(-1,1):
+                xs=[x for x in(range(0,c) if sd<0 else range(c,64)) if skin[y,x] and not arm[y,x]]
+                if len(xs)<5: continue
+                px=[tuple(o[y,x]) for x in xs]; m=len(xs)//2; px.pop(m)
+                for x in xs: o[y,x]=0
+                xs=xs[1:] if sd<0 else xs[:-1]
+                for x,q in zip(xs,px): o[y,x]=q
+    over(o,np.where(g[...,None]&(np.arange(64)[:,None,None]<(39+e if front else top)),tp if tp is not None else 0,0).astype(np.uint8)); o[arm]=full[arm]
     return o
 LEGS=(50,51,53,55)
 TRIM=2
@@ -198,10 +199,23 @@ def trim(h,r):
         o=n.copy()
         if r!=3: k=x1-4; n=o.copy(); n[:,k:63]=o[:,k+1:64]; n[:,63]=0; o=n
     return o
-def tall(f):
+def crumbs(f):
+    """Loose pixels that touch nothing are swept away."""
+    seen=np.zeros((64,64),bool)
+    for y,x in zip(*np.where(f[...,3]>0)):
+        if seen[y,x]: continue
+        st=[(y,x)]; seen[y,x]=1; c=[]
+        while st:
+            a,b=st.pop(); c.append((a,b))
+            for q in((a+1,b),(a-1,b),(a,b+1),(a,b-1)):
+                if 0<=q[0]<64 and 0<=q[1]<64 and f[q][3] and not seen[q]: seen[q]=1; st.append(q)
+        if len(c)<6:
+            for q in c: f[q]=0
+    return f
+def tall(f,rows=None):
     """Four pixels more leg: everything above the thigh moves up, four leg rows are repeated."""
     o=f
-    for y in LEGS:
+    for y in rows or LEGS:
         if o[0,:,3].any(): break   # never cut the top off her hair
         n=o.copy(); n[0:y]=o[1:y+1]; o=n
     return o
@@ -264,7 +278,7 @@ def bake(who):
                             for i in(0,1):
                                 for j in(0,1):
                                     if tuple(f[py+j,px+i,:3]) in [H(z) for z in MOSS]: dot(px+i,py+j,k)
-                out[s]=tall(f) if who=='juni' and a not in('hurt','sit') else f
+                out[s]=f if a in('hurt','sit') else tall(f) if who=='juni' else tall(crumbs(f),(55,56))
         meta[a]=[y,nc,nr]; y+=nr*64; strips.append(out)
     wd=max(s.shape[1] for s in strips); img=np.zeros((y,wd,4),np.uint8); q=0
     for s in strips: img[q:q+s.shape[0],:s.shape[1]]=s; q+=s.shape[0]
