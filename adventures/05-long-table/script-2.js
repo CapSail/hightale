@@ -2,23 +2,23 @@ export default String.raw`
 # t_tam0
 > set t_tam0
 tam: Supper. In a house?
-juni: At a table. Outside. Everybody's asked. The Pack as well.
+juni.warm: At a table. Outside. Everybody's asked. The Pack as well.
 > wait 400
 tam: Wolves don't sit.
-ami: They can stand.
+ami.dry: They can stand.
 tam: It isn't the standing. They won't go down off the hill to a door. They don't know what one's for. Nobody's ever left them a mark that went to one.
 > wait 500
 : Ami's stopped smiling. She's looking at the nearest pine. There's a scratch on it at about the height of her shoulder, and older ones under that, going down to the height of a child's.
-ami.look: They're for leaving. The marks. I taught you that. You cut one when you go, so that whoever's behind knows which way.
+ami.sad: They're for leaving. The marks. I taught you that. You cut one when you go, so that whoever's behind knows which way.
 tam: You did teach me that.
-ami: You could cut one pointing the other way.
+ami.look: You could cut one pointing the other way.
 > wait 400
 tam: Could you?
-ami: I don't know. I've never been going to anywhere.
+ami.look: I don't know. I've never been going to anywhere.
 : She gets out her knife. She looks at it.
 juni.warm: It's about four trees, I'd think. From here to our door.
 tam: Our door, she says.
-ami: Don't *you* start.
+ami.shy: Don't *you* start.
 
 # t_mark1
 > set t_mark1
@@ -28,7 +28,7 @@ ami: Don't *you* start.
 > idle ami
 : The old mark says *gone*. It's one long cut, slanting away downhill. Ami thinks about it for some time. Then she cuts another across the top of it.
 juni: What does it say now?
-ami: *This way*. I think. It might say *cheese*. Nobody's ever done one before.
+ami.shy: *This way*. I think. It might say *cheese*. Nobody's ever done one before.
 
 # t_mark2
 > set t_mark2
@@ -37,10 +37,10 @@ ami: *This way*. I think. It might say *cheese*. Nobody's ever done one before.
 > wait 500
 > idle ami
 : One of the bare trees, at the edge of Grandmother's clearing. You can see it from the hill road.
-juni: You're getting quicker.
-ami: There's something behind us.
-juni: What sort of thing?
-ami.look: Big. It's been behind us since the first tree. It stops when we stop. It isn't hunting. I don't know what it's doing.
+juni.warm: You're getting quicker.
+ami.grave: There's something behind us.
+juni.worry: What sort of thing?
+ami.worry: Big. It's been behind us since the first tree. It stops when we stop. It isn't hunting. I don't know what it's doing.
 
 # t_mark3
 > place juni 31 14 up
@@ -51,17 +51,17 @@ ami.look: Big. It's been behind us since the first tree. It stops when we stop. 
 > idle ami
 : The third one, on the Fernway. And a shadow falls over the tree, and over Ami, and over Juni, and a good bit of the path.
 > shake 0.7
-juni.look: Ami. The thing behind us.
-ami: Yes.
-juni: It's a bear.
-ami: It's not *a* bear. Look at the size of him. That's three bears.
+juni.worry: Ami. The thing behind us.
+ami.grave: Yes.
+juni.shock: It's a bear.
+ami.grave: It's not *a* bear. Look at the size of him. That's three bears.
 ? Stand very still => still
 ? Say good afternoon => hello
 = still
 : They stand very still. He comes down on all fours with a thump, right between them and the tree, and puts his nose on the cut. Then he turns round, with his back against it. It's his tree. It's got something on it.
 > go fight
 = hello
-juni: Good afternoon!
+juni.warm: Good afternoon!
 : He roars. Pine needles come off. It might only be how he says good afternoon.
 > go fight
 = fight
@@ -70,11 +70,11 @@ juni: Good afternoon!
 > wait 700
 : Ami shuts her eyes, and shakes herself, and there's a second bear sitting in the road, a smaller one. For a while they say nothing to each other, in a very low voice.
 > wait 900
-ami.look: He's old. He's the last one, on this side of the hills. He's been going round looking at the trees every night for years, in case somebody had put something.
+ami.soft: He's old. He's the last one, on this side of the hills. He's been going round looking at the trees every night for years, in case somebody had put something.
 > wait 600
-ami: And today somebody had.
-juni.soft: Oh, no. He thought it was for him.
-ami: I've told him what it says. It says *this way*, and it goes to a supper. He wants to know who's supposed to follow it.
+ami.sad: And today somebody had.
+juni.sad: Oh, no. He thought it was for him.
+ami.soft: I've told him what it says. It says *this way*, and it goes to a supper. He wants to know who's supposed to follow it.
 > wait 700
 : Juni looks at the bear. The bear looks at his feet.
 juni.warm: The card says *everybody*.
@@ -88,10 +88,10 @@ juni.warm: The card says *everybody*.
 > place ami 13 18 up
 > face ami juni
 : There's only one place left for the last one to go. It's the post beside the front door. Juni painted it this spring. It's the nicest bit of wood on the whole house.
-ami: I don't have to. I could do the gate.
-juni: Do the door.
+ami.worry: I don't have to. I could do the gate.
+juni.soft: Do the door.
 > wait 500
-ami.look: It won't come off. They don't come off, that's the point of them. Anybody who comes by will be able to see that this is where...
+ami.worry: It won't come off. They don't come off, that's the point of them. Anybody who comes by will be able to see that this is where...
 > wait 600
 juni.soft: Where what?
 : Ami cuts it. She takes a long time over it. She does it at the height of her own shoulder.
@@ -99,12 +99,12 @@ juni.soft: Where what?
 > sound claw 0.4
 > wait 700
 > idle ami
-ami: Where I went.
+ami.soft: Where I went.
 > wait 900
 > burst ami moon
 : Up on the hill, one wolf asks a question. Then there's a lot of discussion.
 juni.warm: Are they coming?
-ami: They want to know if there's a dog.
+ami.dry: They want to know if there's a dog.
 > heartseed
 > xp 60
 > wait 400
@@ -113,9 +113,9 @@ ami.warm: ...Do that again. Indoors.
 
 # cove_shut
 : A path over the rocks. There's a bit of chimney smoke at the end of it, and a line with nets on.
-ami: Not that way.
-juni: Do you know who lives there?
-ami: No.
+ami.grave: Not that way.
+juni.worry: Do you know who lives there?
+ami.grave: No.
 : That wasn't true, and they both felt it. Juni doesn't ask. She takes note of where the path is.
 
 # hanne
@@ -125,30 +125,30 @@ ami: No.
 [t_net] hanne: I've got my whistle on the peg. I've got my net on the line. I've got nothing left to complain about. It's very hard on a woman my age.
 [t_net] > end
 hanne: You're thin. Is she feeding you?
-juni: I'm trying!
+juni.worry: I'm trying!
 hanne: Sit. There's a pot on. There's always a pot on.
 : It's a very small hut, with a hook by the door where a peg used to be.
 
 # t_hanne0
 > set t_hanne0
-juni: ...and it's everybody. So it's you, first of all.
+juni.warm: ...and it's everybody. So it's you, first of all.
 hanne: No.
 > emote juni !
 hanne: I came the once. I walked all night, I shouted, and I had some tea. I'm not walking into a room full of people with nothing in my hands. I'm a net maker. I'd bring a net. And I haven't got one.
-ami: You've got nine. They're on the line.
+ami.dry: You've got nine. They're on the line.
 hanne: Those are other people's. *My* net. The blue one.
 > wait 600
 : Ami knows the blue one. She sat under it for a whole winter, holding the ends.
-ami.look: You were nearly done with it. When I...
+ami.sad: You were nearly done with it. When I...
 hanne: I finished it that morning. I thought, I'll show the child. And you'd gone.
 > wait 700
 hanne: So I went fishing with it, in a temper. You shouldn't fish in a temper. There's a fish out there as long as a door, and he looked me in the eye, and he took it. He's been wearing it ever since. Like a shawl.
-juni: For sixteen years?
+juni.shock: For sixteen years?
 hanne: I see him on Sundays.
 > wait 500
-ami: I'll get it back.
+ami.grave: I'll get it back.
 hanne: You don't owe me a net, girl.
-ami: No. I'd like to get it, though.
+ami.soft: No. I'd like to get it, though.
 : Hanne looks at her for a bit. Then she goes and gets the good rod.
 
 # t_net
@@ -157,44 +157,44 @@ ami: No. I'd like to get it, though.
 > place ami 17 22 down
 : The radish doesn't bob. It just goes, as though somebody had shut a drawer on it.
 > shake 0.6
-juni: It's him! I've got him! He's got me! Ami!
+juni.shock: It's him! I've got him! He's got me! Ami!
 : Ami gets both arms round her from behind, and digs her heels in. Between the two of them they're about as heavy as one door.
 > sound squish 0.5
 > burst 16 25 moon
 > wait 500
 : And up he comes. He's as long as a door. He's grey, and scarred, and very dignified, and round his shoulders, pinned with a crab, there's a blue net.
 > wait 700
-ami.look: Hello, sir. That isn't yours.
+ami.grave: Hello, sir. That isn't yours.
 : He considers this. He's got the face of somebody at the opera.
 ? Tell him somebody made it => made
 ? Offer him a swap => swap
 = made
-ami: Somebody made that. She sat up all winter over it. I held the ends. I want to give it back to her, because I went off without saying anything, and it's the only thing I can think of to carry in.
+ami.grave: Somebody made that. She sat up all winter over it. I held the ends. I want to give it back to her, because I went off without saying anything, and it's the only thing I can think of to carry in.
 > go give
 = swap
 : Juni's got a scarf in her pack. It's green, and Dorrit made it, and it has a mistake in it. She holds it out over the water.
-juni: It's wool. It'll be *awful* when it's wet. But it's very you.
+juni.worry: It's wool. It'll be *awful* when it's wet. But it's very you.
 > go give
 = give
 > wait 800
 : The old fish looks at Ami for a long moment. Then he shrugs. It isn't easy, for a fish. The net comes down over his back, and floats in to the rocks.
-juni.warm: Thank you!
+juni.laugh: Thank you!
 : He goes down backwards, so as not to turn his back on a lady.
 > wait 500
 : There's something caught in the blue, right in the corner. It's a tin whistle.
 > give whistle
 > emote ami !
 juni: Is that hers?
-ami: It's mine.
+ami.look: It's mine.
 > wait 900
-ami.look: She gave it me the first week. I used to get lost on the rocks. She said, if you want me, blow that, and I'll come. Wherever you are.
+ami.sad: She gave it me the first week. I used to get lost on the rocks. She said, if you want me, blow that, and I'll come. Wherever you are.
 > wait 600
-ami: The morning I went, I threw it in the sea. So that I couldn't.
+ami.sad: The morning I went, I threw it in the sea. So that I couldn't.
 > wait 1000
 : For once in her life Juni doesn't know what to say. It lasts for about a wave and a half. Then she wipes the whistle on her shirt, and puts it in Ami's hand, and shuts the hand.
 juni.soft: Go on.
-ami: It's been sixteen years. It's full of sand.
-juni: Go *on*.
+ami.worry: It's been sixteen years. It's full of sand.
+juni.soft: Go *on*.
 > wait 500
 > sound squish 0.3
 : It sounds like a duck being brave.
@@ -204,9 +204,9 @@ juni: Go *on*.
 > move hanne 16 21 run
 hanne: What is it? Where are you? What's happened?
 > wait 900
-ami.look: Nothing. Nothing's happened. I'm here.
+ami.soft: Nothing. Nothing's happened. I'm here.
 > wait 600
-ami: I just wanted to see if it still worked.
+ami.soft: I just wanted to see if it still worked.
 > emote hanne heart
 > wait 800
 hanne: Of course it still works. Stupid child. I *said*.
@@ -225,21 +225,21 @@ osk: Supper! On land? In the evening?
 > wait 400
 : You can watch it go out of his face, like somebody turning down a wick.
 osk: I can't, though, can I? It's the evening I'm for. There's forty-four of them to light.
-juni: Couldn't somebody do it for you?
+juni.look: Couldn't somebody do it for you?
 osk: Who'd want to?
-ami: Show us. We'll do some tonight.
+ami.warm: Show us. We'll do some tonight.
 osk: Well. My knee'd be glad of it. There's five round the square. Mind you say good evening to them. I don't know that it helps. I've just always done it.
 : Osk hands over the pole. It's been held in the same place for so many years that there's a dip where the thumb goes.
 
 # t_l1
 > set t_l1
 > sound faerie 0.3
-juni: Good evening!
+juni.warm: Good evening!
 : The lamp comes up slowly, like somebody opening one eye.
 # t_l2
 > set t_l2
 > sound faerie 0.3
-ami: ...Evening.
+ami.shy: ...Evening.
 : It comes on straight away. Juni says that that's favouritism.
 # t_l3
 > set t_l3
@@ -253,18 +253,18 @@ juni.warm: Oh! Did you see her face?
 # t_l5
 > set t_l5
 > sound faerie 0.3
-juni: How does he do forty-four? My arms are coming off.
-ami: Every night for thirty years. In case somebody's out.
+juni.worry: How does he do forty-four? My arms are coming off.
+ami.look: Every night for thirty years. In case somebody's out.
 
 # t_low
 > place juni 37 42 up
 > place ami 39 42 up
 : The low lamp's the last one. It's always been the last one. It's as far from the square as you can get, and past it there isn't any more town.
 > shake 0.4
-ami.look: Don't light it yet. There's something just the other side of where it reaches.
-juni: They're waiting for it to be late.
+ami.grave: Don't light it yet. There's something just the other side of where it reaches.
+juni.worry: They're waiting for it to be late.
 > wait 400
-ami: They're waiting for *him* to be late.
+ami.grave: They're waiting for *him* to be late.
 > fight t_glims
 > set t_osk
 > sound faerie 0.5
@@ -274,11 +274,11 @@ ami: They're waiting for *him* to be late.
 > spawn osk 41 42 left
 > spawn pell 42 43 left
 osk: I heard a noise. I came as fast as I... you've done it. You've done the low one.
-juni: We said good evening.
+juni.warm: We said good evening.
 > wait 500
-ami: Osk. Who's it for?
+ami.look: Osk. Who's it for?
 osk: What?
-ami: The lamps. Who are they for?
+ami.grave: The lamps. Who are they for?
 osk: Well, for whoever's out. So they can see to get home.
 ami: And if everybody in Lantry was at the same supper?
 > wait 800
@@ -291,7 +291,7 @@ pell: I've thought of it every night for thirty years, dear. I've got a dress.
 > wait 700
 : It's very dark down here, so nobody can be sure, but it does look as though Osk has gone the colour of a boiled lobster.
 osk: I'll leave the one on, mind. The low one.
-juni.warm: Who for?
+juni.soft: Who for?
 osk: I don't know. You never do. That's what it's *for*.
 > unspawn osk pell
 > heartseed
@@ -303,35 +303,35 @@ merrow: I'd like to come. I'd like it more than anything. Is that all right to s
 juni.warm: Then come!
 merrow: I'm the sea.
 > wait 600
-juni: Yes. I'd forgotten.
+juni.worry: Yes. I'd forgotten.
 merrow: If I came up to yours, there'd be rather a lot of me. I did come up to somebody's once. It was a Wednesday. They were very nice about it, but they had to move.
-ami: How much of you has to come, for it to be you?
+ami.look: How much of you has to come, for it to be you?
 > emote merrow ?
 > wait 500
 merrow: I've never been asked that. I suppose... it's all me. Any of it is.
-ami: So a bucket would do.
+ami.dry: So a bucket would do.
 > wait 700
 merrow: A *bucket*.
 > emote merrow heart
 merrow: Could it be a nice bucket?
-juni: It can be the best bucket you've ever seen.
+juni.warm: It can be the best bucket you've ever seen.
 merrow: And, only if it isn't any trouble. Could there be chips? I've smelled them. Somebody had some, on the pier, in the year of the big storm. I followed them home.
 : Nobody in the orchard has ever made a chip. Juni thinks that carrots would do. You can try it at the pot at home.
 
 # t_mer1
 > set t_mer
-juni: Well, we've made them. They were lovely. We, um. We didn't bring you any.
+juni.shy: Well, we've made them. They were lovely. We, um. We didn't bring you any.
 ami.warm: She ate them on the step.
-juni: You ate them on the step!
+juni.cross: You ate them on the step!
 merrow: What are they like?
 > wait 500
 : Juni opens her mouth. It's surprisingly hard to do.
-juni: They're hot. They burn your fingers, and you can't stop. You have them out of the paper, and there's never enough, and you always give the last one to somebody.
+juni.soft: They're hot. They burn your fingers, and you can't stop. You have them out of the paper, and there's never enough, and you always give the last one to somebody.
 > wait 700
 merrow: Who?
 : Juni goes pink. Ami's looking at the horizon, with great attention, and there's salt on her lip.
 merrow: ...I see. I'd like to have somebody to give the last one to.
-ami: Come up and we'll find you somebody.
+ami.warm: Come up and we'll find you somebody.
 > heartseed
 > xp 40
 : He's so pleased that all the boats go up a foot.
@@ -355,30 +355,30 @@ ottoline: She made it every Sunday for sixty years. It was grey. There was a rad
 > wait 800
 : She's looking very hard at a chart of the southern stars.
 ottoline: I shouldn't think it can be done.
-ami: She'll do it. She can cook anything.
-juni.look: ...I can cook anything *nice*.
+ami.warm: She'll do it. She can cook anything.
+juni.worry: ...I can cook anything *nice*.
 : Bess left the recipe in a tin. It says: *flour, a radish, some grapes, you know.* You can try it at the pot at home. You'll have to do it as badly as you can.
 
 # ck_badpie
 > place juni 6 6 up
 > place ami 8 6 up
 : The first pie comes out golden. It smells of butter. Juni looks at it in despair.
-juni: I don't know how it *happened!*
+juni.sad: I don't know how it *happened!*
 : For the second one she shuts her eyes. She puts in the radish. At the last moment her hand goes out, all by itself, and adds a pinch of salt, and then it's delicious.
 ami.warm: You can't do it. You can't be horrible to a pie.
-juni: Then it'll have to be you.
-ami: I can't cook.
-juni.warm: I know!
+juni.look: Then it'll have to be you.
+ami.dry: I can't cook.
+juni.laugh: I know!
 > wait 500
 : So Ami does it, and Juni sits on her own hands.
-ami: How much flour?
-juni: I can't tell you! That'd be helping!
-ami: How long does it go in for?
-juni: Oh, this is awful. Ami. Ami, that's the wrong way up.
+ami.worry: How much flour?
+juni.worry: I can't tell you! That'd be helping!
+ami.worry: How long does it go in for?
+juni.worry: Oh, this is awful. Ami. Ami, that's the wrong way up.
 : Ami has flour to the elbows. There's some on her eyelashes. She's put her whole back into it, and her tongue's between her teeth, and she's never looked less like somebody who's leaving. Juni gets off her hands.
-ami: What are you doing?
-juni: You've got a bit of...
-ami: That's helping.
+ami.shy: What are you doing?
+juni.shy: You've got a bit of...
+ami.cross: That's helping.
 juni.warm: It isn't helping with the *pie*.
 > fade out 900
 : They forget the pie for an hour and a half. That was the step that Bess had left out.
@@ -395,7 +395,7 @@ ottoline: It's the right colour.
 : She gets a fork. She sits down. She puts a piece of it in her mouth.
 > wait 1200
 : Her whole face goes in, like a glove.
-juni.look: Is it... is it all right?
+juni.worry: Is it... is it all right?
 > wait 900
 ottoline: It's *disgusting*.
 > wait 600
@@ -406,11 +406,11 @@ ottoline: Better than last week.
 ottoline: I'll come. I shall need a high stool. And I'm not to be sat next to anybody cheerful.
 juni.warm: You're next to Hanne.
 ottoline: Is she cheerful?
-ami: No.
+ami.dry: No.
 ottoline: Good.
 [t_pella] > wait 400
 [t_pella] : Something small and white comes up out of Juni's collar, walks down her arm, and sits on the edge of Ottoline's plate.
-[t_pella] juni: Oh! That's the mouse from the mill. She goes where she likes.
+[t_pella] juni.shock: Oh! That's the mouse from the mill. She goes where she likes.
 [t_pella] : The mouse looks at Ottoline. Ottoline looks at the list on the wall. *Eat something. Mend the lens. Get a cat.*
 [t_pella] ottoline: I shall call her Cat.
 > heartseed

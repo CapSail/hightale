@@ -10,17 +10,17 @@ juni: What happens if you break them?
 usher: Then we know what you've got to sell.
 : He has a tray of masks. Juni takes a fox. She does it without thinking, and then she sees what she's done, and goes red behind it.
 ami.warm: That's my fox.
-juni: It's *a* fox. What did you get?
+juni.shy: It's *a* fox. What did you get?
 : Ami holds hers up. It's a hen.
-juni.warm: Oh, that's perfect. Put it on. Put it on!
+juni.laugh: Oh, that's perfect. Put it on. Put it on!
 usher: Inside, you have never met. Please remember that. It's surprising how many people enjoy it.
 > unspawn usher
 > goal market 25 26 Look round the market for whoever is selling Lot 19
 > goto market 25 37 up
 > title The Midnight Market | Everything for sale
 juni: So we don't know each other.
-ami: Never seen you before in my life.
-juni: How dreadful for you.
+ami.dry: Never seen you before in my life.
+juni.dry: How dreadful for you.
 
 # m_dance
 > move juni 23 24
@@ -30,44 +30,44 @@ juni: How dreadful for you.
 > look 25 22
 : There's a fiddle going, and people are dancing on the paving, all of them masked, none of them talking. Juni loses sight of Ami. The thread hasn't. It gives a small, polite tug, from about five steps away.
 : A tall woman in a hen mask is standing there with her hand out.
-ami: Good evening. Do you come here often?
+ami.dry: Good evening. Do you come here often?
 ? Who's asking? => who
 ? I'm waiting for somebody. => wait
 ? Is that a hen? => hen
 = who
 juni: Who's asking?
-ami: Nobody. I'm not allowed to say. I'm thought to be very mysterious.
+ami.dry: Nobody. I'm not allowed to say. I'm thought to be very mysterious.
 > go dance
 = wait
-juni: I'm waiting for somebody. She's about your height. Terrible manners. Lovely hands.
-ami: She sounds like trouble.
-juni: She is. She burns the pears.
+juni.warm: I'm waiting for somebody. She's about your height. Terrible manners. Lovely hands.
+ami.dry: She sounds like trouble.
+juni.dry: She is. She burns the pears.
 > go dance
 = hen
 juni: Is that a hen?
-ami: It's a hawk.
-juni: It's got a little red comb.
-ami: It's a festive hawk.
+ami.dry: It's a hawk.
+juni.dry: It's got a little red comb.
+ami.dry: It's a festive hawk.
 = dance
 > move juni 24 24
 > move ami 25 24
 > face juni ami
 : She dances the way she does everything, as if somebody might be following. But she's got one hand in the small of Juni's back, and it's very sure of itself.
-ami: May I tell you something? Since we're strangers.
-juni: I wish you would.
+ami.look: May I tell you something? Since we're strangers.
+juni.soft: I wish you would.
 ami.soft: There's a woman I live with. When she's thinking, she puts a pencil in her hair, and then she can't find the pencil. There are four in there now. I've never told her. I like watching her look.
 > emote juni heart
 > wait 500
-juni: ...Four?
-ami: I count things.
-juni.look: There's somebody I live with, too. She pretends she isn't cold. So I pretend I've made too much tea.
+juni.shock: ...Four?
+ami.dry: I count things.
+juni.soft: There's somebody I live with, too. She pretends she isn't cold. So I pretend I've made too much tea.
 : The hand on her back stops moving.
-ami: She knows about the tea.
-juni: Does she?
-ami: She thinks about it when she's up a hill.
+ami.soft: She knows about the tea.
+juni.shock: Does she?
+ami.soft: She thinks about it when she's up a hill.
 > wait 500
 : They've stopped dancing. The music hasn't. The hen and the fox are very close together, and there's a good deal of painted wood in the way.
-juni: I ought to say, I'm spoken for.
+juni.shy: I ought to say, I'm spoken for.
 ami.warm: So am I. She'd be furious.
 juni.warm: Behind the stalls?
 ami.warm: Quickly.
@@ -92,21 +92,21 @@ pella: Sorry?
 juni: Lot 19.
 pella: No, I mean... sorry. Do I know you?
 > wait 400
-juni.warm: Ha! Very good. We're not meant to know each other. I forgot.
+juni.laugh: Ha! Very good. We're not meant to know each other. I forgot.
 pella: No, love. I'm asking.
 > wait 700
 : She isn't playing. She has a nice, helpful, empty look, the one she keeps for people off the coach.
-[lettersdone] ami: You sell her pears. Every week. You found her post.
-[!lettersdone] ami: You sell her pears. Every week. She shouts your name across the green.
+[lettersdone] ami.worry: You sell her pears. Every week. You found her post.
+[!lettersdone] ami.worry: You sell her pears. Every week. She shouts your name across the green.
 pella: I get my pears off a lady on Orchard Row. I'd know her anywhere. She's got...
 : Pella stops. She holds up a hand, near her own hair, as if something used to go there.
 pella: Isn't that funny? It's gone.
 > emote juni ...
 > fight m_crowd
 : They come out of the crowd all at once, very polite, with their elbows out. *Lot 19? Is that Lot 19? Is it out on view?* When it's over the crowd closes up again as if nothing had been there.
-ami: They're buying already. That's what's happening. Somebody's selling us a piece at a time.
-juni: That was Pella. That was Pella, Ami.
-ami.look: I know. Come on. The lots will be stored at the back.
+ami.grave: They're buying already. That's what's happening. Somebody's selling us a piece at a time.
+juni.sad: That was Pella. That was Pella, Ami.
+ami.grave: I know. Come on. The lots will be stored at the back.
 > goal backrows 23 14 Search the Back Rows, west of the dancing, for Lot 19
 
 # m_nan
@@ -117,26 +117,26 @@ dorrit: Everybody's got a look of somebody. You're seventy-nine.
 
 # m_hesper
 hesper: I had a whole shelf of stories once about two women and one bed. I can't think who was in it.
-juni.look: It was a good story.
+juni.sad: It was a good story.
 hesper: It was, wasn't it?
 
 # m_wait1
 : There's a rope across, and rows of dark shelves beyond it. Ami looks at the rope as though it were a suggestion.
-juni: Let's find out who we're robbing first.
+juni.grave: Let's find out who we're robbing first.
 # m_wait2
 : *AUCTION. The last night only.* The doors are locked, and warm.
 
 # stall_laugh
 [!m_s1] mask1: Laughs. All second hand, all in working order. Try one?
 [!m_s1] : She opens a jar. Somebody's grandfather laughs until he has to hold on to a door.
-[!m_s1] juni.soft: Who'd sell that?
+[!m_s1] juni.sad: Who'd sell that?
 [!m_s1] mask1: Somebody who needed coal.
 [!m_s1] > set m_s1
 [!m_s1] > end
 mask1: No refunds. You'd be amazed how many people want a different one.
 # stall_sleep
 [!m_s2] mask2: A good night's sleep. Eight hours, no dreams, one careful owner.
-[!m_s2] ami: What does it cost?
+[!m_s2] ami.look: What does it cost?
 [!m_s2] mask2: Eight hours.
 [!m_s2] : Ami thinks about that for longer than she'd like to.
 [!m_s2] > set m_s2
@@ -151,7 +151,7 @@ mask2: Sleep, love? You look as if you've been counting something.
 mask3: I've one here that's just the word "bother." It's very moving, in context.
 # stall_sock
 [!m_s4] mask1: Socks.
-[!m_s4] ami: Whose?
+[!m_s4] ami.dry: Whose?
 [!m_s4] mask1: All of them. The other one of all of them.
 [!m_s4] : Juni finds one of hers. It's green, with a pear on it. She has been looking for it for six years. She isn't leaving without it.
 [!m_s4] > coins -5
@@ -161,14 +161,14 @@ mask3: I've one here that's just the word "bother." It's very moving, in context
 mask1: You'll be back. It's always the left.
 # stall_shadow
 [!m_s5] mask2: Shadows, madam, madam. Shorten them, lengthen them. This one belonged to a very tall man.
-[!m_s5] juni: Doesn't he want it back?
+[!m_s5] juni.worry: Doesn't he want it back?
 [!m_s5] mask2: He says it's a weight off.
 [!m_s5] > set m_s5
 [!m_s5] > end
 mask2: Stand in the light a moment. Lovely. You've a good long one.
 # stall_apology
 [!m_s6] mask1: Apologies. This one's sincere. That one's cheaper.
-[!m_s6] ami: I could've used one of those, the morning we met.
+[!m_s6] ami.dry: I could've used one of those, the morning we met.
 [!m_s6] juni.warm: You called me a gardener.
 [!m_s6] ami.warm: You are a gardener. I just said it in the wrong voice.
 [!m_s6] > set m_s6
@@ -219,7 +219,7 @@ mask2: Most people lose theirs. That's how I get my stock.
 > move ami 25 15
 : The shelves go back a long way. Every jar has a label. *A first snow. The smell of his coat. What I should have said.*
 mask1: Customers aren't allowed in the back.
-ami: We're not customers. We're stock.
+ami.grave: We're not customers. We're stock.
 > fight m_rows
 > set m_rows
 > goal backrows 5 14 Look for Lot 19, at the far end of the shelves
@@ -229,31 +229,31 @@ ami: We're not customers. We're stock.
 > place juni 6 15 up
 > place ami 5 15 up
 : *Lot 19. Two names, tied.* It's a small brown jar, the kind honey comes in. There's a slip of paper under it, folded very small.
-juni: Here's the seller's name. It's a child's writing. It's all in capitals. It says...
+juni.look: Here's the seller's name. It's a child's writing. It's all in capitals. It says...
 > wait 700
 : She doesn't read it out. She doesn't have to. Ami has seen the paper. The thread drops like a stone down a well.
-ami.look: That's my writing.
+ami.shock: That's my writing.
 > wait 700
-juni: "I, AMI, SELL MY NAME. SO WHEN I GO NOBODY WILL MISS ME AND BE SAD. AGED ELEVEN."
+juni.sad: "I, AMI, SELL MY NAME. SO WHEN I GO NOBODY WILL MISS ME AND BE SAD. AGED ELEVEN."
 > wait 1000
-ami: There was an old woman. Hanne. She mended nets. I was with her a whole winter, and I had a peg for my coat. I told her I'd be back by spring. And then the Pack moved, and I could hear them going, and I...
-ami: I thought about her standing at the door. I couldn't bear it. So I must have come here.
-juni.look: You never said.
-ami: I didn't know. I thought she'd just forgotten about me. I went back when I was twelve. She was very kind. She asked me if I was lost.
+ami.sad: There was an old woman. Hanne. She mended nets. I was with her a whole winter, and I had a peg for my coat. I told her I'd be back by spring. And then the Pack moved, and I could hear them going, and I...
+ami.sad: I thought about her standing at the door. I couldn't bear it. So I must have come here.
+juni.sad: You never said.
+ami.look: I didn't know. I thought she'd just forgotten about me. I went back when I was twelve. She was very kind. She asked me if I was lost.
 > wait 900
 : Juni puts the paper down. She puts it down carefully, because her hands want to do something else with it.
-juni: Everybody you ever left. You thought none of them minded.
-ami: They knew me well enough when I was standing there. They just never minded when I wasn't. The elders used to say I was always half gone.
-juni: You were. Half of you was in here.
-juni: They weren't allowed to mind, Ami! Somebody had it in a jar!
+juni.sad: Everybody you ever left. You thought none of them minded.
+ami.sad: They knew me well enough when I was standing there. They just never minded when I wasn't. The elders used to say I was always half gone.
+juni.grave: You were. Half of you was in here.
+juni.cross: They weren't allowed to mind, Ami! Somebody had it in a jar!
 > emote ami ...
-ami: And now you're tied to me. So it's got you too. They're forgetting you because of me.
-juni: We'll take the jar.
+ami.sad: And now you're tied to me. So it's got you too. They're forgetting you because of me.
+juni.grave: We'll take the jar.
 : Ami tries. Her hand goes through it, like a hand through smoke.
-ami: It's sold goods. I can't steal it. I sold it.
-juni: Then who's known you longest? Who might still have a bit left?
+ami.look: It's sold goods. I can't steal it. I sold it.
+juni.look: Then who's known you longest? Who might still have a bit left?
 > wait 500
-ami: Tam.
+ami.worry: Tam.
 > goal hills 15 33 Find Tam in the Pale Hills. Does he still know her?
 
 # m_tam
@@ -261,32 +261,32 @@ ami: Tam.
 > move juni 14 34
 > face ami tam
 > face tam ami
-ami: Tam.
+ami.worry: Tam.
 tam: Evening! You've come a long way up. Are you after the Pack?
 > wait 700
-ami.look: Tam, it's me.
+ami.sad: Tam, it's me.
 tam: I'm sorry. I'm bad with faces. Have some fire. You're cold. You're both cold. Where's your coat?
 : He holds one out to her. He does it without looking, the way you'd reach for a lamp in your own house. Then he sees himself doing it.
 tam: That's odd. I always bring two. I couldn't tell you why.
 juni.soft: Tam. The marks on the trees. The ones down the hill. Who are they for?
 tam: The marks?
-juni: There are hundreds of them. They're fresh.
+juni.look: There are hundreds of them. They're fresh.
 > wait 500
 tam: I do them every night. When we move on. So that... so that somebody can follow.
 > wait 700
 : He looks at his knife as though it might tell him.
 tam: And there's the howl. We do the names, you know. Everybody's, one after another. And there's this one place, just after Grey, where nobody sings. We all stop. I always thought we were breathing.
 > emote ami sweat
-ami.look: How long has it been there?
+ami.sad: How long has it been there?
 tam: Always. Sixteen years.
 : Ami doesn't say anything. She's crying, and she's furious about it, and Juni gets it all, the whole sixteen years, straight in the chest.
 : Then Tam, who doesn't know her, puts the coat round her shoulders, and does up the top button.
 tam: I don't know who you are. But I think I've been worried about you.
 > wait 900
 > give honey 1
-juni: They took the name. They didn't get the rest of it. Ami! It didn't work!
-ami: The auction's tomorrow. Whoever buys the jar gets all of it. The coat. The marks.
-juni: Then we'd better go home and sleep. And write things down.
+juni.shock: They took the name. They didn't get the rest of it. Ami! It didn't work!
+ami.grave: The auction's tomorrow. Whoever buys the jar gets all of it. The coat. The marks.
+juni.grave: Then we'd better go home and sleep. And write things down.
 > set m_tam
 > goal farmhouse 4 5 Go home, and sit by the hearth before the last night
 
@@ -297,21 +297,21 @@ juni: Then we'd better go home and sleep. And write things down.
 : Bram's on the bench outside. He gets up and takes his hat off to them. *Evening, ladies,* he says. *Are you the new people?*
 > wait 800
 : Neither of them eats much.
-juni: What if I forget you? What if I wake up, and there's a strange woman in my kitchen, burning something?
-ami: Then I'll introduce myself. I'll say I'm looking for work.
-juni.look: Don't joke.
-ami: I'm not. I'd do it all again. I'd be rude about your trees.
+juni.worry: What if I forget you? What if I wake up, and there's a strange woman in my kitchen, burning something?
+ami.dry: Then I'll introduce myself. I'll say I'm looking for work.
+juni.sad: Don't joke.
+ami.soft: I'm not. I'd do it all again. I'd be rude about your trees.
 > wait 600
 : Juni gets up and takes a bit of charcoal out of the hearth.
-juni: Give me your arm.
+juni.grave: Give me your arm.
 > card junicup
 : She writes it on the inside of Ami's wrist, in good plain letters. *AMI.* Then on her shoulder. Then she moves the collar out of the way, and writes it there.
 ami.warm: I think I've got it, now.
-juni: I'm being thorough. Turn round.
+juni.warm: I'm being thorough. Turn round.
 : She writes *burns the pears.* She writes *cold feet.* She writes *mine till the longest night, then ask*, all the way down, one word to each bone, and stops to blow the dust off.
 > emote ami heart
-ami: Now you.
-juni: I know my own name.
+ami.soft: Now you.
+juni.shy: I know my own name.
 ami.warm: Hold still.
 : Ami has terrible writing. It takes her a long time. She writes where it tickles, and she writes where it doesn't. When the charcoal runs out, she carries on without it.
 > card off
@@ -329,9 +329,9 @@ ami.warm: Hold still.
 > wait 900
 : Then the thread moves. Just a little. Whoever she is, she's having a nice dream. Whoever she is, she's reaching out, asleep, to see if Ami's still there.
 : Ami takes the hand. She turns it over. It's written on the palm, in her own terrible writing.
-ami.look: Juni.
-juni: Mm? What time is it?
-ami: It's time to go and get us back.
+ami.soft: Juni.
+juni.soft: Mm? What time is it?
+ami.grave: It's time to go and get us back.
 > goal house 13 23 The last night. Go to the Auction House, north of the dancing
 
 # m_auction
@@ -357,21 +357,21 @@ collector: I have one of everybody. I do not have *two that match.*
 : It comes apart into pins. All over the room, people put their hands to their pockets, and find something they'd thought was gone.
 auctioneer: The bidder has withdrawn! Do I hear any other offers? Madam?
 > face ami up
-ami: I'll buy it back. I'll give you what you like. I've got a shelf of stones. I've got a mark on a wall.
+ami.sad: I'll buy it back. I'll give you what you like. I've got a shelf of stones. I've got a mark on a wall.
 auctioneer: Ooh. Now we're talking. That's fresh. What else?
-ami.look: I've got a peg for my coat.
-juni: No.
+ami.sad: I've got a peg for my coat.
+juni.grave: No.
 > move juni 13 13
 > face juni down
 > wait 600
 : Juni takes off the fox. There's a noise in the room like a hundred people breathing in. She turns her back on the hammer, and faces the seats.
-juni: This is Ami.
+juni.grave: This is Ami.
 auctioneer: No names, madam!
-juni: This is Ami. She'll tell you she isn't cold. She's always cold. She counts the doors when she comes in, and she sits where she can see them. She'll be rude to you for a week, and then you'll find she's mended your gate.
+juni.soft: This is Ami. She'll tell you she isn't cold. She's always cold. She counts the doors when she comes in, and she sits where she can see them. She'll be rude to you for a week, and then you'll find she's mended your gate.
 > wait 500
-[won_alpha] juni: She sat all night on a hill with a wolf the size of a pony, and held its head.
-[!won_alpha] juni: She sat on a cold hill with an old wolf, and counted him breathing till she was sure of him.
-juni: She gave me the last of her air at the bottom of the sea, and told me it was my turn. She's got my best ribbon. She can't cook. She came back. Every time she said she would, she came back.
+[won_alpha] juni.soft: She sat all night on a hill with a wolf the size of a pony, and held its head.
+[!won_alpha] juni.soft: She sat on a cold hill with an old wolf, and counted him breathing till she was sure of him.
+juni.soft: She gave me the last of her air at the bottom of the sea, and told me it was my turn. She's got my best ribbon. She can't cook. She came back. Every time she said she would, she came back.
 > wait 600
 > emote pella ?
 pella: She... she tipped me. For a cake. She gave me a whole silver piece, and pretended it was a mistake.
@@ -399,9 +399,9 @@ ami.warm: Going once.
 > wait 800
 : And sixteen years come in all at once. Every door she ever walked out of. Every one of them had somebody standing at it.
 > emote ami heart
-ami.look: Oh. Oh, they *minded*.
+ami.sad: Oh. Oh, they *minded*.
 juni.soft: Yes.
-ami: They all minded. It's awful. It's awful, Juni. There are so many of them.
+ami.sad: They all minded. It's awful. It's awful, Juni. There are so many of them.
 : She's laughing. She's crying as well. Juni holds on to her, in front of everybody, with her mask off and soot all down her neck, and half of Sill reading it.
 dorrit: "Cold feet." Well, that's true.
 > set m_done
@@ -424,7 +424,7 @@ dorrit: "Cold feet." Well, that's true.
 ami.warm: That'll be Tam.
 > spawn bram 7 10 up
 bram: Only me! There's a lady. She's walked from the coast. She wouldn't wait.
-> move bram 5 10
+> move bram 6 10
 > spawn hanne 7 10 up
 > face ami hanne
 > wait 800
@@ -432,7 +432,7 @@ hanne: You're late.
 > wait 900
 : Ami can't speak.
 hanne: You said by spring. It's been sixteen springs. I came over all cross, last night, in the middle of a net. I thought, where's that child got to?
-ami.look: I'm sorry. I'm so sorry. I thought it'd be easier for you.
+ami.sad: I'm sorry. I'm so sorry. I thought it'd be easier for you.
 hanne: Easier? What did I want with easier? I kept your peg.
 > wait 600
 > move hanne 8 9
@@ -441,8 +441,8 @@ hanne: Easier? What did I want with easier? I kept your peg.
 : Juni makes too much tea. Everybody pretends not to notice. Later there's a hammer, and some bad language, and then there's a peg by the door, just above the mark on the wall. Ami hangs up her coat on it. She stands and looks at that for some time.
 > card off
 juni.warm: What did you do with the rest of your money, when you were eleven? What did they pay you?
-ami: A bun.
-juni: A *bun?*
+ami.dry: A bun.
+juni.laugh: A *bun?*
 ami.warm: It was a very good bun.
 > unspawn hanne bram
 > then m_hook
@@ -450,8 +450,8 @@ ami.warm: It was a very good bun.
 # m_hook
 : That night Ami goes to shut the hens in, and doesn't come back. Juni finds her in the yard, looking up.
 > wait 700
-juni: What is it?
-ami: It should be up by now. It's never late.
+juni.worry: What is it?
+ami.worry: It should be up by now. It's never late.
 : In the pocket of the red coat there was a page from the ledger. They'd thought it was only their own. There's one more line, underneath. *Lot 20. The moon. SOLD.*
 > set m_moon
 > goal none
@@ -465,25 +465,25 @@ ami: It should be up by now. It's never late.
 > place ami 8 8 left
 > card amicup
 : They kept the masks. Juni says it's for the scarecrow.
-ami: Good evening. Do you come here often?
-juni: I live here.
-ami: What a coincidence. So does a woman I know.
+ami.dry: Good evening. Do you come here often?
+juni.dry: I live here.
+ami.dry: What a coincidence. So does a woman I know.
 juni.warm: What's she like?
 ami.warm: She's got five pencils in her hair.
-juni: Five?
+juni.shock: Five?
 : Ami takes them out, one at a time, and lines them up on the table. She isn't in any hurry about it. The hair comes down a bit more with each one. By the fourth, Juni's forgotten what they were talking about.
-ami: There. Now I can see who it is.
-juni: You're not supposed to know my name.
+ami.soft: There. Now I can see who it is.
+juni.shy: You're not supposed to know my name.
 : Ami leans over and says it anyway, very quietly, right against her ear.
 > fade out 900 candle
 > hot
 juni.warm: I ought to warn you, stranger. I'm spoken for.
 ami.warm: Is she the jealous kind?
-juni: Terribly. She's got teeth.
+juni.warm: Terribly. She's got teeth.
 : The stranger seems to have teeth as well. She's got very good hands, too, and she's in no hurry at all, and she wants to be told what Juni likes, out loud, in words, as if she'd never met her.
 : So Juni has to tell her. She goes scarlet from the hair to the hips. She tells her all of it, and the stranger does each thing as it's said, exactly that and not one bit more, until Juni's hanging on to the edge of the table and has run out of words with more than one part.
 : She's got one left. It's *now*. The stranger seems to have been waiting for it.
-ami.look: And what's the name of this woman of yours? In case I meet her.
+ami.warm: And what's the name of this woman of yours? In case I meet her.
 : Juni tells her that as well. She tells her four times, each one higher than the last, and the end of it hasn't really got any letters in it. They probably hear it in Sill.
 > wait 600
 ami.warm: Pretty. I'll look out for her.
