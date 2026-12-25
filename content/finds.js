@@ -1,11 +1,12 @@
 // What turns up in barrels, baskets and chests. Kinds: what a thing is, how often it has something, and what it tends to hold. A list entry is [item, weight].
 export const KINDS = {
   barrel: { as: 'barrel', say: 'Peek' }, barrels: { as: 'barrel', say: 'Peek' }, sacks: { as: 'sack', say: 'Rummage' }, grain: { as: 'sack', say: 'Rummage' }, hay: { as: 'hay', say: 'Rummage' },
-  crateveg: { as: 'veg', say: 'Rummage' }, cratefruit: { as: 'fruit', say: 'Rummage' }, basket: { as: 'basket', say: 'Peek' }, drawers: { as: 'drawer', say: 'Peek' }, desk: { as: 'drawer', say: 'Peek' }, chest: { as: 'chest', say: 'Open' },
+  logs: { as: 'logs', say: 'Rummage' }, crateveg: { as: 'veg', say: 'Rummage' }, cratefruit: { as: 'fruit', say: 'Rummage' }, basket: { as: 'basket', say: 'Peek' }, drawers: { as: 'drawer', say: 'Peek' }, desk: { as: 'drawer', say: 'Peek' }, chest: { as: 'chest', say: 'Open' },
 };
 export const HOLDS = {
   barrel: { odds: 0.55, coins: 34, list: [['cider', 14], ['pear', 14], ['minnow', 6], ['cabbage', 10], ['s_leek', 6], ['tonic', 6]] },
   sack: { odds: 0.55, coins: 14, list: [['flour', 30], ['corn', 16], ['s_corn', 14], ['s_pumpkin', 8], ['s_radish', 12]] },
+  logs: { odds: 0.5, coins: 40, list: [['egg', 26], ['s_carrot', 12], ['s_radish', 12], ['honey', 6]] },
   hay: { odds: 0.5, coins: 30, list: [['egg', 40], ['s_carrot', 14], ['s_strawberry', 10]] },
   veg: { odds: 0.6, coins: 10, list: [['carrot', 16], ['leek', 16], ['radish', 16], ['pepper', 12], ['pumpkin', 6], ['tomato', 14]] },
   fruit: { odds: 0.6, coins: 8, list: [['pear', 34], ['grapes', 20], ['strawberry', 20]] },
@@ -17,6 +18,7 @@ export const EMPTY = {
   any: ['Dust, and the ghost of an onion.', 'A spider, who was here first.', 'Empty. Somebody has even swept it.', 'One bean. It looks settled.', 'One sock. Not hers.', 'Nails, all of them bent.', 'A note that says: nice try.', 'Nothing. It is very good at it, though.', 'A button. It goes back where it was.', 'Crumbs. Somebody got here first, and enjoyed it.', 'A mouse, a very small bed, and an awkward silence.'],
   barrel: ['Rainwater, and a beetle doing lengths.', 'It smells of cider. That is all the cider there is.', 'It used to be apples.', 'Empty. It says hello back, though.'],
   sack: ['Flour, once.', 'More sacks. It is a sack of sacks.', 'A hole at the bottom, which explains the rest.'],
+  logs: ['Logs, and behind the logs, more logs.', 'A hedgehog, asleep. The log goes back very gently.', 'One splinter. It is in her thumb now.'],
   hay: ['Hay, all the way down.', 'A needle. Honestly, nobody was even looking.', 'A hen, who would like some privacy.'],
   veg: ['Leaves. Whatever was under them has been supper.', 'One potato with a face. Put it back.'],
   fruit: ['Stalks. A wasp, thinking it over.', 'Somebody has had one bite out of each and left.'],
