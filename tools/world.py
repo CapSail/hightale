@@ -20,6 +20,24 @@ add('rockbig',cut(RG,0,0,2,3)); add('rock',cut(RG,2,0,1.6,2))
 for n,a in dict(chest=(2,0,1,.95),chestopen=(2,2.05,1,.95),).items(): add(n,cut(F+'Chest.png',*a))
 for n,f,a in [('bed',F+'Beds/Beds, Double C.png',(8,12,2,2)),('bedred',F+'Beds/Beds, Double C.png',(0,8,2,2)),('hearth',F+'Fireplace.png',(0,3,3,3)),('table',F+'Table, Rough Wood.png',(0,.3,2.7,1.7)),('stool',F+'Table, Rough Wood.png',(4,.3,1,1.7)),('barrel',F+'Barrel.png',(0,0,.95,2)),('barrels',F+'Barrel.png',(3,0,2,2)),('trough',F+'Trough.png',(2,2,2,1)),('wolfstone',F+'Wolf Stone.png',(2,0,2,2)),('lamp',F+'Lighting, Outdoors.png',(0,0,1,3)),('rug',F+'Rugs/Swirling Vine Rug.png',(0,2,5,2)),('basket',S+'Baskets A.png',(2,0,1,1)),('hay',S+'Hay & Straw.png',(2,.4,2,2.6)),('fence',ST+'Fences/Plain Fence A.png',(0.3,0,2.5,1)),('fencev',ST+'Fences/Plain Fence A.png',(3,0,1,3)),('bridge',ST+'Bridges/Wood Bridge A - Rails.png',(4,3.2,3,2.4)),('dock',ST+'Bridges/Wood Bridge A - Rails.png',(0,3,3,2.6)),
  ('logs',FF,(0,0,2.6,2)),('sacks',FF,(3,2,2,2)),('grain',FF,(0,4,2.6,2)),('stall',FF,(5,3,3,5)),('crateveg',FF,(8,10,3,1.2)),('cratefruit',FF,(11,10,4,1.2)),('crystal',CR,(10,10,1,2)),('crystals',CR,(9,10,1,2)),('grave',CR,(20,13,2.7,2)),('statue',CR,(17,7,1,2)),('house1',ST+'Structures/Brick House A.png',(0,0,8,7)),('house2',ST+'Structures/Brick House B.png',(0,0,6,6)),('house3',ST+'Structures/Paneled House A.png',(0,0,5,5)),('mushhouse',O+'lpc-big-mushroom/big_mushroom_1.png',(0,0,2,2)),('well',ST+'Misc/Fountain A.png',(0,0,3,3))]: add(n,cut(f,*a))
+# the woodpile and the grain come as three things lying apart; stacked close, two in front and one behind, they stand on the two tiles they block
+def heap(n,w,up):
+    s=P[n]; l=[]; A=np.array(s)[:,:,3]>150; seen=np.zeros_like(A)
+    for y in range(A.shape[0]):
+        for x in range(A.shape[1]):
+            if A[y,x] and not seen[y,x]:
+                st=[(y,x)]; seen[y,x]=1; c=[]
+                while st:
+                    a,b=st.pop(); c.append((a,b))
+                    for i in(-1,0,1):
+                        for j in(-1,0,1):
+                            q=(a+i,b+j)
+                            if 0<=q[0]<A.shape[0] and 0<=q[1]<A.shape[1] and A[q] and not seen[q]: seen[q]=1; st.append(q)
+                if len(c)>60: ys,xs=zip(*c); l.append((min(xs),min(ys),max(xs)+1,max(ys)+1))
+    assert len(l)==3,(n,l); one=s.crop(max(l,key=lambda b:b[3])); o=Image.new('RGBA',(w,one.height+up)); W=one.width; f=one.transpose(Image.FLIP_LEFT_RIGHT)
+    for q,x,y in((f,(w-W)//2,0),(one,0,up),(one,w-W,up)): o.alpha_composite(q,(x,y))
+    P[n]=o
+heap('logs',58,10); heap('grain',60,13)
 for i in range(4): add(f'fire{i}',cut(S+'Fire, Camp.png',i,1,1,1),False); add(f'pot{i}',cut(F+'Cauldron.png',0,1+i,1,1),False)
 add('embers',cut(S+'Fire, Camp.png',0,0,1,1),False)
 CB=F+'Cabinet.png'; SF=S+'Food/Seafood A.png'
