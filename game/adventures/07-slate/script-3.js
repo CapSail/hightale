@@ -1,7 +1,7 @@
 export default String.raw`
 # y_gut0
 : Something fat and green slides out of the pipe, and sits down in the way. It's what Slate's been putting down the sink. There's a bat riding on it.
-ami: I'm not in the mood.
+ami.cross: I'm not in the mood.
 > fight y_gutter
 > set y_guttered
 : It goes back up the pipe. It has the sense to take the bat with it.
@@ -22,10 +22,10 @@ ami: I'm not in the mood.
 : Right at the end, low down, there's one more line. It's in a different hand. It's as if somebody had been trying it out, to see how it would look.
 : *HOW ARE YOU*
 > wait 900
-ami.look: Nobody ever asked them.
+ami.sad: Nobody ever asked them.
 > wait 500
 : She thinks about a wood in two straight lines. She thinks of an old man with moss in his beard, who'd been asked if he was all right, and hadn't known the word.
-ami: They *walked out*.
+ami.shock: They *walked out*.
 > wait 700
 : Behind her there's a rustle, like a drawer full of paper. When she turns round there's nobody there. There's a single note, on the wet floor. It's still warm. *Could you just,* it says.
 : She doesn't pick it up.
@@ -35,33 +35,33 @@ ami: They *walked out*.
 > set y_told
 > move ami 21 18
 alder: Where is she? The one who wouldn't sit down?
-ami: She's got her feet in your street.
+ami.sad: She's got her feet in your street.
 > wait 900
 : He shuts his eyes.
 alder: How many are asking?
-ami: All of them. You got out. How did you get *out?*
+ami.grave: All of them. You got out. How did you get *out?*
 alder: We'd had enough. It took all of us, on the same night. We'd had two hundred years of it, and we'd learned how to say one word. She hasn't learned it. She's *new*. She still thinks it's love.
 > wait 600
-ami.look: I pulled her.
+ami.sad: I pulled her.
 alder: That's asking.
-ami: I told her to come home.
+ami.sad: I told her to come home.
 alder: That's asking too. It's a good one. But it's one more voice, and she's got a thousand, and she's so tired that she can't tell yours from theirs. She'll only try to do it for you. She'll go in deeper, trying.
 > wait 700
 : Ami sits down in the leaves, all at once, like something that's been dropped.
-ami: I need her back.
+ami.sad: I need her back.
 : He looks at her. He's not unkind.
 alder: There you are, you see.
 > wait 1000
 : It's a while before she says anything. It's getting light behind the hill.
 ami.look: I don't, though. Need her.
 alder: No?
-ami: I was all right. I was, I did nine years of it. I can find my own food, and I can sleep in a tree. I don't *need* her for one single thing.
+ami.grave: I was all right. I was, I did nine years of it. I can find my own food, and I can sleep in a tree. I don't *need* her for one single thing.
 > wait 700
-ami.look: I just like it when she's there.
+ami.soft: I just like it when she's there.
 > wait 900
 : All down the rows, very quietly, one after another, the trees have turned round.
 alder: Say that again.
-ami: I like it when she's there. She needn't be doing anything.
+ami.soft: I like it when she's there. She needn't be doing anything.
 > wait 700
 alder: Two hundred years, and I never heard that one.
 : He gets up. It takes a long time, and most of him stays where it is, and then thinks better of it.
@@ -86,7 +86,7 @@ juni.warm: Hello. What can I do for you?
 ? "Nothing." => nothing
 ? Just sit down => sit
 = nothing
-ami.look: Nothing.
+ami.soft: Nothing.
 > go on
 = sit
 : Ami doesn't say a word.
@@ -95,32 +95,32 @@ ami.look: Nothing.
 > face ami down
 : And she sits down. She sits on the road, with her back against what used to be Juni's shins. She did it once before, with a chair, on a stone floor, on the first night she ever slept under a roof and wasn't sorry.
 > wait 1000
-juni: ...What do you need?
-ami: I don't need anything.
+juni.worry: ...What do you need?
+ami.soft: I don't need anything.
 > wait 700
-juni: You must want *something*. Everybody does. Is it your back? Is it a window box?
-ami: No.
+juni.worry: You must want *something*. Everybody does. Is it your back? Is it a window box?
+ami.soft: No.
 > wait 900
 : The queue's getting restless. The thing in the coat has bent down. Its sleeves rustle.
 asking: *There's a lady waiting...*
 > wait 600
 juni.look: Then what have you come for?
 > wait 1000
-ami.look: I like it here.
+ami.soft: I like it here.
 > wait 700
-ami: That's all. You needn't do anything. You needn't be good at it. You could be rotten at it. You could never mend another thing for anybody as long as you live, and lie on the floor all day, and I'd come in, and there you'd be. And I'd think, *oh good.*
+ami.soft: That's all. You needn't do anything. You needn't be good at it. You could be rotten at it. You could never mend another thing for anybody as long as you live, and lie on the floor all day, and I'd come in, and there you'd be. And I'd think, *oh good.*
 > wait 1200
 : Somewhere a very long way down, in under the stones, something stops pushing.
 > wait 900
-juni.look: ...Not even breakfast?
+juni.sad: ...Not even breakfast?
 ami.warm: I'll do breakfast.
 > wait 700
 : Her chin's gone. Her whole face goes. It comes up through the bark like water through a crack, and it's Juni's, and it's *exhausted*.
-juni.look: Ami. Ami, I can't feel my feet.
-ami: I know.
-juni.look: I'm so tired. I'm so *tired*. I didn't know how to stop. They were all so nice.
+juni.sad: Ami. Ami, I can't feel my feet.
+ami.soft: I know.
+juni.sad: I'm so tired. I'm so *tired*. I didn't know how to stop. They were all so nice.
 > wait 600
-ami.warm: You don't have to know how. I've got you. I'm not asking.
+ami.soft: You don't have to know how. I've got you. I'm not asking.
 > wait 700
 > set y_free
 > flash #d8ffc0
@@ -139,10 +139,10 @@ asking: *Oh, now. Who's going to do it, then?*
 : Nobody's holding on to Juni any more, so there's nothing holding *it*. It stands up straight. It's taller than the lamps. All the notes in the coat have started to flap.
 asking: *It's only a small thing. It's only ever a small thing. EVERYBODY'S COUNTING ON YOU.*
 : Juni looks up at it, out of Ami's lap. She's got no shoes on, and there's a twig up her nose. She says a word that she's never said before, in that voice, to anybody.
-juni: No.
+juni.cross: No.
 > wait 700
 ami.warm: Ooh. Do it again.
-juni.warm: *No!*
+juni.grave: *No!*
 > fight y_ask
 > then y_after
 
@@ -157,7 +157,7 @@ juni.warm: *No!*
 : People are looking at their hands. They've all got a bit of paper. Nobody can quite remember what it was that they wanted so badly.
 > wait 600
 : Juni gets up. She has to hold on to Ami to do it. She's white, and she's shaking, and she looks round at all of them, all the way back to the corner.
-juni.look: I can't do it. I'm sorry. I thought that I could, and I can't. I can't do any more today. I might not tomorrow, either.
+juni.sad: I can't do it. I'm sorry. I thought that I could, and I can't. I can't do any more today. I might not tomorrow, either.
 > wait 1000
 : It's awful. You could hear a pin think.
 > wait 700
@@ -198,7 +198,7 @@ sprig: Nobody ever *asked!* I'm very well, thank you! I'm *enormous!* How are *y
 > face juni ami
 juni.look: You didn't ask me to come home.
 ami: No.
-juni: Did you want to?
+juni.worry: Did you want to?
 ami.look: I've never wanted to ask anybody for anything so much in my life.
 > wait 700
 juni.warm: You could ask me now.
@@ -221,8 +221,8 @@ alder: They've put a bench under me. Nobody's tied anything to me for a week. I 
 alder: I'd forgotten that it goes both ways.
 
 # y_bed4
-juni: It's got a dip in it.
-ami: I know it's got a dip in it.
+juni.worry: It's got a dip in it.
+ami.dry: I know it's got a dip in it.
 > wait 400
 juni.warm: ...Have we got to be anywhere?
 
@@ -241,7 +241,7 @@ ivy: It dropped a leaf yesterday. I nearly had to sit down. And then I looked it
 
 # y_letter0
 > set y_letter
-juni: Ivy. We've got something of yours. It's about sixty years late.
+juni.soft: Ivy. We've got something of yours. It's about sixty years late.
 : It's a small envelope, folded by hand, with the pencil gone silver. *To my boy, in Slate.*
 ivy: That's my grandad's name.
 : She reads it standing up. She reads it again. When she gets to *you only want a crack to start in*, she stops, and looks at the street, and the place between two stones.
@@ -251,14 +251,14 @@ ivy: We had his window. My grandad's. It's just up there. He used to say there w
 : Nobody says anything. Over their heads there's a very big, very green, extremely smug rustle.
 sprig: I was in a *pocket!*
 > wait 700
-ami.warm: It took, Mr Marl.
+ami.soft: It took, Mr Marl.
 > heartseed
 > coins 80
 > give s_turnip 4
 
 # sprig1
 [!y_party0] sprig: I want to have a party! I've never had one! I've never had *anything!* What do people have?
-[!y_party0] juni: Cake, mostly.
+[!y_party0] juni.warm: Cake, mostly.
 [!y_party0] sprig: Then I want cake! And something purple! And something that *swims!* I don't eat! I just want to *see* it!
 [!y_party0] > set y_party0
 [!y_party0] : *Bring Sprig a honey cake, some blackberries (three) and a carp.*
@@ -276,7 +276,7 @@ sprig: A pigeon sat on me! It had a *family!*
 : Four hundred people come. Mrs Cobb brings potatoes. The Provost has a paper hat on, and he's been told that he looks nice in it, and he's had to go and stand behind the tree.
 : The carp goes round and round in a washing-up bowl, in the place of honour, looking appalled. In the end they put him in the canal.
 sprig: Is this what it's like? All the time?
-juni: What, love?
+juni.worry: What, love?
 sprig: Being somewhere!
 > wait 700
 ami.warm: You get used to it.
@@ -288,7 +288,7 @@ ami.look: No. You don't. I don't know why I said that.
 
 # cobb1
 [!y_cobbs] cobb: Back again. You'll be wanting the room with the dip. I could get that bed mended.
-[!y_cobbs] ami: *No.*
+[!y_cobbs] ami.shock: *No.*
 [!y_cobbs] cobb: No. I thought not.
 [!y_cobbs] > set y_cobbs
 cobb: Sit down. You look thin. There's a sandwich.
@@ -308,7 +308,7 @@ provost: I closed the Office at five yesterday. I went home. There's a *cat*. I 
 > set y_chest2
 # y_chest3
 : Everything that anybody ever dropped down a grating. It's nearly all keys. One of them's very big, and it's got a label. *SWEEPER NO. 4.*
-ami: *Now* you tell us.
+ami.dry: *Now* you tell us.
 > coins 110
 > give tonic 2
 > set y_chest3
@@ -322,18 +322,18 @@ ami: *Now* you tell us.
 > place juni 8 9 down
 > place ami 9 9 left
 : Juni's lying on the kitchen floor. She's been there since noon. She's got a cushion, and a biscuit, and the dog's blanket.
-ami: How's it going?
-juni: I keep thinking of things. There's a pan that wants scrubbing.
-ami: Is it on fire?
-juni: No.
-ami: Then it's a pan.
+ami.dry: How's it going?
+juni.worry: I keep thinking of things. There's a pan that wants scrubbing.
+ami.dry: Is it on fire?
+juni.dry: No.
+ami.dry: Then it's a pan.
 > wait 600
 : Ami steps over her with the washing. She steps over her with the coal. She's done the hens, and the beds, and a thing she says is soup. Every time she comes in, she stops in the doorway for a moment, and looks at the floor, and there's this small warm *bump* down the thread. It's happened eleven times.
-juni.look: What's that? That thing that you keep doing?
-ami: What thing?
-juni: When you come in.
+juni.worry: What's that? That thing that you keep doing?
+ami.worry: What thing?
+juni.worry: When you come in.
 > wait 500
-ami.look: Oh. That's just *oh good*.
+ami.shy: Oh. That's just *oh good*.
 > wait 900
 : Juni puts the biscuit down.
 juni.soft: You really did mean it.
@@ -343,12 +343,12 @@ ami.warm: I said so. I sat in a road.
 ? "Will you do something for me?" => ask
 ? Don't say anything => quiet
 = ask
-juni.warm: Would you do something for me? You can say no.
-ami.warm: What is it?
-juni.look: I don't want to be any good at it. Not tonight. I don't want to look after you. I just want to be... had.
+juni.shy: Would you do something for me? You can say no.
+ami.soft: What is it?
+juni.shy: I don't want to be any good at it. Not tonight. I don't want to look after you. I just want to be... had.
 > wait 500
 : Ami turns so red that the fire looks pale.
-ami.warm: That's not a *no*.
+ami.shy: That's not a *no*.
 > go on
 = quiet
 : Neither of them says anything. After a while Juni stops thinking about the pan. You can feel it go, like a stone out of a shoe.
@@ -359,16 +359,16 @@ ami.warm: That's *extremely* all right.
 > hot
 : So for once Juni doesn't do a thing. Every time her hands come up, to help, to hold, to see to somebody, Ami takes them, and kisses the palms, and puts them back down on the rug over her head.
 ami.warm: No. You're not at work.
-juni: But I could just...
+juni.worry: But I could just...
 ami.warm: You could just lie there.
 : It's a good deal harder than it sounds. She's spent her whole life being the one who does the doing. Ami undoes her as if there wasn't a clock in the house. She takes a button, and then a long time. She takes the next. She kisses her where the bark was, wrist, and elbow, and the inside of her arm, until there's nothing there but skin, and it's all awake.
 : She goes down slowly, and she won't be hurried, and she stays. Juni's got nothing to hold on to. She's got nothing to be good at. There's just the firelight, and that dark head, and heat, coming up through her in long slow rings like something dropped in a pond.
-juni.look: I'm not... I'm not doing anything for *you*...
-ami.warm: You're doing it now. Can't you feel?
+juni.shy: I'm not... I'm not doing anything for *you*...
+ami.soft: You're doing it now. Can't you feel?
 : And she can. It's coming right back down the thread, every bit of it, doubled: how Ami likes the sounds she makes, how much she likes simply being let. Juni had thought that this was a thing you had to earn.
 : She doesn't earn it. It arrives anyway. It takes her from the heels up, all at once, and she shouts so loud that the hens go off, and at the other end of the thread it takes Ami as well, who'd only been minding her own business.
 > wait 900
-juni.warm: ...I didn't do *anything!*
+juni.laugh: ...I didn't do *anything!*
 ami.warm: I know. You were *awful*. Come here.
 > cool
 > fade in 1000
@@ -376,7 +376,7 @@ ami.warm: I know. You were *awful*. Come here.
 
 # tl_sweep
 hesper: It came down the street on four hundred legs, and it had a chimney, and it was going to sweep up the *whole city*, and all that stood in its way was two women and a bucket.
-juni: And Ivy.
+juni.warm: And Ivy.
 hesper: I'm coming to Ivy. I give her a sword.
 > fight tl_sweep
 > dare sweep

@@ -1,7 +1,7 @@
 export default String.raw`
 # t_eve
-juni: That's everybody. That's everybody who said yes.
-ami: That's everybody.
+juni.worry: That's everybody. That's everybody who said yes.
+ami.grave: That's everybody.
 > wait 500
 : So they light the lamps, and put the soup on, and Juni changes her shirt four times.
 > fade out 900
@@ -16,16 +16,16 @@ ami: That's everybody.
 > wait 900
 : They only went to shut the hens in. They were gone for ten minutes.
 > wait 700
-juni.look: Oh.
+juni.shock: Oh.
 > wait 500
 : It's full. All eleven yards of it. There are lamps in the pear trees, and somebody's got a fiddle, and everybody's talking at once, with their mouths full of Pella's bread.
-ami.look: They *came*.
-juni: You're squeezing my hand.
-ami: You're squeezing mine.
+ami.shock: They *came*.
+juni.soft: You're squeezing my hand.
+ami.soft: You're squeezing mine.
 > goal supper 17 16 Say hello to people. When you're ready, take the two chairs in the middle
 
 # sp_gate
-ami: We can't leave. We *live* here.
+ami.soft: We can't leave. We *live* here.
 # sp_nan
 nan: Sixty-one! I've counted. She only ever got to forty!
 juni: Where's Dorrit's shoe?
@@ -76,11 +76,11 @@ juni.warm: You could leave it blank.
 registrar: I could *leave it blank*.
 
 # t_sit
-juni: Are we ready?
+juni.soft: Are we ready?
 ? Sit down => go
 ? In a minute. I want to look at it => no
 = no
-ami: Take your time. It isn't going anywhere.
+ami.soft: Take your time. It isn't going anywhere.
 > end
 = go
 > goal none
@@ -88,8 +88,8 @@ ami: Take your time. It isn't going anywhere.
 > place ami 17 15 up
 > look 17 15
 : There's a gap in the middle, on the long side, where the two stools were. The stools have gone. Pella's cousins are on them.
-juni: Oh! We're two chairs short.
-ami: I can stand.
+juni.shock: Oh! We're two chairs short.
+ami.dry: I can stand.
 > move nan 15 13 and
 > move dorrit 18 13
 > face nan juni
@@ -105,11 +105,11 @@ nan: I'm not making a speech!
 : They take the sheets off.
 : They're only kitchen chairs. One's been painted yellow, badly, by somebody in a hurry. The other's plain, and it's very well made, and it's been mended at the back with one neat peg.
 > wait 900
-juni.look: Those are Linnet's. That's Linnet's and Wick's.
+juni.sad: Those are Linnet's. That's Linnet's and Wick's.
 dorrit: They're for sitting on.
 > wait 800
 : Nobody says anything. All the way down the table, people have put down their forks.
-ami: We can't take those.
+ami.worry: We can't take those.
 nan: They've been up there with a sheet on for forty years, being sad, dear. That's no life for a chair.
 > wait 700
 > place juni 16 16 down
@@ -120,10 +120,10 @@ nan: They've been up there with a sheet on for forty years, being sad, dear. Tha
 > card lanterns
 > wait 600
 : There's a great deal of soup. It's leek. There's a pie that people pass along without a word, and one very old woman who has it all to herself. Bram tells the story of the hens. The hens tell it better. Grey sings. Nobody has ever found out how to stop Grey.
-juni.warm: Look at them. Look at them all. I want to do it every year.
+juni.soft: Look at them. Look at them all. I want to do it every year.
 ami.warm: You've got soup on your chin.
-juni: You could tell me where.
-ami: I could.
+juni.shy: You could tell me where.
+ami.warm: I could.
 > card off
 > then t_gate
 
@@ -149,7 +149,7 @@ auctioneer: I'm not selling anything.
 auctioneer: I've nothing left. I was only walking. There was a mark cut in a tree. And then another one. I thought, that'll be for somebody. And I'd nowhere else to...
 > wait 500
 auctioneer: What's the price?
-juni: Of what?
+juni.grave: Of what?
 auctioneer: Of *that*.
 : He means the table. He says it like somebody who's been hungry for a good long while, and has only just been told what the word is.
 > wait 600
@@ -158,18 +158,18 @@ auctioneer: Of *that*.
 ? The card says everybody => yes
 ? Make him ask properly => ask
 = ask
-ami: You could ask.
+ami.grave: You could ask.
 > wait 600
 auctioneer: I don't know how that's done.
-ami: No. I didn't either. You just say it, and then you have to stand there. The standing there's the horrible part.
+ami.look: No. I didn't either. You just say it, and then you have to stand there. The standing there's the horrible part.
 > wait 700
 auctioneer: ...May I sit down?
 > wait 800
-ami: There. That's all it is.
+ami.soft: There. That's all it is.
 > go yes2
 = yes
 : Ami gets the card out of her pocket. She's had it there since the first day. She reads it all through again, as if there might be something on the back.
-ami: It says *everybody*. It doesn't say *except*.
+ami.grave: It says *everybody*. It doesn't say *except*.
 > go yes2
 = yes2
 > idle ami
@@ -192,13 +192,13 @@ hanne: Eat. You're thin.
 registrar: I was told to mingle.
 > face ami registrar
 juni.warm: Oh dear. No chairs.
-ami: None at all.
-juni: It says to bring one.
+ami.dry: None at all.
+juni.warm: It says to bring one.
 > wait 400
 > place ami 16.3 16.05 left
 : So Ami sits down on Juni, in front of sixty-one people and a bear. There's a cheer. She puts her cold nose in the side of Juni's neck.
 ami.warm: I made this one.
-juni: You *found* this one.
+juni.laugh: You *found* this one.
 > fade out 1200
 > then t_after0
 
@@ -222,13 +222,13 @@ juni: You have it.
 ami: You have it.
 > wait 500
 : They have half each. It's cold. It's extremely good.
-juni.look: Ami. You had your back to the lane.
-ami: What?
-juni: All night. You sat down in that chair with your back to the lane, and the gate wide open, and you never once looked round.
+juni.soft: Ami. You had your back to the lane.
+ami.worry: What?
+juni.soft: All night. You sat down in that chair with your back to the lane, and the gate wide open, and you never once looked round.
 > wait 1100
 : Ami looks round. There's the lane. It's just a lane. It goes up to the road, and it comes back down again.
 > wait 900
-ami.look: I didn't notice.
+ami.shock: I didn't notice.
 juni.soft: No.
 > wait 700
 : What comes along the thread is very quiet, for something that size. It's like a big animal lying down.
@@ -237,16 +237,16 @@ juni.soft: No.
 ami: What have you put?
 > wait 500
 : *EVERY YEAR.*
-ami.warm: You've drawn a chicken.
-juni: That's a wolf!
+ami.laugh: You've drawn a chicken.
+juni.cross: That's a wolf!
 > wait 600
 : Ami laughs. She laughs so much that she has to lie down, right there on the table, among the crumbs. She holds up one hand to be pulled up by. And Juni takes it, and then doesn't pull.
 juni.warm: It's a very strong table.
-ami.look: Is it?
-juni: It's oak. It's held up sixty-one people's elbows.
-ami: There are wolves about.
-juni: They're asleep.
-ami: There's a *bear*.
+ami.warm: Is it?
+juni.warm: It's oak. It's held up sixty-one people's elbows.
+ami.dry: There are wolves about.
+juni.dry: They're asleep.
+ami.dry: There's a *bear*.
 juni.warm: He's facing the other way. He's a gentleman.
 > wait 500
 : Ami gets one finger into Juni's collar, and winds the thread round it, once, twice, in no hurry whatever.

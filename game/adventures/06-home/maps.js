@@ -21,7 +21,7 @@ extend('fell', (p) => { p.spot(11, 41, 2, 2, '@fish:tarn', { touch: true, label:
 // ---------- side stories, out in the Vale ----------
 extend('fernway', (p) => { p.prop('stall', 10, 9, { if: 'visited !q_holl calm' }); p.npc('fen', 10, 11, 'down', 'q_holl0', { if: 'visited !q_holl calm', hot: '!q_holl0' }); });
 extend('millroad', (p) => {
-  p.spot(33, 25, 1, 1, 'q_wheel', { touch: true, label: 'A cartwheel', if: 'q_holl0 !q_wheel calm' }); p.foe('slime', 33, 25, '', { still: true, if: 'q_holl0 !q_wheel calm' });
+  p.spot(33, 26, 1, 1, 'q_wheel', { touch: true, label: 'A cartwheel', if: 'q_holl0 !q_wheel calm' }); p.foe('slime', 33, 26, '', { still: true, if: 'q_holl0 !q_wheel calm' });
   p.foe('dog', 21, 31, '', { still: true, if: 'q_dog0 !q_dog1 calm', sight: 0 }); p.spot(21, 31, 1, 1, 'q_dog1', { touch: true, label: 'The dog', if: 'q_dog0 !q_dog1 calm' });
   p.foe('dog', 21, 31, '', { still: true, if: 'q_dog1 !q_dog calm', sight: 0 }); p.spot(21, 31, 1, 1, 'q_dog2', { touch: true, label: 'The dog', if: 'q_dog1 !q_dog calm' }); });
 extend('oldrow', (p) => {

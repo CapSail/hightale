@@ -3,35 +3,35 @@ export default String.raw`
 > set visit1
 > place juni 7 9 up
 > place ami 8 9 up
-juni: So. This is it. It's not much.
-ami: There's a wall on every side.
-juni: That's what makes it a house.
+juni.shy: So. This is it. It's not much.
+ami.worry: There's a wall on every side.
+juni.dry: That's what makes it a house.
 > move ami 9 8
 > face ami up
-ami: One bowl.
-juni: Yes.
-ami: One spoon. One chair.
-juni: I'm very organised.
+ami.look: One bowl.
+juni.shy: Yes.
+ami.look: One spoon. One chair.
+juni.dry: I'm very organised.
 > face ami juni
 : Ami looks at the chair. Then she sits down on the floor beside it, with her back against its leg, as though that had been the idea all along.
-ami: There. Now you've got two.
+ami.soft: There. Now you've got two.
 > set visited
 : You can cook at the pot, mend things from the table, and spend an evening by the hearth. The beds outside will grow whatever you plant, and faster if you sleep. There's an old book on the stool that might be worth a look.
 
 # evening
-[m_pella !m_done] juni: We could just stop in. Bolt the door.
+[m_pella !m_done] juni.worry: We could just stop in. Bolt the door.
 [m_pella !m_done] ami.look: And in the morning there'd be nobody who knew whose door it was.
-[m_pella !m_done] juni: ...Boots on, then.
+[m_pella !m_done] juni.grave: ...Boots on, then.
 [m_pella !m_done] > end
-[m_moon !n_moon] juni: An evening in?
-[m_moon !n_moon] ami: It's been evening since yesterday. I've had enough of it.
-[m_moon !n_moon] juni: Then let's go and get the moon back.
+[m_moon !n_moon] juni.soft: An evening in?
+[m_moon !n_moon] ami.dry: It's been evening since yesterday. I've had enough of it.
+[m_moon !n_moon] juni.grave: Then let's go and get the moon back.
 [m_moon !n_moon] > end
 [d_quarrel !d_done] : The fire's lit. They sit down at the two ends of the hearth, and look at it. It isn't any good.
-[d_quarrel !d_done] ami: There are people drowning down there.
-[d_quarrel !d_done] juni: Yes. Come on.
+[d_quarrel !d_done] ami.cross: There are people drowning down there.
+[d_quarrel !d_done] juni.cross: Yes. Come on.
 [d_quarrel !d_done] > end
-[tired] juni: Give me a minute to sit down first. We'll do something tomorrow.
+[tired] juni.soft: Give me a minute to sit down first. We'll do something tomorrow.
 [tired] : *Turn in at the bed, or win a fight out in the Vale, and there'll be another evening.*
 [tired] > end
 [!home slept !ev_soup] > then ev_soup
@@ -48,9 +48,9 @@ ami: There. Now you've got two.
 [!ev_dream] > then ev_dream
 [ev_dream !ev_ribbon] > then ev_ribbon
 [!ev_all !fix_bath] juni: You know what this house needs? A bath.
-[!ev_all !fix_bed] ami: It needs a bed my feet fit in.
-[!ev_all !fix_chair] juni: We could mend that second chair.
-[!ev_all !ate_tart] ami: You said there'd be a tart. You said strawberries.
+[!ev_all !fix_bed] ami.dry: It needs a bed my feet fit in.
+[!ev_all !fix_chair] juni.look: We could mend that second chair.
+[!ev_all !ate_tart] ami.dry: You said there'd be a tart. You said strawberries.
 : The fire's lit, and the door's shut, and nobody wants them for anything till morning.
 ? Just sit together => sit
 ? Turn in early => early
@@ -66,7 +66,7 @@ ami.warm: I know you were. You've been stirring an empty pot.
 > card off
 > then firstnight
 = early
-juni: It's not even dark.
+juni.shy: It's not even dark.
 ami.warm: No.
 > fade out 900 candle
 > hot
@@ -78,7 +78,7 @@ ami.warm: I know. It's been very hard to chop onions.
 > flash #ffd9b0
 : Then the gold goes everywhere.
 > wait 700
-ami.look: ...It's not even dark.
+ami.soft: ...It's not even dark.
 juni.warm: No.
 > cool
 : It gets dark eventually. Neither of them could tell you when.
@@ -91,15 +91,15 @@ juni.warm: No.
 > place ami 8 8 left
 > card junicup
 : One bowl, and one spoon. They take it in turns. It's only sensible.
-juni: Your go.
+juni.soft: Your go.
 ami.look: It's odd. Tasting it twice. Once when it's mine, and once when it's yours.
 juni: Which is better?
 : Ami thinks about it, with the spoon in her mouth. Juni wishes she wouldn't. Juni feels Ami notice her wishing it.
 ami.warm: Yours.
-juni: You've got... there's soup on your...
-ami: Where?
+juni.shy: You've got... there's soup on your...
+ami.dry: Where?
 : She doesn't wipe it off. She sits there with soup at the corner of her mouth, and waits, with great interest, to see what Juni is going to do about it.
-juni: *Eat your supper*, Ami.
+juni.shy: *Eat your supper*, Ami.
 > card off
 
 # ev_graft
@@ -109,12 +109,12 @@ juni: *Eat your supper*, Ami.
 ami: Show me what you do. With the knife.
 : So Juni gets a cutting from outside, and a bit of old stock, and stands behind her at the table, with her arms round either side, because that is how her gran did it.
 juni: You make a cut in each. Long, and slanting. Then you put the two raw places together, and you bind them, and you leave them be.
-ami: You hurt them both.
-juni: Only a little. It's got to be open, or it won't take.
+ami.worry: You hurt them both.
+juni.soft: Only a little. It's got to be open, or it won't take.
 : Ami's hands are very steady. It's her breathing that isn't.
-juni: And then they don't know which is which. It's just one tree, that's a bit different on one side.
+juni.soft: And then they don't know which is which. It's just one tree, that's a bit different on one side.
 ami.look: How long does it need?
-juni: They mostly know by the third night.
+juni.shy: They mostly know by the third night.
 : Ami counts on her fingers, behind her back. This is the third night.
 
 # ev_dance
@@ -122,31 +122,31 @@ juni: They mostly know by the third night.
 > place juni 6 8 right
 > place ami 8 8 left
 > music tavern
-ami: There's no music.
-juni: I'm humming.
-ami: You're humming something with five beats in it.
+ami.dry: There's no music.
+juni.warm: I'm humming.
+ami.dry: You're humming something with five beats in it.
 juni.warm: It's a very old dance. You have to stand closer than that.
-ami: How much closer?
-juni: ...I'm making it up. But closer.
+ami.shy: How much closer?
+juni.shy: ...I'm making it up. But closer.
 : They go round the table, and then there isn't room to go round the table. The dance gets smaller. It gets down to about one floorboard.
 : Ami leads. She's never followed anybody in her life. Then Juni puts her lips against her throat, still humming, and Ami finds she's quite willing to be led.
-ami.look: That's cheating. I can feel the tune.
+ami.shy: That's cheating. I can feel the tune.
 juni.warm: Where?
 : Ami takes her hand, and shows her where. It's just under the breastbone. Then it's a good way further down.
-juni.warm: And you call *me* loud.
+juni.laugh: And you call *me* loud.
 > card dusk
 : The fire's burned down to red. They can hardly be said to be moving at all.
 > card off
 > fade out 1000 candle
 > hot
 : It goes up against the dresser, for a while. All the plates chatter. Juni's got a knee between hers, and a hand in the small of her back under the red dress, and she's still keeping time, the wretch, five beats, slow, over and over.
-ami.look: Juni. If you hum *one more verse*...
+ami.shy: Juni. If you hum *one more verse*...
 juni.warm: There's only the chorus left. It repeats.
 : Every fifth beat it climbs one stair, and stops there, and waits. Ami has never hated a number before. She hates four.
 : It repeats until Ami's forehead is down on her shoulder, and she's shaking, and she's making a noise that isn't in any key at all. Two plates and a gravy boat are lost. It was an ugly gravy boat.
 juni.warm: That was the big finish.
 ami.warm: It was *your* big finish, too. I felt it.
-juni: ...I hid it in the tune.
+juni.shy: ...I hid it in the tune.
 > cool
 : The dance never does get finished. Bram, going by with a lantern, sees two shadows on the curtain turn into one. He goes home the long way round, whistling.
 > music map
@@ -157,14 +157,14 @@ juni: ...I hid it in the tune.
 > place juni 6 8 right
 > place ami 10 8 left
 : The second chair stands by the table, still smelling of glue.
-juni: Go on, then. It's yours. I did the legs twice.
+juni.warm: Go on, then. It's yours. I did the legs twice.
 : Ami walks all the way round it. She's sat on rocks, and logs, and wolves. She sits down as if it might go off.
-ami.look: Nobody's ever made me one.
-juni: It's only a chair.
-ami: It's got my name on it. Underneath. I can feel you being embarrassed about it.
-juni: I wasn't going to mention that.
+ami.sad: Nobody's ever made me one.
+juni.shy: It's only a chair.
+ami.soft: It's got my name on it. Underneath. I can feel you being embarrassed about it.
+juni.shy: I wasn't going to mention that.
 : Ami gets up out of her very own chair, comes round the table, and sits down on Juni instead.
-juni.warm: I made you a chair.
+juni.laugh: I made you a chair.
 ami.warm: And I'll use it. When you're out.
 
 # ev_moon
@@ -173,19 +173,19 @@ ami.warm: And I'll use it. When you're out.
 > place ami 7 8 up
 > fade out 900 moonlit
 : Ami takes her outside, up on the shed roof, with the blanket. The slates are still warm from the day.
-ami: When the moon's full it pulls. It goes up the backs of my legs. I've never been able to tell anybody what it's like.
-juni: You don't have to tell me.
+ami.look: When the moon's full it pulls. It goes up the backs of my legs. I've never been able to tell anybody what it's like.
+juni.soft: You don't have to tell me.
 : So Ami lies back, and lets it come. And Juni, who has only ever belonged to the ground, feels the whole sky take hold of her by the spine and lift.
-juni.look: Oh. Oh, my God. Is it always like that?
-ami: Only when I let it.
+juni.shock: Oh. Oh, my God. Is it always like that?
+ami.soft: Only when I let it.
 : She's never let it with somebody there. She's shaking a bit. Juni gets an arm across her, to keep her on the roof.
-juni.warm: I've got you. Go as high as you like. I'll be the bit that stays down.
+juni.soft: I've got you. Go as high as you like. I'll be the bit that stays down.
 > hot
 : So she goes. Juni kisses her throat while the moon has hold of the rest of her, and gets her hands inside the red dress, on skin that's silver and shivering and hot as a stove. The pull comes in like a tide, each one further up than the last. Juni can feel where the next one will break, and she's waiting for it there, with her mouth.
 : The last one's the size of a hill. They can both see it coming. There's time to be a little bit frightened of it, and time to want it more than breath.
-ami.look: Juni. Hold me down.
-juni.look: No. You go up. I'm coming with you.
-ami: They'll hear me in the village...
+ami.soft: Juni. Hold me down.
+juni.soft: No. You go up. I'm coming with you.
+ami.shy: They'll hear me in the village...
 juni.warm: Then howl. They'll think it's wolves.
 : Ami does. All over the hills, a long way off, wolves answer.
 > flash #cfd8ff
@@ -198,22 +198,22 @@ juni.warm: Then howl. They'll think it's wolves.
 > set ev_bed tired
 > place juni 9 7 up
 > place ami 10 7 up
-juni: Look at the size of it. We'll need a map.
-ami: That's my side.
+juni.shock: Look at the size of it. We'll need a map.
+ami.dry: That's my side.
 juni: Which?
 : Ami lies down in the exact middle, and spreads out her arms and legs like a starfish.
 ami.warm: Mine.
-juni: And where do *I* go?
+juni.dry: And where do *I* go?
 : Ami considers the question. She looks at the bed. She looks at Juni. She doesn't move over by one inch.
-ami: You're clever. You'll think of something.
+ami.dry: You're clever. You'll think of something.
 > fade out 1000 candle
 > hot
 : Juni thinks of something. She starts at the foot of the bed, where there's room, and works her way up.
 : She does one ankle, and then the other. She takes the inside of the knee very seriously. Ami keeps hold of her half of the bed for as long as she can, which is about as far as the thigh.
-ami.look: All right. All right, you can have a side. Have *both* sides...
+ami.shy: All right. All right, you can have a side. Have *both* sides...
 juni.warm: No, no. You stay where you are. I'm very comfortable here.
 : Ami finds out what it's like to be wanted by somebody patient. It's dreadful. Three times she's right at the edge, with her toes curled and her eyes shut, and three times Juni stops to ask her if she's comfortable.
-ami.look: I'll give you the *house*.
+ami.shy: I'll give you the *house*.
 juni.warm: It's my house.
 : The fourth time, she doesn't ask.
 : She stays there until Ami has pulled every one of the new sheets off its corners, and has said a number of things in Wolf. Then Ami gets her breath back, and turns her over, and there's a use for the width of it after all.
@@ -227,19 +227,19 @@ juni.warm: It's my house.
 > place ami 8 8 left
 > shake 0.6
 : The rain's coming in sideways. There's a drip in the corner, and a pot under it, and they've let the fire do all the light.
-juni: I don't mind it. I just don't like the bangs.
+juni.worry: I don't mind it. I just don't like the bangs.
 > shake 1
 > sound boom 0.3
 > emote juni !
-ami: Come here.
+ami.soft: Come here.
 : She has a way of doing it. She puts one hand flat on Juni's back, and breathes slowly, on purpose, and lets it go across. In. Out. It's like being let into a quiet room.
-juni.look: Where did you learn that?
-ami: It's how you settle a horse.
-juni: I'm a horse?
+juni.soft: Where did you learn that?
+ami.dry: It's how you settle a horse.
+juni.dry: I'm a horse?
 ami.warm: You're much prettier than most of the horses.
 > shake 1
 : Another bang. Juni doesn't jump. She's busy. She's found out that if she kisses her just there, then all that lovely slow breathing goes straight to pieces.
-ami: That... I was settling you.
+ami.shy: That... I was settling you.
 juni.warm: I'm settled. Your turn.
 > fade out 1000 candle
 > hot
@@ -248,8 +248,8 @@ ami.warm: I'm not getting out of it.
 juni.warm: I noticed.
 : The thunder comes over the roof. Juni moves against her, slow and heavy, and keeps on, and every bang seems to come up through the floor and through both of them. Ami's got her heels in the small of Juni's back, and she's stopped being quiet. It's a good thing about the noise.
 : They've started counting, the way you do, from the flash to the bang. It's to see how far off it is. Four. Then three. It's getting closer. So is everything else.
-ami.look: Two...
-juni.look: Don't you dare go without me.
+ami.shy: Two...
+juni.shy: Don't you dare go without me.
 > flash #cfe0ff
 > wait 500
 > shake 1
@@ -267,23 +267,23 @@ juni.look: Don't you dare go without me.
 > place ami 6 9 left
 : It takes nineteen kettles. It's copper, and it's by the fire, and it holds one and a half people.
 juni: You first. You've got leaves in places.
-ami: And you'll just sit there?
-juni: I'll be a gentleman. I'll face the wall.
+ami.dry: And you'll just sit there?
+juni.dry: I'll be a gentleman. I'll face the wall.
 > face juni right
 > fade out 900 candle
 : So Juni looks at the wall. She looks at it very hard. Behind her there's a long, low, slithering splash, and then heat goes up through her from the soles of her feet, slowly, all the way, as if she'd been poured.
-juni: ...That's not fair.
+juni.shy: ...That's not fair.
 ami.warm: What isn't?
-juni: You know what isn't. I'm fully dressed. I'm looking at a wall.
-ami: It's a very nice bath.
+juni.cross: You know what isn't. I'm fully dressed. I'm looking at a wall.
+ami.dry: It's a very nice bath.
 : There's a small noise of water, running down off an arm. Juni feels that too. Every drop of it. She thinks some of it's being done on purpose.
 ami: Juni.
-juni: Mm?
-ami.look: It holds one and a *half*.
+juni.shy: Mm?
+ami.shy: It holds one and a *half*.
 > hot
 : It takes four seconds to get out of a pair of overalls, if you don't mind about the buckles.
 : It doesn't hold two. It holds one, with the other one in her lap, and the water right up to the brim. Ami's all slippery, and pink from the heat, with her wet hair stuck to both of them. Juni takes the soap. She's very fair about it. She doesn't leave anywhere out.
-ami.look: You've done there.
+ami.shy: You've done there.
 juni.warm: Have I? I'd better make sure.
 : Ami puts her head back on Juni's shoulder and holds on to the copper with both hands. The water starts to rock. It's only small, at first. Then it's going over the side in sheets, and hissing in the hearth, and somebody who isn't Juni is saying *don't stop, don't stop, don't stop.*
 : She doesn't stop.
@@ -291,7 +291,7 @@ juni.warm: Have I? I'd better make sure.
 : Ami goes stiff as a plank, and then goes to pieces, and takes half the bath with her. The fire says *hsss*. Juni holds on to her all the way through, with her face in that wet neck, and shakes every bit as hard, and nobody's so much as touched her.
 > wait 600
 juni.warm: Well. You're clean.
-ami.warm: I've never been less clean in my life.
+ami.laugh: I've never been less clean in my life.
 > cool
 : The floor's wet till Friday.
 > fade in 900
@@ -306,26 +306,26 @@ ami: Close your eyes.
 juni: Why?
 ami.warm: I want to see if you can tell which of us is eating.
 : Juni closes her eyes. Butter, and sugar, and sharp red summer. She'd swear it was in her own mouth.
-juni: That's me. No... that's you.
+juni.look: That's me. No... that's you.
 ami: And that?
 juni: You.
 ami: And that?
 : That isn't strawberry.
 : It's a bit like strawberry.
-juni.warm: ...I'm going to need you to do that one again.
+juni.shy: ...I'm going to need you to do that one again.
 : Ami does it again. She's got jam on her thumb, and she draws it slowly along Juni's collarbone, and then goes after it.
-juni: You've missed a bit. There's some gone down...
+juni.shy: You've missed a bit. There's some gone down...
 > hot
 ami.warm: I saw. I'm getting to it.
 > fade out 900 candle
 : It's a sticky business. She follows it down between Juni's breasts, and over the soft part of her belly, and she's extremely thorough. The jam's been gone for some time before either of them mentions it.
-juni.look: Ami. There's no... there can't be any jam down there.
+juni.shy: Ami. There's no... there can't be any jam down there.
 ami.warm: You can't be sure until you've looked.
 : Juni holds on to the edge of the table, and looks at the ceiling, and tries to remember what ceilings are called. She can taste strawberries. She can taste what Ami tastes. It goes off behind her eyes like a whole summer at once.
 > wait 700
 : When she can see again she's flat on her back on the table, with a fork under one shoulder, and Ami's chin on her stomach. Ami looks like a cat that's found out where they keep the dairy.
-juni.look: Was that me, or was that you?
-ami.warm: Yes.
+juni.shy: Was that me, or was that you?
+ami.laugh: Yes.
 > cool
 [!spice] > fade out 900 candle
 : They have the rest of the tart for breakfast. There's a handprint in it.
@@ -338,23 +338,23 @@ ami.warm: Yes.
 > place ami 10 7 down
 > fade out 900 candle
 : Juni wakes in the dark with her heart going like a rabbit's. It isn't her heart.
-juni.look: Ami. Ami, love. You're here. You're all right.
-ami: I was... we were camped, and I woke up, and everybody had gone on. There were just the marks on the ground.
+juni.soft: Ami. Ami, love. You're here. You're all right.
+ami.sad: I was... we were camped, and I woke up, and everybody had gone on. There were just the marks on the ground.
 : She's sitting right on the edge. She's got one boot on.
 ? Hold on to her => hold
 ? Put on the other boot, and go with her => boot
 = hold
-juni: You can go, if you need to go. I'll keep the bed warm. But I'm not the one who leaves, Ami. I'm a tree person. I'm famous for it.
+juni.soft: You can go, if you need to go. I'll keep the bed warm. But I'm not the one who leaves, Ami. I'm a tree person. I'm famous for it.
 : After a while the boot comes off. It makes a small, definite sound on the floor.
 > go on
 = boot
 : Juni doesn't say anything. She finds her own boots. They walk right round the orchard, in their nightshirts, at three in the morning, hand in hand, and wake up the hens.
-ami: You didn't ask where we were going.
+ami.look: You didn't ask where we were going.
 juni.warm: We were going home, daft thing. We just took the long way.
 > go on
 = on
-ami.look: Say it again. The first bit.
-juni: You're here. You're all right.
+ami.soft: Say it again. The first bit.
+juni.soft: You're here. You're all right.
 : She says it until they're both asleep, and possibly afterwards.
 > fade in 900
 
@@ -364,16 +364,16 @@ juni: You're here. You're all right.
 > place ami 8 8 left
 > card lanterns
 : There's a birthday, in the end. Ami has never told anybody when hers is, so Juni picks one. It's today. It's got lanterns.
-ami: It's not really my...
-juni: It is now. Close your eyes. Hold out your hand.
+ami.shy: It's not really my...
+juni.warm: It is now. Close your eyes. Hold out your hand.
 : It's a key. It's an old iron key, on a ribbon. It's rather heavy.
 ami.look: ...That door doesn't lock.
-juni: No. I thought you'd just like to have it.
+juni.shy: No. I thought you'd just like to have it.
 : Ami looks at the key for a long time. She has never owned a door.
 : And then what comes across the thread isn't a thought, or a word, or anything with an edge on it. It's just all of it, at once, like a hillside in the sun. Juni has to sit down.
-juni.warm: ...I love you too.
-ami: I didn't *say* anything!
-juni: You were very loud.
+juni.soft: ...I love you too.
+ami.shock: I didn't *say* anything!
+juni.soft: You were very loud.
 > card off
 
 # hen2
@@ -381,14 +381,14 @@ juni: You were very loud.
 [!met] > end
 ami: I'll do it. I'm good with animals.
 > sound goblin 0.2
-ami: *Ow!*
-juni: Ow!
+ami.cross: *Ow!*
+juni.cross: Ow!
 > give egg 1
 > set hen2
 
 # hen3
 : The third hen has moved into somebody's garden, and appears to have been accepted by the family.
-juni: Home, madam. *Now*.
+juni.cross: Home, madam. *Now*.
 > give egg 1
 > set hen3
 
@@ -425,13 +425,13 @@ juni: Home, madam. *Now*.
 
 # nan1
 [freed !d_done !nanend] nan: There they are. Did you ask for it back?
-[freed !d_done !nanend] ami: How did you know?
+[freed !d_done !nanend] ami.shock: How did you know?
 [freed !d_done !nanend] nan: You're holding hands, dear. You've been holding hands since the gate.
 [freed !d_done !nanend] > set nanend
 [slept !flowerquest] nan: Shh. Come over here. Dorrit's not to hear this.
-[slept !flowerquest] juni: Hear what?
+[slept !flowerquest] juni.look: Hear what?
 [slept !flowerquest] nan: It's forty-one years on Sunday. The day we met, I had a pink flower off the trees in Old Row, behind my ear. There's not been one there since the place died. I'd so like to have one. Just to see her face.
-[slept !flowerquest] ami: We'll look.
+[slept !flowerquest] ami.soft: We'll look.
 [slept !flowerquest] nan: It's west off the Mill Road. Mind yourselves. Somebody's still working there.
 [slept !flowerquest] > set flowerquest
 [slept !flowerquest] > end
@@ -451,14 +451,14 @@ nan: Old Row. West off the Mill Road. A pink one, mind.
 
 # dorrit1
 [nandone] dorrit: Forty-one years. D'you want to know the secret?
-[nandone] juni: Yes!
+[nandone] juni.warm: Yes!
 [nandone] dorrit: Be wrong about the small things. Take it in turns.
 [nandone] > end
 dorrit: She's up to something. She's gone quiet. I haven't had a decent argument since breakfast.
 
 # nanflower
 : One pink flower, right at the end of the row, on a branch that was dead last week.
-juni: Forty-one years. And it's exactly the pink she said.
+juni.soft: Forty-one years. And it's exactly the pink she said.
 > set nanflower
 
 # or_grave
@@ -468,11 +468,11 @@ juni: Forty-one years. And it's exactly the pink she said.
 # gard0
 : An old man made of cold light is digging a hole. When he has finished it he looks at it, and starts another.
 ghost: They only want water. They only want a bit of water.
-juni.look: They've gone, Mr Marl. They've been gone a long while.
+juni.sad: They've gone, Mr Marl. They've been gone a long while.
 ghost: You're standing on my seedlings!
 > fight gardener
 > set won_gard
-juni: Give me the spade. Go on. I'll do this one.
+juni.grave: Give me the spade. Go on. I'll do this one.
 : Juni digs. Ami goes to the ditch and back, eleven times, with her hands. And Juni takes a cutting out of her own hair, pear blossom, two days old, and puts it in.
 > anim juni spellcast 6
 > burst juni leaf
@@ -492,20 +492,20 @@ ghost: ...Look at that. Look at that, now. She's taken.
 # alpha0
 > look 17 10
 : She's white, or she was. She's the size of a pony. Black water runs out of her eyes.
-ami: Hello, my lady. I'm not going to hurt you. I'm going to hurt what's in you.
+ami.soft: Hello, my lady. I'm not going to hurt you. I'm going to hurt what's in you.
 > fight alpha
 > set won_alpha
 > anim ami sit 6
 : It takes the whole evening. Ami sits with that great head in her lap, and Juni fetches water, and holds the lantern, and hums.
 : Then the wolf sneezes. She looks up at the hill, and opens her throat, and sings.
 : From all the way across the valley, late, and a bit out of tune, and overjoyed, the others answer.
-ami.look: They were never late. They were waiting for her.
+ami.soft: They were never late. They were waiting for her.
 > idle ami
 > xp 40
 
 # alpha1
 : She puts her nose in Ami's hand. Then, after thinking about it, in Juni's.
-juni.warm: I've been approved.
+juni.laugh: I've been approved.
 
 # ho_chest
 : Things wolves have stolen, and then felt bad about. Mostly shoes.
@@ -515,7 +515,7 @@ juni.warm: I've been approved.
 
 # letters1
 > set gotletters
-juni: There's something stuck down behind the root. Hold on. It's post!
+juni.shock: There's something stuck down behind the root. Hold on. It's post!
 > give letters 1
 
 `;
