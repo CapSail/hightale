@@ -5,7 +5,7 @@ export default { id: 'drowned', name: 'The Drowned Wedding', foes: FOES, fights:
   cast: { corin: 'Corin', maris: 'Maris', registrar: 'The Registrar', merrow: 'Merrow', osk: 'Osk', pell: 'Mrs Pell', vow: 'The Vow', annick: 'Annick', eel: 'An eel', shark: 'The Grey Aunt' },
   looks: { annick: 'ghost' },
   recap: [
-    ['d_charm', 'The letter was from Lantry, a town at the bottom of the sea. Once in a hundred years a bride from the town marries the Tide, and that keeps the town alive under the water.'],
+    ['d_charm', 'The letter was about Lantry, a town at the bottom of the sea. Once in a hundred years a bride from the town marries the Tide, and that keeps the town alive under the water.'],
     ['d_charm', 'The Lady of Moonmere gave them a pearl that holds one breath of air. It only passes from mouth to mouth. One kiss lasts about an hour.'],
     ['d_night', 'On the shore, Juni asked about weddings. Ami cannot say the word promise. Juni said that was fine. The thread said otherwise.'],
     ['d_maris', 'Maris is the bride. She does not love anybody else. She wants to see a hill. But if she runs, the poor streets drown first.'],

@@ -48,6 +48,8 @@ ami.dry: There are three.
 corin: There's four. The sea counts.
 juni: Who said? The bride?
 corin: Maris. She writes letters and lets them go, and I find them on the sand. I've never seen her. I've told her about gulls. She thinks I'm making them up.
+ami.look: And how does she know about us?
+corin: I told her. Two women with a thread between them, who mended a tree. It's all the boats ever talk about. She said, *ask them*. So I wrote it out for her. Then I dropped it in the harbour. Sorry if it was wet.
 juni.worry: Can you take us to her?
 corin: Nobody takes you. There's a stair. The Long Step. It only shows at low tide, just before dawn, and it goes down to her front door.
 ami.grave: So we wait till dawn.

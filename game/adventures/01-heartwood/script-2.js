@@ -244,6 +244,8 @@ dorrit: They had a year. Then Linnet caught a fever, and it was quick, and Wick 
 nan: Wick threw her wedding ring in the Moonmere that same night, because she couldn't look at it. Then she walked in under Grandmother's roots and lay down, and she's never come up.
 juni.sad: Forty years. She's been grieving down there for forty years. Into the roots.
 ami.look: That's what's in the pears.
+juni.worry: But why now? They were sweet yesterday.
+dorrit: Because the old tree's been swallowing it for her. Forty years of it. Even a tree that size gets full, love. Last night she got full.
 juni.look: A house the day after a funeral. I said that. I said it tasted like that.
 ami.look: So we don't burn it out.
 juni.look: And I can't graft round it.
