@@ -9,4 +9,7 @@ for(const id in MAPS){const m=MAPS[id];const st=[];for(const k in MAPS)for(const
  for(const s of m.spots)if(!near(s.x,s.y,s.w,s.h))out.push(`${id} cannot reach spot ${s.x},${s.y} ${JSON.stringify(s.run)}`);
  for(const s of m.exits)if(!near(s.x,s.y,s.w,s.h))out.push(`${id} cannot reach exit ${s.to}`);
  for(const f of m.foes)if(m.block[Math.round(f.y)]?.[Math.round(f.x)])out.push(`${id} foe ${f.art} in something ${f.x},${f.y}`)}
-console.log(out.join('\n'));process.exit()
+// every goal star must sit on, or right beside, something that can happen there
+const src=[];const walk=(d)=>{for(const f of fs.readdirSync(d)){const p=d+'/'+f;if(fs.statSync(p).isDirectory())walk(p);else if(f.endsWith('.js'))src.push(fs.readFileSync(p,'utf8'))}};walk(process.argv[2]+'/adventures');const goals=new Map();for(const t of src){for(const g of t.matchAll(/> goal ([a-z_0-9]+) (\d+) (\d+) (.*)/g))goals.set(g.slice(1,4).join(),g[4]);for(const g of t.matchAll(/map: '([a-z_0-9]+)', x: (\d+), y: (\d+), t:/g))goals.set(g.slice(1,4).join(),'open')}
+for(const[k,t]of goals){const[id,x,y]=k.split(',').map((v,i)=>i?+v:v),m=MAPS[id];if(!m){out.push('goal on no map '+k);continue}const on=[...m.spots,...m.npcs].some(s=>x>=s.x-0.5&&x<s.x+(s.w||1)&&y>=s.y-0.5&&y<s.y+(s.h||1));if(m.block[y]?.[x]&&!on)out.push(`goal ${k} is inside something: ${t}`);const d=(s)=>Math.hypot(Math.max(s.x-x,0,x-s.x-(s.w||1)+1),Math.max(s.y-y,0,y-s.y-(s.h||1)+1)),b=Math.min(...[...m.npcs,...m.spots,...m.exits,...m.foes].map(d));if(b>1.5&&!m.first)out.push(`goal ${k} is ${b.toFixed(1)} from anything: ${t}`)}
+console.log(out.join('\n')||'all good');process.exit()

@@ -7,9 +7,9 @@ export const FOES = {
   auctioneer: { boss: true, noflee: true, hint: 'He counts. Going once, going twice, and then Gone hits you both. Be ready to snare him, wall it, or guard together on the third.', name: 'The Auctioneer', turns: 2, art: 'auctioneer', size: 1.25, hp: 720, atk: 44, def: 8, spd: 12, nerve: 5, weak: ['wind', 'moon'], moves: [b('Going once', 0.7), { name: 'Going twice', t: 'self', shield: 2 }, big('Gone', 2.3, { t: 'all' }), b('Hammer', 1.1)], half: [{ name: 'Going once', t: 'self', rage: 1 }, b('Going twice', 0.9, { drain: 12 }), big('Gone', 2.4, { t: 'all' }), b('Hammer', 1.2)] },
 };
 export const FIGHTS = {
-  m_crowd: { mul: [1.5, 1.75], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you.', ask: 'One big blow, one Twine thief.' },
-  m_rows: { mul: [1, 1.3], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
-  m_collector: { xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
-  m_auction: { xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
-  m_stray: { mul: [1.5, 1.7], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
+  m_crowd: { mul: [3.43, 2.07], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you.', ask: 'One big blow, one Twine thief.' },
+  m_rows: { mul: [1.39, 1.95], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
+  m_collector: { mul: [1, 1.73], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
+  m_auction: { mul: [1, 2.17], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
+  m_stray: { mul: [2.46, 2.87], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
 };
