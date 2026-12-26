@@ -120,6 +120,8 @@ GR=A+'bear, grizzly.png'; F['grizzly']=dict(idle=[(GR,0,128,64,64)],walk=row(GR,
 F['bat']=dict(idle=row(O+'bat.png',64,64,3,[1,2,3,2]),hit=row(O+'bat.png',64,64,3,[4,5,6]),front=row(O+'bat.png',64,64,2,[1,2,3,2]))
 F['pumpking']=dict(idle=row(O+'pumpking.png',64,64,3,[0,1,2,1]),hit=row(O+'pumpking.png',64,64,3,[3,4,5]),front=row(O+'pumpking.png',64,64,2,[0,1,2,1]))
 _TR=R+'vendor/eliza/Terrain/trees_autumn.png'; F['elm']=dict(idle=[(_TR,224,0,96,118)]); F['bareelm']=dict(idle=[(_TR,0,256,96,150)])
+# the cow and the hens wear the colours they have in the paintings
+PAINT=dict(cow={'3a3737':'8a4526','222121':'4a2417'},hen={'efe9e7':'c8743a','b7b3b2':'a5562a','827c7c':'7a3a20','3a3737':'552616','222121':'32150f'})
 def foes():
     M={}; cells=[]; W=1024; x=y=hh=0; cache={}
     for k,an in F.items():
@@ -130,6 +132,7 @@ def foes():
                 im=cache.setdefault(f,Image.open(f).convert('RGBA')); c=np.array(im.crop((sx,sy,sx+w,sy+h_))); mg=(c[...,0]>240)&(c[...,1]<20)&(c[...,2]>200); c[mg]=0
                 if k=='queen': yl=(c[...,3]>0)&(c[...,1]>c[...,2].astype(int)+45)&(np.arange(c.shape[0])[:,None]>21); lum=c[...,:3].mean(-1)/255; c[yl,0]=(lum[yl]*110).astype(np.uint8); c[yl,1]=(lum[yl]*50).astype(np.uint8); c[yl,2]=(lum[yl]*125).astype(np.uint8)
                 if k=='eel': c[...,:3]=c[...,[2,0,1]]; c[...,2]=np.clip(c[...,2]*1.05+30,0,255); c[...,1]=np.clip(c[...,1]*.6+c[...,2]*.35,0,255)
+                for p,q in PAINT.get(k,{}).items(): hit=(c[...,3]>0)&(c[...,:3]==[int(p[i:i+2],16) for i in (0,2,4)]).all(-1); c[hit,:3]=[int(q[i:i+2],16) for i in (0,2,4)]
                 if k=='grizzly': c=c[:,::-1]
                 if x+w>W: x=0;y+=hh;hh=0
                 cells.append((Image.fromarray(c),x,y)); L.append([x,y,w,h_]); x+=w; hh=max(hh,h_)

@@ -167,6 +167,7 @@ def lit(i):
     for y,x in zip(ys,xs): a[y,x,:3]=(255,214,128) if (x+y)%7 else (255,236,176)
     return Image.fromarray(a)
 for n in('house1','house2','house3'): P[n+'_lit']=lit(P[n])
+P['door']=P['house2'].crop((66,128,112,192)) # the red house's own doorway, for a door indoors
 del P['table0']; _a,_b=cut(CR,9,10,1,1),cut(CR,9,11,1,1); _o=Image.new('RGBA',(44,46)); _o.alpha_composite(_a,(10,0)); _o.alpha_composite(_a.transpose(Image.FLIP_LEFT_RIGHT),(0,5)); _o.alpha_composite(_b,(6,14)); P['crystals']=_o.crop(_o.getbbox())
 _v,_f=[i.crop(i.getbbox()) for i in (cut(S+'Flowers.png',3,2,1,1),cut(S+'Flowers.png',0,1,1,1))]; _o=Image.new('RGBA',(32,44)); _o.alpha_composite(_v,(16-_v.width//2,_f.height-4)); _o.alpha_composite(_f,(16-_f.width//2,0)); P['vase']=_o.crop(_o.getbbox())
 # the homestead and the city of Slate (adventure five): fish, wild things, suppers, street furniture
@@ -189,12 +190,17 @@ for _y in range(0,13): _k[_m,_y]=(96,150,58,255); _k[_m+1,_y]=(62,108,40,255)
 for _x,_y in((_m-1,1),(_m-2,0),(_m+2,3),(_m+3,2),(_m+4,2),(_m-1,2)): _k[_x,_y]=(150,200,90,255)
 for _x in range(_m-3,_m+5): _k[_x,11]=(150,200,90,255); _k[_x,13]=(110,160,64,255)
 P['stumptwine']=_t
-_sl=O and F+'Stone Slab.png'; _L=cut(_sl,2.25,2.4,1.6,1.2); _L=_L.crop(_L.getbbox()); _M=cut(_sl,1,2.4,1,1.2); _M=_M.crop(_M.getbbox()); _w=Image.new('RGBA',(96,_L.height+18))
-for _q,_x,_y in((_L,0,18),(_L,48,18),(_M,0,9),(_L,_M.width-1,9),(_M,_M.width+_L.width-3,9),(_L,0,0),(_L,48,0)): _w.alpha_composite(_q,(min(_x,96-_q.width),_y))
+_sl=O and F+'Stone Slab.png'; _L=cut(_sl,2.25,2.4,1.6,1.2); _L=_L.crop(_L.getbbox()); _M=cut(_sl,1,2.4,1,1.2); _M=_M.crop(_M.getbbox()); _w=Image.new('RGBA',(96,_L.height+7)) # one course and its top: knee high, as the words say
+for _q,_x,_y in((_L,0,7),(_L,48,7),(_L,0,0),(_L,48,0)): _w.alpha_composite(_q,(min(_x,96-_q.width),_y))
 P['lowwall']=_w.crop(_w.getbbox())
 P['sapling']=P['blossom2'].resize((P['blossom2'].width*6//10,P['blossom2'].height*6//10),Image.NEAREST) if 'blossom2' in P else P['blossom'].resize((56,60),Image.NEAREST)
 _p=P['i_pear'].crop((8,4,19,18)); _p=_p.crop(_p.getbbox()); P['bigpear']=hue(_p,1.55,1.12,.42,.25,10); P['bigpear']=P['bigpear'].resize((P['bigpear'].width*2,P['bigpear'].height*2),Image.NEAREST)
 P['bigcabbage']=P['i_cabbage'].resize((P['i_cabbage'].width*5//2,P['i_cabbage'].height*5//2),Image.NEAREST)
+# the market stall: its left third was a different, lower stall, so it is built again from the two good thirds; a red one with a black curtain; a street lamp that is out; one green shoot
+_g=P['stall'].crop((32,0,96,160)); _o=Image.new('RGBA',(96,160)); _o.paste(_g.crop((0,0,32,160)),(0,0)); _o.paste(_g.crop((16,0,48,160)),(32,0)); _o.paste(_g.crop((32,0,64,160)),(64,0)); P['stall']=_o
+_a=np.array(_o).astype(float); _cc=_a[...,:3]; _cl=(_cc[...,2]>_cc[...,0]*.86)&(_a[...,3]>0); _l=(_cc@np.array([.3,.59,.11]))[...,None]; _n=np.clip(_l*np.array([1.05,.26,.26])-np.array([0,6,4]),14,255); _cc[_cl]=_n[_cl]; _o=Image.fromarray(_a.clip(0,255).astype('uint8')); _q=Image.new('RGBA',(96,160)); _d=np.array(_q); _d[70:100,2:94]=(18,13,20,255); _d[70:100,5:94:9]=(36,27,38,255); _d[70:100,6:94:9]=(29,21,31,255); _q=Image.fromarray(_d); _q.alpha_composite(_o); P['stallred']=_q
+_a=np.array(P['lamp']); _cc=_a[...,:3].astype(int); _y=(_cc[...,0]>_cc[...,2]+50)&(_a[...,3]>0); _l=_cc.mean(-1); _a[_y,:3]=np.stack([_l*.30+22,_l*.33+26,_l*.40+38],-1)[_y].astype('uint8'); P['lampout']=Image.fromarray(_a)
+P['shoot']=P['stumptwine'].crop((0,0,_t.width,8)); P['shoot']=P['shoot'].crop(P['shoot'].getbbox())
 def pack():
     it=sorted(P.items(),key=lambda k:-k[1].height); W=1280;x=y=h=0;M={};L=[]
     for n,i in it:

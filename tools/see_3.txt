@@ -1,6 +1,6 @@
 # the May Show, the Low Acre and the long day (Dec 25). The `> see` lines are already in the scripts
 01-heartwood/none|none|showpear|one enormous perfect golden pear with a rosy red blush down one side, sitting on a plain wooden surface, glowing in warm morning light
-01-heartwood/none|none|stumps|a grassy orchard field at dawn full of very low sawn off tree stumps, each stump is only knee high, wide and flat topped and burned black like charcoal, in the front is one single black stump seen close with one short green twig standing up on it tied round with a band of twine
+01-heartwood/none|none|stumps|a small grassy orchard field at dawn with three short rows of low sawn off tree stumps, about a dozen stumps, each knee high, flat topped and burned black like charcoal, a hedge close behind them, in the front one single black stump with one short green twig standing up on it tied round with a band of twine
 01-heartwood/none|none|oldwall|an old low dry stone field wall running across long grass, seen from the side, the long flat top stones are solid and polished smooth from years of sitting, with one apple core left on top, evening sun, no holes
 01-heartwood/none|none|twins|four tiny toddler boots in a row on the grass, two little red boots and two little blue boots, all very small and very muddy, with two sticky toffee apples on wooden sticks lying in front of them
 01-heartwood/none|none|bigcabbage|one gigantic green cabbage as big as a sheep sitting on a small three legged wooden stool on the grass at a village fair, coloured bunting behind
@@ -23,5 +23,5 @@
 01-heartwood/none|none|littletree|one small young pear tree in pink blossom alone on a bare moonlit hill, a neat ring of stones around its trunk and a wooden bucket of water beside it
 01-heartwood/none|none|pip|a small hole poked in dark garden soil with three tiny flat brown apple seeds lying in it, seen from directly above, each seed no bigger than a fingernail, a little loose earth and moss round the edge
 01-heartwood/none|none|beargate|one big brown bear standing up on its hind legs with both front paws on the top bar of a wooden farm gate, pushing it over, at dusk
-01-heartwood/none|none|treatytin|one very small old rusty round tin with its lid off, sitting in a gap between the grey stones of a dry stone wall at dusk, one folded sheet of yellowed paper tied with string inside it
+01-heartwood/none|none|treatytin|a very low old dry stone wall, only knee high, running across a grassy field at dusk with open sky above it, and on the flat top of the wall one small old rusty round tin with its lid off, one folded sheet of yellowed paper tied with string inside it
 01-heartwood/none|none|lanterndance|a wooden fiddle resting on a tree stump, many glowing paper lanterns hung in the branches of a huge pink blossom tree at night, trampled grass, fallen petals, full moon

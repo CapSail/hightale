@@ -42,7 +42,7 @@ export function music(n) { if (n === musName) return; musName = n; if (n && G.ma
 export function musicOn(on) { if (!mus) return; if (on) mus.play().catch(() => {}); else mus.pause(); }
 document.addEventListener('visibilitychange', () => { if (document.hidden) { mus?.pause(); save(); } else if (G.set.music) mus?.play().catch(() => {}); });
 // toast
-export function toast(h, ms = 2600) { const t = el('div', 'toast', h, $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
+export function toast(h, ms = 2600) { const t = el('div', 'toast' + (ms > 3400 ? ' tip' : ''), h, $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
 export const give = (id, n = 1) => { G.bag[id] = (G.bag[id] || 0) + n; if (G.bag[id] <= 0) delete G.bag[id]; };
 export const has = (id) => G.bag[id] || 0;
 // is a condition true? "a !b lv3 item:pear item:leek:2 calm" all must hold. calm = nobody is forgetting anybody, and there is a moon. fair = the people of Sill are at the Midnight Market, so nobody may be standing at home as well. spice = love scenes are switched on in Settings. fullmoon = it is one of the three nights of the full moon, by the calendar at home

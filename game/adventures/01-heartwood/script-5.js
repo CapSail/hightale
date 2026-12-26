@@ -364,8 +364,12 @@ juni.dry: Well. You'd know how.
 > goal acre 13 17 Sit down for a minute, on the low wall
 
 # treaty
-> move juni 13 17
-> move ami 14 17
+> move juni 13 19
+> move ami 14 19
+> place juni 13 18.1 down
+> place ami 14 18.1 down
+> lift juni 20
+> lift ami 20
 > anim juni sit 6
 > anim ami sit 6
 > look 14 15
@@ -395,6 +399,11 @@ ami.dry: So. Truce?
 juni.dry: Till the full moon.
 ami.dry: Till the full moon. Then I'm going back to not being able to stand you.
 juni.warm: So am I. I'm looking forward to it.
+> idle juni ami
+> lift juni 0
+> lift ami 0
+> place juni 13 19 right
+> place ami 14 19 left
 > anim juni thrust 5
 > anim ami thrust 5
 : They shake on it. It's a perfectly good handshake. It ought to have been over some time ago.

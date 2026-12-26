@@ -12,7 +12,7 @@
 01-heartwood/script-1|A tin box, half buried|tinbox|a dented tin box half buried in hillside grass at night, lid open, a honey cake and a small bottle wrapped in a cloth inside
 01-heartwood/script-1|A branch the size of a barn|bigbranch|one enormous dead tree branch crashing down through old trees in a dark wood, splinters, dust and dry leaves flying
 01-heartwood/script-1|Behind them the ground splits|blight|a monstrous rotten thorny flower on wet black vines pushing up out of split earth between huge old tree trunks in a gloomy wood
-01-heartwood/script-1|Low on the bark, five white flowers|fiveflowers|the huge rough upright trunk of an ancient tree seen close, five single small white flowers in one straight row across the bark, evenly spaced, and at the end of the row one closed white bud
+01-heartwood/script-1|Low on the bark, five white flowers|fiveflowers|a huge rough wall of dark ancient tree bark filling the whole picture from edge to edge, and growing straight out of the bark in one long horizontal row right across the picture five small white flowers, one two three four five, with wide gaps between them, and one small closed white bud after the fifth
 01-heartwood/script-1|A round stone with a wolf|wolfone|a round grey standing stone in the grass with a simple sitting wolf carved into it, warm light on one side
 01-heartwood/script-1|A wolf, cut in stone, looking up|wolftwo|a grey standing stone on a hill at night carved with a wolf looking up at the moon
 01-heartwood/script-1|Under the blue flower there is a seed|heartseed|one wide open blue flower growing in dark ground and lying in the soil under it one smooth round seed, like a large bean, glowing warm red gold from inside, darkness behind
@@ -36,7 +36,7 @@
 01-heartwood/script-2|There are a thousand things in here|thousand|dark cave shelves in long rows crowded with lost things, all dusted: hats, keys, a cradle, one red dancing shoe, clocks, umbrellas, violet crystal light
 01-heartwood/script-2|One long leg comes down|legthread|a giant black spider leg, long, jointed and hairy, coming in from the upper left corner of a violet cave and resting its pointed tip on a thin glowing golden thread stretched across the picture
 01-heartwood/script-2|Plain silver. It is worn thin|ring|a plain thin silver wedding ring lying on dark cloth, worn thinner on one side, close up, darkness behind
-01-heartwood/script-2|So the clothes hang steaming|drying|a red dress and green overalls hanging over a tree branch steaming beside a small campfire on a lake shore at night, two pairs of boots below
+01-heartwood/script-2|So the clothes hang steaming|drying|a very short red sleeveless summer dress with thin shoulder straps and a pair of green dungarees hanging side by side over a tree branch, steaming, beside a small campfire on a lake shore at night, one pair of brown boots below
 01-heartwood/script-3|Three white flowers left|threeflowers|close view of the huge rough bark of an ancient tree with three small white blossoms growing out of the bark itself in a row, and two fallen white blossoms lying on moss at the bottom, nothing but bark behind
 01-heartwood/script-3|two roots draw apart|rootdoor|two gigantic tree roots at the foot of an ancient tree pulled apart from each other, leaving a gap with a dark tunnel going down into the earth between them, dim woodland light
 01-heartwood/script-3|The walls are all root, old as hills|rootwall|a tunnel whose walls are twisted old tree roots like sleeping people, black water running down the grain, one warm lantern
@@ -47,12 +47,12 @@
 01-heartwood/script-3|One of the knots opens, and looks|knoteye|a big round knot in a wall of dark twisted roots that has opened into a staring living eye
 01-heartwood/script-3|Somebody made a fire here, forty years ago|oldfire|an old ring of blackened stones in an underground root cave with a small new fire just lit in it, two bedrolls
 01-heartwood/script-3|She doesn't roll up her blanket|blanket|one grey wool blanket spread out flat on the floor of a dark cave of twisted tree roots beside a small campfire
-01-heartwood/script-3|The floor heaves. The last forty|worms|huge pale worms with round toothed mouths bursting up out of the black earth floor of a dark underground cave of roots
+01-heartwood/script-3|The floor heaves. The last forty|worms|exactly two huge pale worms with round toothed mouths, one on the left and one on the right, bursting up out of the black earth floor of a dark underground cave of roots
 01-heartwood/script-3|At the bottom of the tree there is a room|wickroom|a round underground room walled with tree roots, an old white-haired woman seen small and from behind sitting in a chair, roots grown up over her like a blanket, dim blue light
 01-heartwood/script-3|and puts the ring in it|=ring|
 01-heartwood/script-3|Grandmother is in flower|inflower|one gigantic ancient tree at night in full white blossom on every branch, full moon behind it, petals falling, glowing
 01-heartwood/script-3|Down through the wood there are lights|lanterns_wood|many tiny warm lantern lights in a long winding line far away between the black trees of a wood at night, coming down a hill, white petals in the air
-01-heartwood/script-3|It's a twig, very green and new|twig|one fresh green twig with two new leaves and a thread of gold and silver wound round it, night behind
+01-heartwood/script-3|It's a twig, very green and new|twig|an old stone doorstep seen close in front of a wooden cottage door, and out of a crack in the stone grows one thin fresh green twig with two new leaves, a fine gold and silver thread wound round the twig, early morning light
 01-heartwood/script-3|The envelope smells of salt|note|
 01-heartwood/script-3|There is to be a wedding under|note|
 01-heartwood/script-4|One bowl, and one spoon|=onebowl|

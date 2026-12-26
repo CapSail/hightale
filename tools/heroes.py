@@ -30,9 +30,9 @@ def over(d,s):
     h,w=min(d.shape[0],s.shape[0]),min(d.shape[1],s.shape[1]); m=s[:h,:w,3]>127; d[:h,:w][m]=s[:h,:w][m]; d[:h,:w][m,3]=255
 # ---- The bodies (Cap, Dec 25: start over). The packs only give the pose: where the arms, hips and feet are. The figure itself is drawn here, row by row.
 # Half widths from the middle, by row, for a frame whose bib starts at row 40. Front and back share them.
-FIG=dict(juni={39:6,40:7,41:7,42:7,43:7,44:6,45:5,46:5,47:7,48:8,49:9,50:9,51:9,52:9,53:8,54:8,55:7,56:7,57:7,58:7},ami={39:5,40:6,41:6,42:6,43:5,44:4,45:4,46:5})
+FIG=dict(juni={39:6,40:7,41:7,42:7,43:7,44:6,45:5,46:5,47:7,48:8,49:9,50:9,51:8,52:8,53:8,54:7,55:7,56:7,57:7,58:7},ami={39:5,40:6,41:6,42:6,43:5,44:4,45:4,46:5})
 # From the side: pixels added in front and behind.
-SIDE=dict(juni={41:(1,0),42:(1,0),45:(-1,0),46:(-1,0),47:(0,1),48:(0,2),49:(0,2),50:(1,2),51:(1,2),52:(1,1),53:(0,1)},ami={41:(1,0),42:(1,0)})
+SIDE=dict(juni={41:(1,0),42:(1,0),45:(-1,0),46:(-1,0),47:(0,1),48:(0,2),49:(0,2),50:(1,2),51:(1,1),52:(1,1),53:(0,0)},ami={41:(1,0),42:(1,0)})
 def runs(m):
     x=np.where(m)[0]
     return (x[0],x[-1]) if len(x) else None
@@ -199,6 +199,15 @@ def trim(h,r):
         o=n.copy()
         if r!=3: k=x1-4; n=o.copy(); n[:,k:63]=o[:,k+1:64]; n[:,63]=0; o=n
     return o
+# Cap, Dec 25: her eyes pointed outwards under one flat lid, "a little shelfy". From the front the lids are short and round and the pupils sit in. Three rows of her eyes, nothing else on her face.
+def ami_eyes(f,h):
+    if h is None or not h[...,3].any(): return
+    ys,xs=np.where(h[...,3]>0); C=dict(s='#f6d0a4',l='#1d0f12',i='#3a211c',b='#6b3d28',w='#f4f7f8')
+    for j,row in enumerate(('sslls','lwiis','ssbbs')):
+        for i,k in enumerate(row):
+            for x in(xs.min()+5+i,xs.min()+16-i):
+                y=ys.max()-6+j
+                if 0<=x<64 and f[y,x,3]: f[y,x,:3]=H(C[k])
 def crumbs(f):
     """Loose pixels that touch nothing are swept away."""
     seen=np.zeros((64,64),bool)
@@ -250,13 +259,22 @@ def bake(who):
                     e=runs((q[128+38:192,z*64:z*64+64,3]>127).any(0))
                     if e and e[1]-e[0]<30: q[128+41:192,z*64:z*64+64]=0
         fr,bk=swap(fr,HAIR,w['hair']),swap(bk,HAIR,w['hair']); hd=swap(raw('head/heads/human/female',a),SKIN,w['skin']); fc=brown(swap(raw('head/faces/female/neutral',a),SKIN,w['skin'])); hd=brown(hd)
+        if who=='ami':   # Cap, Dec 25: the faces were great, only her brow was hard. The red line over her eyes goes soft; nothing else changes
+            for q in(fc,hd):
+                if q is None: continue
+                for r in range(q.shape[0]//64):
+                    for c in range(q.shape[1]//64):
+                        z=q[r*64:r*64+64,c*64:c*64+64]; k=hd[r*64:r*64+64,c*64:c*64+64,3]; ys=np.where(k.any(1))[0]
+                        if not len(ys): continue
+                        t=ys.max()-8; v=z[t:t+2]; X0=np.where(k.any(0))[0].min(); m=np.zeros(v.shape[:2],bool); m[:,X0+4:X0+17]=1
+                        for a0,b0 in((1,3),(2,4)): v[m&(v[...,:3]==H(w['skin'][a0])).all(-1),:3]=H(w['skin'][b0])
         if hd is None: MISS.append((who,a,'head')); continue
         nr,nc=b.shape[0]//64,b.shape[1]//64; out=np.zeros_like(b)
         for r in range(nr):
             for c in range(nc):
                 s=(slice(r*64,r*64+64),slice(c*64,c*64+64)); f=np.zeros((64,64,4),np.uint8); cut=lambda z:None if z is None or z.shape[0]<r*64+64 or z.shape[1]<c*64+64 else z[s]
                 if not b[s][...,3].any(): continue
-                hq=cut(hd); cy=np.where(hq[...,3].any(1))[0].max() if hq is not None and hq[...,3].any() else CHIN; bob=int(cy-CHIN); hx=int(round(np.where(hq[...,3]>0)[1].min()/2+np.where(hq[...,3]>0)[1].max()/2+.5)) if hq is not None and hq[...,3].any() else 32; over(f,cut(bk)); d0=r if nr==4 else 0 if a=='climb' else 2; over(f,(juni_body(b[s],cut(P1),cut(P2),d0,a,c,bob,hx) if who=='juni' else ami_body(b[s],cut(P1),cut(P2),d0,a,c,hx))); h=cut(hd); over(f,h); over(f,cut(fc)); over(f,trim(cut(fr),r) if who=='juni' and nr==4 else cut(fr))
+                hq=cut(hd); cy=np.where(hq[...,3].any(1))[0].max() if hq is not None and hq[...,3].any() else CHIN; bob=int(cy-CHIN); hx=int(round(np.where(hq[...,3]>0)[1].min()/2+np.where(hq[...,3]>0)[1].max()/2+.5)) if hq is not None and hq[...,3].any() else 32; over(f,cut(bk)); d0=r if nr==4 else 0 if a=='climb' else 2; over(f,(juni_body(b[s],cut(P1),cut(P2),d0,a,c,bob,hx) if who=='juni' else ami_body(b[s],cut(P1),cut(P2),d0,a,c,hx))); h=cut(hd); over(f,h); over(f,cut(fc)); who=='ami' and a!='climb' and (nr==1 or r==2) and ami_eyes(f,h); over(f,trim(cut(fr),r) if who=='juni' and nr==4 else cut(fr))
                 if h is None or not h[...,3].any(): continue
                 ys,xs=np.where(h[...,3]>0); x0,y0,x1,y1=xs.min(),ys.min(),xs.max()+1,ys.max()+1; d=2 if nr==1 else r
                 def dot(x,y,k):

@@ -17,18 +17,18 @@ map('maygreen', { name: 'The green at Sill', w: 42, h: 38, season: 'spring', mus
 });
 // ---------- the Low Acre, below the orchard ----------
 map('acre', { name: 'The Low Acre', w: 44, h: 38, season: 'spring', music: () => (F().truce || !F().show ? 'camp' : 'deep'), trees: ['oak', 'dark', 'oak'], tint: () => (F().alone ? night : F().home ? null : F().truce ? night : F().gate ? '#9a7088' : F().letter ? dusk : null), first: { if: 'rw3 hour1b', once: 'acre2', run: 'acre2' } }, (p) => {
-  p.clear(22, 20, 15, 11); p.path([[8, 0], [8, 10], [14, 14], [21, 14]], 3); p.path([[22, 14], [22, 5]], 5); p.path([[22, 14], [32, 19]], 2);
+  p.clear(22, 20, 15, 11); p.path([[8, 0], [8, 10], [14, 14], [21, 14]], 3); p.path([[22, 14], [22, 5]], 5); p.path([[22, 14], [30, 14], [32, 19]], 2);
   // the gate across the hill path
   p.prop('gate', 20, 7, { if: '!gate' }); p.prop('gate', 23, 7, { if: '!gate' }); p.prop('sign', 25, 9, { if: '!gate' }); p.spot(19, 7, 7, 1, 'acre_gate', { touch: true, label: 'The gate', if: '!button2 !gate' }); p.spot(19, 7, 7, 1, 'gatedown', { touch: true, label: 'Pull it down', if: 'button2 !gate' }); p.spot(18, 5, 9, 1, 'acre_path', { if: 'gate' });
   p.prop('fire', 19, 11, { if: 'gatefire !home' }); p.light(19, 11, 6, '255,180,110', { if: 'gatefire !home' }); p.prop('embers', 19, 11, { if: 'home', soft: true });
   // nineteen stumps and a hole
   let n = 0; for (const y of [16, 19, 22, 25]) for (const x of [16, 19, 22, 25, 28]) { if (x === 28 && y === 25) { p.prop('soil', x, y, { soft: true }); continue; } n++; p.prop('stumptwine', x, y); if (n % 3 === 0) p.prop('c_radish1', x, y, { if: 'home', soft: true, z: 0.1, oy: -14 }); }
   p.spot(22, 16, 1, 1, 'acre1', { touch: true, label: 'Number nine', if: 'showpear !acre1' }); p.spot(22, 16, 1, 1, 'acre_stump', { touch: true, label: 'Number nine', if: 'acre1' });
-  p.prop('lowwall', 13, 18); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: '!gate' }); p.spot(12, 18, 3, 1, 'treaty', { touch: true, label: 'Sit down', if: 'gate !truce' }); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: 'truce' });
-  p.prop('house2', 33, 18); p.prop('hay', 30, 18); p.spot(32, 18, 3, 1, 'acre_barn', { touch: true, label: 'The barn' }); p.prop('logs', 36, 21);
+  p.prop('lowwall', 13, 18); p.prop('lowwall', 10, 18); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: '!gate' }); p.spot(12, 18, 3, 1, 'treaty', { touch: true, label: 'Sit down', if: 'gate !truce' }); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: 'truce' });
+  p.prop('house2', 33, 18); p.prop('hay', 38, 18); p.spot(32, 18, 3, 1, 'acre_barn', { touch: true, label: 'The barn' }); p.prop('logs', 36, 21);
   p.exit(5, 0, 7, 1, 'orchard', 22, 38, { dir: 0 }); p.scatter({ fern: 7, w_white: 9, w_violet: 6, shroombrown: 5, reedlow: 7, rock: 3 }, 73);
 });
-extend('orchard', (p) => { p.trail([[22, 36], [22, 45]], 4); p.exit(18, 44, 9, 2, 'acre', 8, 3, { dir: 2, if: 'showpear !alone', else: 'notyet_s' }); });
+extend('orchard', (p) => { p.trail([[22, 40], [22, 45]], 4); p.exit(18, 44, 9, 2, 'acre', 8, 3, { dir: 2, if: 'showpear !alone', else: 'notyet_s' }); });
 extend('sill', (p) => { p.trail([[44, 26], [55, 26]], 4); p.exit(55, 22, 1, 9, 'maygreen', 3, 25, { dir: 3 }); });
 extend('hills', (p) => { p.prop('sapling', 21, 34); p.spot(21, 34, 1, 1, 'h_pear', { touch: true, label: 'A pear tree' }); p.prop('grave', 17, 37); p.spot(16, 37, 3, 1, 'button1', { touch: true, label: "Button's stone", if: 'supped !button1 !met' }); p.spot(16, 37, 3, 1, 'button2', { touch: true, label: "Button's stone", if: 'sapling !button2' }); for (const c of ['button1 !sapling', 'button2']) p.spot(16, 37, 3, 1, 'button3', { touch: true, label: "Button's stone", if: c }); p.prop('c_peas1', 19, 38, { if: 'button2', soft: true }); });
 extend('fernway', (p) => { p.prop('grave', 32, 14, { ox: 0 }); p.spot(31, 14, 3, 1, 'fw_pairs', { touch: true, label: 'Read' }); });

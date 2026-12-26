@@ -65,7 +65,7 @@ juni.laugh: Kiss me. We can't get any worse.
 
 # ck_knots
 > see knots
-: Over, under, through. Ami doesn't need to look any more. She does six, and lines them up. Then she does one very small one, and puts it by Juni's plate, and doesn't mention it.
+: Over, under, through. Ami doesn't need to look any more. She does eight, and lines them up. Then she does one very small one, and puts it by Juni's plate, and doesn't mention it.
 
 # ck_ring
 juni.warm: You're not to put it on your finger.

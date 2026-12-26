@@ -1,0 +1,8 @@
+// Dev only. Runs tools/plates.js at one window size, headless. node tools/plates.mjs <w> <h> <port> <folder>
+import { spawn } from 'child_process';
+const [W, H, port, S] = process.argv.slice(2), z = (m) => new Promise((r) => setTimeout(r, m)), p = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', `--remote-debugging-port=${port}`, '--no-first-run', '--mute-audio', `--user-data-dir=${S}/prof_p${port}_${Date.now()}`, 'about:blank'], { stdio: 'ignore' });
+try { let t; for (let i = 0; i < 60 && !t; i++) { await z(250); try { t = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((x) => x.type === 'page'); } catch {} }
+  const w = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (w.onopen = r)); let n = 0; const wait = {}; w.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id) wait[m.id]?.(m.result || {}); }; const c = (method, params = {}) => new Promise((r) => { const id = ++n; wait[id] = r; w.send(JSON.stringify({ id, method, params })); });
+  await c('Page.enable'); await c('Emulation.setDeviceMetricsOverride', { width: +W, height: +H, deviceScaleFactor: 1, mobile: +W < 1000 }); await c('Page.navigate', { url: 'http://localhost:4801/' }); await z(2500); await c('Runtime.evaluate', { expression: `document.querySelector('#title .bt button').click()` }); await z(1000);
+  const q = await c('Runtime.evaluate', { expression: `(async()=>JSON.stringify(await (await import('/dev/plates.js')).run()))()`, awaitPromise: true, returnByValue: true }); console.log((q.result?.value || q.exceptionDetails?.exception?.description || '?').slice(0, 1500));
+} finally { p.kill(); }
