@@ -6,7 +6,7 @@ export const clamp = (n, a, b) => Math.max(a, Math.min(b, n)), lerp = (a, b, t) 
 export const hash = (x, y, s = 0) => { let h = (x * 374761393 + y * 668265263 + s * 2147483647) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 export const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
 // Dec 24: Cap asked for everybody to start fresh. New drawer names, and the first drawers are emptied
-const KEY = 'hightale-save-2', BAK = 'hightale-save-2b', OLD = 'hightale-save-2old'; try { for (const k of ['', 'b', 'old']) localStorage.removeItem('hightale-save-1' + k); } catch {}
+const KEY = 'hightale-save-3', BAK = 'hightale-save-3b', OLD = 'hightale-save-3old'; try { for (const n of [1, 2]) for (const k of ['', 'b', 'old']) localStorage.removeItem('hightale-save-' + n + k); } catch {}
 export const fresh = () => ({ v: 1, told: 2, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, days: { n: 1, t: 1, w: 0, did: 0, box: {}, mach: {}, got: {}, wild: {}, pages: {}, hearts: {}, gift: {}, taste: {} }, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false, mini: true, spice: false, gifts: false, zoom: 1 } });
 export let G = fresh();
 export const setG = (g) => { G = g; };

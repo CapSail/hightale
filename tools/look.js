@@ -1,5 +1,5 @@
 // Dev only: puts the game on one screen after another so they can be looked at. LOAD(snapshot) then V(name)
-window.LOAD = (k) => { Storage.prototype.setItem = () => {}; localStorage['hightale-save-2'] = localStorage[k]; location.reload(); return k; };
+window.LOAD = (k) => { Storage.prototype.setItem = () => {}; localStorage['hightale-save-3'] = localStorage[k]; location.reload(); return k; };
 const HT = window.HT, zz = (ms) => new Promise((r) => setTimeout(r, ms)), $ = (q) => document.querySelector(q), press = (q, re) => [...document.querySelectorAll(q)].find((b) => re.test(b.textContent))?.click();
 window.CONT = async () => { window.ERR = []; addEventListener('error', (e) => ERR.push(e.message)); addEventListener('unhandledrejection', (e) => ERR.push(String(e.reason))); press('.bt button', /Continue/); await zz(1800); return [HT.G().map, HT.G().goal?.t, innerWidth, innerHeight, HT.W.z, HT.W.scale].join(' | '); };
 const shut = () => document.querySelectorAll('.sheet .x').forEach((b) => b.click());
