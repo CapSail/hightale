@@ -91,3 +91,5 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 @media (max-height:520px){#talk.letter .box{bottom:14px;padding:18px 24px 22px}#talk .peek{width:min(100%,calc((100vh - 176px)*1.6));bottom:calc(100% + 6px);border-width:8px}}
 .tally .grudge{padding:7px 0 8px;border-bottom:1px dashed #7a4a2266}.tally .grudge b{font:20px/1 Jer;color:#7a3a20}.tally .grudge.ami b{color:#3a4a80}.tally .grudge p{margin:2px 0;font-size:19px;line-height:1.2}.tally .grudge.done p{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6}.tally .grudge em{display:block;font-size:18px;line-height:1.2;color:#3a2414}.tally .even{text-align:center;font:26px/1.2 Jer;margin:14px 0 4px}
 #fade.under{opacity:0!important}
+.newer{position:fixed;z-index:19;top:calc(env(safe-area-inset-top) + 130px);left:50%;transform:translateX(-50%);width:max-content;max-width:88vw}
+.getting{font:italic 17px/1.3 Alegreya,serif;color:#f3e2bd;margin:4px 0 0;text-align:center}
