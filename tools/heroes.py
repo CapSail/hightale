@@ -31,6 +31,8 @@ def over(d,s):
 # ---- The bodies (Cap, Dec 25: start over). The packs only give the pose: where the arms, hips and feet are. The figure itself is drawn here, row by row.
 # Half widths from the middle, by row, for a frame whose bib starts at row 40. Front and back share them.
 FIG=dict(juni={39:6,40:7,41:7,42:7,43:7,44:6,45:5,46:5,47:7,48:8,49:9,50:9,51:8,52:8,53:8,54:7,55:7,56:7,57:7,58:7},ami={39:5,40:6,41:6,42:6,43:5,44:4,45:4,46:5})
+# Only from behind (Cap, Dec 26: "back and butt don't make anatomy sense", "just from the back"): one easy line from waist to hip to leg.
+BACK={**FIG['juni'],45:6,46:6,48:7,49:8,50:8,53:7}
 # From the side: pixels added in front and behind.
 SIDE=dict(juni={41:(1,0),42:(1,0),45:(-1,0),46:(-1,0),47:(0,1),48:(0,2),49:(0,2),50:(1,2),51:(1,1),52:(1,1),53:(0,0)},ami={41:(1,0),42:(1,0)})
 def runs(m):
@@ -51,10 +53,15 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
     """b body, sh shirt, ov overalls: one frame each. r 0 back, 1 left, 2 front, 3 right."""
     moss=[(*H(z),255) for z in MOSS]; cream=[(*H(z),255) for z in CREAM]
     full=b.copy(); over(full,sh); over(full,ov); g=ov[...,3]>127; rows=np.where(g.any(1))[0]
+    if a=='sit' and r==0 and len(rows):   # sitting, from behind: plain cloth with a seam, not a shiny ball
+        for y in rows:
+            q=runs(g[y]); m=(q[0]+q[1])//2
+            for x in range(q[0],q[1]+1):
+                if g[y,x] and tuple(full[y,x,:3]) in [z[:3] for z in moss[2:]]: full[y,x]=moss[1] if (x==m and y>rows[0]+1) or x>q[1]-3 else moss[2]
     if not len(rows) or a=='sit' or (a=='hurt' and k>1): return full
     wide=[y for y in rows if g[y].sum()>=7]; d=wide[0]-40
     if abs(d-bob)>2: d=bob   # an arm hides the bib: go by her chin instead
-    o=full.copy(); fig=FIG['juni']
+    o=full.copy(); fig=BACK if r==0 else FIG['juni']
     if r in(0,2):
         hip=[runs(g[y]) for y in range(48+d,51+d) if g[y].any()]; c=int(round(np.median([(l+q+1)/2 for l,q in hip]))) if hip else 32; c=max(hx-1,min(hx+1,c)) if a=='run' else max(hx-2,min(hx+2,c))
         skin=b[...,3]>127; shirt=(sh[...,3]>127) if sh is not None else skin
@@ -99,8 +106,14 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
                         o[y,x]=v
                     if 52+d<=y<56+d: o[y,c-1 if s<0 else c]=moss[0] if s<0 else moss[1]
         if r==0:
-            for y,xs,k in((48+d,(-1,),1),(49+d,(-1,),1),(50+d,(-1,),1),(51+d,(-1,0),1),(52+d,(-7,-6,-5,-4,-3,-2,1,2,3,4,5,6),1),(49+d,(-6,-5,-4,2,3,4),4),(50+d,(-6,-5,2,3),4)):
-                for x in xs: o[y,c+x]=moss[k]
+            # the seat of a pair of overalls: one soft shape with a seam, two flat pockets, no shine and no crease (Cap, Dec 26)
+            for y in range(46+d,52+d):
+                h=fig[y-d]
+                for x in range(c-h,c+h):
+                    if arm[y,x]: continue
+                    u=(x-c+.5)/(h-.5); o[y,x]=moss[0] if abs(u)>=1 else moss[1] if u>.72 else moss[2]
+                if y>=49+d: o[y,c-1]=moss[1]
+            for x in(*range(c-5,c-2),*range(c+2,c+5)): o[49+d,x]=moss[1]
         o[arm]=full[arm]
         return o
     f=1 if r==1 else -1   # facing left: the front is the low side
