@@ -58,10 +58,16 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
             q=runs(g[y]); m=(q[0]+q[1])//2
             for x in range(q[0],q[1]+1):
                 if g[y,x] and tuple(full[y,x,:3]) in [z[:3] for z in moss[2:]]: full[y,x]=moss[1] if (x==m and y>rows[0]+1) or x>q[1]-3 else moss[2]
+    if a=='sit' and r==2 and k==1 and len(rows):   # kneeling, facing us: cloth over her knees, not two shiny balls
+        for y in range(rows[-1]-8,rows[-1]+1):
+            for x in range(64):
+                if g[y,x]:
+                    for i in(4,3):
+                        if tuple(full[y,x,:3])==moss[i][:3]: full[y,x]=moss[i-1]; break
     if not len(rows) or a=='sit' or (a=='hurt' and k>1): return full
     wide=[y for y in rows if g[y].sum()>=7]; d=wide[0]-40
     if abs(d-bob)>2: d=bob   # an arm hides the bib: go by her chin instead
-    o=full.copy(); fig=BACK if r==0 else FIG['juni']
+    o=full.copy(); fig=BACK
     if r in(0,2):
         hip=[runs(g[y]) for y in range(48+d,51+d) if g[y].any()]; c=int(round(np.median([(l+q+1)/2 for l,q in hip]))) if hip else 32; c=max(hx-1,min(hx+1,c)) if a=='run' else max(hx-2,min(hx+2,c))
         skin=b[...,3]>127; shirt=(sh[...,3]>127) if sh is not None else skin
@@ -70,6 +76,11 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
             for x in range(64):
                 if full[y,x,3]<128 or g[y,x]: continue
                 if y<50+d and (not c-7<=x<=c+6 or (y>42+d and not shirt[y,x]) or (r==2 and y>=40+d and c-5<=x<=c+4)): arm[y,x]=1
+        lim={-1:c-14,1:c+13}
+        if r==2:   # a leg lifted behind her: her hip on that side is no wider than the leg under it
+            for s in(-1,1):
+                lo,hi=(max(0,c-14),c) if s<0 else (c,c+14); fx=slice(lo,c-3) if s<0 else slice(c+3,hi); w0=np.where((b[:,fx,3]>127).sum(1)>1)[0]; q=runs(g[50+d,lo:hi])
+                if q and len(w0) and w0.max()<(57 if a=='run' else 55)+d: lim[s]=lo+q[0 if s<0 else 1]
         for y in range(39+d,59+d):
             if y>63: break
             h=fig[y-d]; src=full[y].copy(); src[arm[y]]=0
@@ -78,6 +89,7 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
             if y<48+d:
                 gm=runs(g[y])
                 for x in range(c-h,c+h):
+                    if y>=46+d and not lim[-1]-1<=x<=lim[1]+1: continue
                     u=(x-c+.5)/(h-.5); inbib=abs(x-c+.5)<(5 if y<44+d else 9) if r==2 else y>=45+d
                     o[y,x]=shade(u,moss if inbib else cream)
                 if r==2 and y in(41+d,42+d):
@@ -92,11 +104,12 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
                         if abs(x-c+.5)>(45+d-y)//2-.6: o[y,x]=moss[2]
             else:
                 for s in(-1,1):
-                    gap=1 if y>=55+d else 0; L,R=(c-h,c-1-gap) if s<0 else (c+gap,c+h-1); lo,hi=(max(0,c-14),c) if s<0 else (c,c+14)
+                    gap=1 if y>=55+d else 0; L,R=(max(c-h,lim[-1]),c-1-gap) if s<0 else (c+gap,min(c+h-1,lim[1])); lo,hi=(max(0,c-14),c) if s<0 else (c,c+14)
                     m=(src[lo:hi,3]>127); q=runs(m)
                     if not q: continue
                     fx=slice(lo,c-3) if s<0 else slice(c+3,hi); foot=np.where((b[:,fx,3]>127).sum(1)>1)[0].max(); cloth=y<=foot-4; up=foot<59+d
                     if not cloth or (up and y>=(50 if foot<(57 if a=='run' else 55)+d else 54)+d):
+                        if r==2 and y>=54+d and m.sum()<3: continue   # the other leg's outline, on its own
                         for x in range(lo,hi):
                             if src[x,3]>127: o[y,x]=src[x]
                         continue
@@ -323,6 +336,11 @@ def bake(who):
                                 for j in(0,1):
                                     if tuple(f[py+j,px+i,:3]) in [H(z) for z in MOSS]: dot(px+i,py+j,k)
                 out[s]=f if a in('hurt','sit') else tall(f) if who=='juni' else tall(crumbs(f),(55,56))
+        if a=='hurt':   # the fall ends on her knees, head bowed. The pack's last frames fold her up with her feet in the air
+            k=3
+            if who=='ami':   # a loose strand cut across one eye: that side of her face is the other side, mirrored
+                k=2; q=out[:,128:192]; q[34:42,26:34]=q[34:42,34:42][:,::-1].copy(); q[42,28:34]=q[42,34:40][::-1].copy()
+            for c in range(k+1,nc): out[:,c*64:c*64+64]=out[:,k*64:k*64+64]
         meta[a]=[y,nc,nr]; y+=nr*64; strips.append(out)
     wd=max(s.shape[1] for s in strips); img=np.zeros((y,wd,4),np.uint8); q=0
     for s in strips: img[q:q+s.shape[0],:s.shape[1]]=s; q+=s.shape[0]
