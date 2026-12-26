@@ -9,7 +9,7 @@ export const FOES = {
 export const FIGHTS = {
   m_crowd: { mul: [3.43, 2.07], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you.', ask: 'One big blow, one Twine thief.' },
   m_rows: { mul: [1.39, 1.95], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
-  m_collector: { mul: [1, 1.73], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
-  m_auction: { mul: [1, 2.17], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
+  m_collector: { mul: [1.13, 2.71, 0.64], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
+  m_auction: { mul: [1.12, 2.51, 0.91], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
   m_stray: { mul: [2.46, 2.87], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
 };

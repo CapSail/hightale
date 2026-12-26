@@ -10,10 +10,10 @@ export const FOES = {
 };
 export const FIGHTS = {
   y_elms: { xp: 300, foes: ['elm', 'elm'], lv: 21, mul: [1.59, 3.06], hint: 'They are fast asleep. Claws and moonlight wake them up. Roots only make them comfortable.', ask: 'Two slow, heavy hitters.' },
-  y_sweep: { mul: [1.18, 2.87], xp: 460, foes: ['sweeper'], lv: 22, boss: true, ask: 'Boss. It eats the garden.' },
+  y_sweep: { mul: [1.18, 3.45, 0.81], xp: 460, foes: ['sweeper'], lv: 22, boss: true, ask: 'Boss. It eats the garden.' },
   y_bats: { xp: 300, foes: ['sootbat', 'sootbat', 'sootbat', 'sootbat'], lv: 22, mul: [1.45, 3.91], dark: true, hint: 'Four of them, and quick. Gust, or a Burst Pod.', ask: 'Many and quick.' },
   y_gutter: { xp: 300, foes: ['gutter', 'sootbat'], lv: 23, only: 'ami', mul: [0.8, 2.97], dark: true, hint: 'Ami is on her own. Use the moon on the slow one, and see to the bat first.', ask: 'Ami, alone.' },
-  y_ask: { mul: [0.87, 2.9], xp: 700, foes: ['asking'], lv: 24, boss: true, ask: 'Boss. It calls, it drinks, and it asks a great deal.' },
+  y_ask: { mul: [0.87, 3.09, 1], xp: 700, foes: ['asking'], lv: 24, boss: true, ask: 'Boss. It calls, it drinks, and it asks a great deal.' },
   y_stray: { xp: 200, foes: ['gutter', 'sootbat', 'sootbat'], lv: 23, mul: [2.52, 2.51], dark: true },
-  tl_sweep: { xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [1.49, 3.3] }, tl_ask: { xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [0.9, 3.5] },
+  tl_sweep: { xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [1.49, 3.68, 0.9] }, tl_ask: { xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [0.9, 3.91, 0.94] },
 };

@@ -13,10 +13,10 @@ export const FIGHTS = {
   d_eels: { mul: [1.53, 2.06], xp: 170, foes: ['eel', 'eel', 'eel'], lv: 9, hint: 'Quick and thin-skinned. Hit all three at once.', ask: 'Three fast ones. Clear them.' },
   d_brides: { mul: [1.37, 1.79], xp: 200, foes: ['bride', 'bride', 'bride'], lv: 10, hint: 'They grieve for each other. Bring them down together, by moonlight.', ask: 'They heal each other, and mourn.' },
   d_clerks: { mul: [2.22, 2.35], xp: 180, foes: ['clerk', 'clerk'], lv: 10, hint: 'Gust sends all that paper flying.', ask: 'Shields on both.' },
-  d_registrar: { mul: [1.18, 1.37], xp: 260, foes: ['registrar'], lv: 10, ask: 'Boss. Strip, then strike.' },
-  d_vow: { mul: [1.03, 1.31], xp: 360, foes: ['vow'], lv: 11, ask: 'Boss. Shields, poison, and a blow that kills.' },
+  d_registrar: { mul: [1.06, 1.79, 0.77], xp: 260, foes: ['registrar'], lv: 10, ask: 'Boss. Strip, then strike.' },
+  d_vow: { mul: [0.93, 1.86, 0.71], xp: 360, foes: ['vow'], lv: 11, ask: 'Boss. Shields, poison, and a blow that kills.' },
   // for anybody who goes looking
   d_low: { mul: [2.3, 2.14], xp: 110, foes: ['eel', 'lampeye'], lv: 9 },
   d_nest: { xp: 120, foes: ['eel', 'eel', 'eel', 'eel'], lv: 10, mul: [1, 2.01] },
-  d_aunt: { mul: [1.39, 1.26], xp: 260, foes: ['shark'], lv: 11, boss: true, hint: 'When she goes quiet she is underneath you. Snare her, or guard.' },
+  d_aunt: { mul: [1.25, 1.7, 0.74], xp: 260, foes: ['shark'], lv: 11, boss: true, hint: 'When she goes quiet she is underneath you. Snare her, or guard.' },
 };

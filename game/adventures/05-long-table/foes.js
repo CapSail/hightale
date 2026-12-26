@@ -12,10 +12,10 @@ export const FOES = {
 const again = (foes, lv, mul, o = {}) => ({ foes, lv, mul, xp: 220, coins: 90, ...o });
 export const FIGHTS = {
   t_mice: { xp: 90, foes: ['mouse', 'mouse', 'mouse', 'mouse'], lv: 9, mul: [3.9, 2.7], hint: 'Gust, or a Burst Pod. There are always more mice than you think.', ask: 'Many and quick.' },
-  t_chaff: { xp: 220, foes: ['chaff'], lv: 9, mul: [1.55, 1.56], ask: 'Boss. She calls for help. Race her or sweep.' },
-  t_aunts: { xp: 230, foes: ['aunt1', 'aunt2'], lv: 10, mul: [1.79, 1.98], boss: true, hint: 'One of them mends the other. Stop the big Swing, and sit one of them down quickly.', ask: 'Two that help each other.' },
-  t_grizz: { xp: 240, foes: ['grizz'], lv: 10, mul: [1.12, 1.45], ask: 'Boss. Slow, enormous.' },
+  t_chaff: { xp: 220, foes: ['chaff'], lv: 9, mul: [1.4, 2.04, 0.76], ask: 'Boss. She calls for help. Race her or sweep.' },
+  t_aunts: { xp: 230, foes: ['aunt1', 'aunt2'], lv: 10, mul: [2, 2.42, 0.82], boss: true, hint: 'One of them mends the other. Stop the big Swing, and sit one of them down quickly.', ask: 'Two that help each other.' },
+  t_grizz: { xp: 240, foes: ['grizz'], lv: 10, mul: [1.01, 1.96, 0.74], ask: 'Boss. Slow, enormous.' },
   t_glims: { xp: 260, foes: ['glim', 'glim', 'glim'], lv: 14, mul: [1.6, 2.4], hint: 'They drink the Twine. Spend it, or Ami can turn the moon on them.', ask: 'Three that drain.' },
-  tl_bud: again(['bud', 'bee', 'bee'], 11, [1.25, 3.37]), tl_rats: again(['rat', 'rat', 'rat', 'rat', 'rat'], 11, [2.8, 3.35]), tl_queen: again(['queen'], 13, [2.36, 2.2]), tl_wick: again(['wick'], 14, [1.5, 2.06]),
-  tl_reg: again(['registrar'], 16, [1.69, 2.15]), tl_aunt: again(['shark'], 17, [1.89, 1.91]), tl_vow: again(['vow'], 18, [1.64, 2.21]), tl_coll: again(['collector'], 20, [1.52, 2.57]), tl_lens: again(['lens'], 22, [1.49, 3.03]), tl_night: again(['longnight'], 24, [0.66, 3.4]),
+  tl_bud: again(['bud', 'bee', 'bee'], 11, [1.25, 3.37]), tl_rats: again(['rat', 'rat', 'rat', 'rat', 'rat'], 11, [2.8, 3.35]), tl_queen: again(['queen'], 13, [1.91, 3.39, 0.65]), tl_wick: again(['wick'], 14, [1.35, 2.79, 0.74]),
+  tl_reg: again(['registrar'], 16, [1.52, 2.8, 0.77]), tl_aunt: again(['shark'], 17, [1.91, 2.58, 0.74]), tl_vow: again(['vow'], 18, [1.34, 3.13, 0.71]), tl_coll: again(['collector'], 20, [1.52, 4.08, 0.63]), tl_lens: again(['lens'], 22, [1.51, 3.95, 0.77]), tl_night: again(['longnight'], 24, [0.74, 3.4, 1]),
 };

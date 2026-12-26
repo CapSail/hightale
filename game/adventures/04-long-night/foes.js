@@ -11,7 +11,7 @@ export const FIGHTS = {
   n_scraps: { mul: [1.89, 2.86], xp: 260, dark: true, foes: ['scrap', 'scrap'], lv: 18, hint: 'Moon and thorns tear them. Do not let them Gather.', ask: 'Fast, and they drink the Twine.' },
   n_wolves: { mul: [2.62, 2.26], xp: 280, dark: true, foes: ['lost', 'lost', 'scrap'], lv: 18, hint: 'Lull the wolves or root them. They only want something to howl at.', ask: 'Snare the runners.' },
   n_brass: { mul: [1.05, 2.17], xp: 300, dark: true, foes: ['brass', 'brass', 'awake'], lv: 19, hint: 'The beetles eat gardens. Gust strips the shields.', ask: 'Fight without the garden.' },
-  n_lens: { mul: [1.18, 2.59], xp: 420, dark: true, foes: ['lens'], lv: 19, ask: 'Boss. A big slow blow, twice.' },
-  n_last: { mul: [0.55, 2.4], xp: 620, dark: true, foes: ['longnight'], lv: 20, ask: 'Boss. It heals. Out-hit it.' },
+  n_lens: { mul: [1.18, 3.37, 0.77], xp: 420, dark: true, foes: ['lens'], lv: 19, ask: 'Boss. A big slow blow, twice.' },
+  n_last: { mul: [0.5, 2.74, 1], xp: 620, dark: true, foes: ['longnight'], lv: 20, ask: 'Boss. It heals. Out-hit it.' },
   n_stray: { mul: [1.59, 3.5], xp: 170, dark: true, foes: ['awake', 'scrap'], lv: 18 },
 };
