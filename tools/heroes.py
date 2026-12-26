@@ -32,7 +32,7 @@ def over(d,s):
 # Half widths from the middle, by row, for a frame whose bib starts at row 40. Front and back share them.
 FIG=dict(juni={39:6,40:7,41:7,42:7,43:7,44:6,45:5,46:5,47:7,48:8,49:9,50:9,51:8,52:8,53:8,54:7,55:7,56:7,57:7,58:7},ami={39:5,40:6,41:6,42:6,43:5,44:4,45:4,46:5})
 # Only from behind (Cap, Dec 26: "back and butt don't make anatomy sense", "just from the back"): one easy line from waist to hip to leg.
-BACK={**FIG['juni'],45:6,46:6,48:7,49:8,50:8,53:7}
+BACK={**FIG['juni'],45:6,46:6,47:7,48:8,49:9,50:9,51:9,52:8,53:8}   # "some cake is fine, she's our curvy"
 # From the side: pixels added in front and behind.
 SIDE=dict(juni={41:(1,0),42:(1,0),45:(-1,0),46:(-1,0),47:(0,1),48:(0,2),49:(0,2),50:(1,2),51:(1,1),52:(1,1),53:(0,0)},ami={41:(1,0),42:(1,0)})
 def runs(m):
@@ -106,14 +106,13 @@ def juni_body(b,sh,ov,r,a,k,bob,hx):
                         o[y,x]=v
                     if 52+d<=y<56+d: o[y,c-1 if s<0 else c]=moss[0] if s<0 else moss[1]
         if r==0:
-            # the seat of a pair of overalls: one soft shape with a seam, two flat pockets, no shine and no crease (Cap, Dec 26)
+            # the seat of a pair of overalls: one soft shape with a seam, a little light on each side, no shine and no crease (Cap, Dec 26)
             for y in range(46+d,52+d):
                 h=fig[y-d]
                 for x in range(c-h,c+h):
                     if arm[y,x]: continue
-                    u=(x-c+.5)/(h-.5); o[y,x]=moss[0] if abs(u)>=1 else moss[1] if u>.72 else moss[2]
+                    u=(x-c+.5)/(h-.5); o[y,x]=moss[0] if abs(u)>=1 else moss[1] if u>.72 else moss[3] if y>=48+d and (-.72<u<-.3 or .22<u<.5) else moss[2]
                 if y>=49+d: o[y,c-1]=moss[1]
-            for x in(*range(c-5,c-2),*range(c+2,c+5)): o[49+d,x]=moss[1]
         o[arm]=full[arm]
         return o
     f=1 if r==1 else -1   # facing left: the front is the low side
