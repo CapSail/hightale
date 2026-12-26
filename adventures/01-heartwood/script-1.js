@@ -1,15 +1,4 @@
 export default String.raw`
-# start
-> title The Pear | Juni
-> card orchard
-: Fairweather Orchard, the first warm morning of the year.
-: Juni Fairweather talks to her trees. She says it helps them grow. Mostly it helps Juni.
-> card off
-juni.warm: Morning, Beatrice. Morning, Long Tom. You're leaning again, Tom. We've talked about the leaning.
-juni.laugh: And up the end there, Margaret. Ninety years old and she still fruits before anybody else, just to be rude.
-juni: One pear off Margaret, then breakfast. That's the rule.
-> goal orchard 31 17 Pick a pear from Old Margaret, by the fountain
-
 # pear
 > face juni up
 juni.warm: There you are, gorgeous. Give us one.
@@ -45,6 +34,8 @@ juni.shock: My winter pears are down there!
 bram: Go on. I can't do ladders, with this hip. But be quick, and come straight back up. There's worse, and you'll want to hear it.
 
 # o_cellar
+[showpear !dawn] juni.look: That's where the winter pears are. They'll keep. They're good at it.
+[showpear !dawn] > end
 [!pear] juni.dry: The cellar can wait. Pear first. There's an order to things.
 [!pear] > end
 [!cellar] > goal cellar 9 9 See what's eating the winter pears
@@ -82,6 +73,10 @@ bram: She was being polite. That's the oldest tree in the Vale. Every root in th
 > wait 500
 bram: Well. I hope you like carpentry.
 juni.grave: Then somebody has to go up there. Now. Today.
+bram: And quick. The Pack'll have had the same night we've had. You know what the Pack do about a sick tree.
+juni.cross: They burn it.
+bram: They'll send somebody.
+juni.cross: They'll send *her*.
 bram: That's what the Row said. We met at Hollister's, soon as it was light enough to see. Everybody in their nightshirts. There was a vote.
 juni.sad: Nobody knocked for me.
 > emote bram sweat
@@ -111,8 +106,11 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 # bram2
 [!met] bram: Grandmother's clearing is east, through the Fernway. Look for the tree that makes you feel short.
 [!met] > end
-[!henquest !home] bram: You're back! And you've brought... hello.
-[!henquest !home] ami.dry: Hello.
+[alone !home] bram: She's well! The whole Row's out dancing! What are you doing here on your own?
+[alone !home] juni.grave: I'm very tired, Bram. Thank you for the beans.
+[alone !home] > end
+[!henquest !home !hour1] bram: You're back! And you've brought... oh. You've brought *Ami*. Is there going to be shouting?
+[!henquest !home !hour1] ami.dry: We've done today's.
 [!henquest home] bram: There you both are. I've been meaning to say something, and I've been hoping you wouldn't ask.
 [!henquest] bram: I've been minding the place. Mostly minding it. I may have left the coop open.
 [!henquest] juni.cross: Bram.
@@ -131,11 +129,20 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 [!hensdone] bram: Three hens. One's on the Fernway, I'd bet. One always fancied the mill road. The last one's got a taste for village life.
 
 # notyet
+[alone] juni.sad: No. Not tonight. I just want to go in and shut the door.
+[alone] > move juni 42 24
+[alone] > end
+[!showpear] juni: Pear first. Then the wide world.
+[showpear !acre1] juni.look: I haven't said good morning to Gran's last trees. They're down the south path. I always go.
+[acre1 !show] juni.warm: It's four miles to Sill. I'm not walking when Bram's got a cart.
+[!pear !supped show] juni.cross: I'm not going anywhere tonight. I'm going to have some soup, and be furious.
+[!pear !dawn] > move juni 42 24
+[!pear !dawn] > end
 [!pear] juni: Pear first. Then breakfast. Then the wide world.
 [pear !cellar] juni.grave: There's something with teeth in my cellar. I'm not leaving it the house.
 [cellar !voted] juni.look: I should talk to Bram before I go anywhere.
 [voted] juni.grave: I'm not walking to the old wood with half a pear in my pocket. Bag first.
-> move juni 43 24
+> move juni 42 24
 
 # pack
 > see onebowl
@@ -149,7 +156,7 @@ juni: Gran's glass, so I can see what I'm doing. Three pears that aren't haunted
 juni.warm: Back by Friday. Don't have a party without me.
 : The chair does not say anything.
 > set packed
-> goal clearing 20 22 Take the Fernway east to Grandmother
+> goal clearing 20 22 Take the Fernway east, and get to Grandmother before Ami does
 
 # f_table
 juni.look: One bowl. It's not sad, it's efficient.
@@ -200,40 +207,17 @@ juni.warm: Morning. Keep an eye on the hens.
 > look 46 10
 > see ridge
 : From the ridge you can see the top of the old wood, and one tree standing up out of it like a hill.
-juni.shock: Oh. Oh, you're enormous.
-: Half of her branches are bare.
-> emote juni ...
-juni.grave: Hold on, Grandmother. I'm coming. I've got twine.
+juni.shock: Oh. Oh, you're so much bigger close to.
+: Half of her branches are bare. And right down beside her there's a thin blue line of smoke.
+> emote juni !
+juni.cross: No. No, no, no. Don't you *dare*.
 > look off
-> fade out 900
-> party ami
-> goto hills 14 37 up dark
-> then wolf0
-
-# wolf0
-> title The Wolf | Ami, the night before
-> card ami
-: The Pale Pack are moon druids. They sleep wherever the moon finds them, and never two nights in one place.
-: Ami has never owned a door.
-> card off
-> fade in 700
-> face tam ami
-tam: You've rolled up your blanket.
-ami.dry: It's nearly tomorrow.
-tam: It's *supper*.
-ami.dry: Then I'm early.
-tam: One day you're going to sit all the way down, and none of us will know what to do with you.
-> face ami up
-> emote ami ?
-ami.worry: Listen.
-tam: I can't hear anything.
-ami.worry: No. The wolves always sing by now.
-tam: Maybe they've had a row.
-ami.worry: Fifteen years, Tam. They've never once been late.
-> goal hills 20 10 Find the wolves on the north rise
-
-# tam0
-tam: Take a coat. You won't take a coat. I don't know why I say these things.
+> move juni 48 11 run
+> set ridge
+[!tamtold] > then wolf0
+> fade out 700
+> goto clearing 8 24 right dark
+> then meet
 
 # h_fire
 [!met] ami.dry: Tam's stew. It's mostly hope.
@@ -246,7 +230,7 @@ ami.grave: Wolf Hollow. That's where they den. You don't walk in on them without
 
 # h_leave
 [tamtold !met] > fade out 700
-[tamtold !met] > goto clearing 33 24 left dark
+[tamtold !met] > goto clearing 8 24 right dark
 [tamtold !met] > then meet
 [!wolves] ami.grave: Not yet. The wolves first.
 [wolves] ami.look: I should tell Tam. He'll only follow me otherwise.
@@ -293,8 +277,10 @@ tam: Since the sun went down. She's gone rotten, and it's running out of her int
 ami.grave: Green comes back after fire.
 tam: Green comes back after fire. So.
 ami.look: So they said me.
-tam: You're the fastest.
-ami.dry: Now say the other bit.
+tam: You're the fastest. And the Row'll send somebody to stop you.
+ami.dry: They'll send her. She'll have string.
+tam: Now you're smiling.
+ami.cross: I'm not. Now say the other bit.
 > wait 400
 tam: They said you're always half gone anyway.
 ? Good thing I packed. => packed
@@ -313,16 +299,21 @@ ami.look: Never two nights, Tam. That's the rule.
 tam: That's the rule for sleeping. It was never the rule for people.
 : Ami is very busy with a strap on her bag that does not need doing up.
 > set tamtold
-> goal clearing 20 22 Take the road west out of camp, and run to the old tree
+> look 5 26
+> move ami 6 26 run
+: She runs all night. She's good at it. She doesn't look back, because she never does.
+[packed] > goto clearing 8 24 right dark
+[packed] > then meet
+> then dawn
 
 # tam2
 tam: Go on, then. Before I say something nice.
 
 # tam3
-[!tamquest !m_tam !freed] tam: You're alive! And you're early. And you're... tied to a farmer?
-[!tamquest !m_tam freed] tam: You're alive! We heard the old tree's well. We heard two people did it. Nobody said you were still... tied to a farmer?
-[!tamquest !m_tam] juni.cross: Orchardist.
-[!tamquest !m_tam] ami.dry: It's a long story.
+[!tamquest !m_tam !freed !letter] tam: You're alive! And you've brought... Ami. Why have you brought *her?*
+[!tamquest !m_tam !freed !letter] ami.dry: She's stuck to me.
+[!tamquest !m_tam !freed !letter] juni.cross: *You're* stuck to *me*.
+[!tamquest !m_tam freed] tam: You're alive! We heard the old tree's well. We heard it was the pair of you. Grey laughed, and Grey's a wolf.
 [!tamquest !m_tam] tam: You came back. You've never come back.
 [!tamquest !m_tam] ami.shy: I was passing.
 [!tamquest !m_tam] tam: You were passing. Up a hill. Listen, Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. I can't get near her.
@@ -349,34 +340,41 @@ tam: Go on, then. Before I say something nice.
 
 # meet
 > party ami juni
-> place juni 20 23 up
-> place ami 33 24 left
-> hide ami
+> place juni 5 24 right
+> place ami 20 23 up
 > title The Twining | Together
 > fade in 700
-> look 20 20
-: Morning, in the old wood. Somebody has got here first, and is hugging the tree.
-juni.soft: Ninety-one, ninety-two... breathe out, love... ninety-three hands round. Look at the size of you.
-> show ami
-> look 23 22
-> move ami 24 23
-ami.cross: Step away from the tree.
-juni.warm: Morning!
-ami.cross: I said step away.
-juni: I heard you. I'm holding a measurement. If I let go I'll have to start again.
+> look 20 21
+> see brushwood
+: Somebody has stacked dry brush all the way round Grandmother's roots, very neatly. There's a small fire off to one side, waiting.
+: And there's somebody standing with both hands flat on the bark. She's got her back to the road. She isn't moving.
+> look off
+> move juni 17 23 run
+> look 20 21
+juni.cross: Get *away* from her!
+> face ami juni
 > emote ami ...
-ami.cross: What are you doing to her?
-> face juni ami
-juni.look: Looking for live wood. There's a strip up this side, about a hand wide, still green. If I graft on to that I can bridge the rot, feed her up, and see her through to summer.
-ami.dry: Summer.
-juni: Trees are slow. It's most of their charm.
-ami.grave: It's in my wolves. It's in the water. By summer there won't be anything left. You burn it out, down to clean wood, and she grows again.
+ami.look: Of course it's you.
+juni.cross: Of course it's me! Who did you think they'd send?
+ami.dry: I was hoping for the one with the hip.
+juni.look: You got here first.
+ami.look: Yes.
+juni.look: And you haven't lit it.
+ami.cross: I was *about* to.
+> wait 400
+ami.grave: It's in my wolves, Juni. It's in the water. You burn it out, down to clean wood, and she grows again.
 juni.cross: In four hundred years!
-ami.dry: Trees are slow. I hear it's most of their charm.
-> emote juni anger
-juni.cross: Who are you?
-ami.grave: Ami. Pale Pack. Moon druid. You?
-juni.grave: Juni Fairweather. Orchard Row. I'm the one who's going to stop you setting fire to my grandmother.
+ami.dry: Trees are slow. I thought you liked that about them.
+juni.grave: There's a strip up this side that's still green. It's about a hand wide. I can graft on to that, and bridge the rot, and see her through to summer.
+ami.grave: By summer there won't be anything left.
+juni.grave: Yes. That's just what you'd have said about the last lot. Twenty trees, Ami.
+ami.look: Nineteen.
+juni.cross: What?
+ami.grave: Nothing.
+> move juni 20 22
+> face juni down
+: Juni gets in between Ami and the tree. She's gone very quiet, and very polite.
+juni.grave: I'd be so grateful if you'd step away from my grandmother.
 ami.cross: She's not *your* grandmother.
 juni.cross: She's everybody's grandmother! That's what's good about her!
 > shake 1.2
@@ -421,7 +419,7 @@ juni.shock: You did. I know you did. I felt it, and it isn't my lip.
 > anim juni thrust 9
 : Juni pinches herself, hard, above the elbow.
 ami.cross: *Ow!* Do that again and I'll bite you.
-juni.laugh: Then you'd have to feel it! Oh, that's horrible. That's amazing.
+juni.laugh: Then you'd have to feel it! Oh, that's horrible. That's *wonderful*. Eleven years I've wanted to do that.
 > go bud
 = back
 > anim juni emote 6
@@ -437,8 +435,8 @@ ami.dry: That didn't happen.
 > look 20 25
 > see blight
 : Behind them the ground splits. What comes up was a flower, once.
-ami.grave: Can you fight?
-juni.grave: I can garden aggressively.
+juni.grave: You go left.
+ami.cross: *You* go left!
 > set met
 > fight bud
 > then after_bud
@@ -476,20 +474,22 @@ juni.worry: Come back! Come back, come back, *ow*, come back!
 > face ami juni
 > face juni ami
 ami.dry: Forty steps. I've known dogs on longer ropes.
-juni.look: Gran had a song about this. Two druids, one dying thing. They both pour themselves into it, and it ties them together. What one feels, both feel. She called it the Twining.
-ami.worry: How does the song end?
-juni: It doesn't. She always stopped to check on the bread.
-ami.worry: So we don't know how to get it off.
-juni: Somebody will. There's a village south of here, Sill. It's full of old people. Somebody old always knows.
+ami.worry: Your gran had a song about this. She used to sing it in the barn. Two druids, one dying thing...
+juni.look: They both pour themselves into it, and it ties them together. What one feels, both feel. The Twining.
+ami.worry: How does it end? I never heard the end.
+juni: Nobody did. She always stopped to check on the bread.
+> wait 400
+: For a moment they're both thinking of the same kitchen. They both notice. They both stop.
+juni.grave: Well. Somebody old will know how you get it off. Nan and Dorrit, down in Sill. They know everything.
 ami.worry: And her?
 > face juni up
 juni.soft: She's leaning on us. Can you feel it? Like somebody asleep on your shoulder. While we're tied, she can hold on. Until the full moon.
 : Ami can feel it. She nods. For Ami, that is a speech.
 ami.dry: Five nights. Tied to a gardener.
-juni.warm: I should tell you I snore.
-ami.dry: I expect I'll notice.
+juni.cross: Tied to a *firework*. And I should warn you that I snore.
+ami.dry: I know. I had the next blanket for four winters.
 > set ways
-> goal sill 27 14 Take the south road to Sill
+> goal sill 27 14 Take the south road to Sill, and ask Nan and Dorrit
 : You can now use Rootways. Touch an old tree, or open the menu, and step home whenever you like.
 
 # g_touch

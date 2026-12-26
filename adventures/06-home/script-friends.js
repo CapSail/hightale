@@ -324,7 +324,7 @@ fen: One's asleep in the wardrobe. The other one's telling him about it.
 fen.warm: They're awful. I'd die for them. I'd just like to do it sitting down.
 
 # fr_fen2
-fen: I saw you two go by, the first morning. When the trees started. You had a pear, and a bag, and a face like a wet Monday. I had one twin on each hip, and I'd just put my hand up with everybody else.
+fen: I saw you go by, that first morning. When the trees started. You had a pear, and a bag, and a face like a wet Monday. I had one twin on each hip, and I'd just put my hand up with everybody else.
 juni.shock: You voted for me, too?
 fen: I did. I went home and I thought, I've sent somebody's girl up into that wood because I've got two of my own. I packed that cart the same week. I've been selling seeds ever since. I couldn't tell you why. It seemed like the opposite.
 > wait 600

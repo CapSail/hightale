@@ -3,18 +3,26 @@ export default String.raw`
 > set visit1
 > place juni 7 9 up
 > place ami 8 9 up
-juni.shy: So. This is it. It's not much.
-ami.worry: There's a wall on every side.
-juni.dry: That's what makes it a house.
+juni.shy: So. Here it is. You know where everything goes.
+: Ami hasn't stood in this kitchen for twelve years.
+ami.look: It's got smaller.
+juni.dry: You've got bigger.
+ami.dry: Not by much.
 > move ami 9 8
 > face ami up
+ami.look: There was a bench. All along that wall. You could get nine people on it.
+juni.shy: I burned it. The winter after Gran. There was only me.
 ami.look: One bowl.
 juni.shy: Yes.
 ami.look: One spoon. One chair.
 juni.dry: I'm very organised.
 > face ami juni
-: Ami looks at the chair. Then she sits down on the floor beside it, with her back against its leg, as though that had been the idea all along.
-ami.soft: There. Now you've got two.
+: Ami looks at the chair. Then she sits down on the floor beside it, with her back against its leg.
+> anim ami sit 6
+ami.look: There. Now you've got two.
+[!truce] juni.look: Are you being *nice?*
+[!truce] ami.dry: No. My feet hurt.
+> idle ami
 > set visited
 : You can cook at the pot, mend things from the table, and spend an evening by the hearth. The beds outside will grow whatever you plant, and faster if you sleep. There's an old book on the stool that might be worth a look.
 

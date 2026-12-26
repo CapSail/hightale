@@ -1,6 +1,9 @@
 // kind fields: art, hp, atk, def, spd, nerve (weak hits before it rattles), weak, tough, moves (in order, always shown first), half (moves once under half health)
 const b = (name, pow, o = {}) => ({ name, pow, ...o }), big = (name, pow, o = {}) => ({ name, pow, big: true, wind: 1, ...o });
 export const FOES = {
+  amib: { noflee: true, name: 'Ami', art: 'ami', hp: 112, atk: 27, def: 4, spd: 11, nerve: 3, weak: ['root'], moves: [b('Crack on the shins', 0.85), b('Rap on the knuckles', 0.75), big('Sweep your legs', 1.7), { name: 'Dance about', t: 'self', shield: 1 }] },
+  junib: { name: 'Juni', art: 'juni', hp: 110, atk: 16, def: 7, spd: 7, nerve: 3, weak: ['moon'], moves: [b('Apologetic thump', 0.9), { name: 'Honey', t: 'self', heal: 14 }, big('Two hands, like a gatepost', 1.8), b('Apologetic thump', 0.9)] },
+  ash: { name: 'What was under the ash', art: 'flower', hp: 104, atk: 25, def: 4, spd: 5, nerve: 2, weak: ['thorn', 'moon', 'claw'], tough: ['root'], moves: [b('Lash', 0.85), b('Black sap', 0.6, { poison: 2 }), big('Pull you under', 1.9)] },
   rat: { name: 'Pear rat', art: 'rat', hp: 39, atk: 15, def: 3, spd: 6, nerve: 2, weak: ['root', 'claw'], pocket: 'pear', moves: [b('Nip', 0.8), b('Nip', 0.8), big('Leap for the throat', 1.9)] },
   wolf: { name: 'Hill wolf', art: 'wolf', hp: 41, atk: 14, def: 4, spd: 12, nerve: 2, weak: ['moon'], moves: [b('Bite', 0.9), { name: 'Howl', t: 'self', rage: 1 }, b('Bite', 1)] },
   bud: { noflee: true, hint: "Swallow is the one to fear. Root Snare stops it. Bear shape's claws hurt it most.", name: 'Blightbud', turns: 2, art: 'flower', hp: 163, atk: 21, def: 5, spd: 4, nerve: 3, weak: ['claw', 'thorn'], tough: ['root'], moves: [b('Lash', 0.9), big('Swallow', 2.4), b('Lash', 0.9, { poison: 2 })] },
@@ -19,6 +22,10 @@ const J = { id: 'juni', name: 'Juni', max: 62, breath: 24, atk: 15, def: 8, spd:
 export const START = { juni: J, ami: A };
 // lv: where they should be by then; the tester uses it. ask: the question this fight asks.
 export const FIGHTS = {
+  bout: { sport: true, noflee: true, xp: 20, only: 'juni', foes: ['amib'], lv: 1, ask: 'A friendly. Losing is allowed.' },
+  ash: { noflee: true, hint: 'Snare the one that means to pull you under. Moonlight and thorns do the rest.', xp: 110, foes: ['ash', 'ash'], lv: 3, ask: 'Two at once, both with a big blow.' },
+  bout2: { sport: true, noflee: true, xp: 40, only: 'juni', foes: ['amib'], lv: 8, mul: [3.2, 2] },
+  bout3: { sport: true, noflee: true, xp: 40, only: 'ami', foes: ['junib'], lv: 8, mul: [2.6, 1.65] },
   pears: { noflee: true, hint: 'When a name turns red, use Root Snare or Guard before it lands.', xp: 50, only: 'juni', foes: ['rat', 'rat'], lv: 1, ask: 'Learn the big blow warning. Snare or guard it.' },
   hill: { noflee: true, hint: 'Bear shape can take the bites. Moonlance is what they are weak to.', xp: 60, only: 'ami', foes: ['wolf', 'wolf'], lv: 1, ask: 'Learn shapes. Bear for the hits, moonlance for the weakness.' },
   bud: { foes: ['bud'], lv: 2, ask: 'First fight together. Stop Swallow.' },

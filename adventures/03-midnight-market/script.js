@@ -173,7 +173,7 @@ mask1: You'll be back. It's always the left.
 mask2: Stand in the light a moment. Lovely. You've a good long one.
 # stall_apology
 [!m_s6] mask1: Apologies. This one's sincere. That one's cheaper.
-[!m_s6] ami.dry: I could've used one of those, the morning we met.
+[!m_s6] ami.dry: I could've used one of those, the morning we got tied.
 [!m_s6] juni.warm: You called me a gardener.
 [!m_s6] ami.warm: You are a gardener. I just said it in the wrong voice.
 [!m_s6] > set m_s6
