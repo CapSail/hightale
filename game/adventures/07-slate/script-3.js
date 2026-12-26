@@ -103,7 +103,7 @@ ami.soft: Nothing.
 > move ami 27 27
 > face ami down
 : And she sits down. She sits on the road, with her back against what used to be Juni's shins.
-[visit1] : She did it once before, against the leg of a chair, the first time she ever saw Juni's kitchen.
+[visit1] : She did it once before, against the leg of a chair, the day she came back to Juni's kitchen.
 > wait 1000
 juni.worry: ...What do you need?
 ami.soft: I don't need anything.

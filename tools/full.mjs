@@ -10,7 +10,7 @@ const cmd=(method,params={})=>new Promise(r=>{wait[++n]=r;w.send(JSON.stringify(
 const shot=async f=>{const q=await cmd('Page.captureScreenshot',{format:'jpeg',quality:70});if(q.data)fs.writeFileSync(`${D}/${f}.jpg`,Buffer.from(q.data,'base64'))};
 await cmd('Page.enable');await cmd('Runtime.enable');await cmd('Network.enable');await cmd('Emulation.setDeviceMetricsOverride',{width:+W,height:+H,deviceScaleFactor:1,mobile:mob==='1'});
 await cmd('Page.navigate',{url:'http://localhost:4801/'});await z(3000);await shot('00-title');
-await ev(`(async()=>{await import('/dev/look.js');await import('/dev/robot.js');await import('/dev/wander.js');await import('/dev/early.js');window.EYES=1;window.NOSY=1;window.KEEP=1;return 1})()`);
+await ev(`(async()=>{await import('/dev/look.js');await import('/dev/robot.js');await import('/dev/wander.js');await import('/dev/early.js');window.EYES=1;window.NOSY=1;window.KEEP=1;window.EARLYWATCH=1;return 1})()`);
 let done=null;const t0=Date.now();
 ev(`(async()=>{await T0(()=>Object.keys(HT.G().flags).length>1,8000);Object.assign(HT.G().set,${settings});return (await T1('y_done',${(+secs)*1000}))})()`).then(r=>done=r);
 const maps=new Set();while(done===null&&Date.now()-t0<(+secs+15)*1000){await z(350);const q=await cmd('Runtime.evaluate',{expression:`(()=>{const G=HT.G();return JSON.stringify([HT.F.on?'fight-'+HT.F.id:G.map,G.lv,document.querySelector('#fade').classList.contains('on')])})()`,returnByValue:true});let v;try{v=JSON.parse(q.result.value)}catch{continue}if(v[0]&&!v[2]&&!maps.has(v[0])){maps.add(v[0]);await shot(String(maps.size).padStart(2,'0')+'-'+v[0])}}

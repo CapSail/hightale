@@ -10,6 +10,7 @@ L=[]
 for f in sorted((R/'tools').glob('see_*.txt')):
     for q in f.read_text('utf-8').splitlines():
         if q.strip() and q[0]!='#': L.append([x.strip() for x in q.split('|')])
+SIGNED={'bolster','stumps','twins','emptyplate','stickbloom','woodpile','brushwood'} # the painter signed these low on the right: cut that corner off
 PIC={n:p for _,_,n,p in L if n!='note' and n[0]!='='}
 STYLE=(" A rich classical oil painting on canvas, soft visible brushwork, deep glazes, one clear subject filling the picture, seen close, easy to read when small. "
        "The background shows only the place that is described and is otherwise plain, dark and soft. Set long ago in a fairy tale. An empty scene with only the things described, plain blank surfaces, the painted scene running off all four edges.")
@@ -28,7 +29,7 @@ def cut():
     for n in PIC:
         p=OUT/f'{n}.png'
         if not p.exists(): print('not painted',n); continue
-        o=R/f'game/art/s_{n}.webp'; Image.open(p).convert('RGB').crop((200,60,840,460) if n=='paper' else (46,29,W-46,H-29)).resize((640,400),Image.LANCZOS).save(o,quality=66,method=6); b+=o.stat().st_size
+        o=R/f'game/art/s_{n}.webp'; Image.open(p).convert('RGB').crop((200,60,840,460) if n=='paper' else (20,0,916,560) if n in SIGNED else (46,29,W-46,H-29)).resize((640,400),Image.LANCZOS).save(o,quality=66,method=6); b+=o.stat().st_size
     print(len(PIC),'pictures',b//1024,'KB')
 def put():
     n=0

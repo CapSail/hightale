@@ -1,0 +1,27 @@
+# the May Show, the Low Acre and the long day (Dec 25). The `> see` lines are already in the scripts
+01-heartwood/none|none|showpear|one enormous perfect golden pear with a rosy red blush down one side, sitting on a plain wooden surface, glowing in warm morning light
+01-heartwood/none|none|stumps|a grassy orchard field at dawn full of very low sawn off tree stumps, each stump is only knee high, wide and flat topped and burned black like charcoal, in the front is one single black stump seen close with one short green twig standing up on it tied round with a band of twine
+01-heartwood/none|none|oldwall|an old low dry stone field wall running across long grass, seen from the side, the long flat top stones are solid and polished smooth from years of sitting, with one apple core left on top, evening sun, no holes
+01-heartwood/none|none|twins|four tiny toddler boots in a row on the grass, two little red boots and two little blue boots, all very small and very muddy, with two sticky toffee apples on wooden sticks lying in front of them
+01-heartwood/none|none|bigcabbage|one gigantic green cabbage as big as a sheep sitting on a small three legged wooden stool on the grass at a village fair, coloured bunting behind
+01-heartwood/none|none|stickbloom|one dead grey stick standing upright in a clay pot, with a small green twig bound to it with twine, the green twig has two leaves and one open white blossom
+01-heartwood/none|none|stickash|a small soft heap of fine pale grey wood ash like powder on bare earth, a few bits of charred black stick in it, with one single thin bright green shoot growing up out of the middle, a wisp of smoke
+01-heartwood/none|none|emptyplate|one empty plain white china plate on a rough wooden table on a sunny village green in spring, bright daylight and green grass behind, a blue prize ribbon beside the plate, the plate is completely clean and empty
+01-heartwood/none|none|brushwood|dry brushwood stacked neatly all round the huge gnarled roots of an enormous ancient tree, a small campfire burning on the ground nearby, blue morning light
+01-heartwood/none|none|bootstone|one worn brown leather boot lying on its side on a dirt road, with one very small round pebble next to it
+01-heartwood/none|none|bolster|looking down from high above at a made double bed in a small old inn, two pillows at the top, one on the left and one on the right, a dark red blanket, and one single long narrow linen bolster laid straight down the exact middle of the bed from the pillows to the foot, soft wrinkled cloth, dividing the bed into a left half and a right half, candlelight
+01-heartwood/none|none|bolsterfloor|one long white bolster pillow lying crumpled on wooden floorboards in the far corner of a small inn room, in morning sunlight, a few loose feathers near it
+01-heartwood/none|none|littlefire|a small campfire at night in an underground cave of tree roots, the sticks are stacked very neatly crosswise in pairs, small orange flames
+01-heartwood/none|none|emptywood|the dark edge of a wood at night under a full moon, a narrow empty path going in between the trees, white petals on the ground, nobody there
+01-heartwood/none|none|opendoor|the view out through a wide open old cottage doorway at night into pouring rain and darkness, a wet stone doorstep with rain splashing on it, the plank door swung back against the wall, warm light from inside falling on the wet stones, nothing outside but rain and a dark garden
+01-heartwood/none|none|leaningtree|one tall old pear tree in an orchard leaning over very far to one side, its roots pulled half out of the earth
+01-heartwood/none|none|blacksap|close up of the grey bark of an old pear tree with thick glossy black sap running slowly down from a crack
+01-heartwood/none|none|woodpile|a neat stack of split firewood against a cottage wall beside a stone doorstep, the logs laid crosswise in pairs, early winter morning with frost
+01-heartwood/none|none|blackring|close up of a tree stump split open down the middle, the wood is pale and sound at the outside edge and the heart in the centre is black and soft and rotten
+01-heartwood/none|none|oldletter|one small folded square of old brown stained paper lying among tree roots and earth, next to a rusty trowel
+01-heartwood/none|none|tamboot|one single big old fur trimmed leather winter boot standing alone and empty on grass beside a campfire, only one boot, evening
+01-heartwood/none|none|littletree|one small young pear tree in pink blossom alone on a bare moonlit hill, a neat ring of stones around its trunk and a wooden bucket of water beside it
+01-heartwood/none|none|pip|a small hole poked in dark garden soil with three tiny flat brown apple seeds lying in it, seen from directly above, each seed no bigger than a fingernail, a little loose earth and moss round the edge
+01-heartwood/none|none|beargate|one big brown bear standing up on its hind legs with both front paws on the top bar of a wooden farm gate, pushing it over, at dusk
+01-heartwood/none|none|treatytin|one very small old rusty round tin with its lid off, sitting in a gap between the grey stones of a dry stone wall at dusk, one folded sheet of yellowed paper tied with string inside it
+01-heartwood/none|none|lanterndance|a wooden fiddle resting on a tree stump, many glowing paper lanterns hung in the branches of a huge pink blossom tree at night, trampled grass, fallen petals, full moon

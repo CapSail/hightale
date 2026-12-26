@@ -181,6 +181,20 @@ for n,o,k in [('goldie','i_minnow',(1.5,1.05,.4,.1,12)),('carp','i_trout',(1.35,
 P['i_jam']=hue(P['i_honey'],1.5,.45,.55,.1,6); P['i_pickle']=hue(P['i_honey'],.8,1.25,.5,.1,0)
 def slate(): # the streets of adventure five: worn slabs on the left, herringbone brick on the right
     B=R+'vendor/eliza/Structure/Floor/'; c=im(B+'Tile C.png'); h=im(B+'Herringbone A.png'); o=Image.new('RGBA',(96,128)); o.paste(c.crop((64,64,128,192)),(0,0)); o.paste(h.crop((0,0,32,96)),(64,0)); o.paste(h.crop((0,0,32,32)),(64,96)); a=np.array(o).astype(float); a[:,:64,:3]*=1.02; a[:,64:,:3]*=.84; Image.fromarray(a.clip(0,255).astype('uint8')).save(R+'game/art/slate.webp',lossless=True)
+# the May Show and the Low Acre (Dec 25): a shut gate, burned stumps with green twine on, a wall to sit on, and one small pear tree
+add('gate',cut(O+'submission_daneeklu/submission_daneeklu/tilesets/fence_alt.png',0,5,3,1))
+_b=np.array(P['stump']).astype(float); _l=(_b[...,:3]@np.array([.3,.59,.11]))[...,None]; _b[...,:3]=(_l*.36+_b[...,:3]*.06)*np.array([.95,.93,1.05]); _s=Image.fromarray(_b.clip(0,255).astype('uint8')); P['stumpburn']=_s.copy()
+_t=Image.new('RGBA',(_s.width,_s.height+8)); _t.alpha_composite(_s,(0,8)); _k=_t.load(); _m=_s.width//2
+for _y in range(0,13): _k[_m,_y]=(96,150,58,255); _k[_m+1,_y]=(62,108,40,255)
+for _x,_y in((_m-1,1),(_m-2,0),(_m+2,3),(_m+3,2),(_m+4,2),(_m-1,2)): _k[_x,_y]=(150,200,90,255)
+for _x in range(_m-3,_m+5): _k[_x,11]=(150,200,90,255); _k[_x,13]=(110,160,64,255)
+P['stumptwine']=_t
+_sl=O and F+'Stone Slab.png'; _L=cut(_sl,2.25,2.4,1.6,1.2); _L=_L.crop(_L.getbbox()); _M=cut(_sl,1,2.4,1,1.2); _M=_M.crop(_M.getbbox()); _w=Image.new('RGBA',(96,_L.height+18))
+for _q,_x,_y in((_L,0,18),(_L,48,18),(_M,0,9),(_L,_M.width-1,9),(_M,_M.width+_L.width-3,9),(_L,0,0),(_L,48,0)): _w.alpha_composite(_q,(min(_x,96-_q.width),_y))
+P['lowwall']=_w.crop(_w.getbbox())
+P['sapling']=P['blossom2'].resize((P['blossom2'].width*6//10,P['blossom2'].height*6//10),Image.NEAREST) if 'blossom2' in P else P['blossom'].resize((56,60),Image.NEAREST)
+_p=P['i_pear'].crop((8,4,19,18)); _p=_p.crop(_p.getbbox()); P['bigpear']=hue(_p,1.55,1.12,.42,.25,10); P['bigpear']=P['bigpear'].resize((P['bigpear'].width*2,P['bigpear'].height*2),Image.NEAREST)
+P['bigcabbage']=P['i_cabbage'].resize((P['i_cabbage'].width*5//2,P['i_cabbage'].height*5//2),Image.NEAREST)
 def pack():
     it=sorted(P.items(),key=lambda k:-k[1].height); W=1280;x=y=h=0;M={};L=[]
     for n,i in it:
