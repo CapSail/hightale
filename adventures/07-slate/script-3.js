@@ -381,17 +381,46 @@ ami.warm: That's *extremely* all right.
 = on
 > fade out 1000 candle
 > hot
-: So for once Juni doesn't do a thing. Every time her hands come up, to help, to hold, to see to somebody, Ami takes them, and kisses the palms, and puts them back down on the rug over her head.
+: So for once Juni doesn't do a thing. It lasts about as long as it takes Ami to undo one button.
+ami.warm: What's that hand doing?
+juni.shy: ...Helping.
+: Ami takes the hand, and kisses the palm, and puts it back down on the rug over Juni's head. She does the same with the other one, when it comes up to see what happened to the first.
 ami.warm: No. You're not at work.
 juni.worry: But I could just...
 ami.warm: You could just lie there.
-: It's a good deal harder than it sounds. She's spent her whole life being the one who does the doing. Ami undoes her as if there wasn't a clock in the house. She takes a button, and then a long time. She takes the next. She kisses her where the bark was, wrist, and elbow, and the inside of her arm, until there's nothing there but skin, and it's all awake.
+> wait 500
+: It's a good deal harder than it sounds. She's spent her whole life being the one who does the doing. Ami undoes her as if there wasn't a clock in the house. She takes a button, and then a long time. She takes the next.
+juni.shy: You must be cold. I could put a log...
+ami.warm: Juni.
+juni.shy: Sorry.
+: She kisses her where the bark was, wrist, and elbow, and the inside of her arm. She's got a kiss for every inch it took. She goes on until there's nothing there but skin, and it's all awake.
+> wait 700
+ami.soft: Still thinking about the pan?
+juni.shy: What pan?
+: That gets her a reward. It's slow, and it's just under the ear, and it goes on for some time. Juni's hands come up off the rug all by themselves. They stop in the air. She puts them back.
+> wait 500
+ami.soft: Oh, *well* done.
+: Juni goes red to the elbows. She'd no idea she wanted that. It goes straight down through her, and Ami feels it go, and raises one eyebrow.
+ami.warm: Did you like that?
+juni.shy: ...You know I did.
+ami.warm: You're lying there beautifully. I've never seen anybody do nothing so well.
+juni.shy: *Ami*...
+> wait 600
 : She goes down slowly, and she won't be hurried, and she stays. Juni's got nothing to hold on to. She's got nothing to be good at. There's just the firelight, and that dark head, and heat, coming up through her in long slow rings like something dropped in a pond.
+: Twice it gets close, and twice she tries to help it along. Twice Ami simply waits until she's stopped trying.
 juni.shy: I'm not... I'm not doing anything for *you*...
 ami.soft: You're doing it now. Can't you feel?
-: And she can. It's coming right back down the thread, every bit of it, doubled: how Ami likes the sounds she makes, how much she likes simply being let. Juni had thought that this was a thing you had to earn.
-: She doesn't earn it. It arrives anyway. It takes her from the heels up, all at once, and she shouts so loud that the hens go off, and at the other end of the thread it takes Ami as well, who'd only been minding her own business.
 > wait 900
+: And she can. It's coming right back down the thread, every bit of it, doubled: how Ami likes the sounds she makes, how much she likes simply being let. Juni had thought that this was a thing you had to earn.
+: Something in her that's been standing up for years sits down.
+> wait 700
+juni.soft: ...All right.
+ami.soft: There you are.
+> wait 1000
+> flash #ffd9b0
+: She doesn't earn it. It arrives anyway. It takes her from the heels up, all at once, and she cries out, and nobody needs her to do anything about it.
+> wait 1300
+: At the other end of the thread it's taken Ami as well, who'd only been minding her own business. Out in the yard the hens have gone off like a bag of spanners.
 juni.laugh: ...I didn't do *anything!*
 ami.warm: I know. You were *awful*. Come here.
 > cool

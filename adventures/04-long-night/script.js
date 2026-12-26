@@ -171,13 +171,49 @@ juni.worry: Is that nice, or are you being polite?
 ami.dry: When have I ever been polite?
 [!spice] : So Juni asks. She asks before everything. And Ami, who has never liked saying things, says them.
 > hot
-: So Juni asks. She asks about the collar, and about the buttons, one at a time. She asks about the place below Ami's ear that she's been sure of for months, and finds out she's been half an inch out. She's thorough. She always was. She asks in a whisper, with her mouth so close that the question and the thing itself are nearly the same.
+: So Juni asks. She asks about the collar, and about the buttons, one at a time. She does it in a whisper, with her mouth so close that the question and the thing itself are nearly the same.
+juni.soft: This one?
+ami.soft: Yes.
+juni.soft: And this one?
+ami.shy: They're all yes. It's a row of *yes*.
+juni.warm: I'd rather have them one by one.
+> wait 500
+: She asks about the place below Ami's ear that she's been sure of for months, and finds out she's been half an inch out.
+juni.shock: Why did you never *say*?
+ami.shy: You were so pleased with yourself.
+: It's strange without the thread. It's so quiet. Juni puts her hand flat on Ami's ribs, and there's a heart going under it like a rabbit's. She'd have known that, before. She'd never have had to find it.
+> wait 600
+juni.worry: You're nervous.
+ami.shy: So are you. Your hands are cold.
+juni.soft: Shall I warm them up?
+ami.shy: ...I've got an idea where.
+> fade out 1200 candle
+: That's the first thing Ami's said without being asked. They both notice it. Then she says another one. It's a small one, into Juni's shoulder, and Juni has to ask her to say it again.
+ami.shy: I said, not so careful.
+> wait 600
+: So Juni's a bit less careful. She listens with everything she's got: her hands, and her mouth, and the side of her face. A breath that stops means one thing. A breath that catches means quite another. She'd had the answers given to her, all this time, and never learned to read.
+juni.soft: Is that...?
 ami.shy: Yes. Yes. Juni. You don't have to ask about every...
 juni.warm: Shall I stop asking?
-> wait 700
+> wait 900
 ami.shy: No.
-> fade out 1200 candle
-: It turns out Ami has a great many words, when somebody goes looking for them. She uses most of them. She uses some of them twice.
+: She goes on asking. She asks lower down. It takes Ami longer to answer each time, and the answers aren't words so much. Then Ami gets a hand in her hair, and starts asking *her*.
+ami.soft: Here? Do you like... is that it? Don't nod. I can't see you nod.
+juni.shy: *Yes*. That's it. That's...
+: They find a way to move that suits them both, with their foreheads together, in the dark. It's slow, because neither one knows how close the other is. All they can do is tell each other.
+> wait 600
+juni.shy: Are you...?
+ami.shy: Nearly. You?
+juni.shy: Nearly. Wait for me.
+ami.soft: I'm waiting. I'm *waiting*. Hurry up.
+> wait 1000
+juni.soft: May I...
+ami.soft: *Yes.*
+> flash #ffd9b0
+> wait 1200
+: And there isn't any thread, and nobody could have told you which of them it was that got there first. They both thought it was the other one.
+: It turns out Ami has a great many words, when somebody goes looking for them. She's used most of them. She's used some of them twice.
+juni.warm: Was that nice? Or were you being polite?
 > cool
 [!spice] > fade out 1200 candle
 : The lamb leaves in disgust.
@@ -550,14 +586,42 @@ ami.dry: So it is.
 : The thread's as fine as a hair, and warm, and it goes where it's put. Ami puts it round both of Juni's wrists, and over the top of the bedpost, and ties it in a bow.
 ami.soft: One pull and it's undone. You know that?
 juni.warm: I know that. Why d'you think I'm not pulling?
-: Then Ami takes her time. She's got all night, and a woman with no hands to hurry her. She goes down her with her mouth and the ends of her hair, and stops, and goes back up to be kissed, and starts again. The bedpost creaks. The bow holds.
-juni.shy: Ami. Ami, if you stop there again I'll... I'll...
+> wait 500
+: Ami sits back on her heels to look at it. Then she goes on looking. She's got all night, and a woman with no hands to hurry her.
+juni.shy: Well?
+ami.warm: I'm thinking where to start.
+juni.shy: You could start *anywhere*.
+ami.warm: That's what makes it hard.
+: She starts with the ends of her hair. She lets it down over Juni's face, and draws it along her throat, and all the way down to her feet, and back. She doesn't touch her with anything else. The bedpost creaks.
+> wait 600
+juni.shy: That's not fair. That's not even *you*.
+ami.soft: You want me?
+juni.shy: You know I do. It's going all down the thread. It must be deafening.
+ami.soft: I like it better when you say.
+: So Juni says. For that she gets a kiss, a long one, that goes on until she's straining up after it. Then it's gone, and there's cool air where it was.
+> wait 500
+: Ami goes down her with her mouth, and stops, and goes back up to be kissed, and starts again. Every time she gets a little bit further before she turns round. Juni could draw a map of it. She knows precisely how far there is left to go.
+juni.shy: Ami. If you go back up there *once more*...
 ami.warm: You'll what?
-: Juni can't think what. It doesn't matter. This time she doesn't stop.
-: It's a strange thing, to have nothing to hold on with. All she can do is lie there and be loved, and there's nowhere to put it. So it fills her, and goes on filling her, right out to the ends of her tied hands, until there's no more room, and it all goes up like a lamp.
+: She looks at the bow. They both do. It's right there by her fingers. It'd only take one.
+> wait 900
+juni.shy: ...I'll wait.
+: That undoes Ami far worse than any pulling would. She has to put her face down on that soft belly for a moment, and breathe.
+ami.soft: You're a wonder. You know that? I'm going to be so good to you.
+> wait 600
+: This time she doesn't go back up.
+: It's a strange thing, to have nothing to hold on with. Juni's always got something in her hands: a crate, or a spade, or somebody else's trouble. All she can do now is lie there and be loved, and there's nowhere to put it.
+: So it fills her. It goes on filling her, slowly, right out to the ends of her tied hands. She thinks that must be all of it, and there's more. She'd no idea that there was so much *room*.
+> wait 700
+juni.shy: I can't... I haven't got anywhere to...
+ami.soft: Let it, then. I'm here. Just let it.
+> wait 1000
+> flash #ffd9b0
+: It all goes up like a lamp.
+> wait 1300
 : She says thank you. Out loud. She's furious about it later.
-: Afterwards it's Ami who pulls the end, and rubs her wrists for her, and kisses both of them where the thread was. Then she holds out her own.
-ami.warm: Now me. Do it up properly.
+: The bow held. It's Ami who pulls the end, and rubs her wrists for her, and kisses both of them where the thread was. Then she holds out her own.
+ami.shy: Now me. Do it up properly.
 juni.warm: I *offered* you a proper knot.
 > cool
 : It's a long piece of thread. There's no telling where it'll have got to by the morning.

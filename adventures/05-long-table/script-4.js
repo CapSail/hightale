@@ -73,13 +73,40 @@ juni.warm: I don't want to get it wet, Ami.
 > hot
 : The water's black, and silky, and warm on top and cold underneath. Juni's shoulders come up out of it like two moons. Ami swims round her once, the way a fox goes round a henhouse.
 juni.warm: I can feel you deciding.
-ami.warm: I've decided.
-: There's nothing to stand on just there, so they have to hold on to each other. Everything slides. Ami's thigh goes between hers, and the pond takes all their weight, and for a while there's only the small slap of the water, getting quicker.
-: Down below it's slow, and dark, and there's a warmth coming up through the pair of them like a spring through mud. Juni's got her mouth against Ami's wet shoulder, trying to be quiet. It's going very badly.
+ami.warm: I'm not deciding. I'm swimming.
+: She goes round again. It's a smaller circle. Her hair's floating out behind her, and the end of it trails across Juni's back like weed, and Juni jumps.
+juni.shy: That was *cold*.
+ami.warm: Was it? I'll come and see.
+: She doesn't, though. She goes under. The rings close up over her, and the pond goes flat, and there's Juni all by herself with the frogs, trying to look in every direction.
+> wait 1000
+juni.shy: Ami? ...Ami, I know you're down there. I can feel you *laughing*.
+> wait 800
+: There's a warm hand round her ankle. Then there's a mouth at the back of her knee, and it comes up through the dark like a bubble, a bit at a time, without any hurry, until Ami breaks the surface an inch from her nose.
+ami.soft: Hello.
+juni.shy: You were a long time.
+ami.warm: There was a lot of you on the way.
+> wait 500
+: There's nothing to stand on just there, so they have to hold on to each other. Everything slides. It's like trying to hold the moon. They kiss, and they sink, and they have to stop kissing to kick, and it makes them laugh into each other's mouths.
+: Then they find how to do it. Juni gets one arm over the planks at the edge. Ami's thigh goes between hers, and the pond takes all their weight. Neither of them's laughing.
+> wait 600
+juni.shy: Oh. That's...
+ami.soft: Slowly. If we go fast it makes a splash.
+: So it's slow. The water won't let it be anything else. It pushes back at everything, softly, and it carries every small movement on a good while after they've made it. There's only the slap of it against the wood, and it's keeping a sort of time.
 juni.shy: Somebody'll... the frogs...
 ami.warm: Let them learn something.
-: Right at the top of it Juni forgets to swim. So does Ami. They go under together, holding on, and for one long moment there's nothing in the world but two hearts, very loud. Then up, and air, and the two of them gasping and laughing like people who've been rescued.
+> wait 500
+: Down below it's cold, and up here it's cold, and in between there's a warmth coming up through the pair of them like a spring through mud. It's been on its way for a long time. Juni's got her mouth against Ami's wet shoulder, trying to be quiet. It's going very badly.
+: The slap of the water gets quicker. The moon's broken up into little bits all round them, and not one of the bits will hold still.
+ami.soft: Don't be quiet. There's nobody for a mile. Let me hear you.
+> wait 900
+: Right at the top of it Juni forgets to hold on to the wood. Ami forgets to swim.
+> flash #cfd8ff
+: They go under together, wrapped up tight, and for one long moment there's nothing in the world but two hearts, very loud.
+> wait 1400
+: Then up, and air, and the two of them gasping like people who've been rescued.
 : The rings go out across the pond and touch the far bank, and come all the way back.
+juni.laugh: The frogs have stopped.
+ami.warm: They're taking notes.
 > cool
 > fade in 900
 : They come home over the grass, in one blanket, walking like something with four legs. Juni has duckweed in her hair. There's a leaf on Ami somewhere, and Juni says it's going to take a very thorough search.
@@ -104,15 +131,45 @@ ami.shy: ...I don't know where to look.
 juni.warm: Take your time. Look at all of it.
 > fade out 1000 candle
 > hot
-: The buttons go all the way down. Juni goes slowly, and tells her what she sees, out loud, low, right against her ear: this, and this, and oh, look at this. Her hands follow the words. Ami watches those freckled hands in the glass, on her own bare skin, going lower, and she forgets to be shy. She forgets nearly everything.
+: The buttons go all the way down. Juni goes slowly, and she tells her what she sees, out loud, low, right against her ear.
+juni.soft: There's this. This bit here, where your neck goes into your shoulder. I've lost whole mornings to that.
+ami.shy: You haven't.
+juni.soft: I put salt in the porridge twice. You ate it.
+: Her finger goes along it as she says it. Ami watches the finger. She feels it, and she sees it, and the two don't quite happen at the same time.
+> wait 500
+juni.soft: And this. And oh, look at this.
+: Ami looks. She's looking at a stranger with her dress coming down, and two freckled hands on her bare skin, going lower. The stranger's breathing rather fast. She's got no idea what to do with her face.
+ami.shy: I can't. It's too much. I'll look at you instead.
+juni.warm: You can do that any day. Look at her. I'll introduce you.
+> wait 700
+: So she's introduced. It takes a long time, because Juni won't leave anything out. She does the ribs, and she does the hips. She's got something to say about the backs of the knees, and she has to go down there to say it.
+ami.shy: You can't even *see* those in the glass.
+juni.warm: No. I just wanted to.
+: By the time she comes up again, Ami's forgotten to be shy. She's leaning back, with all her weight on somebody who carries crates. She watches those hands start down again, and this time she knows where they're going, and so does the woman in the mirror.
+> wait 700
+: They stop, just short.
+ami.shy: Why've you stopped?
+juni.soft: You shut your eyes.
+: She opens them. The hands go on.
+> wait 500
 ami.shy: Don't stop talking.
-juni.soft: I'd no plans to. Keep your eyes open, love. I want you to see what I see.
-: So she does see it. She sees her own mouth come open, and the red come up from her chest to her throat, and the black ribbon jump with her pulse. She's one hand flat on the glass and the other gripping Juni's wrist, to keep it exactly there.
-: She feels it climb, and then she sees it climb, on her own face, half a breath behind. She'd always thought she must look like somebody losing a fight. She looks like somebody being given something.
+juni.soft: I'd no plans to. You've gone pink, just here. It goes all the way down. You bite your lip on this side, did you know that? Only ever on this side.
+: She sees it. She sees her own mouth come open, and the black ribbon jump with her pulse. She's one hand flat on the glass, and it's making a mist round the fingers. The other's gripping Juni's wrist, to keep it exactly there.
+> wait 600
+: She feels it climb, and then she sees it climb, on her own face, half a breath behind. She'd always thought she must look like somebody losing a fight.
+ami.shy: Juni. I look...
+juni.soft: I know. I *know* you do. Stay and see.
+> wait 700
+: She looks like somebody being given something.
+> wait 1000
+> flash #ffd9b0
 : At the very end she does shut her eyes. She can't help it. She sees it anyway, from behind, over her own shoulder, through somebody who thinks she's the loveliest thing in the Vale.
-> wait 900
+> wait 1400
+: Juni holds her up until her knees have come back. There's a whole handprint on the glass, and it takes its time fading.
 ami.shy: ...Do I look like that every time?
 juni.warm: Every time. Why d'you think I leave the candle lit?
+> wait 500
+ami.warm: Swap round. Stand on your book.
 > cool
 : It's a very good mirror. They hang a shirt over it in the end, because it was *smirking*.
 > fade in 900

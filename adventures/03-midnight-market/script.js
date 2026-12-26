@@ -501,12 +501,41 @@ juni.shy: You're not supposed to know my name.
 juni.warm: I ought to warn you, stranger. I'm spoken for.
 ami.warm: Is she the jealous kind?
 juni.warm: Terribly. She's got teeth.
-: The stranger seems to have teeth as well. She's got very good hands, too, and she's in no hurry at all, and she wants to be told what Juni likes, out loud, in words, as if she'd never met her.
-: So Juni has to tell her. She goes scarlet from the hair to the hips. She tells her all of it, and the stranger does each thing as it's said, exactly that and not one bit more, until Juni's hanging on to the edge of the table and has run out of words with more than one part.
-: She's got one left. It's *now*. The stranger seems to have been waiting for it.
-ami.warm: And what's the name of this woman of yours? In case I meet her.
-: Juni tells her that as well. She tells her four times, each one higher than the last, and the end of it hasn't really got any letters in it. They probably hear it in Sill.
+: The stranger seems to have teeth as well. She tips the fox's nose up out of the way, and sets them very lightly in the side of Juni's neck, and leaves them there while she thinks. Then down comes the fox again.
+ami.warm: I don't know my way about, you see. I'm not from here. You'd have to tell me what you like.
+juni.shy: You *know* what I...
+ami.dry: Do I? We've only just met.
 > wait 600
+: And she takes both her hands away. She stands there in the candlelight with her fox's face on, a hand's breadth off, not touching her anywhere, being polite.
+juni.shy: You could... kiss me. If you like.
+ami.warm: Where?
+juni.shy: Well, on the...
+ami.warm: You've got a great deal of *where*, madam. I'd hate to get it wrong.
+: So Juni has to tell her. She says it to the floor, and the stranger can't hear her. She has to say it again to the mask. She goes scarlet from the hair to the hips.
+> wait 500
+: Up goes the fox's nose. The stranger does exactly that, and not one bit more, and then she stops and waits, with her head on one side.
+juni.shy: ...And then the other one.
+ami.warm: Like this?
+juni.shy: Slower than that. Oh. Yes. Like *that*.
+: It's a funny thing, but it gets easier. She's known what she likes for years, and never once had it all out in order and looked at it. By the third button she's stopped looking at the floor. By the last one she's giving *directions*.
+> wait 500
+ami.shy: You're very... clear. For a farmer.
+juni.warm: I haven't finished. Take the mask off. I want your mouth, and it's in the way.
+: The stranger loses her place, just for a moment. The fox goes on the floor. The hen goes after it.
+> wait 700
+: Now there's no mask, and they both go on pretending. It's worse without it. Ami looks her straight in the eye, and asks what's next, in that same polite voice, and it's got a shake in it.
+: Juni tells her, and gets it. She tells her again. She's hanging on to the edge of the table, and the words are getting shorter. She's down to *there*, and *yes*, and *more*. She's run out of anything with two parts to it.
+> wait 700
+ami.soft: You'll have to say when.
+: She's got that one left. She holds on to it for as long as she can, because once she's said it this will be over. She can feel Ami waiting for it with her whole body, like somebody at a starting rope.
+> wait 1000
+juni.shy: *Now.*
+> flash #ffd9b0
+: And then there's a name, after all. She says it four times, each one higher than the last, and the end of it hasn't really got any letters in it.
+> wait 1300
+: They probably heard it in Sill. Ami stays just where she is, with her cheek on Juni's hip, until the table stops shaking.
+ami.warm: Is that what she's called? This woman of yours?
+juni.shy: ...Mm.
 ami.warm: Pretty. I'll look out for her.
 > cool
 : The hen and the fox are on the floor in the morning, nose to beak.

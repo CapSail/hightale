@@ -351,14 +351,38 @@ juni.warm: It's been an hour. I should think I need some air.
 : There's air all over the kitchen. There's any amount of it. Neither of them brings this up.
 > fade out 900 candle
 > hot
-: Salt gets everywhere. It's in the bend of an elbow, and the dip of a throat, and along the underside of a breast, and Ami's got a very careful tongue and no plans for the evening.
+: Salt gets everywhere. It's in the bend of an elbow, and the dip of a throat, and Ami's got a very careful tongue and no plans for the evening.
 juni.shy: You're not... you can't still be finding any.
 ami.warm: I'm nearly sure there's some here.
-: There isn't. She knows there isn't. Juni's legs give out all the same, and they go down on the kitchen floor together, on a heap of wet coats that smell of the sea.
-: Juni can feel how badly Ami wants this. That's what does for her, in the end. She'd plenty of wanting of her own, and now there's all of Ami's poured in on top of it, right up to the brim, and one more drop would do it.
+: There isn't. She knows there isn't. She does the other elbow, to compare.
+juni.shy: You've salt on you as well, you know.
+ami.warm: Have I? Where?
+: So then it's a race, for a bit, and nobody can agree on the rules. The wet things come off, and stay where they drop. Juni finds a line of it along Ami's collarbone, as fine as frost. She follows it all the way to the end.
+> wait 500
+ami.shy: ...That's not where it stops.
+juni.warm: Isn't it?
+ami.shy: I'd keep going, if I were you.
+: Juni keeps going, until Ami's holding on to the shelf. Then the shelf turns out not to be much of a shelf. Juni's legs give out at about the same time. They go down on the kitchen floor together, on a heap of wet coats that smell of the sea.
+: They stay there a moment, nose to nose, getting their breath. They'd had to be so careful with breath, all that way down. They'd shared it out in sips.
+> wait 700
+juni.soft: We don't have to save any of it now.
+ami.soft: No.
+: So they don't. They kiss like people who've got a whole sky of it. When Ami goes back to looking for salt, she's stopped pretending that it's salt.
+> wait 500
+: She isn't in a hurry. She goes the long way round, by the ribs, and the soft underneath of a breast, and the hip. Everywhere she goes she stops, and breathes out, warm, on the place she's just made wet.
+juni.shy: That's cold. That's... oh. Do that again.
+: Juni can feel how badly Ami wants this. She'd plenty of wanting of her own, and now there's all of Ami's poured in on top of it, right up to the brim. She's afraid to move, in case it spills.
+> wait 600
 ami.soft: One more?
-juni.shy: *Please.*
-: It comes in like the sea, too. There's a long pull back, and a hush, and Juni's fingers wound tight in that dark hair. Then it breaks, and it breaks again, and the thread carries every wave over to Ami, who hasn't stopped.
+juni.shy: One more *what*?
+: Ami doesn't say. She only looks up, along the whole length of her, with her eyes gone black, and waits to be told.
+> wait 800
+juni.shy: ...*Please.*
+: It comes in like the sea does. There's a long pull back, first. It goes out, and out, and it takes all the sound with it, and Juni's fingers wind tight in that dark hair.
+> wait 1100
+> flash #cfe8ff
+: Then it breaks. It breaks again. The thread carries every wave of it over to Ami, who hasn't stopped.
+> wait 1200
 juni.shy: Come up. Come up here, it's your turn...
 ami.warm: I had mine when you had yours.
 juni.warm: Then have another one.
