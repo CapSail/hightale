@@ -153,7 +153,7 @@ def ami_body(b,tp,sk,r,a,k,hx):
         for y in range(39+e,hem+1):
             for x in range(64):
                 if skin[y,x] and not g[y,x] and (abs(x-c+.5)>6 if y<top else (not s[y,x] and y<top+7 and (abs(x-c+.5)>5 or a in('slash','thrust','shoot','spellcast')))) or (a in('slash','thrust','shoot','spellcast') and k>0 and 41+e<=y<top and skin[y,x] and not g[y,x] and not s[y,x] and r==2): arm[y,x]=1
-        prof={39:5,40:6,41:6,42:6,43:6,44:5,45:5,46:5}
+        prof={39:5,40:6,41:6,42:6,43:5,44:5,45:4,46:4}
         for y in range(39+e,top):
             h=prof.get(y-e,5)
             for x in range(c-9,c+9):
@@ -172,7 +172,7 @@ def ami_body(b,tp,sk,r,a,k,hx):
         for y in range(top,top+7):
             for x in range(64):
                 if skin[y,x] and not s[y,x]: arm[y,x]=1
-    P=[5,6,7,7,8,8,8,9,9] if front else [5,5.5,6,6.5,7,7,7,7.5,7.5]
+    P=[4,5,6,7,8,8,9,9,10] if front else [4.5,5,6,6.5,7,7.5,8,8,8.5]
     for y in range(top,min(63,hem)+1):
         t=(y-top)/(hem-top); cc=c0+(c1-c0)*t; h=P[y-top]; L,R=int(round(cc-h)),int(round(cc+h))-1
         if t>.5:   # it gives when a knee comes up
@@ -183,7 +183,7 @@ def ami_body(b,tp,sk,r,a,k,hx):
             if (x<L or x>R) and not arm[y,x] and (y>=top+7 or L-4<=x<=R+4) and not (skin[y,x] and y>=hem-1): o[y,x]=0
         for x in range(L,R+1):
             if arm[y,x]: continue
-            u=(x-(L+R)/2)/((R-L+1)/2); fold=t>.4 and x-L in(int((R-L)*.3)+(k%4==1),int((R-L)*.62)-(k%4==3))
+            u=(x-(L+R)/2)/((R-L+1)/2); fold=t>.4 and (x-L in(int((R-L)*.3)+(k%4==1),int((R-L)*.62)-(k%4==3)) if front else x in(int(c0)-3,int(c0)+2))
             o[y,x]=red[0] if x in(L,R) or y==hem else red[1] if u>.72 or fold or y==top else red[3] if -.65<u<-.05 else red[2]
         if y==hem:   # the hem dips in the middle
             for x in(L,R): o[y,x]=0 if not skin[y,x] else o[y,x]
@@ -260,9 +260,23 @@ def bake(who):
             fr=raw('hair/wavy/adult/fg',a); sd=raw('hair/xlong_wavy/adult/fg',a); bk=raw('hair/xlong_wavy/adult/bg',a)
             if fr is not None and sd is not None and fr.shape==sd.shape and fr.shape[0]==256: fr=fr.copy(); fr[64:128]=sd[64:128]; fr[192:256]=sd[192:256]
             hu=raw('hair/half_up/adult',a)
-            if fr is not None and hu is not None and hu.shape[0]==256 and fr.shape[0]==256:
+            if fr is not None and hu is not None and hu.shape[0]==fr.shape[0] and (fr.shape[0]==256 or a=='climb'):
                 w2=min(hu.shape[1],fr.shape[1])
-                for r0 in(64,192): over(fr[r0:r0+64,:w2],hu[r0:r0+64,:w2])
+                for r0 in(64,192) if fr.shape[0]==256 else(): over(fr[r0:r0+64,:w2],hu[r0:r0+64,:w2])
+                if sd is not None and sd.shape==fr.shape:   # from behind too: long, tied half up, the same hair she has from the side (Cap, Dec 26: "very feminine")
+                    fr[0:64]=sd[0:64]
+                    for z in range(w2//64):
+                        q=hu[0:64,z*64:z*64+64].copy(); t=np.where((q[...,3]>0).any(1))[0]
+                        if not len(t): continue
+                        f=fr[0:64,z*64:z*64+64]; xs=np.where((q[t[0]:t[0]+16,:,3]>0).any(0))[0]; c=(xs[0]+xs[-1]+1)/2; q[t[0]+18:]=0
+                        for v in range(t[0]+15,64):   # it narrows to a soft point in the small of her back, so her arms, her waist and the dress show
+                            n=v-t[0]-15; w3=(10,10,10,9.6,9,9,8.6,8.6,8,8,7.6,7,6,5,3.6,2)[n] if n<16 else 0; e=np.where(f[v,:,3]>0)[0]; m=max(-1.,min(1.,((e[0]+e[-1]+1)/2-c)*.4))*min(1,n/6) if len(e) else 0; X=[x for x in range(64) if abs(x+.5-c-m)<w3 and f[v,x,3]]
+                            for x in range(64):
+                                if x not in X: f[v,x]=0
+                            for x in X[:1]+X[-1:]: f[v,x,:3]=H(HAIR[0])
+                            if n==15:
+                                for x in X: f[v,x,:3]=H(HAIR[0])
+                        over(f,q)
         if fr is None: MISS.append((who,a,'hair'))
         if who=='ami' and a not in('sit','hurt'):   # the pack leaves a loose tip of hair at her hip when she faces us
             for q in(fr,bk):
