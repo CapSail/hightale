@@ -3,7 +3,9 @@ export default String.raw`
 > set m_in
 > see curtain
 : There's a stall at the end of the lane that wasn't there yesterday. It has nothing on it. At the back there's a black curtain, and behind the curtain, music.
-> spawn usher 45 28 left
+> move ami 46 26 and
+> move juni 48 26
+> spawn usher 47 25 down
 > face juni usher
 > face ami usher
 usher: Good evening. No names. No faces. Those are the rules.
@@ -450,7 +452,8 @@ hanne: You said by spring. It's been sixteen springs. I came over all cross, las
 ami.sad: I'm sorry. I'm so sorry. I thought it'd be easier for you.
 hanne: Easier? What did I want with easier? I kept your peg.
 > wait 600
-> move hanne 8 9
+> move hanne 8 10
+> face hanne ami
 > see peg
 : She's brought it with her. It's only a peg. She puts it in Ami's hand, and folds her fingers over it.
 > card bread

@@ -42,7 +42,7 @@ ami.grave: Juni. They're in *rows*.
 > see treelines
 : They are. They're standing in two straight lines, the same distance apart, all the way down. And between them there are street lamps, very rusty, leaning over. One of the trees has got a railing round its middle, like a belt that's got too small.
 > look off
-> wait 700
+> wait 1500
 juni.worry: Who plants a wood like that?
 ami.grave: Nobody. That's not how you plant a wood. That's how you plant a *road*.
 > goal standing 22 18 Go on through the wood
@@ -142,10 +142,20 @@ ivy: Quickly.
 > goal slate 28 25 Look under the bucket
 
 # y_shoot0
-> set y_shoot
+> spawn city1 19 22 right
+> spawn city2 37 22 left
+> spawn city3 27 16 down
+> spawn city4 36 26 left
+> spawn city5 38 24 left
+> move city1 25 22 and
+> move city2 31 22 and
+> move city3 27 22 and
+> move city4 30 26 and
+> move city5 32 24 and
 > move juni 27 24
 > move ami 29 23
 : Juni kneels down in the road. She lifts up the edge of the bucket.
+> set y_shoot
 > sound chest 0.3
 > wait 700
 > see sprout
@@ -158,10 +168,12 @@ juni.soft: Oh, *hello*.
 > burst 28 24 leaf
 > glow juni off
 > wait 600
-: There's a small sound behind them. It's a hundred people, stopping.
-> look 28 20
-> wait 800
-> look off
+> face city1 juni
+> face city2 juni
+> face city3 juni
+> face city4 juni
+> face city5 juni
+: There's a small sound behind them. It's people, stopping. First one, and then everybody.
 > wait 700
 : They've put down their bags. There's a boy with his mouth open. There's a very old man in the front, with his hat off. He's crying, and he doesn't seem to know.
 city4: That's a *leaf*.
@@ -180,9 +192,10 @@ ivy: Oh, no. Oh, no, it's *early*. It's never early!
 # y_swept0
 > shake 2
 > see sweeper
-: It comes round the corner of the Great Street on forty brass legs. It's as wide as the road. Somebody made it to look like a beetle. They must have thought that was friendly.
+: It comes round the corner of the Great Street on long brass legs. It's as wide as the road. Somebody made it to look like a beetle. They must have thought that was friendly.
 ivy: That's Number Four! It does the cracks! It's been wound up for sixty years, and nobody knows where the key is!
 : *KEEP CLEAR,* says the Sweeper. *KEEP CLEAR. KEEP CLEAN. KEEP CLEAR.*
+> unspawn city1 city2 city3 city4 city5
 ami.grave: Will it stop?
 ivy: It's *never* stopped! It swept up a *bishop!*
 : Everybody else has gone to the walls, very neatly. There's nobody left in the road but the two of them, and a clerk, and something green the length of a finger.
@@ -196,6 +209,11 @@ juni.grave: So do I. Get behind us, love.
 : It goes over on its back. The brushes run down, slower and slower. One last spring comes out, and rolls away along the gutter, and falls over with a *ting*.
 > wait 800
 : Nobody in Slate has ever heard the Great Street without that noise in it. It's so quiet that you can hear forty thousand people wondering if it's allowed.
+> spawn city1 25 22 down
+> spawn city2 31 22 down
+> spawn city3 27 22 down
+> spawn city4 30 26 up
+> spawn city5 32 24 left
 > wait 600
 : And then they cheer.
 > heartseed
@@ -242,6 +260,6 @@ city4: There were trees here when I was a girl. All down the middle. We had swin
 
 # y_green
 > see rulerfence
-: It's got four leaves now. It's got a small fence round it that somebody's made out of rulers.
+: It's got three leaves now. It's got a small fence round it that somebody's made out of rulers.
 [y_night1] : There are forty-one notes tied to the fence. They all start with *please.*
 `;

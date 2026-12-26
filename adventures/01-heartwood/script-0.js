@@ -54,10 +54,10 @@ juni.dry: Anyway. That's who I'm not talking about.
 # acre_wall
 [!truce] > see oldwall
 [!truce] : A low stone wall, with two smooth places on the top, side by side.
-[!met] juni.look: You could see everything from up there. We used to throw the cores at Bram.
+[!met] juni.look: It only comes up to my knee. We thought it was a castle. We used to throw the cores at Bram.
 [met !truce] : Neither of them says anything about it.
-[truce !freed] juni.look: You could see everything from up there.
-[truce !freed] ami.dry: You could see Bram. We had a lot of cores.
+[truce !freed] juni.look: I remember it a lot taller.
+[truce !freed] ami.dry: You were a lot shorter. We had a lot of cores.
 [home] : They still fit. It's more of a squeeze.
 
 # acre_barn
@@ -150,13 +150,18 @@ tam: She isn't. You should see your *face*.
 : Right up at the top, in very old paint: *Linnet of the Row and Wick of the Pack, together. They wouldn't say which of them did what.*
 
 # sh_guess
+> move juni 30 21
+> face juni right
 > see bigcabbage
 : There's a cabbage on a stool, the size of a sheep. There's a card. *GUESS.*
 ? Eleven pounds => a
 ? Forty pounds => a
 ? There's something in it => c
 = a
+> spawn dorrit 34 22 left
+> face juni dorrit
 dorrit: No. And you a farmer.
+> unspawn dorrit
 > end
 = c
 > set sh_guess
@@ -329,7 +334,7 @@ bram: You've been on about her since the bridge, you know.
 juni.cross: I've been *complaining* about her.
 bram: It's four miles.
 > emote juni sweat
-bram: You were thick as thieves once, you two. Up on that wall, all winter. Your gran had to call you both in for supper.
+bram: You were thick as thieves once, you two. Sat on that wall, all winter. Your gran had to call you both in for supper.
 juni.look: That was a long time ago.
 bram: I never did hear what happened.
 juni.look: Gran had a row with their elders. There was a lot of shouting in the barn. In the morning they'd gone, the whole Pack. They'd swept the floor.

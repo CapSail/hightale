@@ -57,7 +57,9 @@ ami.grave: Then we'll go and knock.
 : A lamp on a post, as old as the hill. There's no oil in it and no wick. There's a brass plate. *FOR TRAVELLERS. BURNS ON ANYTHING TRUE.*
 ami.dry: That's not how lamps work.
 juni.laugh: Two and two is four!
+> set n_try
 : The lamp gives a small, embarrassed glow, and goes out.
+> unset n_try
 ami.dry: I think it wants something that costs a bit more.
 > wait 500
 ? I miss you, and you're standing right there. => miss
@@ -501,7 +503,7 @@ ottoline: It's up at nine tonight. You're welcome to come and look. I've got a n
 
 # n_leads_after
 [!n_sat] > set n_sat
-[!n_sat] : They sit down with their backs against the warm stone. The moon's enormous. It has the look of something that's been in a bath.
+[!n_sat] : They sit down in the grass, with their shoulders touching. The moon's enormous. It has the look of something that's been in a bath.
 [!n_sat] ami.warm: You had something to say about plaster.
 [!n_sat] juni.shy: I'm still working on it.
 [!n_sat] : Ami moves over, so there's no gap. There wasn't much of one before.
