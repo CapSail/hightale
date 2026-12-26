@@ -98,3 +98,4 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 #ui:has(.sheet) .toast.tip{display:none}.sheet .pts{white-space:nowrap}.sheet .tabs button{flex:1 1 auto;padding:0 5px}
 /* a phone on its side: tips are one small line under the moon, so they never lie on an enemy or its warning */
 @media (max-height:500px){.toast{top:calc(env(safe-area-inset-top) + 62px);font-size:17px;padding:0 4px;border-width:8px}.toast+.toast{margin-top:34px}.toast:has(+.toast){opacity:0}}
+#goal,#mini,#bmenu{touch-action:none}

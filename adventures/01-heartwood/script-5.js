@@ -324,7 +324,7 @@ juni.soft: There. He'll want something to dig up.
 > face juni ami
 juni.grave: Have you got a crowbar?
 ami.dry: I've got a *bear*.
-> goal acre 22 10 Go down to the Low Acre, and see about that gate
+> goal acre 22 8 Go down to the Low Acre, and see about that gate
 
 # gatedown
 > move juni 21 10

@@ -8,10 +8,10 @@ export const FOES = {
   longnight: { boss: true, noflee: true, hint: 'It mends itself whenever it says Stay. Hit hard just before, or strip its shields with wind. It hates a full moon, so save Ami\'s best for one.', name: 'The Night That Stayed', turns: 2, art: 'longnight', size: 1.45, hp: 900, atk: 48, def: 8, spd: 11, nerve: 6, weak: ['moon', 'thorn'], moves: [b('A little longer', 0.85), { name: 'Stay', t: 'self', heal: 45, shield: 1 }, big('Shut your eyes', 2.4), b('A little longer', 0.85, { drain: 12 })], half: [big('Shut your eyes', 2.3, { t: 'all' }), { name: 'Stay', t: 'self', heal: 40, shield: 1 }, b('Not yet', 1.1), b('Not yet', 1.1, { drain: 14 })] },
 };
 export const FIGHTS = {
-  n_scraps: { mul: [1.6, 1.5], xp: 260, dark: true, foes: ['scrap', 'scrap'], lv: 18, hint: 'Moon and thorns tear them. Do not let them Gather.', ask: 'Fast, and they drink the Twine.' },
-  n_wolves: { mul: [1.35, 1.45], xp: 280, dark: true, foes: ['lost', 'lost', 'scrap'], lv: 18, hint: 'Lull the wolves or root them. They only want something to howl at.', ask: 'Snare the runners.' },
-  n_brass: { mul: [1.05, 1.15], xp: 300, dark: true, foes: ['brass', 'brass', 'awake'], lv: 19, hint: 'The beetles eat gardens. Gust strips the shields.', ask: 'Fight without the garden.' },
-  n_lens: { xp: 420, dark: true, foes: ['lens'], lv: 19, ask: 'Boss. A big slow blow, twice.' },
-  n_last: { xp: 620, dark: true, foes: ['longnight'], lv: 20, ask: 'Boss. It heals. Out-hit it.' },
-  n_stray: { mul: [1.35, 1.35], xp: 170, dark: true, foes: ['awake', 'scrap'], lv: 18 },
+  n_scraps: { mul: [1.89, 2.86], xp: 260, dark: true, foes: ['scrap', 'scrap'], lv: 18, hint: 'Moon and thorns tear them. Do not let them Gather.', ask: 'Fast, and they drink the Twine.' },
+  n_wolves: { mul: [2.62, 2.26], xp: 280, dark: true, foes: ['lost', 'lost', 'scrap'], lv: 18, hint: 'Lull the wolves or root them. They only want something to howl at.', ask: 'Snare the runners.' },
+  n_brass: { mul: [1.05, 2.17], xp: 300, dark: true, foes: ['brass', 'brass', 'awake'], lv: 19, hint: 'The beetles eat gardens. Gust strips the shields.', ask: 'Fight without the garden.' },
+  n_lens: { mul: [1.18, 2.59], xp: 420, dark: true, foes: ['lens'], lv: 19, ask: 'Boss. A big slow blow, twice.' },
+  n_last: { mul: [0.55, 2.4], xp: 620, dark: true, foes: ['longnight'], lv: 20, ask: 'Boss. It heals. Out-hit it.' },
+  n_stray: { mul: [1.59, 3.5], xp: 170, dark: true, foes: ['awake', 'scrap'], lv: 18 },
 };

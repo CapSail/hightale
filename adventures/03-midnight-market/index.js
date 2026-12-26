@@ -7,7 +7,7 @@ lost('bram2', ["bram: Morning! Only me! ...Sorry. I don't know why I said that. 
 lost('maris_after', ["maris: Have you come about a room? I had two very nice guests in the spring. It's gone clean out of my head who.", '> end']); lost('merrow_after', ["merrow: Mind the step, ladies. First time down here?", '> end']); lost('pell', ["pell: Just looking? Everybody's just looking.", '> shop pell', '> end']);
 lost('nan1', ["nan: Oh, hello, dears. Are you lost?", '> end']); lost('dorrit1', ["dorrit: You'll want the inn. People who are lost generally do.", '> end']); lost('tam3', ["tam: Evening. Mind the marks on the trees. They're for somebody.", '> end']);
 addTo('tam3', '', '[m_shelf !m_tam] > then m_tam\n[m_shelf !m_tam] > end');
-export default { id: 'market', name: 'The Midnight Market', foes: FOES, fights: FIGHTS, open: { if: 'd_card !m_in', goal: { map: 'sill', x: 45, y: 27, t: 'Find the Midnight Market, at the east end of Sill' } },
+export default { id: 'market', name: 'The Midnight Market', foes: FOES, fights: FIGHTS, open: { if: 'd_card !m_in', goal: { map: 'sill', x: 46, y: 25, t: 'Find the Midnight Market, at the east end of Sill' } },
   cast: { mask1: 'A bone mask', mask2: 'A gold mask', mask3: 'A rose mask', usher: 'The Usher', auctioneer: 'The Auctioneer', hanne: 'Hanne', collector: 'The Collector' },
   looks: { collector: 'mask1' },
   recap: [
