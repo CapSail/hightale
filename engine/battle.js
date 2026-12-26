@@ -1,8 +1,10 @@
 // Pure rules. battle(setup) -> {S, order(), menu(who), act(choice) -> events[], foeTurn() -> events[]}. No screen, no clock.
 import { MOVES, DUETS, SEEDS, SHAPES } from '../content/moves.js';
 export const rng = (s) => () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+// foes keep up a little with somebody who comes back stronger, but always by less than a level is worth, so a level always helps
+export const grown = (lv, at) => 1 + (0.4 / Math.max(8, at)) * Math.max(0, lv - at);
 // how big a foe is in this fight. Whoever it calls comes in at the same size
-export const sized = (f, mh, ma) => { f = structuredClone(f); f.hp = Math.round(f.hp * mh); f.atk *= ma; for (const l of [f.moves, f.half]) for (const m of l || []) if (m.call) m.call = { ...m.call, hp: Math.round(m.call.hp * mh), atk: m.call.atk * ma }; return f; };
+export const sized = (f, mh, ma, mb = 1) => { f = structuredClone(f); for (const l of [f.moves, f.half]) for (const m of l || []) if (m.big && m.pow) m.pow *= mb; f.hp = Math.round(f.hp * mh); f.atk *= ma; for (const l of [f.moves, f.half]) for (const m of l || []) if (m.call) m.call = { ...m.call, hp: Math.round(m.call.hp * mh), atk: m.call.atk * ma }; return f; };
 export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine = 0, perks: PK = {}, duets = ['hands', 'thicket'] }) {
   const perks = { twine: 1, sharePain: 0.25, shareHeal: 0.5, pod: 1, pear: 1, thorn: 1, quick: 0, plots: 3, full: 1.5, fury: 1.6, reach: 0.35, guardHeal: 0, sip: 0, weak: 1.5, rattled: 1.5, fox: 0, owl: 0, bear: 0, start: 0, bleed: 1, cheap: 0, ...PK };
   const R = rng(seed), S = { round: 0, moon: dark ? 0 : moon, dark, lend: 0, twine: Math.min(100, twine + perks.start), plot: [], queue: [], over: null, loot: [], heroes: {}, foes: [] }; let ev = [];
