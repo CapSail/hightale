@@ -2,10 +2,10 @@
 export const MOVES = {
   // Juni
   staff:   { by: 'juni', name: 'Staff', t: 'foe', el: 'root', pow: 1, cost: 0, anim: 'slash', note: 'A good solid whack. Gives back 3 breath.', regain: 3 },
-  thornwall: { by: 'juni', name: 'Thorn Wall', t: 'plot', seed: 'thorn', cost: 4, rest: 1, one: true, anim: 'spellcast', note: 'Plant it. Ripe in 1: takes the next blow for both of them and hurts whoever threw it.' },
+  thornwall: { by: 'juni', name: 'Thorn Wall', t: 'plot', seed: 'thorn', cost: 4, rest: 1, one: true, anim: 'spellcast', note: 'Plant it. Ripe in 1: takes the next blow for both, and hurts whoever threw it.' },
   peartree: { by: 'juni', name: 'Pear Tree', t: 'plot', seed: 'pear', cost: 6, one: true, anim: 'spellcast', note: 'Plant it. Ripe in 2: drops a warm pear every round for 3 rounds.' },
   burstpod: { by: 'juni', name: 'Burst Pod', t: 'plot', seed: 'pod', cost: 5, anim: 'spellcast', note: 'Plant it. Ripe in 2: bursts over every enemy.' },
-  snare:   { by: 'juni', name: 'Root Snare', t: 'foe', el: 'root', pow: 0.7, cost: 4, rest: 1, anim: 'thrust', fx: { slow: 2 }, note: 'Holds one enemy. It acts last for 2 rounds, and a big blow it was winding up is lost.', stop: true },
+  snare:   { by: 'juni', name: 'Root Snare', t: 'foe', el: 'root', pow: 0.7, cost: 4, rest: 1, anim: 'thrust', fx: { slow: 2 }, note: 'It acts last for 2 rounds. Any big blow it planned is lost.', stop: true },
   graft:   { by: 'juni', name: 'Graft', t: 'ally', heal: 1.25, cost: 6, anim: 'spellcast', note: 'Mends one of them. The other feels half of it.' },
   timber:  { by: 'juni', name: 'Timber', t: 'foe', el: 'root', pow: 2.4, cost: 8, wind: 1, anim: 'slash', note: 'Raise it now, bring it down next turn. Enormous.' },
   mulch:   { by: 'juni', name: 'Mulch', t: 'self', ripen: 1, cost: 3, rest: 1, anim: 'thrust', note: 'Everything she has planted grows one round closer.' },
@@ -29,7 +29,7 @@ export const MOVES = {
   vanish:  { by: 'ami', shape: 'fox', name: 'Vanish', t: 'pair', fxAll: { dodge: 1 }, cost: 7, rest: 3, note: 'The next blow at each of them misses, and is answered.' },
   // owl
   hush:    { by: 'ami', shape: 'owl', name: 'Hush', t: 'foes', el: 'moon', pow: 0.85, cost: 5, note: 'Moonlight falls on every enemy.' },
-  see:     { by: 'ami', shape: 'owl', name: 'Night Eyes', t: 'foe', cost: 2, fx: { seen: 4 }, note: 'Shows its weakness. It takes a third more from everything for 4 rounds.' },
+  see:     { by: 'ami', shape: 'owl', name: 'Night Eyes', t: 'foe', cost: 2, fx: { seen: 4 }, note: 'Shows its weakness. It takes a third more for 4 rounds.' },
   gust:    { by: 'ami', shape: 'owl', name: 'Gust', t: 'foes', el: 'wind', pow: 0.45, cost: 4, strip: true, note: 'Blows away shields and good magic.' },
   talons:  { by: 'ami', shape: 'owl', name: 'Talons', t: 'foe', el: 'wind', pow: 1.35, cost: 5, note: 'Straight down out of the dark.' },
   feather: { by: 'ami', shape: 'owl', name: 'Underwing', t: 'ally', heal: 1, cost: 5, note: 'Folds a wing round one of them and mends her.' },

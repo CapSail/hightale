@@ -12,14 +12,30 @@ export let G = fresh();
 export const setG = (g) => { G = g; };
 export const me = Math.random().toString(36).slice(2);
 export let parked = false; export const park = () => { parked = true; };
-export function save() { if (parked || !G.map) return; G.at = Date.now(); try { const s = JSON.stringify(G); localStorage.setItem(KEY, s); } catch {} }
+// a save the phone refuses must never pass in silence: say so, again every two minutes while it lasts, and say when it is over
+let bad = false, told = 0; export const unsaved = () => bad;
+export function save() { if (parked || !G.map) return; G.at = Date.now(); try { const s = JSON.stringify(G); localStorage.setItem(KEY, s); if (bad) { bad = false; told = 0; toast('It is saving again.'); } } catch (e) { bad = true; if (document.hidden || Date.now() - told < 120e3) return; told = Date.now(); console.warn('not saved', e); toast('<b>This phone is not saving the game.</b> It may be out of room. Free some up, or keep a copy: Settings, then Copy my save.', 8000, 'warn'); } }
 export function backup() { try { const s = localStorage.getItem(KEY); if (s) localStorage.setItem(BAK, s); } catch {} }
 // a story begun before the May Show was written: whatever they have already walked past counts as done, and a scene that was half read starts again from its top
 function older(s) { const f = s.flags, on = (...l) => l.forEach((k) => (f[k] ||= 1)); if (s.told === 2) return; s.told = 2; if (s.sc) s.sc.tr = []; if (f.pear || f.voted || f.wolves || f.met) { on('showpear', 'acre1', 'cart', 'r1', 'r2', 'bout', 'show', 'supped', 'dawn'); if (f.wolves || f.met) on('button1'); if (f.bees) on('road0'); if (f.bog || f.cold || f.ring || f.freed) on('hour1', 'rw1', 'rw2', 'rw3', 'hour1b', 'acre2', 'ash', 'acre3', 'letter', 'tamhour', 'sapling', 'button2', 'gate', 'gatefire', 'truce'); else if (f.slept) { on('day2'); s.goal = { map: 'orchard', x: 31, y: 19, t: "Juni's hour. Go home to the orchard, by Rootway from the big oak in Sill" }; } if (f.kissed && !f.home && s.sc) s.sc = { n: 'firstmorning', tr: [], m: 'farmhouse', x: 8, y: 8, d: 2, lead: 'juni', party: ['juni', 'ami'], dk: 'dark' }; } }
 export function load() { for (const k of [KEY, BAK]) try { const s = JSON.parse(localStorage.getItem(k)); if (s && s.v === 1 && s.map) { const f = fresh(); if (s.flags?.home) s.flags.visited ||= 1; if (s.flags) older(s); return { ...f, ...s, set: { ...f.set, ...s.set }, farm: { ...f.farm, ...s.farm }, days: { ...f.days, ...s.days } }; } } catch {} return null; }
 // a wiped story goes in its own drawer, so it cannot come back by itself but a slip of the thumb can be undone
-export const wipe = () => { try { const s = localStorage.getItem(KEY) || localStorage.getItem(BAK); if (s) localStorage.setItem(OLD, s); } catch {} localStorage.removeItem(KEY); localStorage.removeItem(BAK); };
-export const oldStory = () => { try { const s = JSON.parse(localStorage.getItem(OLD)); return !!(s && s.map); } catch { return false; } }; export const bringBack = () => localStorage.setItem(KEY, localStorage.getItem(OLD));
+const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } }, put = (k, t) => { try { localStorage.setItem(k, t); return true; } catch { return false; } }, read = (t) => { try { const s = JSON.parse(t); return s && s.v === 1 && s.map ? s : null; } catch { return null; } }, current = () => [KEY, BAK].map(get).find(read);
+// into the drawer it goes. One slip of ten minutes never pushes a longer story out of it. False if the phone would not take it, and then nothing may be wiped
+function putAway(t) { const now = read(t), was = read(get(OLD)); if (!now || (was && (now.time || 0) < 600 && (was.time || 0) > (now.time || 0))) return true; if (put(OLD, t)) return true; const b = get(BAK); try { localStorage.removeItem(BAK); } catch {} if (put(OLD, t)) return true; if (b) put(BAK, b); return false; }
+const empty = (...l) => { for (const k of l) try { localStorage.removeItem(k); } catch {} };
+export const wipe = () => { if (!putAway(current())) return false; empty(KEY, BAK); return true; };
+// the story in the drawer, unless it is only an earlier page of the one being played
+export const oldStory = () => { const o = read(get(OLD)), n = read(current()); return o && !(n && n.started === o.started && (o.time || 0) <= (n.time || 0)) ? o : null; };
+// the two change places, so this can be undone the same way. The caller parks first and loads the page again
+export const bringBack = () => { const o = get(OLD), c = current(); if (!read(o) || (c && !put(OLD, c))) return false; if (!put(KEY, o)) { put(OLD, o); return false; } empty(BAK); return true; };
+// a copy to keep anywhere: the whole story squeezed into one line of letters. The squeezing carries its own check, so half a copy is noticed
+const squeeze = async (b, S) => new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new S('gzip'))).arrayBuffer());
+export async function pack() { let b = new TextEncoder().encode(JSON.stringify(G)), k = 'j'; if ('CompressionStream' in window) { b = await squeeze(b, CompressionStream); k = 'z'; } let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); return `hightale-save(${k}.${btoa(s)})`; }
+export async function unpack(t) { const m = /hightale-save\(([zj])\.([A-Za-z0-9+/=]+)\)/.exec(String(t).replace(/[\s\u200b-\u200d\ufeff]/g, '')); if (!m) return null; try { let b = Uint8Array.from(atob(m[2]), (c) => c.charCodeAt(0)); if (m[1] === 'z') b = await squeeze(b, DecompressionStream); const s = new TextDecoder().decode(b); return read(s) && { s: read(s), text: s }; } catch { return null; } }
+export const putIn = (text) => { if (!read(text) || !putAway(current()) || !put(KEY, text)) return false; empty(BAK); return true; };
+// ask the phone not to clear the story out when it runs short of room. It may say no, and nothing depends on it
+export const hold = async () => { try { if (!(await navigator.storage.persisted())) await navigator.storage.persist(); } catch {} };
 // art
 export const IMG = {}, J = {};
 const FILES = ['juni', 'ami', 'owl', 'npcs', 'foes', 'props', 'spring', 'summer', 'caves', 'fx', 'slate'];
@@ -42,7 +58,7 @@ export function music(n) { if (n === musName) return; musName = n; if (n && G.ma
 export function musicOn(on) { if (!mus) return; if (on) mus.play().catch(() => {}); else mus.pause(); }
 document.addEventListener('visibilitychange', () => { if (document.hidden) { mus?.pause(); save(); } else if (G.set.music) mus?.play().catch(() => {}); });
 // toast
-export function toast(h, ms = 2600) { const t = el('div', 'toast' + (ms > 3400 ? ' tip' : ''), h, $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
+export function toast(h, ms = 2600, cls = ms > 3400 ? 'tip' : '') { const t = el('div', 'toast ' + cls, h, $('#title:not(.off)') || $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
 export const give = (id, n = 1) => { G.bag[id] = (G.bag[id] || 0) + n; if (G.bag[id] <= 0) delete G.bag[id]; };
 export const has = (id) => G.bag[id] || 0;
 // is a condition true? "a !b lv3 item:pear item:leek:2 calm" all must hold. calm = nobody is forgetting anybody, and there is a moon. fair = the people of Sill are at the Midnight Market, so nobody may be standing at home as well. spice = love scenes are switched on in Settings. fullmoon = it is one of the three nights of the full moon, by the calendar at home
