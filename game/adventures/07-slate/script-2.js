@@ -9,7 +9,7 @@ export default String.raw`
 > move juni 11 10
 > move ami 13 10
 > see paperdesk
-: There's a desk with a man behind it. You have to look quite hard to find him. The paper's as high as his ears.
+ami.dry: There's a man behind all that paper. You can just see the top of him.
 provost: Do sit down. Oh. There aren't any chairs. There were. People *sat* in them.
 juni: You're the Provost?
 provost: For nineteen years. Forty thousand people, and each of them needs something, and all of it comes through that slot. I answer them all. I don't go home much. I believe I've got a home.
@@ -17,7 +17,7 @@ provost: For nineteen years. Forty thousand people, and each of them needs somet
 : He's not a bad man. He's got a kind face, and it's the same colour as the paper.
 provost: I've just seen a person *smile*, in the Great Street. I thought she was unwell. And then I found out that it was you.
 provost: Stay a week. Only a week. I'll give you a table out there, by the little green thing. People can come and ask. You've no idea how long they've waited for somebody to say *yes*.
-: Ami turns to Juni, to say that they've got hens. But Juni's already nodding.
+ami.dry: That's kind of you. Only we've got hens, and...
 juni.warm: A week's nothing! Of course we'll stay.
 ami.worry: Juni.
 juni.grave: They *need* us, Ami.
@@ -28,7 +28,8 @@ provost: Mrs Cobb has a back room. Tell her I sent you. She'll be horrible about
 
 # y_drawer
 > see drawer
-: It's full of enquiries, going back sixty years. The ones at the top say *please*. You go down a long way, and then you come to a layer that says *thank you*. And then it's just dust, and one brown leaf.
+ami.look: These go back sixty years. The top ones all say *please*. You've got to dig a long way down for a *thank you*.
++ ami.sad: And under that it's just dust. And one brown leaf.
 
 # y_cobb
 [!y_night1] cobb: No singing, no soup, and no feet on the counterpane. I lock the door at ten. Are you married?
@@ -45,7 +46,7 @@ cobb: That girl of yours went out at six. She'd not had her toast. I don't hold 
 > place ami 10 7 down
 > fade out 700 candle
 > see dipbed
-: It's a narrow bed with a dip in the middle. That ought to have been the best thing about it.
+ami.dry: It's got a dip in the middle. We'll both roll into it. What a pity.
 > wait 400
 ami.warm: Come here. You've been on your feet since Tuesday.
 juni.soft: In a minute. I said I'd just look at the lady downstairs. It's her geranium. She's had it in a cupboard.
@@ -65,11 +66,12 @@ juni.warm: After!
 # y_bake
 [y_e1] : It smells of bread. The baker waves through the window with both hands. He's asked if they'd just look at his oven, when they've got a minute.
 [y_e1] > end
-: The baker's outside, in a tin hat. Every time he opens the loft something comes out of it and bites him.
+juni.look: Why's he wearing a tin hat?
++ ami.look: He says every time he opens his loft, something comes out and bites him.
 juni.worry: What sort of something?
 : *The black sort,* says the baker.
 > see sootbats
-: They go up the ladder. It's a sixty-year-old roof with sixty years of soot in it. The soot looks round.
+ami.dry: That's sixty years of soot. And it's looking at us.
 > fight y_bats
 > set y_e1
 : They go out through the skylight in a long black ribbon, very cross, over the roofs, and away toward the wood.
@@ -83,7 +85,7 @@ juni.look: Hm? Sorry. There's a man here who wants to know if I can do chimneys.
 [y_e2] : *Oh, it's you again! While you're here, could you just...*
 [y_e2] > end
 > set y_e2
-: She's ninety, and she's got a box of earth on her knees. It came from her mother. Nobody's ever told her what's in it.
+juni.soft: She's ninety, and that box of earth was her mother's. She says nobody's ever told her what's in it.
 > see crocus
 : Juni takes off her glove, and puts her hand flat on the earth, and shuts her eyes. It takes a lot longer than it should. When it comes up, it's a crocus. It's yellow.
 > glow juni #9ad05a
@@ -109,10 +111,10 @@ juni.warm: It's a damp city! Come on. Who's next?
 [!y_night1] : He's looking at the canal. You get the feeling that he's been looking at it since about March.
 [!y_night1] > end
 > set y_e3
-: He doesn't want anything mended. He'd just like to tell somebody about it. It takes an hour. It's his daughter. They had words, and it was four years ago, and he can't remember any of the words.
+juni.soft: He doesn't want anything mended. It's his daughter. They had words, four years ago, and he can't remember any of the words. He'd just like to tell somebody.
 : Juni listens to the whole of it. She holds his hand. She cries, a bit, in the right places.
 > wait 500
-: Ami's feeling it, too. It comes down the thread, his sadness, on top of the old lady's, on top of the baker's, and there's no bottom to it. It isn't going *through* Juni. It's staying there.
+ami.worry: I'm getting all of it. Him, and the old lady, and the baker. It isn't going *through* you. It's staying there.
 ami.grave: Juni, that's enough. Sit down for a minute.
 juni.look: I can't, love. There's a queue.
 ami.worry: How are you?
@@ -125,7 +127,7 @@ juni.warm: I'm fine!
 
 # y_threedone
 > see queue
-: That's three. When they come back round into the Great Street, the queue goes all the way down it, and turns the corner.
+ami.worry: That's three. And look at the queue. It goes all the way down the street, and round the corner.
 juni.look: I'll just do a few. You go up. I'll be ten minutes.
 > goal lodge 10 6 Go up to bed. She said ten minutes
 

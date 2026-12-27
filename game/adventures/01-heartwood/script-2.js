@@ -29,6 +29,17 @@ ami.cross: You were being a martyr about it! With *my* foot!
 > see bootstone
 : Juni sits down in the road, takes her boot off, and shakes it. It's a very small stone. They both sigh at once, with exactly the same foot.
 > idle juni
++ [c_pinch] > anim ami thrust 9
++ [c_pinch] : Ami pinches her own arm. Juni yelps.
++ [c_pinch] ami.dry: That's for the pinch.
++ [c_pinch] juni.shock: I haven't done anything!
++ [c_pinch] ami.dry: You were about to.
++ [c_pinch] > idle ami
++ [c_scratch] > anim ami emote 6
++ [c_scratch] : Ami reaches behind her for an itch, and can't find it.
++ [c_scratch] juni.warm: Left a bit?
++ [c_scratch] ami.shy: We agreed that didn't happen.
++ [c_scratch] > idle ami
 juni.dry: Where's my pear?
 ami.look: What pear?
 juni.shock: Oh! I *felt* that! That was guilt!
@@ -367,6 +378,7 @@ ami.worry: I can't tell if that's you or me.
 juni.shy: No. Me neither.
 > go on
 = name
++ > set c_name
 juni.soft: Ami.
 ami.shy: Don't say it like that.
 juni.worry: Like what?
@@ -563,7 +575,9 @@ queen.warm: Of course it is, my darlings. How lovely. I don't believe I have one
 queen: I think I'll keep you both.
 > fight queen
 > flash #dfe6ff
-queen: Stop! Stop. Mind the hats.
+[!e_queen_hat !e_queen_hands] queen: Stop! Stop. Mind the hats.
++ [e_queen_hat] queen: That's my second best. ...Nobody ever gives me one *back*.
++ [e_queen_hands] queen: There's nothing in them. People always come here with something in them.
 : She has drawn in all her legs. She looks a good deal smaller. She looks like somebody who has been alone with a lot of shoes for a long time.
 queen: Nobody ever fights me for a thing. They come here to be rid of it. They cry a little and they go home lighter. You wouldn't let go of it even to hit me.
 juni.soft: You could have visitors, you know. If you didn't eat them.

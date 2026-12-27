@@ -102,3 +102,6 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 @media (max-height:500px){.toast{top:calc(env(safe-area-inset-top) + 62px);font-size:17px;padding:0 4px;border-width:8px}.toast+.toast{margin-top:34px}.toast:has(+.toast){opacity:0}}
 #goal,#mini,#bmenu{touch-action:none}
 .copy{display:block;width:100%;margin:4px 0 8px;padding:8px;font:16px/1.25 monospace;color:#33200f;background:#f3e2bd;border:3px solid #7a4a22;resize:none;word-break:break-all;user-select:text;-webkit-user-select:text;touch-action:auto}.pg .wide:disabled{opacity:.6}.sub.warn{color:#ff9a7a;font-style:normal}.toast.warn{color:#8a1408}.sheet .pg+.pg{margin-top:10px}
+.ending{top:auto;bottom:calc(env(safe-area-inset-bottom) + 14px)}.ending p{margin:4px 0 8px}.mv q.again{background:#d8506a;color:#fff}
+.learn .wood,.learnt .wood{display:block;width:100%;text-align:left;margin:6px 0;padding:4px 8px}.learn .wood b,.learnt .wood b{display:block;font:23px/1.05 Jer}.learn .wood em,.learnt .wood em{display:block;font:italic 17px/1.15 Jer;color:#f0cf9a}.learnt h3{display:flex;align-items:center;gap:8px;margin:0}.learnt h3 em{font:17px/1 Jer;color:#8a5a2a}.learnt:has(.on) .wood:not(.on){opacity:.62}.learnt .wood.on{opacity:1;filter:brightness(1.25)}
+.learn .sub{color:#7a4a22}

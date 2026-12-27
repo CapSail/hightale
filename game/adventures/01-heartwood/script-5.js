@@ -205,6 +205,7 @@ juni.sad: Ami, I'm so...
 ami.look: Don't. I can feel it. It's very loud.
 > go on
 = hit
++ > set c_hit
 > anim juni slash 9
 : Juni hits her with it. It weighs about as much as a moth.
 ami.laugh: Ow.

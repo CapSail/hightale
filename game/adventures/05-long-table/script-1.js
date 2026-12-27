@@ -184,12 +184,14 @@ ami.cross: She wants the mill, Juni. That's why she's in it.
 ? Light a bit of straw. Just for the smoke => smoke
 ? Offer her something => ask
 = smoke
++ > set c_smoke
 : Ami lights one straw, a small one. She holds it up, so the smoke goes in under the wheel.
 > emote chaff !
 ami.shock: ...Oh. No. Put it out. *Put it out*, there's something in there with her, they're...
 : She's stamping on it before she's finished the sentence. But Mother Chaff has already smelled it.
 > go fight
 = ask
++ > set c_barn
 juni.worry: Mrs Chaff! We don't want any trouble! You could have a barn. We know a very nice barn!
 : Juni takes one step forward, with her hands out, in the friendliest way. It's one step too many.
 ami.grave: Juni. She's not looking at your hands. She's looking at your feet. What are you nearly standing on?
@@ -236,6 +238,11 @@ juni.shy: I couldn't say.
 : Pella sells flour now. You can bake.
 
 # chaff_after
++ [c_smoke] ami.shy: I'm sorry about the straw.
++ [c_smoke] chaff: You stamped on it before I'd even shouted. I saw you.
++ [c_barn] chaff: That barn you said about. Was it a nice barn?
++ [c_barn] juni.warm: It's a very nice barn.
++ [c_barn] chaff: Hm. There's a draught in a barn.
 chaff: They've got their eyes open. They look like their father. I'll love them anyway.
 
 # t_hes0

@@ -8,6 +8,11 @@ juni.shy: So. Here it is. You know where everything goes.
 ami.look: It's got smaller.
 juni.dry: You've got bigger.
 ami.dry: Not by much.
++ [c_come] juni.shy: You did say you'd be passing.
++ [c_come] ami.shy: I am passing. I'm passing very slowly.
++ [c_after] ami.look: I said I'd think of somewhere.
++ [c_after] juni.shy: And have you?
++ [c_after] ami.shy: I'm still thinking.
 > move ami 9 8
 > face ami up
 ami.look: There was a bench. All along that wall. You could get nine people on it.
@@ -545,10 +550,12 @@ ami.sad: I was... we were camped, and I woke up, and everybody had gone on. Ther
 ? Hold on to her => hold
 ? Put on the other boot, and go with her => boot
 = hold
++ > set c_hold
 juni.soft: You can go, if you need to go. I'll keep the bed warm. But I'm not the one who leaves, Ami. I'm a tree person. I'm famous for it.
 : After a while the boot comes off. It makes a small, definite sound on the floor.
 > go on
 = boot
++ > set c_boot
 : Juni doesn't say anything. She finds her own boots. They walk right round the orchard, in their nightshirts, at three in the morning, hand in hand, and wake up the hens.
 ami.look: You didn't ask where we were going.
 juni.warm: We were going home, daft thing. We just took the long way.

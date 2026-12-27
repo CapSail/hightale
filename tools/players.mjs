@@ -6,9 +6,9 @@ const low = (l) => [...l].sort((a, b) => a.hp - b.hp)[0];
 // every sensible thing she could do now
 export function options(B, u) { const M = B.menu(u.id), { us, them } = B.live(), o = []; if (M.forced) return [{}]; if (M.reach) o.push({ reach: true }); o.push({ guard: true });
   const add = (id, d, pre) => { if (d.t === 'foe') for (const f of them) o.push({ ...pre, move: id, at: f.uid }); else if (d.t === 'ally' && !d.other) for (const a of us) o.push({ ...pre, move: id, at: a.id }); else o.push({ ...pre, move: id }); };
-  for (const m of M.moves) if (!m.off) add(m.id, m, {}); for (const s of M.shapes) for (const id of u.moves) if (MOVES[id].shape === s && (!MOVES[id].other || us.length > 1) && MOVES[id].cost <= u.br && !u.rest[id]) add(id, MOVES[id], { first: s });
-  for (const d of M.duets) if (!d.off) { if (d.t === 'foe') for (const f of them) o.push({ duet: d.id, at: f.uid }); else o.push({ duet: d.id }); } return o; }
-export const doit = (B, c) => { let e = []; if (c.first) e = B.act({ shape: c.first }); const { first, ...r } = c; return e.concat(B.act(r)); };
+  for (const m of M.moves) if (!m.off) add(m.id, m, {}); for (const s of M.shapes) for (const id of u.moves) if (MOVES[id].shape === s && (!MOVES[id].other || us.length > 1) && B.cost(u, id) <= u.br && !u.rest[id]) add(id, MOVES[id], { first: s });
+  for (const d of M.duets) if (!d.off) { if (d.t === 'foe') for (const f of them) o.push({ duet: d.id, at: f.uid }); else o.push({ duet: d.id }); } if (M.step) o.push(...o.filter((c) => !c.reach && !c.duet).map((c) => ({ ...c, stepin: true }))); return o; }
+export const doit = (B, c) => { let e = []; if (c.stepin) e = B.act({ step: true }); if (c.first) e = e.concat(B.act({ shape: c.first })); const { first, stepin, ...r } = c; return e.concat(B.act(r)); };
 const worth = (B) => { const S = B.S; if (S.over === 'win') return 100 + 20 * B.live().us.reduce((a, u) => a + u.hp / u.max, 0) - S.round; if (S.over === 'lose') return -100; const us = Object.values(S.heroes); return us.reduce((a, u) => a + (u.hp > 0 ? 12 + 30 * (u.hp / u.max) + u.br * 0.25 : 0), 0) - S.foes.reduce((a, f) => a + (f.hp > 0 ? 6 + (60 * f.hp) / S.foes.reduce((x, y) => x + y.max, 0) : 0), 0) + S.twine * 0.12 + S.plot.length * 4; };
 export const POL = {
   masher: (B, u) => (B.menu(u.id).reach ? { reach: true } : { move: u.id === 'juni' ? 'staff' : 'dagger', at: B.live().them[0].uid }),

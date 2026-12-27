@@ -39,15 +39,18 @@ ami.dry: Good evening. Do you come here often?
 ? I'm waiting for somebody. => wait
 ? Is that a hen? => hen
 = who
++ > set c_who
 juni: Who's asking?
 ami.dry: Nobody. I'm not allowed to say. I'm thought to be very mysterious.
 > go dance
 = wait
++ > set c_wait
 juni.warm: I'm waiting for somebody. She's about your height. Terrible manners. Lovely hands.
 ami.dry: She sounds like trouble.
 juni.dry: She is. She burns the pears.
 > go dance
 = hen
++ > set c_hen
 juni: Is that a hen?
 ami.dry: It's a hawk.
 juni.dry: It's got a little red comb.
@@ -486,9 +489,15 @@ ami.worry: It should be up by now. It's never late.
 > card amicup
 > see twomasks
 : They kept the masks. Juni says it's for the scarecrow.
-ami.dry: Good evening. Do you come here often?
+[!c_hen] ami.dry: Good evening. Do you come here often?
++ [c_hen] juni.warm: Good evening, hen.
++ [c_hen] ami.dry: *Hawk*. Do you come here often?
 juni.dry: I live here.
 ami.dry: What a coincidence. So does a woman I know.
++ [c_wait] ami.warm: Did she ever turn up? That one you were waiting for?
++ [c_wait] juni.warm: She did. She still burns the pears.
++ [c_who] juni.dry: Who's asking?
++ [c_who] ami.dry: Nobody. I'm still very mysterious.
 juni.warm: What's she like?
 ami.warm: She's got five pencils in her hair.
 juni.shock: Five?
@@ -496,6 +505,9 @@ juni.shock: Five?
 ami.soft: There. Now I can see who it is.
 juni.shy: You're not supposed to know my name.
 : Ami leans over and says it anyway, very quietly, right against her ear.
++ [c_name] juni.shy: Don't say it like that.
++ [c_name] ami.warm: Like what?
++ [c_name] juni.shy: Like it's got *corners*.
 > fade out 900 candle
 > hot
 juni.warm: I ought to warn you, stranger. I'm spoken for.
