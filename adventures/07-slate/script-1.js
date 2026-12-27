@@ -40,7 +40,8 @@ ami.grave: Juni. They're in *rows*.
 > look 28 17
 > wait 900
 > see treelines
-: They are. They're standing in two straight lines, the same distance apart, all the way down. And between them there are street lamps, very rusty, leaning over. One of the trees has got a railing round its middle, like a belt that's got too small.
+ami.look: Two straight lines. The same gap every time, all the way down. And those are street lamps, in between.
++ juni.worry: That one's got a railing round its middle. It's like a belt that's got too small.
 > look off
 > wait 1500
 juni.worry: Who plants a wood like that?
@@ -51,13 +52,14 @@ ami.grave: Nobody. That's not how you plant a wood. That's how you plant a *road
 > move juni 32 22
 > move ami 32 24
 > see elmroots
-: Something creaks. Two of the bare ones have lifted their roots out of the path, and put them down again, right across it. They haven't got any faces. But you can tell that they're asleep.
+juni.shock: That one's just picked up its *roots!* It's put them right across the path!
++ ami.soft: Keep your voice down. I think they're asleep.
 : *...no,* says one, very slowly, like somebody turning over. *...no more. It's Sunday. Ask somebody else...*
 juni.worry: We're not asking for anything!
 : *...they all say that...*
 > fight y_elms
 > set y_elmed
-: They stop. They shuffle back to their places, one root at a time. They feel about for the exact spot, and settle, and sigh. All down the rows the others sigh too.
+ami.look: They're going back. Look at that one. It's feeling about for the exact spot.
 juni.sad: They're so *tired*, Ami. Did you feel that? I've never felt a tree that tired.
 ami.grave: There's somebody sitting over there.
 > goal standing 22 18 Talk to whoever is sitting under the big one
@@ -77,7 +79,8 @@ ami.grave: There's somebody sitting over there.
 [y_alder] alder: The city's that way. It's always that way. If you want shade, there's some there. If you want firewood, take the low ones. People do.
 [y_alder] > end
 > set y_alder
-: He's sitting on the ground with his back against nothing. He's old. He's brown all over, and his face is all lines, and there's moss in his beard. It takes a moment to see that he hasn't got a coat on. That's bark.
+ami.look: It's an old man. He's got his back against nothing, and moss in his beard.
++ juni.worry: Ami, that isn't a coat. That's *bark*.
 alder: If it's shade you want, have it. If it's firewood, take the low branches. I shan't look.
 juni.soft: We don't want anything, thank you. We were only going by.
 > wait 700
@@ -112,12 +115,13 @@ ami.grave: No. I'm not going a step further away from her than I've got to.
 > look off
 > wait 700
 > see slate
-: It's grey. It isn't dirty, and it isn't ugly. It's a very well-kept grey. The roofs go on for ever, and every one of them's the same. The people walk quickly, and look at the ground.
-: There's something missing. Juni keeps turning round to see what it is.
+juni.look: It isn't dirty. It isn't even ugly. It's just very well-kept *grey*.
++ ami.dry: Every roof's the same. How does anybody get home?
+juni.look: There's something missing. I keep turning round to see what it is.
 juni.worry: There's no noise. In the air, I mean. There are no leaves.
 ami.grave: There aren't any birds.
 > wait 500
-: A man goes by with a bag. Two women go by with bags. Nobody's rude. Nobody bumps into them. It's like being a stone in a stream.
+ami.look: Nobody's bumped into us. Nobody's looked, either. It's like being a stone in a stream.
 juni.look: Nobody's standing *still*.
 > goal slate 26 26 Find Ivy Marl. She is by a bucket, in the Great Street
 
@@ -129,7 +133,7 @@ juni.look: Nobody's standing *still*.
 > set y_ivy
 ivy: Walk past. Walk past, please, and then stop, as if you'd remembered something.
 > see bucketroad
-: She's about twenty, with ink on her cuffs. She's standing in the exact middle of the widest street in the city, next to a bucket. The bucket has a card on it. *OUT OF ORDER.*
+juni.look: You've got ink on your cuffs, and a bucket in the middle of the road. It says *OUT OF ORDER*.
 ami.dry: It's a bucket.
 ivy: Yes! I couldn't think what else it might say!
 juni.warm: You're Ivy. You wrote to us.
@@ -159,7 +163,8 @@ ivy: Quickly.
 > sound chest 0.3
 > wait 700
 > see sprout
-: It's as long as a finger. It's got two leaves, folded together like somebody in church. It's come up between two paving stones that a cart couldn't shift.
+juni.soft: It's as long as my finger. It's got its leaves folded, like somebody in church.
++ ami.look: It's come up between two paving stones. You couldn't shift those with a cart.
 > wait 700
 juni.soft: Oh, *hello*.
 > glow juni #9ad05a
@@ -175,14 +180,14 @@ juni.soft: Oh, *hello*.
 > face city5 juni
 : There's a small sound behind them. It's people, stopping. First one, and then everybody.
 > wait 700
-: They've put down their bags. There's a boy with his mouth open. There's a very old man in the front, with his hat off. He's crying, and he doesn't seem to know.
+ami.look: They've all put their bags down. That old man's crying, Juni. I don't think he knows.
 city4: That's a *leaf*.
 city1: Did she make it do that?
 city2: Miss? Excuse me, miss? I've got a window box. It's only got a brick in it. Could you just...
 juni.warm: Of course I could!
 city3: My mum's back's bad. Can you do backs?
 juni.warm: I can have a look!
-: Ami's watching the people. There are more of them than there were.
+ami.worry: There are more of them than there were.
 > wait 500
 > sound horn 0.6
 > shake 1
@@ -192,7 +197,8 @@ ivy: Oh, no. Oh, no, it's *early*. It's never early!
 # y_swept0
 > shake 2
 > see sweeper
-: It comes round the corner of the Great Street on long brass legs. It's as wide as the road. Somebody made it to look like a beetle. They must have thought that was friendly.
+ami.shock: It's as wide as the *road!* Why does it look like a beetle?
++ ivy: They thought it'd be friendly!
 ivy: That's Number Four! It does the cracks! It's been wound up for sixty years, and nobody knows where the key is!
 : *KEEP CLEAR,* says the Sweeper. *KEEP CLEAR. KEEP CLEAN. KEEP CLEAR.*
 > unspawn city1 city2 city3 city4 city5
@@ -208,7 +214,7 @@ juni.grave: So do I. Get behind us, love.
 > see sweeperdown
 : It goes over on its back. The brushes run down, slower and slower. One last spring comes out, and rolls away along the gutter, and falls over with a *ting*.
 > wait 800
-: Nobody in Slate has ever heard the Great Street without that noise in it. It's so quiet that you can hear forty thousand people wondering if it's allowed.
+ivy: Listen. Nobody's ever heard the street without that noise in it. It's so *quiet*. Is it allowed?
 > spawn city1 25 22 down
 > spawn city2 31 22 down
 > spawn city3 27 22 down

@@ -65,9 +65,11 @@ ami.dry: I think it wants something that costs a bit more.
 ? I miss you, and you're standing right there. => miss
 ? I hate the dark. I always have. => dark
 = miss
++ > set c_miss
 juni.sad: I miss you. You're standing right there, and I miss you. I'd got used to knowing. Now I look at you and you've just got a face on, like everybody else.
 > go lit1
 = dark
++ > set c_dark
 juni.sad: I hate the dark. I sleep with the shutters open, and I tell people it's for the air. When you're up a hill at night I leave a lamp in the window. That's not for you. It's for me.
 juni.sad: And I can't tell what you think about that. You've just got a face on, like everybody else.
 = lit1
@@ -508,6 +510,11 @@ ami.warm: I know I can. That's why I won't.
 : Home. Ami gets the charcoal, and looks for the place on the wall.
 ami: I need to start a new row.
 juni.warm: You've got the whole wall.
++ [c_miss] juni.look: You've got a face on.
++ [c_miss] ami.worry: What face?
++ [c_miss] juni.soft: The same one. I know what's behind it now, that's all.
++ [c_dark] ami.look: I've put a lamp in the window. That's not for you. It's for me.
++ [c_dark] juni.soft: I know who it's for.
 > spawn bram 7 10 up
 bram: Only me! Now, I don't want to worry anybody. But it's about that hen.
 juni.worry: Which hen?

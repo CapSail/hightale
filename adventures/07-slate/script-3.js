@@ -6,7 +6,7 @@ ami.cross: I'm not in the mood.
 > fight y_gutter
 > set y_guttered
 : It goes back up the pipe. It has the sense to take the bat with it.
-: It's a long time since she's fought anything on her own. She keeps leaving a space on her left.
+ami.look: There's a gap on my left. I keep leaving it for her.
 > goal drains 24 29 Follow the roots, further down
 
 # y_wall0
@@ -15,11 +15,11 @@ ami.cross: I'm not in the mood.
 [y_wall] > end
 > set y_wall
 > see redroots
-: Here they are. They're down through the roof of the tunnel, pale, and new, and still growing while she looks at them. Juni's roots. They've got that bit of red in them, like her hair.
-: They're growing along the old ones' holes. There are hundreds. Each hole's as wide as a door, and quite clean. Nobody dug these out. Whatever was in them got up, and left.
+ami.sad: There you are. Those are Juni's. They've got that bit of red in them, like her hair.
+ami.look: They're going down the old ones' holes. There are hundreds. Nobody dug these trees out. They got up, and *left*.
 > wait 700
 > see wallwords
-: And there's writing on the wall. It isn't chalk. It's been *pressed* there, by something slow, from the other side, for a very long time. It's all the things that people ever said to them.
+ami.look: That isn't chalk. It's been pressed in, from the other side. It's everything that people ever said to them.
 > note
 : *SHADE PLEASE. MORE SHADE. LESS SHADE. HOLD THIS. HOLD THIS UP. CAN YOU TAKE A SWING? CAN YOU TAKE A TRAM? DROP FEWER LEAVES. BE TALLER. DON'T BE SO TALL. STAY THERE.*
 : It goes on for about half a mile.

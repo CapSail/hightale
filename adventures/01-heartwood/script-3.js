@@ -226,10 +226,12 @@ ami.sad: I'd burned nineteen. I know what it does to you. I kept thinking, someb
 ? Ask her to come and see the house => come
 ? Ask her where she'll go, after => after
 = come
++ > set c_come
 juni.shy: You could come home with me. After. Just to look at it. If you were passing.
 ami.shy: I could be passing.
 > go on
 = after
++ > set c_after
 juni.worry: Where will you go? After?
 : Ami opens her mouth to say *north*. It's what she always says. She looks at it, and it isn't there.
 ami.look: I'll think of somewhere.
@@ -538,12 +540,15 @@ ami.grave: I can't feel you. You'll have to tell me. You'll have to say it out l
 ? I can't stand you => stand
 ? Shut the door, Ami => door
 = stay
++ > set c_stay
 juni.sad: Don't go. I'm not being kind. I'm not being polite. *Don't go*.
 > go on
 = stand
++ > set c_stand
 juni.cross: I can't stand you. I think about you all day long. I've thought about you since the show, and the show before that, and if you go up that hill I'm coming after you with a *shovel*.
 > go on
 = door
++ > set c_door
 juni.grave: Shut the door, Ami.
 : It isn't the polite voice. It's one that nobody's heard before.
 ami.look: Which side of it shall I be on?
@@ -682,6 +687,9 @@ juni.worry: ...Ami?
 : Her bag's gone. Her boots are gone. The door's not quite shut.
 > wait 900
 juni.sad: Well. That's all right. She stopped one. That's more than... that's all right.
++ [c_stay] juni.sad: I did say it. I said *don't go*. I couldn't have said it any louder.
++ [c_stand] juni.look: There's a shovel in the shed.
++ [c_door] juni.sad: I did say *this* side of it.
 > wait 900
 > emote juni !
 : There's a bit of paper on the table. It's propped up against the jam.
@@ -697,6 +705,8 @@ ami.dry: I looked everywhere. You've eleven kinds of jam, and not one bit of bre
 ami.worry: ...What? You've gone all... I can't tell what that is. You'll have to say.
 juni.soft: You left a note.
 ami.dry: I put it on the jam, this time. You always start with the jam.
++ [c_hit] juni.warm: I shan't hit you with this one.
++ [c_hit] ami.warm: You can if you like.
 > card off
 > show ami
 > place ami 8 9 up

@@ -73,7 +73,9 @@ bram: It's five all, isn't it? You and that Ami. From the Pack.
 juni.dry: I haven't been counting.
 bram: It's chalked up on your shed.
 > wait 300
-: The Vale's got two sorts of druid. The Row's sort mend things. The Pale Pack live up in the hills with the wolves, and they cut things back. They've never really seen eye to eye.
+bram: The Pale Pack come down out of those hills with their wolves, see a sick tree, and fetch a match. You Row druids fetch a bandage.
++ juni.dry: And whose trees are still standing?
++ bram: *Civil*, Juni.
 bram: You will be civil, won't you? It's the one day in the year we've all got to get on. Your gran started that show so nobody'd forget how.
 juni: I'm always civil.
 bram: I know. That's what frightens people.
@@ -412,7 +414,7 @@ ami.soft: Evening, you old villain.
 ami.look: She grew that. Out of mud. She stands there with half a hedge in her hair, and she puts it on the table as if it was nothing.
 > wait 500
 ami.grave: Don't look at me like that. I haven't forgotten what she did.
-: It was three winters ago. The snow came in one night. There's only one way down off these hills, to a barn and a fire, and there was a gate across it.
+ami.sad: Three winters. I still look for you, when it snows.
 ami.sad: We knocked, didn't we? We knocked like anything.
 > wait 900
 > idle ami

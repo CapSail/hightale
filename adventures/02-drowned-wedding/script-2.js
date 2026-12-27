@@ -54,6 +54,8 @@ registrar: ...There isn't a form for it.
 
 # registrar2
 [d_done] registrar: I slept. Eleven hours. I'd forgotten that one's arm goes dead.
++ [e_d_registrar_stamp] registrar: I found the one you stamped. It's upside down. I've had it framed.
++ [e_d_registrar_hand] registrar: I keep looking at this finger. The dent's going.
 [d_done] > end
 registrar: Past the low street, the sea floor drops away. He'll be out there. He's always out there. He sends his regards every year. I file them.
 
@@ -400,6 +402,8 @@ juni.warm: Then have another one.
 : Ami's gone up the hills since breakfast. She said she'd be back by dark. It's nearly dark.
 > hide ami
 : Juni isn't watching the door. She's just sitting where the door is.
++ [c_hold] juni.look: I'm a tree person. I'm famous for it.
++ [c_boot] juni.look: I've only got my boots on because my feet are cold.
 > wait 900
 : The thread gives a small tug, like a hand on a sleeve. Then there are boots on the step.
 > show ami

@@ -90,10 +90,12 @@ juni.dry: You're saying it with your ears. They've gone pink.
 ? It's all right. It's even true. => true
 ? You could have asked me yourselves. => asked
 = true
++ > set c_true
 juni.warm: It's all right. It's true. I'm very available.
 bram: That's not the joke you think it is.
 > go on
 = asked
++ > set c_asked
 juni.sad: I'd have said yes, you know. If somebody had just come and asked me.
 bram: I know. So did they. That's why they were all looking at their slippers.
 > go on
@@ -115,6 +117,11 @@ bram: I'll water your beans. Go on, quick, while she's still standing. And Juni?
 [!henquest] bram: I've been minding the place. Mostly minding it. I may have left the coop open.
 [!henquest] juni.cross: Bram.
 [!henquest] bram: There's three of them out there somewhere. They answer to nothing. They're hens.
++ [!henquest c_true] bram: And that thing you said. About being very available. You want to stop telling people that.
++ [!henquest c_true] juni.shy: *Hens*, Bram.
++ [!henquest c_asked] bram: And next time the Row wants you for something, they can come and ask you themselves. I've told them.
++ [!henquest c_asked] juni.soft: In their slippers?
++ [!henquest c_asked] bram: In their slippers.
 [!henquest] > set henquest
 [!henquest] > end
 [hen1 hen2 hen3 !hensdone] juni.dry: Three hens, Bram. One of them bit Ami.
@@ -286,10 +293,12 @@ tam: They said you're always half gone anyway.
 ? Good thing I packed. => packed
 ? Is that what you think? => think
 = packed
++ > set c_packed
 ami.dry: Good thing I packed, then.
 tam: Don't be funny. I hate it when you're funny.
 > go on
 = think
++ > set c_think
 ami.sad: Is that what you think?
 tam: I think you've never let anybody finish a sentence that starts with *stay*.
 > go on
@@ -316,6 +325,9 @@ tam: Go on, then. Before I say something nice.
 [!tamquest !m_tam freed] tam: You're alive! We heard the old tree's well. We heard it was the pair of you. Grey laughed, and Grey's a wolf.
 [!tamquest !m_tam] tam: You came back. You've never come back.
 [!tamquest !m_tam] ami.shy: I was passing.
++ [!tamquest !m_tam c_packed] tam: And you're being funny again. I don't hate it so much, today.
++ [!tamquest !m_tam c_think] tam: I've been working on one of those sentences. The ones that start with *stay*. I'll wait till you've sat down.
++ [!tamquest !m_tam c_think] ami.look: ...I might let you finish it.
 [!tamquest !m_tam] tam: You were passing. Up a hill. Listen, Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. I can't get near her.
 [!tamquest m_tam] tam: I'm glad it's you two. Grey's better, but there's another one in the hollow to the north, a big one, and she's gone bad. She won't come down to the fire. I can't get near her.
 [!tamquest] > set tamquest
@@ -416,12 +428,14 @@ juni.shock: You did. I know you did. I felt it, and it isn't my lip.
 ? Pinch your own arm => pinch
 ? Scratch your own back => back
 = pinch
++ > set c_pinch
 > anim juni thrust 9
 : Juni pinches herself, hard, above the elbow.
 ami.cross: *Ow!* Do that again and I'll bite you.
 juni.laugh: Then you'd have to feel it! Oh, that's horrible. That's *wonderful*. Eleven years I've wanted to do that.
 > go bud
 = back
++ > set c_scratch
 > anim juni emote 6
 : Juni reaches behind her and scratches between her own shoulder blades.
 > emote ami ...
