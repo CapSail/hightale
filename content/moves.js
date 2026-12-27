@@ -44,6 +44,7 @@ export const DUETS = {
   thicket: { name: 'Moonlit Thicket', cost: 60, t: 'foes', el: 'moon', el2: 'root', pow: 1.9, note: 'Her roots, her moon. Every enemy.' },
   trade:   { name: 'Trade Hearts', cost: 25, t: 'pair', even: true, fxAll: { guard: 1 }, note: 'Their health evens out between them, and both take half this round.' },
   harvest: { name: 'Harvest Moon', cost: 50, t: 'pair', ripenAll: true, full: true, note: 'The moon goes full. Everything planted ripens at once.' },
+  kiss:    { woman: true, name: 'Steal a Kiss', cost: 35, t: 'pair', heal: 0.7, clean: true, fxAll: { brave: 2 }, note: 'Both mend a bit, shake off anything bad, and hit harder for 2 turns.' },
   heart:   { name: 'One Heart', cost: 100, t: 'foe', el: 'moon', el2: 'root', pow: 5, stop: true, note: 'Everything they have, at the same time.' },
 };
 export const SEEDS = {
