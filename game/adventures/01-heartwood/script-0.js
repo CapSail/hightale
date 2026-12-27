@@ -38,6 +38,7 @@ juni.soft: Morning, you lot.
 juni.look: Number nine. We'll have another go, shall we? Good green wood. Nice bit of string.
 : She tries it every spring. It takes for about a week.
 > idle juni
++ juni.dry: Twenty-eight years old, and I'm talking to a stick. Good morning, Juniper.
 juni.grave: She came down that hill in the night, and she burned the lot, and she'd gone by the time I got home. Not a note. Not a word. I've known her since I was twelve.
 > wait 400
 juni.dry: Anyway. That's who I'm not talking about.
@@ -409,6 +410,7 @@ tam: Go and say goodnight to Button. You'll feel better.
 : *BUTTON. FOURTEEN WINTERS. A GOOD NOSE AND NO MANNERS.*
 > anim ami sit 6
 ami.soft: Evening, you old villain.
++ ami.dry: Twenty-seven years old, and this is my night out.
 > see showpear
 : She gets the pear out, and holds it up, so that he can see.
 ami.look: She grew that. Out of mud. She stands there with half a hedge in her hair, and she puts it on the table as if it was nothing.
