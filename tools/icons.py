@@ -17,7 +17,7 @@ import json
 from PIL import ImageDraw,ImageFilter
 def beast(sheet,name,key,i,glow,zoom):
     b=json.load(open(R+f'game/art/{sheet}.json'))[name][key][i];q=Image.open(R+f'game/art/{sheet}.webp').convert('RGBA').crop((b[0],b[1],b[0]+b[2],b[1]+b[3]));q=q.crop(q.getbbox());q=q.resize((q.width*zoom,q.height*zoom),0)
-    I=Image.new('RGB',(72,72),(12,9,24));L=Image.new('L',(72,72),0);ImageDraw.Draw(L).ellipse((8,6,64,62),fill=235);I.paste(Image.new('RGB',(72,72),glow),(0,0),L.filter(ImageFilter.GaussianBlur(11)));I.paste(q,(4,72-q.height+(14 if name=='bear' else 8)),q);return I
+    I=Image.new('RGB',(72,72),(12,9,24));L=Image.new('L',(72,72),0);ImageDraw.Draw(L).ellipse((8,6,64,62),fill=235);I.paste(Image.new('RGB',(72,72),glow),(0,0),L.filter(ImageFilter.GaussianBlur(11)));I.paste(q,(4,8 if name=='bear' else 80-q.height),q);return I
 for k,I in (('howl',beast('pack','wolf0','cast',2,(150,170,240),2)),('bear',beast('foes','bear','idle',0,(225,140,70),2))):
     if k in K: continue
     i=len(K);K.append(k);S.paste(I,(i%C*72,i//C*72))
