@@ -3,7 +3,7 @@ const F = () => G.flags, gold = '255,205,130', grey = '190,205,235', green = '17
 extend('oldrow', (p) => { p.trail([[10, 20], [0, 20]], 5); p.exit(0, 17, 1, 7, 'standing', 42, 22, { dir: 1, if: 'y_start', else: 'y_road' }); });
 // ---------- a wood with something odd about it ----------
 map('standing', { name: 'The Standing Wood', w: 46, h: 42, season: 'summer', music: 'deep', air: 'petal', tint: () => (night() ? '#56608c' : '#a89c94'), trees: ['dark', 'bare', 'dark', 'oak'], first: { if: 'y_start', once: 'y_wood', run: 'y_wood0' } }, (p) => {
-  p.clear(22, 21, 17, 14); p.trail([[45, 22], [32, 22], [22, 23], [12, 22], [0, 22]], 5); p.clear(12, 33, 5, 3); p.trail([[11, 24], [10, 29], [11, 33]], 3);
+ p.thing('statue', 23, 20, '@statue', { label: 'Touch the statue' });  p.clear(22, 21, 17, 14); p.trail([[45, 22], [32, 22], [22, 23], [12, 22], [0, 22]], 5); p.clear(12, 33, 5, 3); p.trail([[11, 24], [10, 29], [11, 33]], 3);
   for (const x of [10, 16, 28, 34]) for (const y of [13, 17, 28, 32]) if (!(x === 10 && y > 20)) p.prop((x + y) % 3 ? 'dark' : 'bare', x, y); for (const [x, y] of [[13, 17], [31, 17], [13, 28], [31, 28]]) { p.prop('streetlamp', x, y); } p.prop('oaktall', 22, 15); p.prop('bench', 25, 17, { if: 'y_done' }); p.light(22, 13, 5, green);
   p.spot(32, 7, 1, 30, 'y_elms0', { if: '!y_elmed', once: 'y_elmed' }); p.foe('bareelm', 28, 21, '', { still: true, if: '!y_elmed', walk: false }); p.foe('bareelm', 28, 25, '', { still: true, if: '!y_elmed', walk: false });
   p.npc('alder', 22, 17, 'down', 'y_alder0', { if: 'y_elmed !y_done', hot: '!y_alder' }); p.npc('alder', 22, 17, 'down', 'y_alder9', { if: 'y_done' }); p.thing('plate', 19, 14, 'y_plate', { label: 'Read' });
@@ -40,7 +40,7 @@ map('lodge', { name: "Mrs Cobb's back bedroom", w: 15, h: 13, indoors: 'room', f
   p.exit(7, 11, 1, 1, 'slate', 11, 21, { dir: 2 });
 });
 map('drains', { name: 'Under the Great Street', w: 46, h: 38, indoors: 'cave', music: 'deep', tint: () => (F().y_done ? '#7a8078' : '#4e5668') }, (p) => {
-  p.clear(38, 8, 5, 4); p.path([[38, 8], [38, 18], [28, 20], [22, 14], [12, 16], [10, 28], [22, 31]], 5, '.'); p.clear(27, 19, 6, 5); p.clear(24, 31, 10, 4); p.water(33, 24, 2.4, 1.6); p.water(15, 22, 2.2, 1.6); p.water(17, 13, 1.8, 1.4);
+ p.thing('statue', 35, 18, '@statue', { label: 'Touch the statue' });  p.clear(38, 8, 5, 4); p.path([[38, 8], [38, 18], [28, 20], [22, 14], [12, 16], [10, 28], [22, 31]], 5, '.'); p.clear(27, 19, 6, 5); p.clear(24, 31, 10, 4); p.water(33, 24, 2.4, 1.6); p.water(15, 22, 2.2, 1.6); p.water(17, 13, 1.8, 1.4);
   p.prop('ladder', 38, 5, { soft: true }); p.light(38, 7, 6, grey); p.props('hangroot', [[27, 16], [20, 13], [12, 19]]); p.prop('roots2', 22, 28, { oy: -20 }); p.prop('roots2', 27, 28, { oy: -20 }); for (const [x, y] of [[27, 18], [12, 20], [24, 30]]) p.light(x, y, 5, green); p.props('barrel', [[41, 9], [9, 25]]); p.props('shroomwhite', [[24, 22], [14, 17], [30, 33]]);
   p.foe('slime', 27, 21, '', { still: true, if: '!y_guttered' }); p.foe('bat', 25, 18, '', { still: true, if: '!y_guttered' }); p.spot(29, 13, 2, 13, 'y_gut0', { if: '!y_guttered', once: 'y_guttered' }); p.foe('slime', 12, 26, '!y_stray', { if: 'y_done' }); p.thing('newroot', 24, 28, 'y_wall0', { label: 'The wall', oy: -20, keep: true, soft: true }); p.thing('chest', 32, 32, 'y_chest3', { alt: 'chestopen', once: 'y_chest3', label: 'Open' });
   p.exit(37, 4, 3, 2, 'slate', 40, 24, { dir: 2 }); p.scatter({ rock: 8, shroombrown: 6 }, 131);

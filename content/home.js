@@ -58,9 +58,9 @@ export const FIXES = {
 };
 FIXES.bath.icon = 'trough';
 export const SHOPS = {
-  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear?freed', 'honeycake', 'cider', 'tonic', 'flour?t_pella', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes', 's_potato', 's_onion', 's_peas', 's_turnip', 's_beet?visited', 's_garlic?visited', 's_raspberry?freed', 's_blackberry?freed'] },
-  pell: { name: 'Mrs Pell, Sundries', note: 'Everything is slightly damp. She has stopped apologising for it.', sells: ['pear', 'honeycake', 'cider', 'tonic'] },
+  pella: { name: "Pella's stall", note: 'Seeds, cakes, gossip. The gossip is free.', sells: ['pear', 'honeycake', 'cider', 'tonic', 'pepperpot', 'flour', 's_carrot', 's_radish', 's_leek', 's_cabbage', 's_pepper', 's_tomato', 's_strawberry', 's_corn', 's_pumpkin', 's_grapes', 's_potato', 's_onion', 's_peas', 's_turnip', 's_beet?visited', 's_garlic?visited', 's_raspberry?freed', 's_blackberry?freed'] },
+  pell: { name: 'Mrs Pell, Sundries', note: 'Everything is slightly damp. She has stopped apologising for it.', sells: ['pear', 'honeycake', 'cider', 'tonic', 'pepperpot', 'flour'] },
   holl: { name: "Hollister's cart", note: 'Seeds from somewhere hotter, and one wardrobe.', sells: ['s_melon', 's_aubergine', 's_artichoke', 's_pineapple', 's_raspberry', 's_blackberry', 's_garlic', 's_beet', 'flour'] },
-  slate: { name: "Mrs Cobb's front step", note: 'She will do you a sandwich. It is not optional.', sells: ['honeycake', 'cider', 'tonic', 'pear', 's_potato', 's_turnip'] },
+  slate: { name: "Mrs Cobb's front step", note: 'She will do you a sandwich. It is not optional.', sells: ['honeycake', 'cider', 'tonic', 'pear', 'pepperpot', 'flour', 's_potato', 's_turnip'] },
   hesper: { name: 'The Slow Goose', note: 'Hesper pours. You pay.', sells: ['cider', 'honeycake', 'tonic'] },
 };

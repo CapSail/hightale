@@ -7,9 +7,9 @@ export const FOES = {
   auctioneer: { boss: true, noflee: true, hint: 'He counts. Going once, going twice, and then Gone hits you both. Be ready to snare him, wall it, or guard together on the third.', name: 'The Auctioneer', turns: 2, art: 'auctioneer', size: 1.25, hp: 720, atk: 44, def: 8, spd: 12, nerve: 5, weak: ['wind', 'moon'], moves: [b('Going once', 0.7), { name: 'Going twice', t: 'self', shield: 2 }, big('Gone', 2.3, { t: 'all' }), b('Hammer', 1.1)], half: [{ name: 'Going once', t: 'self', rage: 1 }, b('Going twice', 0.9, { drain: 12 }), big('Gone', 2.4, { t: 'all' }), b('Hammer', 1.2)] },
 };
 export const FIGHTS = {
-  m_crowd: { mul: [3.69, 2.43], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you. Masks copy whatever was done last, so do something small before their turn.', ask: 'One big blow, one Twine thief.' },
-  m_rows: { mul: [1.99, 2.3], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
-  m_collector: { end: { t: 'The Collector is coming unpinned. It\'s still holding out its hands.', opts: [{ t: 'Give it a button of your own', flag: 'e_m_collector_button', say: ['Juni pulls one off her coat. "There. That one\'s a present." It doesn\'t know where to put it.'] }, { t: 'Ask which one is its own', flag: 'e_m_collector_own', say: ['Ami asks which of them is its own. It goes through every pin. None of them is.'] }] }, mul: [2.23, 3.23, 0.57], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
-  m_auction: { fresh: true, mul: [1.8, 2.93, 0.81], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
-  m_stray: { mul: [2.9, 3.46], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
+  m_crowd: { mul: [5.79, 3.51, 0.69], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you. Masks copy whatever was done last, so do something small before their turn.', ask: 'One big blow, one Twine thief.' },
+  m_rows: { mul: [2.93, 3, 0.8], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
+  m_collector: { end: { t: 'The Collector is coming unpinned. It\'s still holding out its hands.', opts: [{ t: 'Give it a button of your own', flag: 'e_m_collector_button', say: ['Juni pulls one off her coat. "There. That one\'s a present." It doesn\'t know where to put it.'] }, { t: 'Ask which one is its own', flag: 'e_m_collector_own', say: ['Ami asks which of them is its own. It goes through every pin. None of them is.'] }] }, mul: [2.5, 3.3, 0.55], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
+  m_auction: { fresh: true, mul: [1.95, 2.83, 0.8], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
+  m_stray: { mul: [3.63, 4.28], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
 };
