@@ -6,7 +6,7 @@ export const FOES = {
   ash: { name: 'What was under the ash', art: 'flower', hp: 104, atk: 25, def: 4, spd: 5, nerve: 2, weak: ['thorn', 'moon', 'claw'], tough: ['root'], moves: [b('Lash', 0.85), b('Black sap', 0.6, { poison: 2 }), big('Pull you under', 1.9)] },
   rat: { name: 'Pear rat', art: 'rat', hp: 39, atk: 15, def: 3, spd: 6, nerve: 2, weak: ['root', 'claw'], pocket: 'pear', moves: [b('Nip', 0.8), b('Nip', 0.8), big('Leap for the throat', 1.9)] },
   wolf: { name: 'Hill wolf', art: 'wolf', hp: 41, atk: 14, def: 4, spd: 12, nerve: 2, weak: ['moon'], moves: [b('Bite', 0.9), { name: 'Howl', t: 'self', rage: 1 }, b('Bite', 1)] },
-  bud: { noflee: true, hint: "Swallow is the one to fear. Root Snare stops it. Bear shape's claws hurt it most.", name: 'Blightbud', turns: 2, art: 'flower', hp: 163, atk: 21, def: 5, spd: 4, nerve: 3, weak: ['claw', 'thorn'], tough: ['root'], moves: [b('Lash', 0.9), big('Swallow', 2.4), b('Lash', 0.9, { poison: 2 })] },
+  bud: { noflee: true, hint: "Swallow is the one to fear. Root Snare stops it. Teeth hurt it most, Ami's and the wolf's.", name: 'Blightbud', turns: 2, art: 'flower', hp: 163, atk: 21, def: 5, spd: 4, nerve: 3, weak: ['claw', 'thorn'], tough: ['root'], moves: [b('Lash', 0.9), big('Swallow', 2.4), b('Lash', 0.9, { poison: 2 })] },
   bee: { name: 'Sour bee', art: 'bee', hp: 48, atk: 18, def: 1, spd: 15, nerve: 1, weak: ['thorn', 'wind'], moves: [b('Sting', 0.75), b('Sting', 0.75, { poison: 1 })] },
   jelly: { name: 'Bog jelly', art: 'slime', hp: 130, atk: 32, def: 2, spd: 3, nerve: 2, weak: ['moon', 'wind'], tough: ['claw'], moves: [{ name: 'Harden', t: 'self', shield: 2 }, b('Engulf', 1.3), b('Slap', 0.9)] },
   ghost: { name: 'Somebody\u2019s sorrow', art: 'ghost', hp: 86, atk: 22, def: 2, spd: 8, nerve: 2, weak: ['moon'], tough: ['root', 'claw', 'thorn'], mind: 'mean', mourn: true, moves: [b('Cold hand', 0.95), { name: 'Weep', t: 'friends', heal: 9 }, b('Cold hand', 0.95)] },
@@ -18,7 +18,7 @@ export const FOES = {
   alpha: { name: 'The White Lady of the hill', turns: 2, art: 'wolf', size: 1.4, hp: 300, atk: 27, def: 5, spd: 13, nerve: 3, weak: ['moon', 'root'], boss: true, moves: [b('Bite', 1), { name: 'Howl', t: 'self', rage: 1 }, big('Go for the throat', 2.5), b('Shake', 0.9)], half: [b('Bite', 1.1), big('Go for the throat', 2.6), { name: 'Run them down', t: 'all', pow: 0.65 }] },
   gardener: { name: 'Ezra Marl', turns: 2, art: 'ghost', size: 1.3, hp: 300, atk: 30, def: 4, spd: 6, nerve: 4, weak: ['thorn', 'moon'], tough: ['claw'], boss: true, moves: [b('Spade', 1.2), b('Pull it up by the root', 0.7, { eat: true }), big('Bury', 1.8), { name: 'Water them', t: 'self', heal: 20 }] },
 };
-const J = { id: 'juni', name: 'Juni', max: 62, breath: 24, atk: 15, def: 8, spd: 7, moves: ['staff'] }, A = { id: 'ami', name: 'Ami', max: 50, breath: 24, atk: 14, def: 5, spd: 11, shapes: ['woman'], moves: ['dagger'] };
+const J = { id: 'juni', name: 'Juni', max: 62, breath: 24, atk: 15, def: 8, spd: 7, moves: ['staff'] }, A = { id: 'ami', name: 'Ami', max: 50, breath: 24, atk: 14, def: 7, spd: 11, moves: ['dagger'] };
 export const START = { juni: J, ami: A };
 // lv: where they should be by then; the tester uses it. ask: the question this fight asks.
 export const FIGHTS = {
@@ -27,7 +27,7 @@ export const FIGHTS = {
   bout2: { sport: true, noflee: true, xp: 40, only: 'juni', foes: ['amib'], lv: 8, mul: [3.2, 2] },
   bout3: { sport: true, noflee: true, xp: 40, only: 'ami', foes: ['junib'], lv: 8, mul: [2.6, 1.65] },
   pears: { noflee: true, hint: 'When a name turns red, use Root Snare or Guard before it lands.', xp: 50, only: 'juni', foes: ['rat', 'rat'], lv: 1, ask: 'Learn the big blow warning. Snare or guard it.' },
-  hill: { mul: [1, 0.74], noflee: true, hint: 'Bear shape can take the bites. Moonlance is what they are weak to.', xp: 60, only: 'ami', foes: ['wolf', 'wolf'], lv: 1, ask: 'Learn shapes. Bear for the hits, moonlance for the weakness.' },
+  hill: { mul: [1, 0.74], noflee: true, hint: 'Snarl before they bite, and Ami takes half. Moonlance is what they are weak to.', xp: 60, only: 'ami', foes: ['wolf', 'wolf'], lv: 1, ask: 'Learn the pack. Snarl for the hits, moonlance for the weakness.' },
   bud: { foes: ['bud'], lv: 2, ask: 'First fight together. Stop Swallow.' },
   bees: { mul: [0.93, 0.95], hint: 'Burst Pod or Gust hits all of them at once.', xp: 100, foes: ['bee', 'bee', 'bee', 'bee'], lv: 2, ask: 'Too many to swat one at a time. Plant, or gust.' },
   bog: { mul: [1.43, 0.88], hint: 'Gust strips a shield clean off. Do not waste a big hit on one.', xp: 120, foes: ['jelly', 'jelly'], lv: 3, ask: 'Shields. Blow them off, or waste hits.' },

@@ -1,6 +1,6 @@
 // Dev only. Finds the `mul` for each fight at which it is hard but fair. node tools/balance.mjs <k>of<n> [fight,fight]
 // Aim, for somebody arriving one level up with the Tree spent: steady play wins about 19 in 20 ordinary fights and 17 in 20 bosses first time; careful play always; button mashing hardly ever; and no blow fells anybody from full health.
-import { rate, config, FOES, FIGHTS } from './fair.mjs'; import { SHAPES } from '../game/content/moves.js';
+import { rate, config, FOES, FIGHTS } from './fair.mjs';
 const MAIN = process.argv[1]?.endsWith('balance.mjs'); const [part = '0of1', list] = process.argv.slice(2), [k, m] = part.split('of').map(Number), SKIP = ['bout', 'bout2', 'bout3', 'pears', 'bud'];
 const ids = (list ? list.split(',') : Object.keys(FIGHTS).filter((i) => !SKIP.includes(i)).sort((a, b) => FIGHTS[a].lv - FIGHTS[b].lv)).filter((_, i) => i % m === k);
 // the biggest share of anybody's full health one blow can take, nobody guarding, howls and all

@@ -10,6 +10,7 @@ ami.grave: No.
 tam: We howled anyway. It felt stupid. It's like knocking at a house when you can see they're out.
 > see sadwolves
 : All round the fire the wolves are lying with their chins on the ground. The biggest one looks at Ami, and looks at the sky, and sighs through his nose.
++ : Only Nettle has got up. She got up when Ami did. She isn't singing, but she's up.
 juni.worry: How long has it been dark?
 tam: Nineteen hours. The one before was sixteen. It's the moon that pulls the night along behind it, you see. With nothing to pull it, it just sits there.
 > wait 500

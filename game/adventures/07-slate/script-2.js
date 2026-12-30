@@ -210,7 +210,7 @@ ami.cross: No. No, no. Stop asking her! All of you! *Go home!*
 > shake 1
 > wait 500
 > idle ami
-: So she pulls. She's a bear, for a moment, and she pulls like a bear. All down the street the paving stones lift up, and *creak*, and Juni cries out in her sleep. Ami lets go as if she's been burnt.
+: So she pulls. She gets her teeth in it, and her heels in the road, and she pulls like eleven wolves. All down the street the paving stones lift up, and *creak*, and Juni cries out in her sleep. Ami lets go as if she's been burnt.
 > wait 900
 ivy: It's how the old ones held on. I looked it up. If you pull, they only go deeper.
 > wait 500

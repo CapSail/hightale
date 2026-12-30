@@ -376,7 +376,7 @@ ami.dry: You know *exactly* what you're...
 > sound boom 0.2
 : That's the last lace.
 > wait 600
-: Then it's Ami's back on the rug, and her two wrists held over her head, not at all hard, by somebody who carries pear crates for a living. She could get out of it any time she liked. She's a bear, some days.
+: Then it's Ami's back on the rug, and her two wrists held over her head, not at all hard, by somebody who carries pear crates for a living. She could get out of it any time she liked. She was brought up by wolves.
 juni.soft: All right?
 ami.warm: I'm not getting out of it.
 juni.warm: I noticed.

@@ -88,7 +88,7 @@ juni.warm: Pudding. He will be, when I've finished feeding him.
 [!q_wheel] > end
 juni.worry: One wheel. It's a bit slimy.
 fen: You little beauties! Hold that end. No, the other end. Ami, is it? Can you lift a cart?
-: Ami goes away behind the wardrobe. There's a noise like a rug being shaken, and then a bear lifts the cart. The twins stop saying *why*. They say *again*.
+: Ami puts two fingers in her mouth, and whistles. There's a noise in the trees like a rug being shaken, and then a bear lifts the cart. The twins stop saying *why*. They say *again*.
 fen: That's the quietest they've been since Easter. Right. I'm going to set up by your orchard gate, if that's all right by you. It's the first place anybody's been nice to me.
 > set q_holl
 > give s_melon 2

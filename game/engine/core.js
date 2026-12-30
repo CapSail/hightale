@@ -38,8 +38,8 @@ export const putIn = (text) => { if (!read(text) || !putAway(current()) || !put(
 export const hold = async () => { try { if (!(await navigator.storage.persisted())) await navigator.storage.persist(); } catch {} };
 // art
 export const IMG = {}, J = {};
-const FILES = ['juni', 'ami', 'owl', 'npcs', 'foes', 'props', 'spring', 'summer', 'caves', 'fx', 'slate'];
-export async function loadArt(tick) { let n = 0; const all = FILES.length + 4, one = () => tick?.(++n / all); await Promise.all([...FILES.map((f) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[f] = i; one(); ok(); }; i.onerror = () => no(new Error('art ' + f)); i.src = `art/${f}.webp`; })), ...['heroes', 'npcs', 'foes', 'props'].map((f) => fetch(`art/${f}.json`).then((r) => r.json()).then((j) => { J[f] = j; one(); }))]); }
+const FILES = ['juni', 'ami', 'npcs', 'foes', 'pack', 'props', 'spring', 'summer', 'caves', 'fx', 'slate'];
+export async function loadArt(tick) { let n = 0; const all = FILES.length + 5, one = () => tick?.(++n / all); await Promise.all([...FILES.map((f) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[f] = i; one(); ok(); }; i.onerror = () => no(new Error('art ' + f)); i.src = `art/${f}.webp`; })), ...['heroes', 'npcs', 'foes', 'props', 'pack'].map((f) => fetch(`art/${f}.json`).then((r) => r.json()).then((j) => { J[f] = j; one(); }))]); }
 export const DIR = { up: 0, left: 1, down: 2, right: 3 };
 // people: any LPC body. returns [img, sx, sy]
 export function person(who, anim, frame, dir) { const own = who === 'juni' || who === 'ami' || who === 'owl', m = own ? J.heroes[who] : J.npcs[who], a = m[anim] || m.idle, img = own ? IMG[who] : IMG.npcs; return [img, (a[3] || 0) + (frame % a[1]) * 64, a[0] + (a[2] === 1 ? 0 : dir * 64)]; }

@@ -42,37 +42,37 @@ export const TREE = [
   n('c6', 'Second Helping', 'j', 825, 1095, 2, ['c3'], hp(14, 6), 'grain', 'Juni +14 health, Ami +6.'),
   n('c7', 'Lungs Like a Bellows', 'j', 815, 1185, 2, ['c5', 'c6'], { perk: { sip: 1 } }, 'hearth', 'Both get 1 more breath back every round.'),
   n('c8', 'Matriarch', 'j', 725, 1225, 3, ['c5', 'c7'], { ...hp(18, 10), def: { juni: 2, ami: 2 } }, 'granny', 'Health and toughness for both.'),
-  // boughs: fox (left)
+  // boughs: teeth (left)
   n('f1', 'Light Feet', 'a', 400, 400, 1, ['h10', 'h8', 'h7', 'h0'], { spd: { ami: 3 } }, 'w_orange', 'Ami acts sooner.'),
-  n('f2', 'Sharp Teeth', 'a', 325, 345, 1, ['f1'], { perk: { fox: 0.2 } }, 'fox', 'The fox hits a fifth harder.'),
+  n('f2', 'Sharp Teeth', 'a', 325, 345, 1, ['f1'], { perk: { teeth: 0.2 } }, 'fox', 'Everything Ami does with her teeth hits a fifth harder.'),
   n('f3', 'Pounce', 'a', 245, 300, 1, ['f2'], { move: 'pounce' }, 'reeds', 'New move. Cruel to rattled enemies.'),
   n('f4', 'Deep Pockets', 'a', 330, 260, 1, ['f2'], { perk: { cheap: 1 }, coin: 0.5 }, 'sacks', 'Half again as many coins from every fight.'),
   n('f5', 'Night Air', 'a', 250, 205, 1, ['f3', 'f4'], { breath: { ami: 6 } }, 'fern', 'Ami: +6 breath.'),
-  n('f6', 'Vanish', 'a', 170, 250, 2, ['f3'], { move: 'vanish' }, 'fernbig', 'New move. Neither of them is there.'),
-  n('f7', 'Vixen', 'a', 175, 155, 2, ['f5', 'f6'], { perk: { fox: 0.3 }, spd: { ami: 2 } }, 'f_orange', 'The fox hits harder and moves sooner.'),
+  n('f6', 'Into the Dark', 'a', 170, 250, 2, ['f3'], { move: 'vanish' }, 'fernbig', 'New move. Neither of them is there.'),
+  n('f7', 'Raised by Wolves', 'a', 175, 155, 2, ['f5', 'f6'], { perk: { teeth: 0.3 }, spd: { ami: 2 } }, 'f_orange', 'Her teeth hit harder, and she moves sooner.'),
   n('f8', 'Cut and Run', 'a', 265, 115, 3, ['f5', 'f7'], { ...atk(0, 4) }, 'w_red', 'Ami: +4 strength.'),
-  // boughs: owl (middle)
+  // boughs: the moon and whoever comes (middle)
   n('o1', 'Long Sight', 'a', 500, 375, 1, ['h10', 'h8', 'h9', 'h7', 'h0'], atk(0, 1.5), 'w_white', 'Ami: +1.5 strength.'),
   n('o2', 'Turn the Sky', 'a', 455, 305, 1, ['o1'], { move: 'tide' }, 'crystal', 'New move. Choose the moon you want.'),
-  n('o3', 'Talons', 'a', 545, 300, 1, ['o1'], { move: 'talons' }, 'crystals', 'New move. Wind from above.'),
+  n('o3', 'Talons', 'a', 545, 300, 1, ['o1'], { move: 'talons' }, 'crystals', 'New move. The owl, from above.'),
   n('o4', 'Moonbath', 'a', 430, 225, 1, ['o2'], { move: 'moonbath' }, 'lilypink', 'New move. Mends under moonlight.'),
-  n('o5', 'White Feathers', 'a', 515, 220, 2, ['o2', 'o3'], { perk: { owl: 0.25 } }, 'whitebird', 'The owl hits a quarter harder.'),
-  n('o6', 'Underwing', 'a', 595, 215, 2, ['o3'], { move: 'feather' }, 'f_white', 'New move. A wing to hide under.'),
+  n('o5', 'White Feathers', 'a', 515, 220, 2, ['o2', 'o3'], { perk: { wild: 0.25 } }, 'whitebird', 'Whatever Ami calls hits a quarter harder.'),
+  n('o6', 'Whole Pile', 'a', 595, 215, 2, ['o3'], { move: 'feather' }, 'f_white', 'Better than Wolf Pile. Either of them, and it mends more.'),
   n('o7', 'Harvest Eyes', 'a', 470, 140, 2, ['o4', 'o5'], { perk: { full: 0.3 } }, 'f_yellow', 'Full moons are stronger still.'),
-  n('o8', 'Silver Tongue', 'a', 560, 130, 3, ['o5', 'o6'], { move: 'packsong' }, 'f_blue', 'New move. Both fight braver.'),
-  n('o9', 'The Whole Moon', 'a', 515, 60, 3, ['o7', 'o8'], { perk: { full: 0.3, owl: 0.2 }, ...atk(0, 2) }, 'lamp', 'Ami at the full moon is a terrible thing to meet.'),
-  // boughs: bear (right)
+  n('o8', 'Pack Song', 'a', 560, 130, 3, ['o5', 'o6'], { move: 'packsong' }, 'f_blue', 'Better than Howl. The wolves come, and both of them fight braver.'),
+  n('o9', 'The Whole Moon', 'a', 515, 60, 3, ['o7', 'o8'], { perk: { full: 0.3, wild: 0.2 }, ...atk(0, 2) }, 'lamp', 'Ami at the full moon is a terrible thing to meet.'),
+  // boughs: the pack (right)
   n('b1', 'Broad Shoulders', 'a', 600, 400, 1, ['h10', 'h9', 'h7', 'h0'], hp(0, 10), 'f_red', 'Ami: +10 health.'),
-  n('b2', 'Rend', 'a', 675, 345, 1, ['b1'], { move: 'rend' }, 'bear', 'New move. Worse when she is hurt.'),
+  n('b2', 'Cornered', 'a', 675, 345, 1, ['b1'], { move: 'rend' }, 'wolfstone', 'Better than Go for the Throat. Worse for them when she is hurt.'),
   n('b3', 'Winter Coat', 'a', 755, 300, 1, ['b2'], { def: { ami: 3 } }, 'pine', 'Ami: +3 toughness.'),
-  n('b4', 'Heavy Paws', 'a', 670, 260, 1, ['b2'], { perk: { bear: 0.2 } }, 'wolfstone', 'The bear hits a fifth harder.'),
-  n('b5', 'Honey Belly', 'a', 750, 205, 1, ['b3', 'b4'], hp(4, 14), 'trough', 'Ami +14 health, Juni +4.'),
+  n('b4', 'A Friend in the Woods', 'a', 670, 260, 1, ['b2'], { move: 'bear' }, 'bear', 'New move. Call the Bear. One enormous blow.'),
+  n('b5', 'Slept in a Heap', 'a', 750, 205, 1, ['b3', 'b4'], hp(4, 14), 'trough', 'Ami +14 health, Juni +4.'),
   n('b6', 'Den Mother', 'a', 830, 250, 2, ['b3'], { def: { ami: 2, juni: 2 } }, 'hay', 'Both: +2 toughness.'),
   n('b7', 'Hibernate', 'a', 825, 155, 2, ['b5', 'b6'], { perk: { guardHeal: 0.08 } }, 'bed', 'Guarding mends even more.'),
-  n('b8', 'The Bear Does Not Move', 'a', 735, 115, 3, ['b5', 'b7'], { perk: { bear: 0.35 }, ...hp(0, 10) }, 'rockbig', 'The bear hits far harder. +10 health.'),
+  n('b8', 'The Pack Does Not Move', 'a', 735, 115, 3, ['b5', 'b7'], { perk: { pack: 0.6 }, ...hp(0, 10) }, 'rockbig', 'Every wolf bites far harder. +10 health.'),
   // where roots climb and boughs hang down: these need one of each
   n('x1', 'Kitchen Garden', 'b', 120, 640, 2, [], { perk: { pear: 0.3, sip: 1 } }, 'c_tomato3', 'Pears mend more, and both breathe easier.', { needAll: ['p6', 'f6'] }),
-  n('x2', 'Fox in the Thorns', 'b', 225, 700, 2, [], { perk: { thorn: 0.4, fox: 0.2 } }, 'deer', 'Thorns and teeth both sharpen.', { needAll: ['p3', 'f3'] }),
+  n('x2', 'Wolf in the Thorns', 'b', 225, 700, 2, [], { perk: { thorn: 0.4, teeth: 0.2 } }, 'deer', 'Thorns and teeth both sharpen.', { needAll: ['p3', 'f3'] }),
   n('x3', 'Moonflower', 'b', 200, 560, 3, [], { perk: { pod: 0.4, full: 0.2 } }, 'f_violet', 'Pods and full moons both grow stronger.', { needAll: ['p5', 'f5'] }),
   n('x4', 'Bear in the Kitchen', 'b', 880, 640, 2, [], hp(16, 16), 'pot0', 'Both: +16 health.', { needAll: ['c6', 'b6'] }),
   n('x5', 'Barn Door', 'b', 775, 700, 2, [], { def: { juni: 3, ami: 3 } }, 'fence', 'Both: +3 toughness.', { needAll: ['c3', 'b3'] }),
@@ -80,8 +80,8 @@ export const TREE = [
 ];
 export const NODE = Object.fromEntries(TREE.map((t) => [t.id, t]));
 export const canTake = (t, have) => !have.includes(t.id) && (t.needAll ? t.needAll.every((k) => have.includes(k)) : t.id === 'h0' || t.need.some((k) => k === 'h0' || have.includes(k)));
-export const START = { juni: { max: 62, breath: 24, atk: 15, def: 8, spd: 7 }, ami: { max: 50, breath: 24, atk: 14, def: 5, spd: 11 } };
+export const START = { juni: { max: 62, breath: 24, atk: 15, def: 8, spd: 7 }, ami: { max: 50, breath: 24, atk: 14, def: 7, spd: 11 } };
 export const GROW = { juni: { max: 9, breath: 2, atk: 1.6, def: 0.8, spd: 0.4 }, ami: { max: 7, breath: 2, atk: 1.6, def: 0.8, spd: 0.6 } };
-export function build(who, lv, nodes, moves, shapes) { const s = { id: who, name: who === 'juni' ? 'Juni' : 'Ami', moves: [...moves] }; for (const k in START[who]) s[k] = START[who][k] + GROW[who][k] * (lv - 1); for (const id of nodes) { const g = NODE[id]?.give; if (!g) continue; if (g.hp) s.max += g.hp[who]; for (const k of ['atk', 'def', 'breath', 'spd']) if (g[k]?.[who]) s[k] += g[k][who]; if (g.move && (NODE[id].who === 'j') === (who === 'juni') && NODE[id].who !== 'b') s.moves.push(g.move); } for (const k of ['max', 'breath']) s[k] = Math.round(s[k]); if (who === 'ami') s.shapes = [...shapes]; return s; }
-export function perks(nodes) { const base = { twine: 1, sharePain: 0.25, shareHeal: 0.5, pod: 1, pear: 1, thorn: 1, quick: 0, plots: 3, full: 1.5, fury: 1.6, reach: 0.35, guardHeal: 0, sip: 0, weak: 1.5, rattled: 1.5, fox: 0, owl: 0, bear: 0, start: 0, bleed: 1 }; for (const id of nodes) { const p = NODE[id]?.give.perk || {}; for (const k in p) if (k === 'twine') base.twine *= p[k]; else if (k in base) base[k] += p[k]; } return base; }
+export function build(who, lv, nodes, moves) { const s = { id: who, name: who === 'juni' ? 'Juni' : 'Ami', moves: [...moves] }; for (const k in START[who]) s[k] = START[who][k] + GROW[who][k] * (lv - 1); for (const id of nodes) { const g = NODE[id]?.give; if (!g) continue; if (g.hp) s.max += g.hp[who]; for (const k of ['atk', 'def', 'breath', 'spd']) if (g[k]?.[who]) s[k] += g[k][who]; if (g.move && (NODE[id].who === 'j') === (who === 'juni') && NODE[id].who !== 'b') s.moves.push(g.move); } for (const k of ['max', 'breath']) s[k] = Math.round(s[k]); return s; }
+export function perks(nodes) { const base = { twine: 1, sharePain: 0.25, shareHeal: 0.5, pod: 1, pear: 1, thorn: 1, quick: 0, plots: 3, full: 1.5, fury: 1.6, reach: 0.35, guardHeal: 0, sip: 0, weak: 1.5, rattled: 1.5, teeth: 0, wild: 0, pack: 0, start: 0, bleed: 1 }; for (const id of nodes) { const p = NODE[id]?.give.perk || {}; for (const k in p) if (k === 'twine') base.twine *= p[k]; else if (k in base) base[k] += p[k]; } return base; }
 export const duetsOf = (nodes, first) => [...first, ...nodes.map((i) => NODE[i]?.give.duet).filter(Boolean)];
