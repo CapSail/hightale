@@ -159,6 +159,23 @@ def frame(L,a,r,k,n):
             if y>top+2: continue
             z=np.searchsorted(cs,v[y,x])/max(1,len(cs)-1); idx[y,x]=[0,1,2,3,3,4][int(round(z*5))]
         for i in range(6): f[idx==i]=(*H(RED[i]),255)
+    if len(sb) and not low:   # a slight build, small in the chest (Cap, Dec 30)
+        if r in(1,3):
+            w=[q for q in(span(sh[y]) for y in range(int(sb[-1])-2,int(sb[-1])+1)) if q]
+            if w:
+                e=min(q[0] for q in w)-1 if r==1 else max(q[1] for q in w)+1
+                for y in range(y1+2,int(sb[-1])+1):
+                    out=[x for x in np.where(sh[y])[0] if (x<e if r==1 else x>e)]
+                    if not out: continue
+                    n=1 if len(out)<3 else 2; q=span(sh[y]); X=range(q[0],q[0]+n) if r==1 else range(q[1]-n+1,q[1]+1)
+                    z=q[0]-1 if r==1 else q[1]+1
+                    if 0<=z<64 and f[y,z,3]: continue   # her far arm starts here
+                    for x in X:
+                        if not arm[y,x]: f[y,x]=0
+                    x=q[0]+n if r==1 else q[1]-n
+                    if not arm[y,x]: dot(f,x,y,RED[0])
+        for y,x in zip(*np.where(sh)):   # flat cloth, no shine on it
+            if not arm[y,x] and f[y,x,3] and tuple(f[y,x,:3])==H(RED[4]): dot(f,x,y,RED[3])
     g=next((q for q in(span(sh[y]) for y in range(int(sb[-1]),int(sb[0])-1,-1)) if q and q[1]-q[0]>5),None) if len(sb) else None
     if g:   # no gap at her waist
         for y in range(int(sb[-1]),int(top)+3):

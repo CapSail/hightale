@@ -4,7 +4,7 @@ export const KINDS = {
   logs: { as: 'logs', say: 'Rummage' }, crateveg: { as: 'veg', say: 'Rummage' }, cratefruit: { as: 'fruit', say: 'Rummage' }, basket: { as: 'basket', say: 'Peek' }, drawers: { as: 'drawer', say: 'Peek' }, desk: { as: 'drawer', say: 'Peek' }, chest: { as: 'chest', say: 'Open' },
 };
 export const HOLDS = {
-  barrel: { odds: 0.55, coins: 34, list: [['cider', 14], ['pear', 14], ['minnow', 6], ['cabbage', 10], ['s_leek', 6], ['tonic', 6]] },
+  barrel: { odds: 0.55, coins: 34, list: [['cider', 14], ['pear', 14], ['minnow', 6], ['cabbage', 10], ['s_leek', 6], ['tonic', 6], ['pepperpot', 6]] },
   sack: { odds: 0.55, coins: 14, list: [['flour', 30], ['corn', 16], ['s_corn', 14], ['s_pumpkin', 8], ['s_radish', 12]] },
   logs: { odds: 0.5, coins: 40, list: [['egg', 26], ['s_carrot', 12], ['s_radish', 12], ['honey', 6]] },
   hay: { odds: 0.5, coins: 30, list: [['egg', 40], ['s_carrot', 14], ['s_strawberry', 10]] },
@@ -12,7 +12,7 @@ export const HOLDS = {
   fruit: { odds: 0.6, coins: 8, list: [['pear', 34], ['grapes', 20], ['strawberry', 20]] },
   basket: { odds: 0.5, coins: 18, list: [['egg', 20], ['strawberry', 18], ['s_tomato', 12], ['s_grapes', 10], ['pear', 12]] },
   drawer: { odds: 0.5, coins: 44, list: [['tonic', 14], ['s_pepper', 12], ['honey', 8], ['s_strawberry', 10]] },
-  chest: { odds: 0.88, coins: 40, rich: true, list: [['honeycake', 16], ['tonic', 16], ['cider', 16], ['honey', 10], ['s_pumpkin', 8], ['s_grapes', 8]] },
+  chest: { odds: 0.88, coins: 40, rich: true, list: [['honeycake', 16], ['tonic', 16], ['cider', 16], ['pepperpot', 10], ['honey', 10], ['s_pumpkin', 8], ['s_grapes', 8]] },
 };
 export const EMPTY = {
   any: ['Dust, and the ghost of an onion.', 'A spider, who was here first.', 'Empty. Somebody has even swept it.', 'One bean. It looks settled.', 'One sock. Not hers.', 'Nails, all of them bent.', 'A note that says: nice try.', 'Nothing. It is very good at it, though.', 'A button. It goes back where it was.', 'Crumbs. Somebody got here first, and enjoyed it.', 'A mouse, a very small bed, and an awkward silence.'],

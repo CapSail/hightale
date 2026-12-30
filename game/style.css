@@ -119,3 +119,4 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 .wide #fight .order::before{left:-100vw}.wide:has(#fight .dock) .toast{max-width:calc(100% - var(--dw) - 20px)}
 /* fishing on a phone held sideways: the box goes to the side, so the float can be seen */
 @media (max-height:520px){.wide .fishbox{left:auto;right:10px;width:min(300px,38vw)}.wide .fishbox .ft{font-size:19px;min-height:92px}.wide .fishbox .big{font-size:23px;min-height:64px;padding:2px}.wide .fishbox .stopb{padding:2px;font-size:19px}}
+.packs{display:flex;gap:4px;flex:none}.packs button{min-width:44px;padding:0 6px}
