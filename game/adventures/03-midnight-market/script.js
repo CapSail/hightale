@@ -91,10 +91,6 @@ juni: Look! There's Pella. Pella will know who's selling what.
 > goal market 36 32 Ask Pella about Lot 19
 
 # m_pella
-[m_night] pella: They say it's the last night, love. I've shut up the stall to come, and I couldn't tell you what for.
-[m_night] juni.soft: Are you going in to the auction?
-[m_night] pella: I think I must be. I keep thinking there's somebody I should be shouting to.
-[m_night] > end
 [m_pella] pella: Sorry, love, are you buying? Only I'm trying to see the fiddler.
 [m_pella] > end
 > set m_pella
@@ -119,6 +115,11 @@ ami.grave: They're buying already. That's what's happening. Somebody's selling u
 juni.sad: That was Pella. That was Pella, Ami.
 ami.grave: I know. Come on. The lots will be stored at the back.
 > goal backrows 23 14 Search the Back Rows, west of the dancing, for Lot 19
+
+# m_pella2
+pella: They say it's the last night, love. I've shut up the stall to come, and I couldn't tell you what for.
+juni.soft: Are you going in to the auction?
+pella: I think I must be. I keep thinking there's somebody I should be shouting to.
 
 # m_nan
 [m_night !m_nan2] nan: Did we leave the door on the latch, Dorrit? I've a feeling somebody was coming to supper.
