@@ -118,8 +118,8 @@ nan: They've been up there with a sheet on for forty years, being sad, dear. Tha
 > wait 700
 > place juni 16 16 down
 > place ami 17 16 down
-> anim juni sit 6
-> anim ami sit 6
+> anim juni sit 6 chair
+> anim ami sit 6 chair
 : So Juni sits in the yellow one. And it creaks. And everybody breathes out at once, and somebody drops a pie, and it all starts up again, twice as loud.
 > card lanterns
 > wait 600
@@ -134,8 +134,8 @@ ami.warm: I could.
 # t_gate
 > place juni 16 16 down
 > place ami 17 16 down
-> anim juni sit 6
-> anim ami sit 6
+> anim juni sit 6 chair
+> anim ami sit 6 chair
 > look 26 17
 > music off
 > wait 600
@@ -210,17 +210,17 @@ juni.laugh: You *found* this one.
 > party juni ami
 > music camp
 > set t_done
-> place juni 15.6 17.1 down
+> place juni 15.5 18.9 down
 > place ami 18 19 up
-> lift juni 13
-> anim juni sit 6
+> lift juni 30
+> anim juni sit 6 chair
 > look 17 17
 > fade in 1200
 : It's past two. People have gone home, or they've gone to sleep where they were. Osk and Mrs Pell are still dancing, very slowly, to nothing at all. The bucket's gone out with the tide. He said thank you eleven times.
 > move ami 17 19 slow
-> place ami 16.6 17.1 down
-> lift ami 13
-> anim ami sit 6
+> place ami 16.5 18.9 down
+> lift ami 30
+> anim ami sit 6 chair
 > see onechip
 : They're sitting on the end of the table, with their feet on Linnet's chair and Wick's. There's one chip left in the paper.
 juni: You have it.

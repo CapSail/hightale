@@ -336,7 +336,7 @@ juni.shy: I used the long nails. I was very cross.
 > anim ami spellcast 6
 > burst ami moon
 > see beargate
-: There's a noise like a rug being shaken, and a bear puts both paws on the top bar, and leans.
+: Ami whistles at the trees. There's a noise like a rug being shaken, and a bear comes down the lane, puts both paws on the top bar, and leans.
 : The gate leans back. So Juni gets in beside all that fur, puts her shoulder down, and shoves.
 > anim juni thrust 8
 > shake 0.8
@@ -371,8 +371,8 @@ juni.dry: Well. You'd know how.
 > place ami 14 18.1 down
 > lift juni 20
 > lift ami 20
-> anim juni sit 6
-> anim ami sit 6
+> anim juni sit 6 chair
+> anim ami sit 6 chair
 > look 14 15
 : There are two smooth places on the top of this wall. They've got rather small.
 juni.look: There used to be a loose stone. Third one along. We kept a...

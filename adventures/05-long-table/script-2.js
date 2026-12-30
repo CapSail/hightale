@@ -72,7 +72,7 @@ juni.warm: Good afternoon!
 : He sits down in the road. He isn't really hurt. He looks like somebody who's been told the shop is shut.
 > wait 700
 > see twobears
-: Ami shuts her eyes, and shakes herself, and there's a second bear sitting in the road, a smaller one. For a while they say nothing to each other, in a very low voice.
+: Ami whistles, very low, and a second bear comes out of the trees, a smaller one, and sits down in the road with them. For a while the three of them say nothing to each other, in a very low voice.
 > wait 900
 ami.soft: He's old. He's the last one, on this side of the hills. He's been going round looking at the trees every night for years, in case somebody had put something.
 > wait 600

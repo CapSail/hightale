@@ -213,11 +213,11 @@ chaff: I put my back against it. Since April.
 > wait 800
 : Neither of them was right, then. Ami would have burned it, and Juni would have trodden on it. They look at each other over the top of a furious old rat.
 juni.soft: It's warm by our stove.
-ami.look: She won't leave. I wouldn't. But the flour store's dry, and it's behind the chimney. It's six feet away. I could carry them.
+ami.look: She won't leave. I wouldn't. But the flour store's dry, and it's behind the chimney. It's six feet away. They could be carried.
 > wait 500
-ami.soft: I'd carry them very carefully. You could keep hold of my sleeve.
+ami.soft: I know somebody with a very soft mouth. You could keep hold of her ear.
 > see foxrat
-: A fox carries things in its mouth. It takes eleven trips. Mother Chaff walks next to her every time, holding on to one ear.
+: Ami whistles, and it's a fox who comes. A fox carries things in its mouth. It takes eleven trips. Mother Chaff walks next to her every time, holding on to one ear.
 > flash #fff3d6
 > sound rumble 0.5
 > see millwheel

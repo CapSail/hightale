@@ -260,6 +260,8 @@ ami.worry: You know me. You've had half my dinners.
 > shake 0.6
 > sound wolf 0.6
 ami.sad: Grey. You *know* me.
++ : Something pushes in against the back of Ami's knee. It's Nettle, last spring's, who is mostly ears. Her eyes are still yellow.
++ ami.soft: Stay by me, then. Do what I do.
 > fight hill
 > set wolves
 > anim ami sit 6
@@ -464,6 +466,9 @@ juni.look: Hurt. A quarter as much, maybe. And when I mended myself...
 ami.soft: It was warm. Right down to my feet.
 > emote ami ...
 ami.shy: It was fine. It was medically fine.
++ juni.worry: There's a wolf sitting on my foot.
++ ami.dry: That's Nettle. She goes where I go. If you want more of them, you've only got to howl.
++ juni.dry: *I* haven't.
 > look 20 20
 > see fiveflowers
 : Low on the bark, five white flowers have opened in a row. While they watch, a sixth tries, and can't.

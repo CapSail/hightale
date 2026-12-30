@@ -55,7 +55,7 @@ export const AGAIN = ['The same again, please, if you have it. It went down very
 // ---------- fishing ----------
 export const FISH = { // odds, long: how far out, pull: how strongly it runs, size in inches
   minnow: { odds: 10, long: 0.6, pull: 0.5, size: 3, first: 'It looks at you as though this has happened to it before.' },
-  trout: { odds: 7, long: 0.9, pull: 0.8, size: 14, first: 'Ami says he is annoyed, but fair.' },
+  trout: { odds: 7, long: 0.9, pull: 0.8, size: 14, first: 'He was furious about it. Ami says he will be lovely with butter.' },
   bream: { odds: 4, long: 1.1, pull: 1, size: 18, first: 'Blue as a plate. Juni apologises to it.' },
   mackerel: { odds: 8, long: 0.9, pull: 0.9, size: 13, first: 'It goes like a slapped drum. There are more. There are always more.' },
   flounder: { odds: 6, long: 0.8, pull: 0.6, size: 15, first: 'Both of its eyes are on the same side. It has clearly had to make its peace with that.' },
@@ -79,15 +79,19 @@ export const FISH = { // odds, long: how far out, pull: how strongly it runs, si
   duke: { boss: true, long: 1.8, pull: 1.25, size: 44, first: '' },
   old: { boss: true, long: 2.1, pull: 1.35, size: 71, first: '' },
 };
+// `if`: what `look` says is only true by then. Before it, any other bank gives the plain words for fresh water
 export const WATERS = {
+  fresh: { any: true, fish: ['minnow', 'perch', 'trout', 'carp'], look: 'There is a shadow under the far bank. It has seen them.' },
+  dark: { any: true, fish: ['minnow', 'char', 'ghostfish', 'lampfish'], look: 'Black water, under the ground. Something in it is awake.' },
   mill: { at: [10, 19], fish: ['minnow', 'perch', 'carp', 'trout'], look: 'Under the mill wheel. Everything in here is slightly dizzy.' },
-  tarn: { at: [9, 40], fish: ['char', 'trout', 'lampfish'], look: 'The tarn on Lantern Fell. It is very black, and very clear, and there is a sky in it.' },
-  canal: { at: [9, 36], fish: ['perch', 'carp', 'goldie', 'ghostfish'], look: 'The Slate canal. People have dropped things in it for sixty years, and it has kept them all.' },
+  tarn: { if: 'n_done', at: [9, 40], fish: ['char', 'trout', 'lampfish'], look: 'The tarn on Lantern Fell. It is very black, and very clear, and there is a sky in it.' },
+  canal: { if: 'y_done', at: [9, 36], fish: ['perch', 'carp', 'goldie', 'ghostfish'], look: 'The Slate canal. People have dropped things in it for sixty years, and it has kept them all.' },
   pond: { at: [35, 36], fish: ['minnow', 'trout', 'perch', 'goldie'], look: 'The pond at home. It is about as deep as Juni.', boss: { id: 'duke', if: 'q_duke0 !q_duke', after: 2, run: 'q_duke1' } },
-  mere: { at: [20, 30], fish: ['minnow', 'trout', 'bream', 'carp', 'ghostfish', 'moonfish'], look: 'The Moonmere, by the reeds. The Lady says you may have the small ones.' },
-  strand: { at: [30, 28], fish: ['mackerel', 'flounder', 'squid', 'crab', 'mussel', 'snapper'], look: 'The end of the strand. Merrow has asked everybody to come up one at a time.' },
+  mere: { if: 'ring', at: [20, 30], fish: ['minnow', 'trout', 'bream', 'carp', 'ghostfish', 'moonfish'], look: 'The Moonmere, by the reeds. The Lady says you may have the small ones.' },
+  strand: { if: 'd_done', at: [30, 28], fish: ['mackerel', 'flounder', 'squid', 'crab', 'mussel', 'snapper'], look: 'The end of the strand. Merrow has asked everybody to come up one at a time.' },
   cove: { at: [17, 24], fish: ['mackerel', 'flounder', 'squid', 'lobster', 'crab', 'oyster', 'inkling', 'sword', 'bluelob'], look: 'Hanne\'s rocks. She fishes here by sitting still and being cross.', boss: { id: 'old', if: 't_hanne0 !t_net', after: 2, run: 't_net' } },
 };
+export const PONDS = { orchard: 'pond', mill: 'mill', fell: 'tarn', slate: 'canal', drains: 'canal', mere: 'mere', strand: 'strand', cove: 'cove' }; // map: which water it is. Any other is fresh, or dark under the ground
 export const JUNK = [
   { t: 'It is a boot. There are eleven coins in it, and an apology.', coins: 11 }, { t: 'It is a teapot. Something in it says, *Occupied.* They put it back.', coins: 0 }, { t: 'A bottle, corked, and still quite full of cider.', item: 'cider' },
   { t: 'A purse. It has a note in it. *Good for you.*', coins: 22 }, { t: 'A tin of seeds, dry as a bone.', item: 's_corn', n: 2 }, { t: 'It is the other radish.', item: 'radish' },
