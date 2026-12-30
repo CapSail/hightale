@@ -20,9 +20,10 @@ function night(home) {
 }
 const dayCard = (h, sub, list) => new Promise((r) => { const b = el('div', 'levelbox paper day', `<h3>${h}</h3>${sub ? `<p class="moonline">${sub}</p>` : ''}${list.map((t) => `<p>${t}</p>`).join('')}`, $('#ui')); el('button', 'wood', 'Up we get', b).onclick = () => { tap(); b.remove(); r(); }; });
 export async function sleep() {
-  const d = D(), home = !!G.flags.home; if (home && !ok('calm')) return toast(G.flags.m_moon && !G.flags.n_moon ? 'It has been night since yesterday. Another one won\'t help.' : 'Not tonight. If they sleep, somebody else will have forgotten them by morning.', 3600);
-  if (G.flags.d_quarrel && !G.flags.d_done) return toast('It is a very wide bed tonight. Neither of them can face it.', 3400);
-  const left = NEED - d.did; if (left > 0) return toast(home ? `Nobody is tired yet. Do a few small things first. ${left} more would do it.` : `They have hardly sat down. ${left} more small thing${left > 1 ? 's' : ''} first.`, 3400);
+  const d = D(), home = !!G.flags.home; const lie = (t, ms) => { if (G.party.some((k) => G.hurt[k] >= 1)) { G.hurt = {}; save(); snd('heal', 0.4); return toast('They don\u2019t sleep. They lie down for an hour, and get up feeling much better.', 3400); } toast(t, ms); };
+  if (home && !ok('calm')) return lie(G.flags.m_moon && !G.flags.n_moon ? 'It has been night since yesterday. Another one won\'t help.' : 'Not tonight. If they sleep, somebody else will have forgotten them by morning.', 3600);
+  if (G.flags.d_quarrel && !G.flags.d_done) return lie('It is a very wide bed tonight. Neither of them can face it.', 3400);
+  const left = NEED - d.did; if (left > 0) return lie(home ? `Nobody is tired yet. Do a few small things first. ${left} more would do it.` : `They have hardly sat down. ${left} more small thing${left > 1 ? 's' : ''} first.`, 3400);
   const p = phase(); let go = false; const s = sheet(home ? 'Turn in?' : 'Sit down for an hour?', home ? 'Tomorrow the beds have grown, the hens have laid, and the carter has been for the box.' : 'There is no time for a night in bed. But an hour does the garden good, and them too.'); if (home) row(s.body, PHASES[p].icon, `Day ${Math.max(1, d.n)}. ${PHASES[p].name}`, PHASES[p].note, null); el('button', 'wood wide', home ? 'Blow out the candle' : 'Put their feet up', s.body).onclick = () => { tap(); go = true; s.close(); }; await s.closed; if (!go) return;
   document.querySelector('#fade').className = 'candle'; await fade(true, 900); const list = night(home); await wait(500); chord([262, 330, 392, 523], 0.16, 1.4, 0.05); refresh(); await fade(false, 900); save();
   const mo = home && d.n > 1 && MORNINGS.find(([id, c]) => !G.flags[id] && ok(c)); if (mo) { G.flags[mo[0]] = 1; await play(mo[0]); W.busy = true; }

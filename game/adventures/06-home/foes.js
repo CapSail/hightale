@@ -6,5 +6,5 @@ export const FOES = {
 };
 export const FIGHTS = {
   h_wheel: { xp: 90, foes: ['jelly', 'bee', 'bee'], lv: 5, mul: [2.29, 0.91], hint: 'Moonlight goes straight through jelly. Claws do not.', ask: 'One tough, two quick.' },
-  h_pump: { xp: 230, foes: ['pumpking', 'sprout'], lv: 12, mul: [1.05, 2.58, 0.82], boss: true, ask: 'Boss. He calls for help.' },
+  h_pump: { xp: 230, foes: ['pumpking', 'sprout'], lv: 12, mul: [1.05, 3.2, 0.68], boss: true, ask: 'Boss. He calls for help.' },
 };
