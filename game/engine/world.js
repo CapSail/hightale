@@ -61,7 +61,8 @@ function finish(m) { // work out what blocks, and where trees stand
 const SMALL = /^([wf]_|reed|lily|shell|crab)/; // everything else keeps off the road and out of the water
 const cond = (m, x, y) => m.cond.some((p) => { if (SOFT.has(p.n) || p.soft || !ok(p.if)) return false; return feet(p).some(([i, j]) => i === x && j === y); });
 // a creature that just stands there takes up room, when its map gives it a `body`: how many tiles wide, counted from its own tile to the right
-const beast = (m, x, y) => m.foes.some((f) => f.body && y === f.y && x >= f.x && x < f.x + f.body && !G.flags['won_' + f.id] && ok(f.if));
+// anything else that stands still, and starts nothing when it is bumped into, takes up its own tile. What flies or floats does not
+const room = (f) => f.body || (f.still && !f.run && !AFLOAT.has(f.art) ? 1 : 0), beast = (m, x, y) => m.foes.some((f) => y === f.y && x >= f.x && x < f.x + room(f) && !G.flags['won_' + f.id] && ok(f.if));
 const isB = (m, x, y) => x < 0 || y < 0 || x >= m.w || y >= m.h || m.block[y][x] || cond(m, x, y) || beast(m, x, y) || (W.stray && W.m === m && W.stray.x === x && W.stray.y === y) || W.npcs.some((n) => Math.round(n.x) === x && Math.round(n.y) === y && !n.ghost);
 // the sold moon: between adventures three and four every outdoor place is dark
 export const noMoon = () => !!(G.flags.m_moon && !G.flags.n_moon);
