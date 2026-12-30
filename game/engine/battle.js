@@ -1,12 +1,12 @@
 // Pure rules. battle(setup) -> {S, order(), menu(who), act(choice) -> events[], foeTurn() -> events[]}. No screen, no clock.
-import { DUETS, BITE, current } from '../content/moves.js'; import { tuned } from '../content/picks.js';
+import { BITE, current } from '../content/moves.js'; import { tuned } from '../content/picks.js';
 export const rng = (s) => () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 // foes keep up a little with somebody who comes back stronger, but always by less than a level is worth, so a level always helps
 export const grown = (lv, at) => 1 + (0.4 / Math.max(8, at)) * Math.max(0, lv - at);
 // how big a foe is in this fight. Whoever it calls comes in at the same size
 export const sized = (f, mh, ma, mb = 1) => { f = structuredClone(f); for (const l of [f.moves, f.half]) for (const m of l || []) if (m.big && m.pow) m.pow *= mb; f.hp = Math.round(f.hp * mh); f.atk *= ma; for (const l of [f.moves, f.half]) for (const m of l || []) if (m.call) m.call = { ...m.call, hp: Math.round(m.call.hp * mh), atk: m.call.atk * ma }; return f; };
-export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine = 0, perks: PK = {}, duets = ['hands', 'thicket'], picks = null, boss = false }) {
-  const { M: MOVES, S: SEEDS, step: STEP } = tuned(picks); // the moves as they do them, with whatever they have learned since
+export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine = 0, perks: PK = {}, duets = ['hands', 'thicket'], picks = null, nodes = [], boss = false }) {
+  const { M: MOVES, S: SEEDS, D: DUETS, step: STEP } = tuned(picks, nodes); // the moves as they do them, with whatever they have learned since
   const perks = { twine: 1, sharePain: 0.25, shareHeal: 0.5, pod: 1, pear: 1, thorn: 1, quick: 0, plots: 3, full: 1.5, fury: 1.6, reach: 0.35, guardHeal: 0, sip: 0, weak: 1.5, rattled: 1.5, teeth: 0, wild: 0, pack: 0, start: 0, bleed: 1, cheap: 0, stepOff: 0, air: 0, save: 0, two: 0, ...PK };
   const R = rng(seed), S = { round: 0, late: 0, moon: dark ? 0 : moon, dark, lend: 0, tune: 0, last: null, step: null, pack: { extra: 0, left: 0 }, twine: Math.min(100, twine + perks.start), plot: [], queue: [], over: null, loot: [], heroes: {}, foes: [] }; let ev = [];
   // a fight that drags on gets worse: past this round everything they do lands harder, and harder again each round after. So nobody can keep one small foe alive and mend for nothing
@@ -127,5 +127,5 @@ export function battle({ heroes, foes, seed = 1, moon = 0, dark = false, twine =
     return out; }
   // roughly what a move would do, using only what the player already knows
   const est = (h, m, f) => { if (!m.pow || !f) return 0; const bites = m.kind === 'teeth' && !((f.shield || 0) >= (m.hits || 1)) ? biteOf({ ...f, weak: f.known ? f.weak : [], tough: f.known ? f.tough : [] }) * (m.cost ? wolves() : 1) : 0; let n = h.atk * (m.pow + (m.perPlant || 0) * S.plot.length + (m.bleed || 0) * (1 - h.hp / h.max)) * (m.hits || 1) * (m.exec && f.fx.rattled ? 2 : 1); n *= wild(m); if (h.fx.weak) n *= 0.5; if (h.fx.fury) n *= perks.fury; if (h.fx.brave) n *= 1.25; if (h.grip) n *= 0.5; if (pair(h, m, f)) n *= 1.25 + perks.two; const el = [m.el, m.el2]; if (f.known && el.some((e) => f.weak.includes(e))) n *= perks.weak; if (f.known && el.some((e) => (f.tough || []).includes(e))) n *= 0.5; if (f.fx.seen) n *= 1.33; if (f.fx.rattled) n *= perks.rattled; return Math.round((n * 20) / (20 + f.def) + bites); };
-  return { S, canHold, moves: MOVES, seeds: SEEDS, cost, dmg, est, pair, forecast, perks, wolves, next, menu, act, foeTurn, flush, foe, live: () => ({ us: live(us()), them: live(S.foes) }) };
+  return { S, duets: DUETS, canHold, moves: MOVES, seeds: SEEDS, cost, dmg, est, pair, forecast, perks, wolves, next, menu, act, foeTurn, flush, foe, live: () => ({ us: live(us()), them: live(S.foes) }) };
 }

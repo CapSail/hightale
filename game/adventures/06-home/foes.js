@@ -5,6 +5,6 @@ export const FOES = {
   pumpking: { boss: true, hint: 'He crowns more of them if you let him. Sweep the small ones, and wall it when he Rolls.', name: 'King Pumpkin', turns: 2, art: 'pumpking', size: 1.5, hp: 430, atk: 36, def: 9, spd: 7, nerve: 4, weak: ['claw', 'thorn'], moves: [b('Decree', 0.9), { name: 'Arise, Sir Somebody', call: { kind: 'sprout', ...sprout } }, big('Roll', 2.4)], half: [{ name: 'Put the crown straight', t: 'self', shield: 2 }, big('Roll', 2.4), b('Seeds everywhere', 0.6, { t: 'all' })] },
 };
 export const FIGHTS = {
-  h_wheel: { xp: 90, foes: ['jelly', 'bee', 'bee'], lv: 5, mul: [2.29, 0.91], hint: 'Moonlight goes straight through jelly. Claws do not.', ask: 'One tough, two quick.' },
-  h_pump: { xp: 230, foes: ['pumpking', 'sprout'], lv: 12, mul: [1.05, 3.2, 0.68], boss: true, ask: 'Boss. He calls for help.' },
+  h_wheel: { xp: 90, foes: ['jelly', 'bee', 'bee'], lv: 5, mul: [2.1, 0.98], hint: 'Moonlight goes straight through jelly. Claws do not.', ask: 'One tough, two quick.' },
+  h_pump: { xp: 230, foes: ['pumpking', 'sprout'], lv: 12, mul: [1.05, 3.76, 0.68], boss: true, ask: 'Boss. He calls for help.' },
 };
