@@ -52,7 +52,7 @@ export async function doCmd(a, quiet) {
   if (quiet && !['goto', 'party', 'lead'].includes(c)) return;
   switch (c) {
     case 'set': r.forEach((f) => (G.flags[f] = 1)); refresh(); return; case 'unset': r.forEach((f) => delete G.flags[f]); refresh(); return;
-    case 'give': { const n = +(r[1] || 1); give(r[0], n); HOOK.got?.(r[0], n); return; } case 'take': give(r[0], -(+r[1] || 1)); return; case 'coins': G.coins += +r[0]; snd('gold', 0.5); toast(`${+r[0] > 0 ? '+' : ''}${r[0]} coins`); return;
+    case 'give': { const n = +(r[1] || 1); const k = give(r[0], n); HOOK.got?.(r[0], n, k); return; } case 'take': give(r[0], -(+r[1] || 1)); return; case 'coins': G.coins += +r[0]; snd('gold', 0.5); toast(`${+r[0] > 0 ? '+' : ''}${r[0]} coins`); return;
     case 'heartseed': G.pts++; snd('faerie', 0.5); toast('<b>Heartseed!</b> +1 point for the Tree'); return; case 'xp': HOOK.xp?.(+r[0]); return; case 'level': HOOK.level?.(+r[0]); return;
     case 'goal': G.goal = r[0] === 'none' ? null : { map: r[0], x: +r[1], y: +r[2], t: r.slice(3).join(' ') }; HOOK.goal?.(true); return;
     case 'fight': { hideTalk(); const how = await HOOK.fight(r[0]); if (how === 'fled') throw 'stop'; W.busy = true; return; }
@@ -61,7 +61,7 @@ export async function doCmd(a, quiet) {
     case 'wait': await wait(+r[0]); return; case 'fade': hideTalk(); if (G.sc) G.sc.dk = r[0] === 'out' ? r[2] || 'dark' : ''; if (r[0] === 'out') { $('#fade').classList.remove('under'); lit(r[2]); } await fade(r[0] === 'out', +(r[1] || 450)); return; case 'card': hideTalk(); await card(r[0]); return; case 'title': { hideTalk(); const [t, s] = r.join(' ').split('|'); await title(t.trim(), s?.trim()); return; }
     case 'hot': G.seen['h_' + night(running)] = 1; return; case 'cool': return; case 'hush': hideTalk(); return; case 'music': music(r[0] === 'off' ? null : r[0] === 'map' ? (typeof W.m.music === 'function' ? W.m.music() : W.m.music || 'road') : r[0]); return; case 'sound': snd(r[0], +(r[1] || 0.6)); return; case 'shake': W.shake = +(r[0] || 1); snd('rumble', 0.6); return; case 'flash': { const f = $('#flash'); f.style.background = r[0] || '#fff'; f.classList.remove('on'); void f.offsetWidth; f.classList.add('on'); return; }
     case 'emote': emote(w, r[1]); await wait(650); return; case 'burst': { const q = w || { x: +r[0], y: +r[1] }, k = w ? r[1] : r[2]; burst(q.x, q.y, { gold: ['#ffe08a', '#fff6d0', '#f3b04a'], moon: ['#cfe0ff', '#ffffff', '#93a8f0'], leaf: ['#9ad05a', '#5a9a3a', '#d8f0a0'], petal: ['#ffc2cf', '#ff9db4', '#fff0ee'], dark: ['#3a2840', '#1c1420', '#6a4a70'] }[k] || ['#fff'], 40, 2.6); return; }
-    case 'learn': HOOK.learn?.(r); return; case 'heal': G.hurt = {}; snd('heal', 0.4); return; case 'twine': W.twine = r[0] !== 'off'; return; case 'backup': backup(); return;
+    case 'learn': HOOK.learn?.(r); return; case 'heal': G.hurt = {}; G.open = true; snd('heal', 0.4); return; case 'twine': W.twine = r[0] !== 'off'; return; case 'backup': backup(); return;
     default: if (HOOK[c]) { hideTalk(); return HOOK[c](...r); } throw new Error('unknown command ' + c);
   }
 }

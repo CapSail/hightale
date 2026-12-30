@@ -1,5 +1,5 @@
 // State, saving, art, sound, small helpers shared by every screen.
-import { earned } from '../content/tree.js';
+import { earned } from '../content/tree.js'; import { ITEMS, isFood, roomAt, spaces, sensible } from '../content/items.js';
 export const $ = (q, r = document) => r.querySelector(q);
 export const el = (t, c = '', h = '', p) => { const e = document.createElement(t); if (c) e.className = c; if (h) e.innerHTML = h; if (p) p.append(e); return e; };
 export const wait = (ms) => new Promise((r) => setTimeout(r, G.set.still && ms > 200 ? ms * 0.5 : ms));
@@ -8,7 +8,7 @@ export const hash = (x, y, s = 0) => { let h = (x * 374761393 + y * 668265263 + 
 export const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
 // Dec 24: Cap asked for everybody to start fresh. New drawer names, and the first drawers are emptied
 const KEY = 'hightale-save-4', BAK = 'hightale-save-4b', OLD = 'hightale-save-4old'; try { for (const n of [1, 2, 3]) for (const k of ['', 'b', 'old']) localStorage.removeItem('hightale-save-' + n + k); } catch {}
-export const fresh = () => ({ v: 1, told: 2, grown: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], picks: {}, sparks: 0, bag: {}, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, days: { n: 1, t: 1, w: 0, did: 0, box: {}, mach: {}, got: {}, wild: {}, pages: {}, hearts: {}, gift: {}, taste: {} }, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false, mini: true, spice: false, gifts: false, zoom: 1 } });
+export const fresh = () => ({ v: 1, told: 2, grown: 1, map: null, x: 0, y: 0, dir: 2, lead: 'juni', party: ['juni'], flags: {}, lv: 1, xp: 0, pts: 0, nodes: [], picks: {}, sparks: 0, bag: {}, sat: null, open: true, coins: 0, hurt: {}, goal: null, farm: { plots: {}, fixed: [], hens: 0 }, side: null, days: { n: 1, t: 1, w: 0, did: 0, box: {}, mach: {}, got: {}, wild: {}, pages: {}, hearts: {}, gift: {}, taste: {} }, board: { open: [], n: 0 }, fish: {}, meal: null, sc: null, fight: null, seen: {}, wins: {}, log: [], time: 0, started: Date.now(), set: { sound: true, music: true, still: false, low: false, gentle: false, fast: false, mini: true, spice: false, gifts: false, zoom: 1 } });
 export let G = fresh();
 export const setG = (g) => { G = g; };
 export const me = Math.random().toString(36).slice(2);
@@ -62,7 +62,15 @@ export function musicOn(on) { if (!mus) return; if (on) mus.play().catch(() => {
 document.addEventListener('visibilitychange', () => { if (document.hidden) { mus?.pause(); save(); } else if (G.set.music) mus?.play().catch(() => {}); });
 // toast
 export function toast(h, ms = 2600, cls = ms > 3400 ? 'tip' : '') { const t = el('div', 'toast ' + cls, h, $('#title:not(.off)') || $('#ui')); requestAnimationFrame(() => t.classList.add('on')); setTimeout(() => { t.classList.remove('on'); setTimeout(() => t.remove(), 400); }, ms); }
-export const give = (id, n = 1) => { G.bag[id] = (G.bag[id] || 0) + n; if (G.bag[id] <= 0) delete G.bag[id]; };
+// the bag is everything they own. G.sat is how much of it is in the satchel, and so with them in a fight. A save from before the satchel gets one, filled sensibly out of what it had
+export const room = () => roomAt(G.lv); export const satchel = () => { G.sat ||= sensible(G.bag, room()); for (const k in G.sat) { G.sat[k] = Math.min(G.sat[k], G.bag[k] || 0); if (!(G.sat[k] > 0) || !isFood(k)) delete G.sat[k]; } return G.sat; };
+export const left = () => room() - spaces(satchel()); export const pack1 = (id, n = 1) => { const s = satchel(); if (n > 0 && ((s[id] || 0) >= (G.bag[id] || 0) || ITEMS[id].space > left())) return false; s[id] = (s[id] || 0) + n; satchel(); return true; }; export const refill = () => { G.sat = sensible(G.bag, room()); };
+// it can be packed again at home, at a shop, or after a rest, until the next fight
+export const canPack = () => !!G.open || G.map === 'orchard' || G.map === 'farmhouse';
+// anything new goes in the satchel if there is room, and home if there is not. Answers how many went in
+export const give = (id, n = 1) => { satchel(); G.bag[id] = (G.bag[id] || 0) + n; if (G.bag[id] <= 0) delete G.bag[id]; let k = 0; if (n > 0 && isFood(id) && !ITEMS[id].byhand) while (k < n && pack1(id)) k++; satchel(); return k; };
+// one out of the satchel, used up. And back again, if it turns out that it never happened
+export const use = (id) => { satchel(); if (G.sat[id]) G.sat[id]--; give(id, -1); }; export const unuse = (id) => { satchel(); G.bag[id] = (G.bag[id] || 0) + 1; G.sat[id] = (G.sat[id] || 0) + 1; };
 export const has = (id) => G.bag[id] || 0;
 // is a condition true? "a !b lv3 item:pear item:leek:2 calm" all must hold. calm = nobody is forgetting anybody, and there is a moon. fair = the people of Sill are at the Midnight Market, so nobody may be standing at home as well. spice = love scenes are switched on in Settings. fullmoon = it is one of the three nights of the full moon, by the calendar at home. shown = they have already shown something at this full moon's fair, and fair_won is set if it took the ribbon
 export const ok = (c) => !c || c.split(/\s+/).every((w) => { if (w[0] === '!') return !ok(w.slice(1)); if (w.startsWith('item:')) { const [, i, n] = w.split(':'); return has(i) >= +(n || 1); } if (w === 'spice') return !!G.set.spice; if (w === 'calm') return !(G.flags.m_pella && !G.flags.m_done) && !(G.flags.m_moon && !G.flags.n_moon) && !(G.flags.y_alone && !G.flags.y_done); if (w === 'fullmoon') return !!G.flags.home && ok('calm') && Math.floor((Math.max(1, G.days.n) - 1) / 3) % 4 === 2; if (w === 'shown') return ok('fullmoon') && G.days.fair === Math.floor((G.days.n - 1) / 12); if (w === 'fair') return !!(G.flags.m_dance && !G.flags.m_done && !(G.flags.m_shelf && !G.flags.m_night)); if (/^lv\d/.test(w)) return G.lv >= +w.slice(2); return !!G.flags[w]; });
