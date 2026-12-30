@@ -13,5 +13,5 @@ export const FIGHTS = {
   n_brass: { mul: [2.14, 2.41], xp: 300, dark: true, foes: ['brass', 'brass', 'awake'], lv: 19, hint: 'The beetles eat gardens. Gust strips the shields.', ask: 'Fight without the garden.' },
   n_lens: { mul: [2.33, 3.64, 0.63], xp: 420, dark: true, foes: ['lens'], lv: 19, ask: 'Boss. A big slow blow, twice.' },
   n_last: { end: { t: 'The night\'s down on one knee. It\'s only about as big as a house now.', opts: [{ t: 'Say thank you', flag: 'e_n_last_thanks', say: ['"Thank you for staying," says Ami. Nobody\'s ever said that to it before.'] }, { t: 'Sit down with it', flag: 'e_n_last_sit', say: ['Juni sits down on the floor next to it. "You must be worn out," she says. It thinks about it. It is.'] }] }, mul: [1.11, 3.85, 0.73], xp: 620, dark: true, foes: ['longnight'], lv: 20, ask: 'Boss. It heals. Out-hit it.' },
-  n_stray: { mul: [3.64, 3.37], xp: 170, dark: true, foes: ['awake', 'scrap'], lv: 18 },
+  n_stray: { mul: [4.55, 4.22, 0.8], xp: 170, dark: true, foes: ['awake', 'scrap'], lv: 18 },
 };

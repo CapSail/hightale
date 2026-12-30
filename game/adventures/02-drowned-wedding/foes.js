@@ -16,7 +16,7 @@ export const FIGHTS = {
   d_registrar: { end: { t: 'He has one stamp left. He can\'t lift it.', opts: [{ t: 'Take it out of his hand, gently', flag: 'e_d_registrar_hand', say: ['Ami takes it. There\'s a dent in his finger where it goes.'] }, { t: 'Stamp one for him', flag: 'e_d_registrar_stamp', say: ['Juni stamps the last form. She gets it upside down. "That will have to do," says the Registrar.'] }] }, mul: [2.13, 2.17, 0.68], xp: 260, foes: ['registrar'], lv: 10, ask: 'Boss. Strip, then strike.' },
   d_vow: { end: { t: 'The veil\'s come off. There\'s nothing there to hit.', opts: [{ t: 'Undo the top button', flag: 'e_d_vow_button', say: ['Ami undoes it. It must have been tight, all that time.'] }, { t: 'Say no, politely', flag: 'e_d_vow_no', say: ['"No, thank you," says Juni. It\'s the first time anybody\'s got to the end of saying it.'] }] }, mul: [1.68, 2.36, 0.62], xp: 360, foes: ['vow'], lv: 11, ask: 'Boss. Shields, poison, and a blow that kills.' },
   // for anybody who goes looking
-  d_low: { mul: [3.2, 2.31], xp: 110, foes: ['eel', 'lampeye'], lv: 9 },
-  d_nest: { xp: 120, foes: ['eel', 'eel', 'eel', 'eel'], lv: 10, mul: [1, 2.21] },
-  d_aunt: { mul: [2.47, 1.94, 0.74], xp: 260, foes: ['shark'], lv: 11, boss: true, hint: 'When she goes quiet she is underneath you. Snare her, or guard.' },
+  d_low: { mul: [3.67, 3.37, 0.68], xp: 110, foes: ['eel', 'lampeye'], lv: 9 },
+  d_nest: { xp: 120, foes: ['eel', 'eel', 'eel', 'eel'], lv: 10, mul: [1, 2.65] },
+  d_aunt: { mul: [2.86, 2.19, 0.65], xp: 260, foes: ['shark'], lv: 11, boss: true, hint: 'When she goes quiet she is underneath you. Snare her, or guard.' },
 };

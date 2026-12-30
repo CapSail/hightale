@@ -14,6 +14,6 @@ export const FIGHTS = {
   y_bats: { xp: 300, foes: ['sootbat', 'sootbat', 'sootbat', 'sootbat'], lv: 22, mul: [2.69, 6.81], dark: true, hint: 'Four of them, and quick. Gust, or a Burst Pod.', ask: 'Many and quick.' },
   y_gutter: { xp: 300, foes: ['gutter', 'sootbat'], lv: 23, only: 'ami', mul: [1.1, 2.89], dark: true, hint: 'Ami is on her own. Use the moon on the slow one, and see to the bat first.', ask: 'Ami, alone.' },
   y_ask: { end: { t: 'All the paper has stopped flapping. "...Just one more?" it says, very small.', opts: [{ t: 'Say no, kindly', flag: 'e_y_ask_kind', say: ['"No," says Juni. She says it nicely. It\'s still no.'] }, { t: 'Say it with Ami', flag: 'e_y_ask_both', say: ['They say it together. "No."'] }] }, mul: [2.16, 5.4, 0.74], xp: 700, foes: ['asking'], lv: 24, boss: true, ask: 'Boss. It calls, it drinks, and it asks a great deal.' },
-  y_stray: { xp: 200, foes: ['gutter', 'sootbat', 'sootbat'], lv: 23, mul: [4.89, 3.09], dark: true },
-  tl_sweep: { tale: true, xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [2.64, 5.97, 0.73] }, tl_ask: { tale: true, xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [1.42, 4.62, 0.83] },
+  y_stray: { xp: 200, foes: ['gutter', 'sootbat', 'sootbat'], lv: 23, mul: [6.11, 4.26], dark: true },
+  tl_sweep: { tale: true, xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [2.64, 5.63, 0.73] }, tl_ask: { tale: true, xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [1.77, 6.57, 0.74] },
 };

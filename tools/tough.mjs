@@ -1,4 +1,4 @@
-// Dev only. Finds how hard every story fight has to be, by playing the whole road over and over and turning each fight up or down. node tools/tough.mjs [rounds] [runs] [start.json]   writes tough.json; tools/setmul.mjs puts it in the game
+// Dev only. Finds how hard every story fight has to be, by playing the whole road over and over and turning each fight up or down. node tools/tough.mjs [rounds] [runs] [start.json]   writes /tmp/tough.json; tools/setmul.mjs puts it in the game
 // Aim: the average player, items and all, wins an ordinary fight first time about 9 in 10, falling to 17 in 20 by the end, and a boss 3 in 4, falling to 3 in 5. No plain blow takes more than 55% of anybody who is not guarding, and no red one more than 88%.
 import fs from 'fs'; import { Worker, isMainThread, parentPort, workerData } from 'worker_threads'; import { cpus } from 'os'; import { fileURLToPath } from 'url';
 import { road, ROAD } from './road.mjs'; import { FIGHTS, FOES } from './fair.mjs'; import { ARRIVE, worst } from './balance.mjs';
