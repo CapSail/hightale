@@ -1,12 +1,25 @@
 export default String.raw`
 # fish_first
-juni.worry: Shouldn't there be a hook?
-ami.dry: I'm not putting a hook in somebody I've talked to. It's a knot. He holds on if he wants to, and then we see who's stronger.
+juni.worry: That's a proper hook. Only, you *talk* to them.
+ami.dry: I talk to everybody. I still want my supper.
++ juni.shock: So you'd eat anybody?
++ ami.look: Not the clever ones, if I can help it. If it can hold a grudge, I leave it alone. That's about it.
++ juni.worry: And the rest?
++ ami.soft: All animals eat, Juni. I'm not standing outside being sorry about it. I'm one of them.
 juni.warm: And what's the float?
 ami.dry: It's a radish.
 juni.worry: Why?
 ami.dry: I had a radish.
-: Cast, and wait. It'll bob a bit when they sniff at it. That's nothing. **When it goes right under, tap.** Then pull while the fish is resting, and let go while it runs.
+: Cast, and wait. It'll bob a bit when they sniff at it. That's nothing. **When it goes right under, tap to set the hook.** Then hold to reel, let go to ease off, and keep the mark in the green.
++ : *They have a fishing pole now. Any pond will do: stand at the edge, and press Fish.*
+
+# fish_hook
+juni.look: There's a hook on it. What happened to the knot?
+ami.dry: They kept letting go.
+juni.worry: I thought you didn't like to. When you've talked to them.
+ami.soft: I like supper. All animals eat, Juni, and I'm one of them. I leave the clever ones alone, if I can. That's about it.
+: Hold to reel, let go to ease off, and **keep the mark in the green.** Too tight, and the line snaps. Too loose, and the hook falls out.
+: *They can fish in any pond now. Stand at the edge, and press Fish.*
 
 # cow1
 > set cow1
@@ -281,8 +294,8 @@ ami.soft: It tastes like being eleven.
 # ck_fishpie
 > see fishpie
 : Juni's done the pastry with a little fish on the top. It's got eyelashes.
-ami.worry: I can't eat it now. It's looking at me.
-: She turns it round. Now it's looking at Juni.
+juni.worry: I can't eat it now. It's looking at me.
+: Ami turns it round, and eats the face first. She says that's only manners.
 
 # ck_lobster
 > see lobster
