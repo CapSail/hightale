@@ -57,8 +57,8 @@ juni.dry: Anyway. That's who I'm not talking about.
 [!truce] : A low stone wall, with two smooth places on the top, side by side.
 [!met] juni.look: It only comes up to my knee. We thought it was a castle. We used to throw the cores at Bram.
 [met !truce] : Neither of them says anything about it.
-[truce !freed] juni.look: I remember it a lot taller.
-[truce !freed] ami.dry: You were a lot shorter. We had a lot of cores.
+[truce !home] juni.look: I remember it a lot taller.
+[truce !home] ami.dry: You were a lot shorter. We had a lot of cores.
 [home] : They still fit. It's more of a squeeze.
 
 # acre_barn
