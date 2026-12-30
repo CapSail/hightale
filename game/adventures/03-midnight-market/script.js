@@ -116,16 +116,43 @@ juni.sad: That was Pella. That was Pella, Ami.
 ami.grave: I know. Come on. The lots will be stored at the back.
 > goal backrows 23 14 Search the Back Rows, west of the dancing, for Lot 19
 
+# m_pella2
+pella: They say it's the last night, love. I've shut up the stall to come, and I couldn't tell you what for.
+juni.soft: Are you going in to the auction?
+pella: I think I must be. I keep thinking there's somebody I should be shouting to.
+
 # m_nan
+[m_night !m_nan2] nan: Did we leave the door on the latch, Dorrit? I've a feeling somebody was coming to supper.
+[m_night !m_nan2] dorrit: Nobody's coming. I laid for four, mind. I don't know why I did that.
+[m_night !m_nan2] : Juni opens her mouth, and shuts it again. Ami finds her hand.
+[m_night !m_nan2] > set m_nan2
+[m_night !m_nan2] > end
+[m_night] dorrit: We've got seats at the back. She likes to see who's bidding.
+[m_night] > end
+[m_nan1] nan: Oh, hello, dears. What lovely masks.
+[m_nan1] dorrit: You said that. You said it to the same two.
+[m_nan1] nan: Did I? They don't stick, do they?
+[m_nan1] > end
 nan: Good evening, dears. What lovely masks. Do we know them, Dorrit?
 dorrit: No.
 nan: They've got a look of somebody.
 dorrit: Everybody's got a look of somebody. You're seventy-nine.
+> set m_nan1
 
 # m_hesper
+[m_night m_hes2] hesper: Still got it. It's very warm, for a key.
+[m_night m_hes2] > end
+[m_night] hesper: I found a key in my apron this morning. It's for the last room. I've been trying to think who I was keeping it for.
+[m_night] ami.soft: Hang on to it.
+[m_night] hesper: I was going to. Funny you should say so.
+[m_night] > set m_hes2
+[m_night] > end
+[m_hes1] hesper: It's no good. It's gone. There was a sneeze in it somewhere.
+[m_hes1] > end
 hesper: I had a whole shelf of stories once about two women and one bed. I can't think who was in it.
 juni.sad: It was a good story.
 hesper: It was, wasn't it?
+> set m_hes1
 
 # m_wait1
 : There's a rope across, and rows of dark shelves beyond it. Ami looks at the rope as though it were a suggestion.
@@ -142,6 +169,10 @@ juni.grave: Let's find out who we're robbing first.
 [!m_s1] mask1: Somebody who needed coal.
 [!m_s1] > set m_s1
 [!m_s1] > end
+[m_pella !m_night] mask1: Something to cheer you up? You've both gone very quiet since you came in.
+[m_pella !m_night] > end
+[m_night] mask1: Last night, everything must go. I've one left that's two people laughing at the same thing. Nobody will split it.
+[m_night] > end
 mask1: No refunds. You'd be amazed how many people want a different one.
 # stall_sleep
 [!m_s2] mask2: A good night's sleep. Eight hours, no dreams, one careful owner.
@@ -150,6 +181,10 @@ mask1: No refunds. You'd be amazed how many people want a different one.
 [!m_s2] : Ami thinks about that for longer than she'd like to.
 [!m_s2] > set m_s2
 [!m_s2] > end
+[m_pella !m_night] mask2: I couldn't sell you one tonight. You'd only lie there and worry in it.
+[m_pella !m_night] > end
+[m_night] mask2: You've slept! Where did you get it? That's not one of mine. That's home-made.
+[m_night] > end
 mask2: Sleep, love? You look as if you've been counting something.
 # stall_word
 [!m_s3] mask3: Last words. Unused. People always think of a better one on the way home.
@@ -157,6 +192,10 @@ mask2: Sleep, love? You look as if you've been counting something.
 [!m_s3] mask3: "Mind the step."
 [!m_s3] > set m_s3
 [!m_s3] > end
+[m_pella !m_night] mask3: Somebody's just brought me in "Do I know you?" It's still warm.
+[m_pella !m_night] > end
+[m_night] mask3: They're all going in to the auction. I'm told there'll be some very good last words.
+[m_night] > end
 mask3: I've one here that's just the word "bother." It's very moving, in context.
 # stall_sock
 [!m_s4] mask1: Socks.
@@ -168,6 +207,10 @@ mask3: I've one here that's just the word "bother." It's very moving, in context
 [!m_s4] > heartseed
 [!m_s4] > set m_s4
 [!m_s4] > end
+[m_pella !m_night] mask1: Have you heard? There's a pair coming up. A real pair, still tied. You don't see that, in socks.
+[m_pella !m_night] > end
+[m_night] mask1: I'm shutting early. I want a good seat for Lot 19.
+[m_night] > end
 mask1: You'll be back. It's always the left.
 # stall_shadow
 [!m_s5] mask2: Shadows, madam, madam. Shorten them, lengthen them. This one belonged to a very tall man.
@@ -175,6 +218,10 @@ mask1: You'll be back. It's always the left.
 [!m_s5] mask2: He says it's a weight off.
 [!m_s5] > set m_s5
 [!m_s5] > end
+[m_pella !m_night] mask2: That's odd, madam. Yours has gone a bit thin since you came in. I'd see somebody.
+[m_pella !m_night] > end
+[m_night] mask2: Hardly any shadow on either of you now. But look at that. What there is, is holding hands.
+[m_night] > end
 mask2: Stand in the light a moment. Lovely. You've a good long one.
 # stall_apology
 [!m_s6] mask1: Apologies. This one's sincere. That one's cheaper.
@@ -183,6 +230,10 @@ mask2: Stand in the light a moment. Lovely. You've a good long one.
 [!m_s6] ami.warm: You are a gardener. I just said it in the wrong voice.
 [!m_s6] > set m_s6
 [!m_s6] > end
+[m_pella !m_night] mask1: Who's upset you? I've got one here that would fit. They won't know what it's for, but they'll mean it.
+[m_pella !m_night] > end
+[m_night] mask1: Half price, the last night. People do find they want one, about now.
+[m_night] > end
 mask1: "I'm sorry you feel that way." Two for a penny. Can't shift them.
 # stall_monday
 [!m_s7] mask3: Mondays. People can't get rid of them fast enough.
@@ -191,6 +242,10 @@ mask1: "I'm sorry you feel that way." Two for a penny. Can't shift them.
 [!m_s7] > give pear 2
 [!m_s7] > set m_s7
 [!m_s7] > end
+[m_pella !m_night] mask3: You could have a nice quiet Monday, love, with nobody in it who knows you. No? Suit yourself.
+[m_pella !m_night] > end
+[m_night] mask3: There won't be a tomorrow, not here. I'm letting the Mondays go for nothing, and still nobody will have them.
+[m_night] > end
 mask3: There's one here with a wedding in it. Somebody was in a hurry.
 # stall_nerve
 [!m_s8] mask2: Nerve. By the ounce. I don't suppose you need any, madam.
@@ -198,8 +253,16 @@ mask3: There's one here with a wedding in it. Somebody was in a hurry.
 [!m_s8] ami.soft: She's the one with the nerve. I just run fast.
 [!m_s8] > set m_s8
 [!m_s8] > end
+[m_pella !m_night] mask2: You're both using rather a lot of it, madam. I can hear it from here.
+[m_pella !m_night] > end
+[m_night] mask2: Going in, are you? Then I'll put the lid on. I couldn't sell you any better than that.
+[m_night] > end
 mask2: Most people lose theirs. That's how I get my stock.
 # mask_crowd
+[m_night] : Nobody's dancing much. They're all looking up at the doors of the Auction House, and whispering a number.
+[m_night] > end
+[m_shelf] : They stop talking when you come near. Then they look about, as if they can't think why they stopped.
+[m_shelf] > end
 ? Listen in => a
 ? Leave them to it => b
 = a
@@ -208,6 +271,8 @@ mask2: Most people lose theirs. That's how I get my stock.
 = b
 : Everybody here has come with somebody. Everybody's pretending they haven't.
 # mask_talk
+[m_night] : *It's the last lot I'm staying for,* says the rose mask. *Two of them, tied. Imagine being missed by that many people, and not one of them knowing it.*
+[m_night] > end
 [m_shelf] : They look straight through both of you, and go on talking.
 [m_shelf] > end
 : *I sold my temper,* says the gold mask, *and now I can't get the lids off jars.*

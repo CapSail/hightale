@@ -103,52 +103,120 @@ bram: I'll mind the cow. You go and put that thing down before it hatches.
 > goal maygreen 20 12 Put the pear on the judges' table
 
 # sh_bram
-[!r2] bram: Go on. I'm only watching the cow. The cow's watching me.
-[r2] bram: One all! I can't look. I'll look through my fingers.
+[!r2 !sh_b1] bram: Go on. I'm only watching the cow. The cow's watching me.
+[!r2 !sh_b1] > set sh_b1
+[!r2 !sh_b1] > end
+[!r2] bram: You've still got the pear, Juni. The judges are up there. I'm down here. I can't make it any plainer.
+[!r2] > end
+[sh_guess !sh_b3] bram: Was that you, with the cabbage? There's a hen going round telling everybody.
+[sh_guess !sh_b3] juni.dry: What's she saying?
+[sh_guess !sh_b3] bram: Mostly *buk*.
+[sh_guess !sh_b3] > set sh_b3
+[sh_guess !sh_b3] > end
+[!sh_b2] bram: One all! I can't look. I'll look through my fingers.
+[!sh_b2] juni.cross: Hers was *ash*, Bram.
+[!sh_b2] bram: It was very good ash.
+[!sh_b2] > set sh_b2
+[!sh_b2] > end
+bram: Go and hit her with a stick, then. Civilly.
 
 # sh_pella
-pella: Juni! JUNI! Is that it? Is that the PEAR?
-[!r1] pella: Can I hold it? I won't drop it! I might drop it!
-[r1] pella: I've got two coins on you! And two on her! I can't lose! ...Can I?
+[!r2 !sh_p1] pella: Juni! JUNI! Is that it? Is that the PEAR?
+[!r2 !sh_p1] pella: Can I hold it? I won't drop it! I might drop it!
+[!r2 !sh_p1] > set sh_p1
+[!r2 !sh_p1] > end
+[!r2] pella: Why have you still GOT it? Take it to Nan! I can't bear it!
+[!r2] > end
+[!sh_p2] pella: Best in Show! I shouted! Did you hear me shout?
+[!sh_p2] juni.warm: They heard you at the coast.
+[!sh_p2] pella: And then she set FIRE to hers! And it GREW! I've got two coins on you! And two on her! I can't lose! ...Can I?
+[!sh_p2] > set sh_p2
+[!sh_p2] > end
+pella: It's one all! It's the bout next! I've sold out of buns and I don't even care!
 
 # sh_hesper
-hesper: Cider's on the house till somebody cries. After that I charge.
-juni.look: Has she been in?
-hesper: Who?
-juni.dry: Nobody.
-hesper: She had the small cider. She asked me if *you'd* been in.
-> emote juni !
-hesper: I told her what I'm telling you. Drink up.
+[!r2 !sh_h1] hesper: Cider's on the house till somebody cries. After that I charge.
+[!r2 !sh_h1] juni.look: Has she been in?
+[!r2 !sh_h1] hesper: Who?
+[!r2 !sh_h1] juni.dry: Nobody.
+[!r2 !sh_h1] hesper: She had the small cider. She asked me if *you'd* been in.
+[!r2 !sh_h1] > emote juni !
+[!r2 !sh_h1] hesper: I told her what I'm telling you. Drink up.
+[!r2 !sh_h1] > set sh_h1
+[!r2 !sh_h1] > end
+[!r2] hesper: Nobody's cried yet. It's early. There's a whole pear to go.
+[!r2] > end
+[!sh_h2] hesper: Well, you've won one, and she's won one, and you've both been over here to tell me you don't care.
+[!sh_h2] juni.look: What did she have?
+[!sh_h2] hesper: The small cider. She asked me what *you'd* had.
+[!sh_h2] > emote juni !
+[!sh_h2] hesper: I'll start charging after the bout. I've a feeling.
+[!sh_h2] > set sh_h2
+[!sh_h2] > end
+hesper: No more till you've been in the ring. I don't serve people who are about to be hit.
 
 # sh_fen
-fen: Juni! Hold this one. No, the other one, that one's sticky.
-> see twins
-: Hollister's twins are four. They look at Juni the way weather looks at washing.
-juni.warm: Haven't they got big?
-fen: I look at them, and I think, four years. It was that same night, wasn't it? You were up to your elbows in hot water at mine, and then we saw the light on the sky.
-juni.sad: I thought it was the sun coming up.
-fen: I'd never have got through it without you there. I've never liked to say so. Not with what it cost you.
+[!sh_f1] fen: Juni! Hold this one. No, the other one, that one's sticky.
+[!sh_f1] > see twins
+[!sh_f1] : Hollister's twins are four. They look at Juni the way weather looks at washing.
+[!sh_f1] juni.warm: Haven't they got big?
+[!sh_f1] fen: I look at them, and I think, four years. It was that same night, wasn't it? You were up to your elbows in hot water at mine, and then we saw the light on the sky.
+[!sh_f1] juni.sad: I thought it was the sun coming up.
+[!sh_f1] fen: I'd never have got through it without you there. I've never liked to say so. Not with what it cost you.
+[!sh_f1] > set sh_f1
+[!sh_f1] > end
+[!r2] fen: They've asked me if they can eat the pear. I said it's for the judges. They've asked me if they can eat the judges.
+[!r2] > end
+[!sh_f2] fen: That was a lovely flower you got out of that stick. They want to know if the other lady will do the fire again.
+[!sh_f2] juni.dry: I expect she will. She generally does.
+[!sh_f2] fen: Oh, Juni. I didn't think. I'm sorry.
+[!sh_f2] juni.soft: It's all right. It *was* good fire.
+[!sh_f2] > set sh_f2
+[!sh_f2] > end
+fen: We'll come and clap, whoever sits down. I'll try and keep them quiet.
 
 # sh_tam
-: Tam's Pack, and he's the only one of them who ever waves.
-tam: Juni Fairweather! You look well. I'm not supposed to say so.
-juni.warm: Hello, Tam. How's the foot?
-tam: Eight out of ten.
-: It seems to be a joke. He waits, to see if she's got it. She hasn't.
-juni.look: Is she here, then?
-tam: She's right behind you.
-> emote juni !
-> face juni down
-tam: She isn't. You should see your *face*.
+[!sh_t1] : Tam's Pack, and he's the only one of them who ever waves.
+[!sh_t1] tam: Juni Fairweather! You look well. I'm not supposed to say so.
+[!sh_t1] juni.warm: Hello, Tam. How's the foot?
+[!sh_t1] tam: Eight out of ten.
+[!sh_t1] : It seems to be a joke. He waits, to see if she's got it. She hasn't.
+[!sh_t1] > set sh_t1
+[!r2 !sh_t3] juni.look: Is she here, then?
+[!r2 !sh_t3] tam: She's right behind you.
+[!r2 !sh_t3] > emote juni !
+[!r2 !sh_t3] > face juni down
+[!r2 !sh_t3] tam: She isn't. You should see your *face*.
+[!r2 !sh_t3] > set sh_t3
+[!r2 !sh_t3] > end
+[!r2] tam: She's about. She's walked past that table four times, and she says she hasn't seen a pear.
+[!r2] > end
+[!sh_t2] juni.look: Where's she gone?
+[!sh_t2] tam: Round the back of the hay, to practise not caring. She's very good at it. She only needs another hour or so.
+[!sh_t2] juni.dry: Tell her I said good luck.
+[!sh_t2] tam: She'll want to know what you meant by it.
+[!sh_t2] > set sh_t2
+[!sh_t2] > end
+tam: I'm not allowed to cheer for you. I'll be doing it very quietly.
 
 # sh_judges
 [!showpear] > end
-[r2] nan: Go and have a drink, dear. The ring's in the middle, when you're ready.
-[r2] dorrit: She can stay here and bribe me. I'm not proud.
+[!sh_j1] nan: Go and have a drink, dear. The ring's in the middle, when you're ready.
+[!sh_j1] dorrit: She can stay here and bribe me. I'm not proud.
+[!sh_j1] > set sh_j1
+[!sh_j1] > end
+[sh_guess !sh_j2] nan: Somebody's let the cabbage out, Dorrit.
+[sh_guess !sh_j2] dorrit: Good. I was running out of things to feed it.
+[sh_guess !sh_j2] > set sh_j2
+[sh_guess !sh_j2] > end
+nan: One each. I do like it when it comes down to the bout.
+dorrit: You like it when they're cross.
+nan: I like it when they shake hands, dear.
 
 # sh_board
 > note
 : *THE GREEN RIBBON. Fairweather, five. Ami of the Pack, five.*
+[r2 !show] : Somebody's chalked underneath: *Today. One all.* Somebody else has drawn a pear on fire.
 > note
 : Right up at the top, in very old paint: *Linnet of the Row and Wick of the Pack, together. They wouldn't say which of them did what.*
 

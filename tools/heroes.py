@@ -1,4 +1,4 @@
-"""Bakes art/juni.webp and art/ami.webp plus art/heroes.json. Rows per animation: up,left,down,right. Fails if a clothing layer is missing."""
+"""Bakes art/juni.webp plus her rows in art/heroes.json (Ami is made by ami.py since Dec 30). Rows per animation: up,left,down,right. Fails if a clothing layer is missing."""
 import json,os,sys
 import numpy as np
 from PIL import Image
@@ -346,5 +346,5 @@ def bake(who):
     for s in strips: img[q:q+s.shape[0],:s.shape[1]]=s; q+=s.shape[0]
     Image.fromarray(img).save(R+f'game/art/{who}.webp',lossless=True); return meta
 if __name__=='__main__':
-    m={k:bake(k) for k in W}; m={**json.load(open(R+'game/art/heroes.json')),**m}; json.dump(m,open(R+'game/art/heroes.json','w')); print({k:{a:v[1:] for a,v in x.items()} for k,x in m.items()}); print('MISSING',MISS); assert not MISS,'a clothing or hair layer is missing'
+    m={'juni':bake('juni')}; m={**json.load(open(R+'game/art/heroes.json')),**m}; json.dump(m,open(R+'game/art/heroes.json','w')); print({k:{a:v[1:] for a,v in x.items()} for k,x in m.items()}); print('MISSING',MISS); assert not MISS,'a clothing or hair layer is missing'
     a=[Image.open(R+f'game/art/{k}.webp') for k in W]; o=Image.new('RGB',(a[0].width+a[1].width+20,max(i.height for i in a)),'#6f8f5f'); o.paste(a[0],(0,0),a[0]); o.paste(a[1],(a[0].width+20,0),a[1]); o.save(R+'shots/heroes.png'); print(o.size)
