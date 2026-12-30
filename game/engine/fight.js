@@ -14,6 +14,8 @@ export const hurt = () => G.party.some((k) => (G.hurt[k] || 0) >= 1);
 export function feed(id) { const k = [...G.party].sort((a, b) => health(a)[0] / health(a)[1] - health(b)[0] / health(b)[1])[0]; const n = dose(id, health(k)[1], 0).heal; for (const w of G.party) G.hurt[w] = Math.max(0, (G.hurt[w] || 0) - (w === k ? n : Math.round(n / 2))); return k; }
 const wins = () => Object.values(G.wins).reduce((a, n) => a + n, 0); export const restIn = () => (G.rested == null ? 0 : Math.max(0, MEND.rest - (wins() - G.rested)));
 export function sitDown() { if (restIn()) return false; for (const k of G.party) G.hurt[k] = Math.max(0, Math.round((G.hurt[k] || 0) - health(k)[1] * MEND.sit)); G.open = true; G.rested = wins(); save(); return true; }
+// an old statue mends everything, once. Then the same one wants a few fights won first, unless they have nothing left in the satchel that mends. Answers how many are still to win
+export function touchStone(k) { const s = (G.stones ||= {}), sat = satchel(), n = s[k] == null || !Object.keys(sat).some((i) => ITEMS[i].share && i !== 'cider' && i !== 'tonic') ? 0 : Math.max(0, MEND.stone - (wins() - s[k])); if (!n) { G.hurt = {}; s[k] = wins(); save(); } return n; }
 // how a fight leaves them. least: nobody who won, and nobody who fell, has less than this share afterwards, all: everybody has exactly this
 function settle(least = 0, all = 0) { if (apart(F.spec)) return; for (const k in B.S.heroes) { const h = B.S.heroes[k], m = hero(k).max; let hp = h.hp; if (all) hp = m * all; else { if (hp <= 0 || F.how === 'win') hp = Math.max(hp, m * least); if (F.how === 'win' && G.set.gentle) hp += m * MEND.gentle; } G.hurt[k] = Math.max(0, Math.round(m - Math.max(1, hp))); } }
 // what a move is, in one word and one colour
