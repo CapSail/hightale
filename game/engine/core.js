@@ -52,6 +52,7 @@ export function pic(name, size = 40, cls = '') { const c = document.createElemen
 // sound
 let AC, buf = {}, mus, musName; const VAR = { blade: 3, blunt: 3, claw: 2, miss: 3, oof_f: 3, oof_m: 3, goblin: 2, wolf: 2, ogre: 2, bones: 2 };
 export function wake() { if (!AC) try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch {} AC?.resume?.(); if (mus && G.set.music && mus.paused && !document.hidden) mus.play().catch(() => {}); }
+export const silent = () => AC?.state !== 'running';
 export async function snd(n, vol = 0.6, rate = 1) { if (!G.set.sound || !AC || document.hidden) return; const f = n + Math.floor(Math.random() * (VAR[n] || 1)); try { buf[f] ||= fetch(`snd/${f}.mp3`).then((r) => r.arrayBuffer()).then((b) => AC.decodeAudioData(b)); const s = AC.createBufferSource(), g = AC.createGain(); s.buffer = await buf[f]; s.playbackRate.value = rate * (0.95 + Math.random() * 0.1); g.gain.value = vol; s.connect(g).connect(AC.destination); s.start(); } catch {} }
 // soft notes for menus and feelings, made on the spot
 export function note(f, d = 0.5, v = 0.08, type = 'sine', at = 0) { if (!G.set.sound || !AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(g).connect(AC.destination); o.start(t); o.stop(t + d + 0.05); }
