@@ -9,11 +9,11 @@ export const FOES = {
   asking: { boss: true, noflee: true, hint: 'It calls more of itself, and drinks the Twine. Every job it hands out makes their moves cost more, until she Guards. Clear the small ones, and never face the big ask without a Guard or a wall.', name: 'The Asking', turns: 2, art: 'asking', size: 1.6, hp: 1000, atk: 51, def: 8, spd: 12, nerve: 6, weak: ['claw', 'moon'], moves: [b('Could you just', 0.8, { drain: 10, load: 1 }), { name: 'One more thing', call: { kind: 'note', ...note } }, b('It won\'t take long', 1), big('Everybody\'s counting on you', 2.5)], half: [big('Everybody\'s counting on you', 2.3, { t: 'all' }), { name: 'You\'re so good at it', t: 'self', heal: 45, shield: 1 }, b('Could you just', 0.9, { drain: 14, load: 1 }), b('Please', 1.15)] },
 };
 export const FIGHTS = {
-  y_elms: { xp: 300, foes: ['elm', 'elm'], lv: 21, mul: [1.59, 3.43], hint: 'They are fast asleep. Claws and moonlight wake them up. Roots only make them comfortable.', ask: 'Two slow, heavy hitters.' },
-  y_sweep: { mul: [1.18, 3.86, 0.72], xp: 460, foes: ['sweeper'], lv: 22, boss: true, ask: 'Boss. It eats the garden.' },
-  y_bats: { xp: 300, foes: ['sootbat', 'sootbat', 'sootbat', 'sootbat'], lv: 22, mul: [1.45, 4.38], dark: true, hint: 'Four of them, and quick. Gust, or a Burst Pod.', ask: 'Many and quick.' },
-  y_gutter: { xp: 300, foes: ['gutter', 'sootbat'], lv: 23, only: 'ami', mul: [0.8, 3.33], dark: true, hint: 'Ami is on her own. Use the moon on the slow one, and see to the bat first.', ask: 'Ami, alone.' },
-  y_ask: { end: { t: 'All the paper has stopped flapping. "...Just one more?" it says, very small.', opts: [{ t: 'Say no, kindly', flag: 'e_y_ask_kind', say: ['"No," says Juni. She says it nicely. It\'s still no.'] }, { t: 'Say it with Ami', flag: 'e_y_ask_both', say: ['They say it together. "No."'] }] }, mul: [0.87, 3.46, 0.89], xp: 700, foes: ['asking'], lv: 24, boss: true, ask: 'Boss. It calls, it drinks, and it asks a great deal.' },
-  y_stray: { xp: 200, foes: ['gutter', 'sootbat', 'sootbat'], lv: 23, mul: [2.52, 2.81], dark: true },
-  tl_sweep: { xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [1.49, 3.68, 0.9] }, tl_ask: { xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [0.9, 3.91, 0.94] },
+  y_elms: { xp: 300, foes: ['elm', 'elm'], lv: 21, mul: [2.21, 3.77], hint: 'They are fast asleep. Claws and moonlight wake them up. Roots only make them comfortable.', ask: 'Two slow, heavy hitters.' },
+  y_sweep: { mul: [2.1, 4.67, 0.72], xp: 460, foes: ['sweeper'], lv: 22, boss: true, ask: 'Boss. It eats the garden.' },
+  y_bats: { xp: 300, foes: ['sootbat', 'sootbat', 'sootbat', 'sootbat'], lv: 22, mul: [2.02, 4.29], dark: true, hint: 'Four of them, and quick. Gust, or a Burst Pod.', ask: 'Many and quick.' },
+  y_gutter: { xp: 300, foes: ['gutter', 'sootbat'], lv: 23, only: 'ami', mul: [1.1, 3.1], dark: true, hint: 'Ami is on her own. Use the moon on the slow one, and see to the bat first.', ask: 'Ami, alone.' },
+  y_ask: { end: { t: 'All the paper has stopped flapping. "...Just one more?" it says, very small.', opts: [{ t: 'Say no, kindly', flag: 'e_y_ask_kind', say: ['"No," says Juni. She says it nicely. It\'s still no.'] }, { t: 'Say it with Ami', flag: 'e_y_ask_both', say: ['They say it together. "No."'] }] }, mul: [2.16, 4.79, 0.83], xp: 700, foes: ['asking'], lv: 24, boss: true, ask: 'Boss. It calls, it drinks, and it asks a great deal.' },
+  y_stray: { xp: 200, foes: ['gutter', 'sootbat', 'sootbat'], lv: 23, mul: [4.89, 3.09], dark: true },
+  tl_sweep: { tale: true, xp: 220, coins: 90, foes: ['sweeper'], lv: 25, mul: [2.64, 5.97, 0.73] }, tl_ask: { tale: true, xp: 260, coins: 110, foes: ['asking'], lv: 27, mul: [1.42, 4.62, 0.83] },
 };

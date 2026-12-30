@@ -210,7 +210,10 @@ pella: Nobody's ever stayed for the end.
 [slept letter !pellaquest !freed] : At home, says Ami. Then she hears herself, and goes pink.
 [slept letter !pellaquest] > set pellaquest
 [!slept] pella: Best table's by the fire! Don't sit in Dorrit's chair! You'll know which! She'll tell you!
-[lettersdone] pella: I'm seeing her on Sunday. I've washed the stall.
+[fullmoon !shown] pella: It's the FAIR! It's by the noticeboard! I've put my corn in a dress! Don't tell anybody it's mine! They'll know it's mine!
+[shown fair_won] pella: You WON! I shouted! I've gone all hoarse! This is me HOARSE!
+[shown !fair_won] pella: You were ROBBED! I don't know who by! Everybody was very nice about it!
+[lettersdone !fullmoon] pella: I'm seeing her on Sunday. I've washed the stall.
 > shop pella
 
 # s_fountain
@@ -265,6 +268,9 @@ ami.dry: Then who won this one?
 [freed !hes_end] ami.shy: We've got a bed.
 [freed !hes_end] hesper: We've, she says. I'll put it on the board.
 [freed !hes_end] > set hes_end
+[fullmoon !shown] hesper: Everybody's out at the fair, arguing about marrows. They'll be in by nine, not speaking to each other. It's my best night.
+[shown fair_won] hesper: There's the ribbon. I've had three people in here already to tell me they weren't really trying.
+[shown !fair_won] hesper: No ribbon? Sit down. The people who win only ever have the one, and go home.
 hesper: What can I get you?
 > shop hesper
 

@@ -10,8 +10,17 @@ def find(n):
         g=glob.glob(R+f'vendor/icons/*/{b}-{k}.png')
         if g: return g[0]
     raise SystemExit('no '+n)
-C=8;K=list(M);S=Image.new('RGB',(C*72,-(-len(K)//C)*72))
+C=8;K=list(M);S=Image.new('RGB',(C*72,-(-(len(K)+2)//C)*72))
 for i,k in enumerate(K): S.paste(Image.open(find(M[k])).convert('RGB').crop((8,8,248,248)).resize((72,72),Image.LANCZOS),(i%C*72,i//C*72))
+# two that no icon set has: the wolf and the bear themselves, from their sprites (run tools/pack.py first)
+import json
+from PIL import ImageDraw,ImageFilter
+def beast(sheet,name,key,i,glow,zoom):
+    b=json.load(open(R+f'game/art/{sheet}.json'))[name][key][i];q=Image.open(R+f'game/art/{sheet}.webp').convert('RGBA').crop((b[0],b[1],b[0]+b[2],b[1]+b[3]));q=q.crop(q.getbbox());q=q.resize((q.width*zoom,q.height*zoom),0)
+    I=Image.new('RGB',(72,72),(12,9,24));L=Image.new('L',(72,72),0);ImageDraw.Draw(L).ellipse((8,6,64,62),fill=235);I.paste(Image.new('RGB',(72,72),glow),(0,0),L.filter(ImageFilter.GaussianBlur(11)));I.paste(q,(4,8 if name=='bear' else 80-q.height),q);return I
+for k,I in (('howl',beast('pack','wolf0','cast',2,(150,170,240),2)),('bear',beast('foes','bear','idle',0,(225,140,70),2))):
+    if k in K: continue
+    i=len(K);K.append(k);S.paste(I,(i%C*72,i//C*72))
 S.save(R+'game/art/icons.webp',quality=88);S.save(R+'shots/icons.png')
 open(R+'game/content/icons.js','w',newline='\n').write("// made by tools/icons.py: where each move's picture sits on art/icons.webp\nexport const ICONS = '"+' '.join(K)+"'.split(' ');\nconst C = "+str(C)+", ROWS = Math.ceil(ICONS.length / C);\nexport const icon = (id) => { const i = Math.max(0, ICONS.indexOf(id)); return `<i class=\"ic\" style=\"background-position:${((i % C) * 100) / (C - 1)}% ${(Math.floor(i / C) * 100) / (ROWS - 1)}%;background-size:${C * 100}% ${ROWS * 100}%\"></i>`; };\n")
 print(len(K),S.size,os.path.getsize(R+'game/art/icons.webp')//1024,'KB')

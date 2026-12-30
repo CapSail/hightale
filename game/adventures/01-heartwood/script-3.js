@@ -150,7 +150,7 @@ juni.worry: Oh, I hate that as well.
 > move ami 29 19
 > face juni ami
 > face ami juni
-juni.laugh: We did it! Did you see, I hit it, and then you were the bear, and it went...
+juni.laugh: We did it! Did you see, I hit it, and then Nettle had it by the ankle, and it went...
 ami.laugh: You threw a cabbage at it!
 juni.laugh: It was a tactical cabbage!
 : They have got hold of each other. It happened somewhere in the shouting. Neither of them has let go, and now nobody's shouting.
