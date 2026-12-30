@@ -663,11 +663,23 @@ juni.cross: Home, madam. *Now*.
 [nanflower !nandone] > coins 60
 [nanflower !nandone] > heartseed
 [nanflower !nandone] > set nandone
+[nandone fullmoon !shown] nan: I'm judging today, dears, so I can't talk to you. It wouldn't be right. Is it a big one?
+[nandone fullmoon !shown] > end
+[nandone shown fair_won] nan: I'd have given it to you anyway. No, I wouldn't. But I was very glad when I didn't have to.
+[nandone shown fair_won] > end
+[nandone shown !fair_won] nan: It was a very nice try, dears. I went back and looked at it twice.
+[nandone shown !fair_won] > end
 [nandone] nan: She's had that same silly smile on ever since.
 [nandone] > end
 nan: Old Row. West off the Mill Road. A pink one, mind.
 
 # dorrit1
+[nandone fullmoon !shown] dorrit: She's been up since five, practising her face. You're not to be able to tell, by the face. I can always tell.
+[nandone fullmoon !shown] > end
+[nandone shown fair_won] dorrit: So you won. She was hoping you would. I had to look at the ceiling the whole time.
+[nandone shown fair_won] > end
+[nandone shown !fair_won] dorrit: She felt dreadful about yours. She'll be nice to you for a week. I'd ask for a cake.
+[nandone shown !fair_won] > end
 [nandone] dorrit: Forty-one years. D'you want to know the secret?
 [nandone] juni.warm: Yes!
 [nandone] dorrit: Be wrong about the small things. Take it in turns.
