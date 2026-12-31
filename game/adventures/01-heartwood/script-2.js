@@ -81,7 +81,7 @@ juni: Stop, stop. Sit. Lunch.
 ami.dry: I'm not hungry.
 juni.dry: You're starving. It's like having a dog in here with me. I've got one good pear left. I'll go halves, if you ask nicely.
 ami.cross: I'd rather eat the bee.
-juni.warm: Suit yourself. I've had it down my shirt since breakfast.
+juni.warm: Suit yourself. I've had it down my front since breakfast.
 ami.shock: *Why?*
 juni.warm: So it'd be warm.
 > sound squish 0.3

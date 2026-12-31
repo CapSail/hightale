@@ -200,7 +200,7 @@ ami.sad: She gave it me the first week. I used to get lost on the rocks. She sai
 > wait 600
 ami.sad: The morning I went, I threw it in the sea. So that I couldn't.
 > wait 1000
-: For once in her life Juni doesn't know what to say. It lasts for about a wave and a half. Then she wipes the whistle on her shirt, and puts it in Ami's hand, and shuts the hand.
+: For once in her life Juni doesn't know what to say. It lasts for about a wave and a half. Then she wipes the whistle on her front, and puts it in Ami's hand, and shuts the hand.
 juni.soft: Go on.
 ami.worry: It's been sixteen years. It's full of sand.
 juni.soft: Go *on*.

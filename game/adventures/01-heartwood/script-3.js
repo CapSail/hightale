@@ -121,7 +121,7 @@ juni.grave: You'd know. You're the only person in the whole world who'd know str
 > emote ami ...
 ami.sad: ...It hurts.
 juni.soft: I know it does, sweetheart. I've had it all day. I thought it was the cheese.
-: She gets out the honey, and the clean cloth, and the glass that was her gran's. Ami lifts her shirt as far as the ribs, and looks hard at the ceiling.
+: She gets out the honey, and the clean cloth, and the glass that was her gran's. Ami undoes the side of her dress, as far as the ribs, and looks hard at the ceiling.
 : Honey is good for a cut. It is cold going on. Juni warms it first, between her fingers.
 : And this is the trouble with the Twining. Ami can feel the wound. She can feel Juni's hand on it. And she can feel what it is like to *be* Juni's hand, going so carefully, and what it is like in there, behind the hand, looking at her.
 > emote ami sweat
@@ -154,7 +154,7 @@ juni.laugh: We did it! Did you see, I hit it, and then Nettle had it by the ankl
 ami.laugh: You threw a cabbage at it!
 juni.laugh: It was a tactical cabbage!
 : They have got hold of each other. It happened somewhere in the shouting. Neither of them has let go, and now nobody's shouting.
-: Ami's hands are in the back of Juni's shirt. Juni's hands are in Ami's hair. They are both out of breath with the same breath.
+: Ami's hands are in the laces at the back of Juni's bodice. Juni's hands are in Ami's hair. They are both out of breath with the same breath.
 > wait 600
 : Closer, and it doubles. Closer, and it doubles. Juni can feel her own mouth, waiting. She can feel Ami feeling it.
 : There is room between them for one word, if it's a short one.
@@ -753,6 +753,7 @@ ami.warm: I'm bad at counting. You'd better keep going, and I'll say when.
 > party juni ami
 : The orchard is yours now, and so is the whole Vale. Mend the place up. Finish what you promised people. There are evenings to be had by the hearth, whenever you like.
 > goal none
++ [!wk_done] > then wk_0
 > then letter
 
 # letter

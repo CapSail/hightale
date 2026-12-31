@@ -33,7 +33,7 @@ juni.dry: How dreadful for you.
 > face ami juni
 > look 25 22
 : There's a fiddle going, and people are dancing on the paving, all of them masked, none of them talking. Juni loses sight of Ami. The thread hasn't. It gives a small, polite tug, from about five steps away.
-: A tall woman in a hen mask is standing there with her hand out.
+: A small woman in a red dress and a hen mask is standing there with her hand out.
 ami.dry: Good evening. Do you come here often?
 ? Who's asking? => who
 ? I'm waiting for somebody. => wait

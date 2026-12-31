@@ -8,7 +8,7 @@ juni.shock: Oh. That's Gran's almanac.
 ami.dry: You're standing a bucket on it.
 juni.look: I know. I wasn't ready to open it, and it was the right height.
 > wait 500
-: Ami gets down on the floor and finds a flat stone for the stool. She wipes the book on her shirt. She puts it in Juni's hands, and doesn't say anything at all.
+: Ami gets down on the floor and finds a flat stone for the stool. She wipes the book on her skirt. She puts it in Juni's hands, and doesn't say anything at all.
 > see pages
 : Inside there are eight pages, and every one of them has a heading, and five neat squares with nothing in them.
 juni.soft: She was going to press one of everything. She only got as far as the headings.
@@ -80,7 +80,7 @@ ami.grave: We'd better do another page.
 : A bit of string comes out with this one, and a very old raisin.
 > note
 : *Top shelf's for anything she mustn't find. Birthdays and so on. She can't reach it, and she won't admit it. You might be able to. I don't know how tall you are.*
-[alm_she] : They both look at the top shelf. Ami can reach it easily.
+[alm_she] : They both look at the top shelf. Then they both look at Ami, who comes up to about Juni's chin. Ami gets the stool, and puts a crate on the stool, and gets there.
 [alm_she] ami.warm: So *that's* why there's a shelf there.
 [alm_she] juni.worry: What's up there? Ami? What have you *put* up there?
 [!alm_she] > then alm_she

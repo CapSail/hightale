@@ -3,7 +3,7 @@ export default String.raw`
 juni.worry: That's everybody. That's everybody who said yes.
 ami.grave: That's everybody.
 > wait 500
-: So they light the lamps, and put the soup on, and Juni changes her shirt four times.
+: So they light the lamps, and put the soup on, and Juni changes her clothes four times.
 > fade out 900
 > set t_sup
 > goto supper 29 17 left dark
@@ -33,6 +33,9 @@ juni: Where's Dorrit's shoe?
 nan: Under the table, dear. It's a long story. It's the same story as last time.
 # sp_dorrit
 dorrit: That bread's too good. People will expect things.
+# sp_wick
+wick: Sixty-one! She only ever got to forty. She'd be *livid*. She'd be going up and down the lane in her slippers, looking for a sixty-second.
+
 # sp_pella
 [lettersdone] pella: This is Annis! She makes the soap! She's had two loaves! I've been up since three, and I've never been so happy in my life, and I can't feel my arms!
 [lettersdone] > end
@@ -113,14 +116,23 @@ juni.sad: Those are Linnet's. That's Linnet's and Wick's.
 dorrit: They're for sitting on.
 > wait 800
 : Nobody says anything. All the way down the table, people have put down their forks.
++ [wk_done] : They're all being very careful not to look at Wick.
 ami.worry: We can't take those.
-nan: They've been up there with a sheet on for forty years, being sad, dear. That's no life for a chair.
++ [wk_done] wick: Nobody's asking you to *take* them. They're asking you to sit down. Your soup's going cold.
++ [wk_done] juni.worry: Wick, it's your *chair*.
++ [wk_done] wick: I made that one, and she painted that one. She got more of it on the cat. Forty years with a sheet on! She couldn't sit still for ten minutes!
++ [wk_done] > wait 700
++ [wk_done] wick: I'm not crying. It's the onions.
++ [wk_done] : There aren't any onions. It's leek.
++ [wk_done] wick: Go on, love. You have the yellow one. It creaks. I want to hear it.
+[!wk_done] nan: They've been up there with a sheet on for forty years, being sad, dear. That's no life for a chair.
 > wait 700
 > place juni 16 16 down
 > place ami 17 16 down
 > anim juni sit 6 chair
 > anim ami sit 6 chair
 : So Juni sits in the yellow one. And it creaks. And everybody breathes out at once, and somebody drops a pie, and it all starts up again, twice as loud.
++ [wk_done] : Wick's got her eyes shut. *There*, she says, to nobody. *There you are, you noisy thing.*
 > card lanterns
 > wait 600
 : There's a great deal of soup. It's leek. There's a pie that people pass along without a word, and one very old woman who has it all to herself. Bram tells the story of the hens. The hens tell it better. Grey sings. Nobody has ever found out how to stop Grey.

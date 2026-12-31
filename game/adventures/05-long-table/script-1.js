@@ -230,7 +230,7 @@ ami.dry: Only if you're wrong.
 > give flour 5
 > heartseed
 > xp 60
-: They come out into the sun as white as two loaves. Pella looks at them. She opens her mouth. She looks at the back of Ami's trousers, where there are two clear handprints, in flour, the size of Juni's hands.
+: They come out into the sun as white as two loaves. Pella looks at them. She opens her mouth. She looks at the back of Ami's dress, where there are two clear handprints, in flour, the size of Juni's hands.
 pella: ...I'll go and see to the bread!
 > wait 500
 ami.look: What was she looking at?

@@ -121,7 +121,7 @@ ami.warm: You picked up that sack as if it was a cat. I've been thinking about i
 ami.shock: Put me *down!* People can... no. Don't. Carry on.
 > go on
 = kiss
-: Juni takes her by the front of the shirt, and kisses her, thoroughly, in the middle of the public road. An apple rolls away into the ditch.
+: Juni takes her by the front of the dress, and kisses her, thoroughly, in the middle of the public road. An apple rolls away into the ditch.
 ami.shy: ...She'd gone in, you know. The girl. She'd shut the gate.
 juni.warm: Had she? What a waste.
 : She doesn't look as if she thinks it was.
@@ -209,13 +209,13 @@ ami.warm: They're your sheets.
 > wait 900
 : The long grass closes over the top of them. The crickets stop, and after a bit they decide that it's none of their business.
 > fade in 1200
-: They go on by moonlight. Juni's got her shirt on inside out. Ami waits until they've said good evening to three people before she mentions it.
+: They go on by moonlight. Juni's got her bodice on inside out. Ami waits until they've said good evening to three people before she mentions it.
 > card off
 
 # mi_4
 > set mi_4
 > card junicup
-ami.grave: Take your shirt off.
+ami.grave: Take your top things off.
 juni.warm: Well! Good *evening!*
 ami.cross: I'm not being funny. You took that one for me. I want to see it.
 juni.soft: It's only a bruise, love.
@@ -326,7 +326,7 @@ juni.warm: Whatever she likes.
 > wait 700
 : They both look at the sun. It's a very long way up.
 : By noon, Juni has started passing things to her on the end of a spoon.
-: By two o'clock, Ami's taken her coat off. She says that it's hot. She rolls up her shirt, and lies along a wall in the sun, and *stretches*.
+: By two o'clock, Ami's taken her coat off. She says that it's hot. She hitches up her skirt, and lies along a wall in the sun, and *stretches*.
 juni.cross: That's cheating!
 ami.dry: I'm lying on a wall.
 juni.cross: You're lying on it *at* me!
