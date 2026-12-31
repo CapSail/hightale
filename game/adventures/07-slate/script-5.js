@@ -418,6 +418,7 @@ wick: It ends, so put your cold feet on her *tonight*.
 wick: Who's got these rings?
 > spawn kit 20 11.1 down
 > lift kit 88
+> look 18 12
 : {kit} has. It's had them since breakfast, and it's been very proud. It's sitting up on the lamp post with one on each ear, and it isn't coming down.
 juni.worry: It's got stage fright.
 ami.look: Nobody look at it.
@@ -433,6 +434,7 @@ ami.look: Look at something *next* to it.
 : So sixty-one people, and eleven wolves, and a bear, all get very interested in a tablecloth.
 > wait 1300
 > lift kit 0
+> look 17 15
 > move kit 19 14
 > wait 400
 : There's a small thump. It gives Ami hers. It gives Juni hers. It looks round to see if anybody saw, and nobody did.
@@ -483,7 +485,7 @@ wick: And then you do it up again. *That's* the wedding, love. This is only the 
 > sound wolf 0.5
 : And up it goes. It's the Pack, and it's the Row, and it's sixty-one hats. Osk's crying on a wolf. The bear's got to go and stand behind a tree.
 > wait 700
-> move registrar 21 14
+> move registrar 23 14
 registrar: There is a small matter of a form.
 > note
 : *FORM 1. Relationship to one another.* Somebody's crossed out *Luggage*. Somebody's crossed out *See attached*. The box has been ruled again, by hand, with a very sharp pencil. It's three times the size.
@@ -498,7 +500,7 @@ registrar: I thought that you might need the room.
 > unset wd_day
 > place juni 27 17 right
 > place ami 29 17 left
-> place sorrel 25 15 right
+> place sorrel 26 15 right
 > look 27 17
 > wait 700
 > fade in 1000
