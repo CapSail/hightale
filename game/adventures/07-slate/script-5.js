@@ -400,6 +400,7 @@ ami.soft: Come on, Junebug. Your turn.
 > burst 10 10 petal
 > burst 23 10 petal
 : Somebody had put out two lots of chairs. One lot was for the Row, and one was for the Pack. Nobody took a bit of notice. They've all sat wherever they could see the cake.
++ : Hesper's sat in the front. She's poured at forty weddings, and she's never once sat down at one. She keeps getting up to see to people. Tam's got hold of her apron.
 : Nobody gives anybody away, either. They walk up together, holding on.
 > wait 700
 : Wick's got her good shawl on. She looks at the two of them. She takes her time.
@@ -604,4 +605,167 @@ ami.warm: There. Now you've got them.
 juni.soft: Aren't you counting?
 > wait 900
 ami.warm: No. I'd only lose my place.
+
+# wd_ask
+> set wd_ask tired
+> fade out 900
+> set snowy snownight
+> place juni 7 9 up
+> place ami 9 9 left
+> title The Next One | The longest night, a year on
+> wait 400
+> fade in 900
+: There's snow up to the sill. The dough's rising. Ami's got flour to the elbows. Juni wipes her hands. She gets down on one knee, on the kitchen floor, next to the coal.
+ami.look: What have you dropped?
+juni.warm: Nothing. It's the longest night. I promised to ask.
+> wait 700
+juni.soft: Will you marry me, Ami?
+> wait 900
+ami.look: I'll have to think about it.
+> wait 700
+juni.warm: That's right. You do that.
+: So Juni gets up again, and puts the bread in.
+> fade out 900
+> place juni 7 8 right
+> place ami 11 8 left
+> wait 400
+> fade in 900
+> see soup
+: They have the soup.
+> wait 900
+juni.look: ...Are you *still* thinking about it?
+ami.look: You said I'd got to.
+> wait 700
+: They do the washing-up. They bank the fire. Something's going round and round at the other end of the thread. It isn't cross, and it isn't sad. It's just *busy*.
+juni.worry: Only it was meant to be a bit of fun.
+ami.look: I know.
+> wait 700
+ami.look: I'm going out. I'll be back in a bit.
+: And she puts her boots on, and goes.
+> move ami 7 10
+> sound chest 0.3
+> hide ami
+> wait 1300
+? Go after her => after
+? Put the kettle on => kettle
+= after
+> set c_askafter
+: Juni gets as far as the door. She gets one arm in her coat.
+> wait 700
+: Then she takes it out again, and hangs it up. She said that she'd be back. *In a bit*, she said. So she will be.
+> go on
+= kettle
+> set c_askkettle
+: Juni puts the kettle on. It's what it's for.
+: It boils. She lets it go off the boil. She puts it on again.
+> go on
+= on
+> wait 1100
+> sound chest 0.3
+> show ami
+> place ami 7 11 up
+> move ami 7 10
+> face juni down
+: There's snow all over her. She's been up as far as the wall. You can tell by her skirt.
+ami.grave: I had to go and see.
+juni.worry: See what?
+> wait 700
+ami.look: Last year I'd tried it that same morning. *For ever*. So I knew that it went in. And I thought that you can't just say yes because you said it last time. That's only a habit. So I went and sat on the wall, and I tried it again.
+> wait 1100
+juni.shy: And... does it still go in?
+> wait 1300
+ami.look: No.
+> wait 1700
+> emote juni !
+ami.shy: It's already in. I couldn't get it *out*. I had a really good pull.
+> wait 1300
+juni.cross: You had me stood here with a *KETTLE!*
+ami.laugh: You said that you liked it when I think about it!
+juni.cross: I like it for about a *MINUTE!*
+> wait 900
+> move ami 7 9
+> face ami juni
+: She's freezing. She's got snow in her eyelashes. She puts both cold hands down the back of Juni's neck, and Juni shrieks loud enough for Bram.
+ami.soft: Yes. Ask me again next year.
+> emote juni heart
+> emote ami heart
+> wait 700
+juni.warm: I'll wear a coat.
+> fade out 900
+> unset snowy snownight
+> heal
+> place juni 6 9 right
+> place ami 7 9 left
+> fade in 900
+
+# wd_end
+> set wd_end tired
+> fade out 1200
+> music off
+> set snowy snownight
+> goto orchard 16 21 up dark
+> hide juni ami
+> look 15 15
+> set wd_lamp
+> title The Longest Night | A good many years after that
+> music camp
+> wait 900
+> fade in 1800
+: It's the middle of the night, and it's snowing on the orchard. There's one lamp lit.
+> wait 1300
+oldjuni: Are you asleep?
+oldami: You know I'm not.
+> wait 1500
+> sound blunt 0.4
+> wait 500
+> sound blunt 0.4
+> wait 500
+> sound blunt 0.4
+> wait 900
+oldami: What on earth are you doing?
+oldjuni: I'm banging on the wall with a stick.
+> wait 700
+oldami: I'm in the *bed*, Juni. I'm right here.
+oldjuni: I said I would. I said, I'll be a hundred and four, and I'll bang on the wall with a stick.
+oldami: You're a hundred and three.
+> wait 900
+oldjuni: I didn't like to leave it.
+> wait 1700
+: The snow comes down on the wall, and on the long table, and on twenty pear trees in the Low Acre that aren't stumps any more.
+> wait 700
+oldjuni: Will you marry me, Ami?
+> wait 1300
+oldami: I'll have to think about it.
+> wait 900
+oldjuni: You take your time.
+> wait 1900
+> sound wolf 0.3
+: Up at the top of the hill they've started on the names. They aren't the same wolves. It's the same names, though. They get to the end, and they go up a third for the last two, and they hold it.
+> wait 1500
+oldjuni: ...That's a very long *minute*.
+> wait 900
+> shake 0.3
+oldjuni: *AH!*
+> wait 700
+oldami: There. Now you've got them.
+> wait 1500
+oldami: Yes.
+> wait 1300
+oldjuni: Yes, what?
+> wait 900
+oldami: Yes, *love*. Go to sleep.
+> wait 1500
+: The lamp goes out.
+> unset wd_lamp
+> wait 1800
+> fade out 2600
+> title Hightale | Nobody goes home without saying
+> wait 1500
+> unset snowy snownight
+> look off
+> goto farmhouse 7 8 up dark
+> show juni ami
+> party juni ami
+> fade in 1200
+: *But that's a long way off. Here it's only a Tuesday, and the hens want letting out. Thank you for coming.*
 `;

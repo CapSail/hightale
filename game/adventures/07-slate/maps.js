@@ -45,3 +45,4 @@ map('drains', { name: 'Under the Great Street', w: 46, h: 38, indoors: 'cave', m
   p.foe('slime', 27, 21, '', { still: true, if: '!y_guttered' }); p.foe('bat', 25, 18, '', { still: true, if: '!y_guttered' }); p.spot(29, 13, 2, 13, 'y_gut0', { if: '!y_guttered', once: 'y_guttered' }); p.foe('slime', 12, 26, '!y_stray', { if: 'y_done' }); p.thing('newroot', 24, 28, 'y_wall0', { label: 'The wall', oy: -20, keep: true, soft: true }); p.thing('chest', 32, 32, 'y_chest3', { alt: 'chestopen', once: 'y_chest3', label: 'Open' });
   p.exit(37, 4, 3, 2, 'slate', 40, 24, { dir: 2 }); p.scatter({ rock: 8, shroombrown: 6 }, 131);
 });
+extend('orchard', (p) => { p.light(14.2, 15, 2.6, gold, { if: 'wd_lamp' }); p.light(14.2, 15, 1.2, gold, { if: 'wd_lamp' }); }); // one window, a good many years on
