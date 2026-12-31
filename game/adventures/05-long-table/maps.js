@@ -51,3 +51,14 @@ map('supper', { name: 'The Long Table', w: 34, h: 32, season: 'spring', music: '
   p.prop('bucket', 25, 15, { if: '!t_done' }); p.spot(25, 15, 1, 1, 'sp_merrow', { touch: true, label: 'The bucket', if: '!t_done' }); for (const k of [0, 1]) { p.prop('stool', 16 + k, 16, { soft: true, if: '!t_done' }); p.prop('stool', 15.5 + k, 19, { soft: true, z: -0.2, if: 't_done' }); } /* afterwards they sit on the near edge of the table, with their feet on those two */ p.spot(16, 16, 2, 1, 't_sit', { touch: true, label: 'Sit down', if: '!t_done' });
   p.exit(33, 14, 1, 6, 'orchard', 44, 24, { dir: 3, if: 't_done', else: 'sp_gate' }); p.scatter({ w_white: 18, f_pink: 9, f_white: 8, w_yellow: 9 }, 103);
 });
+// ---------- the barn, and who comes to it in the snow ----------
+extend('acre', (p) => {
+  const at = 'pk_0 !pk_1'; p.prop('stump', 25, 9, { if: 'pk_0' }); p.spot(17, 12, 11, 2, 'pk_1', { if: at }); p.npc('sorrel', 22, 8, 'down', 'pk_1', { if: at }); p.npc('tam', 21, 8, 'down', 'pk_1', { if: at });
+  for (const [who, x, y] of [['pack1', 20, 8], ['pack2', 23, 8], ['pack3', 24, 8], ['pack4', 21, 6], ['pack5', 23, 6]]) p.npc(who, x, y, 'down', 'pk_1', { if: at }); p.foe('wolf', 20, 6, '', { still: true, if: at, sight: 0 }); p.foe('wolf', 24, 6, '', { still: true, if: at, sight: 0 });
+});
+map('barn', { name: 'The Low Barn', w: 19, h: 15, indoors: 'room', floor: 2, music: 'camp', tint: '#8f7a62' }, (p) => {
+  const here = 'pk_2 !pk_gone'; p.rect(2, 4, 15, 8); p.rect(8, 12, 2, 1); p.prop('hay', 4, 5); p.prop('hay', 7, 5); p.prop('hay', 15, 5); p.prop('sacks', 12, 4); p.prop('barrel', 2, 11); p.prop('rug', 9, 9); p.prop('logs', 15, 11);
+  p.light(9, 7, 5); p.light(4, 7, 4); p.light(14, 7, 4); p.prop('candle', 10, 4, { soft: true }); p.prop('basket', 2, 7); for (const [x, y] of [[4, 8], [6, 10], [12, 10], [14, 8]]) p.prop('stool', x, y);
+  p.npc('sorrel', 9, 7, 'down', 'pk_sorrel', { if: here }); p.npc('tam', 12, 8, 'left', 'pk_tam', { if: here }); p.npc('pack1', 5, 7, 'right', 'pk_p1', { if: here }); p.npc('pack2', 6, 9, 'right', 'pk_p2', { if: here }); p.npc('pack3', 14, 7, 'left', 'pk_p1', { if: here }); p.foe('wolf', 15, 9, '', { still: true, if: here, sight: 0 }); p.spot(15, 9, 1, 1, 'pk_grey', { touch: true, label: 'Grey', if: here });
+  p.spot(6, 4, 3, 1, 'pk_air', { touch: true, label: 'The curtains', if: 'pk_done' }); p.exit(8, 12, 2, 1, 'acre', 33, 20, { dir: 2 });
+});

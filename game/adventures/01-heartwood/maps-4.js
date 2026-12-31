@@ -25,7 +25,7 @@ map('acre', { name: 'The Low Acre', w: 44, h: 38, season: 'spring', music: () =>
   let n = 0; for (const y of [16, 19, 22, 25]) for (const x of [16, 19, 22, 25, 28]) { if (x === 28 && y === 25) { p.prop('soil', x, y, { soft: true }); continue; } n++; p.prop('stumptwine', x, y); if (n % 3 === 0) p.prop('c_radish1', x, y, { if: 'home', soft: true, z: 0.1, oy: -14 }); }
   p.spot(22, 16, 1, 1, 'acre1', { touch: true, label: 'Number nine', if: 'showpear !acre1' }); p.spot(22, 16, 1, 1, 'acre_stump', { touch: true, label: 'Number nine', if: 'acre1' });
   p.prop('lowwall', 13, 18); p.prop('lowwall', 10, 18); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: '!gate' }); p.spot(12, 18, 3, 1, 'treaty', { touch: true, label: 'Sit down', if: 'gate !truce' }); p.spot(12, 18, 3, 1, 'acre_wall', { touch: true, label: 'The wall', if: 'truce' });
-  p.prop('house2', 33, 18); p.prop('hay', 38, 18); p.spot(32, 18, 3, 1, 'acre_barn', { touch: true, label: 'The barn' }); p.prop('logs', 36, 21);
+  p.prop('house2', 33, 18); p.prop('hay', 38, 18); p.spot(32, 18, 3, 1, 'acre_barn', { touch: true, label: 'The barn', if: '!pk_2' }); p.spot(32, 18, 3, 1, { exit: { to: 'barn', tx: 9, ty: 11, dir: 0 } }, { touch: true, label: 'The barn', if: 'pk_2' }); p.prop('logs', 36, 21);
   p.exit(5, 0, 7, 1, 'orchard', 22, 38, { dir: 0 }); p.scatter({ fern: 7, w_white: 9, w_violet: 6, shroombrown: 5, reedlow: 7, rock: 3 }, 73);
 });
 extend('orchard', (p) => { p.trail([[22, 40], [22, 45]], 4); p.exit(18, 44, 9, 2, 'acre', 8, 3, { dir: 2, if: 'showpear !alone', else: 'notyet_s' }); });
