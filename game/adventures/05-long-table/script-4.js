@@ -79,7 +79,7 @@ ami.soft: I just thought I'd like some that did mind.
 juni.shy: I'm only putting my feet in.
 ami.dry: You've taken off your boots.
 juni.laugh: That's how it's done!
-ami.dry: And your shirt.
+ami.dry: And your bodice.
 juni.warm: I don't want to get it wet, Ami.
 > fade out 900 moonlit
 : There's one large splash, and then after a bit there's another. The frogs stop to listen.
@@ -130,7 +130,7 @@ ami.warm: They're taking notes.
 > place ami 10 6 up
 > see mirror
 : It's as tall as the door. It's the first time either of them has ever seen the two of them.
-juni.shock: Oh! Look how short I am next to you!
+juni.shock: Oh! I'm so much *taller* than you! Has it always been that much?
 : Ami doesn't say anything. She's never owned a mirror. She knows her own face from ponds, and it's always been moving.
 ami.shy: Is that what I look like? When I look at you?
 juni.warm: What do you look like?
@@ -139,7 +139,7 @@ ami.soft: Like that.
 : Juni looks. She sees what Ami's looking at. So then of course they both go red, all four of them.
 juni.warm: I see it all the time. I've got the best seat in the house.
 > wait 400
-: She gets behind her, and puts her chin on Ami's shoulder, by standing on a book. She starts on the top button. Ami watches the hands do it. She watches herself be watched.
+: She gets behind her, and has to bend her knees to get her chin on Ami's shoulder. She starts on the top button. Ami watches the hands do it. She watches herself be watched.
 ami.shy: ...I don't know where to look.
 juni.warm: Take your time. Look at all of it.
 > fade out 1000 candle

@@ -1,5 +1,5 @@
-import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import './maps-2.js'; import './maps-3.js'; import './maps-4.js'; import z from './script-0.js'; import e5 from './script-5.js'; import e6, { CHATS } from './script-6.js'; import { SCORE } from './score.js'; import { script } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js'; import d from './script-4.js';
-for (const s of [z, a, b, c, d, e5, e6]) script(s);
+import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import './maps-2.js'; import './maps-3.js'; import './maps-4.js'; import z from './script-0.js'; import e5 from './script-5.js'; import e7 from './script-7.js'; import e6, { CHATS } from './script-6.js'; import { SCORE } from './score.js'; import { script } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js'; import d from './script-4.js';
+for (const s of [z, a, b, c, d, e5, e6, e7]) script(s);
 const F = (...l) => l.join(' ');
 export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIGHTS, start: { map: 'orchard', x: 22, y: 20, dir: 2, party: ['juni'], scene: 'start' }, cast: { bram: 'Bram', tam: 'Tam', fen: 'Hollister', pella: 'Pella', hesper: 'Hesper', nan: 'Nan', dorrit: 'Dorrit', wick: 'Wick', queen: 'The Lady', ghost: 'A sorrow' },
   chats: CHATS, score: SCORE,
@@ -23,6 +23,7 @@ export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIG
     ['freed', 'They gave Wick her ring, and helped her carry it. Grandmother is well, and let them go.'],
     ['alone', 'The thread was gone, and neither of them said the right thing. So they both went home.'],
     ['kissed', 'Ami came back and knocked. There was a good deal of shouting, and then there was not. In the morning Grandmother offered the thread again, and they both said yes.'],
+    ['wk_done', 'Wick went home at last. Nan and Dorrit had dusted round her two cups every week for forty years.'],
     ['sealetter', 'A wet letter has come, about a wedding under the sea on the longest night, and a bride who does not want it.'],
   ],
   world: { // where each land lies on the map: [sheet, x, y] in tiles. Leave one out and it finds its own place

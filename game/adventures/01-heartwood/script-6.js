@@ -103,7 +103,7 @@ juni.soft: And now?
 ami.dry: You're standing on my foot.
 
 # ch_mere2
-ami.shy: You've got my shirt on.
+ami.shy: You've got my socks on.
 juni.shy: You've got *mine* on.
 : They look at each other. They leave it as it is.
 

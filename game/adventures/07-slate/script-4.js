@@ -283,6 +283,7 @@ juni.soft: That's the whole idea of it, love.
 > go on
 = on
 > fade out 900
++ > set dusk
 > goto slate 30 29 down dark
 > place juni 29 29 down
 > place ami 31 29 down
@@ -468,6 +469,7 @@ ami.shy: I'd still like it back, in the morning. I miss your six o'clock.
 > goto orchard 17 20 up dark
 > place juni 17 20 down
 > place ami 18 20 down
++ > set dusk
 > title Six O'Clock | Home, the next day
 > fade in 1000
 : The hens are shut in. Nobody's gone indoors yet.
@@ -484,4 +486,5 @@ ami.warm: I'd have got as far as the lamp.
 > wait 1200
 ami.soft: *Oh*. It's even better from this end.
 > wait 800
++ > unset dusk
 `;

@@ -189,7 +189,7 @@ maris: *Being a bit too hot.* You take your cardigan off! And then you're all ri
 maris: Do you ever go back? To the place you ran away from?
 ami.look: I did. In the end.
 maris: Was it smaller?
-ami.soft: She was. She only came up to my chin.
+ami.soft: She was. I'd remembered somebody as big as a door.
 > wait 500
 maris: They've put a statue of me up, in Lantry. *The Bride Who Didn't.* Osk lights it last. I'm meant to go down and pull the cloth off, and I've been sitting here for three days saying it's too windy.
 juni.worry: What are you afraid of?

@@ -61,7 +61,7 @@ ami.look: There. Now you've got two.
 [!ev_dream] > then ev_dream
 [ev_dream !ev_ribbon] > then ev_ribbon
 [!ev_all !fix_bath] juni: You know what this house needs? A bath.
-[!ev_all !fix_bed] ami.dry: It needs a bed my feet fit in.
+[!ev_all !fix_bed] ami.dry: It needs a bed with room for two.
 [!ev_all !fix_chair] juni.look: We could mend that second chair.
 [!ev_all !ate_tart] ami.dry: You said there'd be a tart. You said strawberries.
 : The fire's lit, and the door's shut, and nobody wants them for anything till morning.
@@ -96,7 +96,7 @@ juni.soft: That's the first bit. I had all day to think. I made a list.
 : It's a slow list. There's nothing to hurry for. The sun's still gold on the wall, and it's got a whole wall to cross. One shoulder gets seen to, and then the other one, so it won't feel left out.
 ami.shy: How long is this list?
 juni.warm: I ran on to the back of the seed order.
-: Ami's never been any good at slow. She gets hold of Juni's shirt to hurry things up. Juni takes the hand off, kisses the middle of it, and puts it back round the bedpost.
+: Ami's never been any good at slow. She gets hold of Juni's laces to hurry things up. Juni takes the hand off, kisses the middle of it, and puts it back round the bedpost.
 juni.soft: Leave it there. I'm not done looking.
 > wait 700
 : Nobody's ever wanted just to look. It goes over Ami like the sun does, a bit at a time, and wherever it's been she stays warm.
