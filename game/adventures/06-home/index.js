@@ -6,7 +6,7 @@ go('tam3', 'home visited tamdone !q_cook0', 'q_cook0'); go('tam3', 'q_cook0 !q_c
 go('maris_after', 'd_done !q_col0', 'q_col0'); go('maris_after', 'q_col0 !q_col item:cherry:2 item:mint:2 item:violet:2', 'q_col1');
 go('nan1', 'showed !q_rib0', 'q_rib0'); go('nan1', 'q_rib0 !q_rib item:prize:2', 'q_rib1'); go('nan1', 'q_hes0 !q_hes1', 'q_hes_nan'); go('dorrit1', 'home nandone !q_pump0', 'q_pump0'); go('bram2', 'q_hes0 !q_hes2', 'q_hes_bram');
 go('hesper', 'home celpaid !q_hes0', 'q_hes0'); go('hesper', 'q_hes1 q_hes2 q_hes3 !q_hes item:onion:4 item:butter', 'q_hes4');
-addTo('evening', '[!home slept !ev_soup]', '[slept !u_night !snowy] > then u_night\n[ev_egg pk_done !eg_0] > then eg_0\n[ev_egg y_done !eg_0 !snowy] > then eg_0');
+addTo('evening', '[!home slept !ev_soup]', '[home !u_night !snowy] > then u_night\n[ev_egg pk_done !eg_0] > then eg_0\n[ev_egg y_done !eg_0 !snowy] > then eg_0');
 addTo('n_otto2', '', "[eg_done !eg_o calm] ottoline: There was one on the gatepost last night. I've put it in the log. Then I had to start a new page. It's for things that she was right about.\n[eg_done !eg_o calm] ami.warm: How long is it?\n[eg_done !eg_o calm] ottoline: I'm on the second volume.\n[eg_done !eg_o calm] > set eg_o\n[eg_done !eg_o calm] > end");
 export default { id: 'home', name: 'Home', foes: FOES, fights: FIGHTS, cast: { fen: 'Hollister', duke: 'The Duke' }, ways: [],
   recap: [['eg_0', 'The egg hatched. It has ears like a cat and a beak like an owl, and it sleeps in Ami\'s hair.'], ['eg_done', 'They left a window open for it, as Bess said they must. It went. In the morning it came back, with half a sardine.']],
