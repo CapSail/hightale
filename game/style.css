@@ -128,8 +128,7 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 .foot .bare{filter:saturate(.35) brightness(.72)}
 @media (max-width:345px){.plate em span{font-size:13px;padding:0 3px}}
 @media (max-height:699px){.mv b.two{font-size:14px!important;line-height:.86}.mv:has(b.two) small{font-size:12px;line-height:1}}
-@media (max-height:520px){.wide .lostbox{top:50%;translate:0 -50%;max-height:calc(100% - 10px);overflow-y:auto;gap:5px;padding:4px 8px}.wide .lostbox h3{font-size:24px}.wide .lostbox .plain{min-height:0;height:34px}}
+@media (max-height:520px){#fight .lostbox{top:50%;translate:0 -50%;bottom:auto;height:max-content;max-height:calc(100% - 10px);overflow-y:auto;gap:5px;padding:4px 8px}#fight .lostbox h3{font-size:24px}#fight .lostbox .plain{min-height:0;height:34px}}
 .fishbox .two .wood{white-space:nowrap}@media (max-width:345px){.fishbox .two .wood{font-size:18px;padding-left:2px;padding-right:2px}}
-@media (max-height:520px){#place{top:27%}}
 .wide .cutin .a{background-position:50% 58%}
 .chip.them canvas{filter:drop-shadow(0 0 1px #ffe2bc)}
