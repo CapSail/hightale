@@ -85,7 +85,7 @@ button{font:22px/1.05 Jer,sans-serif;color:#ffe9c4;border:0;background:none;padd
 .levelbox.day p{margin:6px 0}.moonline{font-size:19px}.row.sub2{margin-left:26px}.verdict{font-size:21px!important;min-height:52px}.tabs{flex-wrap:wrap}.tabs button{flex:1 1 23%;font-size:18px}
 @media (max-height:385px){.wide .tw p{display:none}.wide .tw h1{margin-bottom:8px}}
 .levelbox>.two,.levelbox>button{position:sticky;bottom:0;z-index:1}.levelbox>.two{bottom:-8px;margin-bottom:-8px;padding:5px 0 8px;background:#d1b878}
-@media (max-height:520px){.levelbox{max-height:94%}.levelbox h3{font-size:32px}.levelbox p{margin:2px 0 5px}.levelbox li{margin:4px 0}.wide .levelbox ul{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.wide .levelbox{left:calc(50% - 340px);right:calc(50% - 340px)}}
+@media (max-height:520px){.levelbox{max-height:94%}.levelbox h3{font-size:32px}.levelbox p{margin:2px 0 5px}.levelbox li{margin:4px 0}.wide .levelbox ul{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.wide .levelbox{left:max(6px,calc(50% - 340px));right:max(6px,calc(50% - 340px))}}
 #talk .peek{position:absolute;left:0;right:0;margin:auto;bottom:calc(100% + 12px);width:min(100%,520px,calc((100vh - 250px)*1.6));aspect-ratio:1.6;object-fit:cover;border:12px solid;border-image:url(art/ui_wood.png) 6/12px round;box-shadow:0 10px 30px #000a;animation:fin .3s ease-out}#talk:has(.opts button) .peek{opacity:0}.still #talk .peek{animation:none}
 .wide #talk.left .peek,.wide #talk.right .peek{margin:0;max-width:calc(100% - 175px)}.wide #talk.left .peek{left:auto}.wide #talk.right .peek{right:auto}
 body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26px);width:min(100%,520px,calc((100vh - 480px)*1.6))}
