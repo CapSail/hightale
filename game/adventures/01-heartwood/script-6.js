@@ -4,7 +4,7 @@ export const CHATS = [
   ['ch_clear', 'clearing', 'ways !truce'], ['ch_mill', 'millroad', 'warmpear !slept'], ['ch_mill2', 'millroad', 'road0 !bees'], ['ch_sill', 'sill', 'sill0 !slept'], ['ch_sill2', 'sill', 'slept !truce'], ['ch_inn', 'inn', 'nanstory !slept'], ['ch_innroom', 'innroom', 'slept !freed'],
   ['ch_fern', 'fernway', 'met !truce'], ['ch_green', 'maygreen', 'met !truce'], ['ch_green2', 'maygreen', 'truce !freed'], ['ch_orch', 'orchard', 'ways !hour1'], ['ch_orch2', 'orchard', 'truce !freed'], ['ch_kitchen', 'farmhouse', 'visited !home'], ['ch_acre', 'acre', 'acre3 !letter'], ['ch_acre2', 'acre', 'truce !freed'],
   ['ch_hills', 'hills', 'met !letter'], ['ch_hills2', 'hills', 'truce !freed'], ['ch_path', 'merepath', 'bog !dried'], ['ch_mere', 'mere', 'cold !ring'], ['ch_mere2', 'mere', 'dried !freed'], ['ch_under', 'under1', 'u_in !wound'], ['ch_under2', 'under2', 'knot !camped'], ['ch_under3', 'under2', 'camped !worms'], ['ch_row', 'oldrow', 'nanstory !won_gard'], ['ch_row2', 'oldrow', 'won_gard'], ['ch_hollow', 'hollow', 'tamquest !won_alpha'],
-  ['ch_home', 'orchard', 'home'], ['ch_home2', 'acre', 'home'], ['ch_home3', 'hills', 'home'], ['ch_home4', 'sill', 'home'], ['ch_home5', 'maygreen', 'home'], ['ch_home6', 'clearing', 'home'],
+  ['ch_home', 'orchard', 'home'], ['ch_home2', 'acre', 'home !pk_0'], ['ch_home3', 'hills', 'home'], ['ch_home4', 'sill', 'home'], ['ch_home5', 'maygreen', 'home'], ['ch_home6', 'clearing', 'home'],
 ];
 export default String.raw`
 # ch_clear

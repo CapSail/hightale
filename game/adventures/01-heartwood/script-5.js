@@ -421,8 +421,10 @@ ami.shy: The Lady'll be open.
 [!letter] : There's a gate across it, and then the hill, going up into the dark.
 [letter !gate] ami.grave: That's the way we came down.
 [gate !home] : The old hill path. It goes round the back of everything, a whole day's walk, up to the Pale Hills. There's nothing across it now.
-[home] ami.warm: They'll be down when the snow comes. All forty of them. I hope you like the smell of wolf.
-[home] juni.warm: I've started cooking.
+[home !pk_0] ami.warm: They'll be down when the snow comes. All forty of them. I hope you like the smell of wolf.
+[home !pk_0] juni.warm: I've started cooking.
++ [pk_done] : There's a path worn into it now, going up. You can see it from the house.
++ [pk_done] ami.soft: They'll be down again when it snows.
 
 # acre_stump
 [!met] juni.soft: I'll be back tomorrow.

@@ -89,7 +89,7 @@ def npcs():
         im,m=npc(**v)
         if y+im.height>16000: top=max(top,y); y=0; x+=576
         M[k]={a:[t[0]+y,t[1],t[2],x] for a,t in m.items()}; ims.append((im,x,y)); y+=im.height
-    I=Image.new('RGBA',(x+576,max(top,y))); [I.paste(i,(p,q)) for i,p,q in ims]; I.save(R+'game/art/npcs.webp',lossless=True); json.dump(M,open(R+'game/art/npcs.json','w')); return I
+    I=Image.new('RGBA',(x+576,max(top,y))); [I.paste(i,(p,q)) for i,p,q in ims]; I.save(R+'game/art/npcs.webp',lossless=True); [M.__setitem__(k,M[v]) for k,v in dict(sorrel='city4',pack1='city3',pack2='city6',pack3='city5',pack4='city2',pack5='corin').items()]; json.dump(M,open(R+'game/art/npcs.json','w')); return I
 O=V+'lpc-monsters/lpc-monsters/'; A=V+'animals/lpc animals 2022 v1.1/individual creature spritesheets/'
 def row(f,w,hh,r,cs): return [(f,c*w,r*hh,w,hh) for c in cs]
 F={
