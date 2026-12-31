@@ -290,6 +290,8 @@ hanne: Yes. Somebody did. It's a good knot. I'm a net maker, I know a knot. That
 > wait 900
 : Ami holds it in both hands. She doesn't ask who. There's nobody to ask. But it's a very good knot, and she looks at it for a long time.
 > wait 500
++ [u_night] ami.soft: Lost, then. Not left.
++ [u_night] > wait 900
 hanne: I ought to have said so at the time. I thought it'd make you go looking.
 ami.soft: It would have.
 hanne: Well, then.

@@ -1,5 +1,5 @@
-import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import './maps-2.js'; import './maps-3.js'; import './maps-4.js'; import z from './script-0.js'; import e5 from './script-5.js'; import e7 from './script-7.js'; import e6, { CHATS } from './script-6.js'; import { SCORE } from './score.js'; import { script } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js'; import d from './script-4.js';
-for (const s of [z, a, b, c, d, e5, e6, e7]) script(s);
+import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import './maps-2.js'; import './maps-3.js'; import './maps-4.js'; import z from './script-0.js'; import e5 from './script-5.js'; import e7 from './script-7.js'; import e8 from './script-8.js'; import e6, { CHATS } from './script-6.js'; import { SCORE } from './score.js'; import { script } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js'; import d from './script-4.js';
+for (const s of [z, a, b, c, d, e5, e6, e7, e8]) script(s);
 const F = (...l) => l.join(' ');
 export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIGHTS, start: { map: 'orchard', x: 22, y: 20, dir: 2, party: ['juni'], scene: 'start' }, cast: { bram: 'Bram', tam: 'Tam', fen: 'Hollister', pella: 'Pella', hesper: 'Hesper', nan: 'Nan', dorrit: 'Dorrit', wick: 'Wick', queen: 'The Lady', ghost: 'A sorrow' },
   chats: CHATS, score: SCORE,
@@ -19,6 +19,7 @@ export default { id: 'heartwood', name: 'The Heartwood', foes: FOES, fights: FIG
     ['truce', 'They pulled the gate down together, and called a truce. Only until the full moon.'],
     ['ring', 'The Lady of the Mere had the ring. She offered to cut the thread for nothing. Neither of them said yes.'],
     ['wound', 'Ami hid a wound so that Juni would not stop for it. She has said she will not do that again.'],
+    ['u_night', 'The first night down there, Juni told her about the bridge, and the boots. Ami told her about the wall. The Pack never stop two nights anywhere. They once stopped three, for her.'],
     ['knot', 'They nearly kissed. Ami wants to wait until the thread is gone, to be sure whose feeling it is.'],
     ['freed', 'They gave Wick her ring, and helped her carry it. Grandmother is well, and let them go.'],
     ['alone', 'The thread was gone, and neither of them said the right thing. So they both went home.'],

@@ -298,6 +298,7 @@ sorrel: I don't know. How long does it take?
 > wait 900
 : Ami opens her mouth. There's nothing in it. She's been getting ready to have this row for sixteen years, and there's nobody on the other side.
 sorrel: I should have said that the last time. You were hopping from one foot to the other, just like that. I've thought about it a good deal.
++ [u_night] sorrel: We knew how to do it, too. We sat by a wall for you once. Three nights.
 > wait 1000
 > show juni
 > move juni 25 17

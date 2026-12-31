@@ -136,6 +136,7 @@ juni.grave: Which bit?
 ami.shy: The lying bit.
 > set wound
 > goal under2 21 45 Find the bottom of the dark
++ > then u_night
 
 # knot1
 > look 30 20
