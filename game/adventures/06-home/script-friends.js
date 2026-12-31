@@ -103,6 +103,7 @@ ami.dry: Why doesn't he?
 hesper: They're the same man, love. He's just very tired.
 
 # fr_hesper2
++ [he_0] > then fr_hesper2b
 hesper: I only said I'd do it for a week, you know.
 juni.worry: Do what?
 hesper: Mind the bar. I was eighteen. I was off to see the sea, and I'd got my hat on. My mother had put her back out. So I went round, just till she could stand up. And then somebody came in and said, *two ciders, please.*
@@ -116,6 +117,17 @@ hesper: Next summer, maybe.
 ami.dry: You'll say that next summer.
 > wait 400
 hesper.warm: I will, won't I? Ask me on a Monday, then. Mondays are dead. I'll have my hat on.
+
+# fr_hesper2b
+hesper: I tried to count them up, last night. Everybody who's ever leaned on this bar and told me something.
+juni.warm: How many?
+hesper: I got to four hundred, and somebody wanted a cider.
+> wait 500
+hesper: So then I counted the ones who'd ever asked me something back.
+ami.soft: How many was that?
+> wait 700
+: Hesper looks at the two of them. They've both got their elbows in the wet.
+hesper.warm: It didn't take me long.
 
 # fr_tam1
 tam: You get thinner when you're worried. Did you know that? You always have. I used to be able to tell what sort of a week it was from how loud your boots were.
@@ -244,16 +256,16 @@ juni.worry: What would you?
 pell: *Toast*. Not the bread. Just the noise.
 
 # fr_pell2
-pell: He's asked me to walk out with him. The Registrar.
+pell: He's asked me to walk out with him. Osk.
 juni.laugh: Mrs Pell!
-pell: There was a form. It had a box for *yes*, and a box for *no*, and then he'd drawn another box himself, by hand, and it said *I will quite understand*.
+pell: He'd been to the Registrar, and got a form for it. It had a box for *yes*, and a box for *no*, and then he'd drawn another box himself, by hand, and it said *I will quite understand*.
 > wait 500
 ami.dry: Which one did you tick?
-pell: I've been a widow eleven years, dear. I'd got it all arranged. I know which stair creaks. I was going to tick the third one, to be kind to us both.
+pell: I've been a widow thirty years, dear. I'd got it all arranged. I know which stair creaks. I was going to tick the third one, to be kind to us both.
 > wait 600
 pell: And then the pen was so wet that it ran. Right across. It went in all three.
 juni.warm: What did he say?
-pell: He said it was the first form he'd ever had that told the truth.
+pell: He held it up to his lamp, and had a good look. He said, *well, that's all of them lit.*
 
 # fr_registrar1
 registrar: I have been asked by a member of the public whether I have any friends. I said that I would look into it.
@@ -263,7 +275,7 @@ registrar: I find that I have two. I have written your names down. You need not 
 # fr_registrar2
 > see desk
 : There's a small tidy space on the Registrar's desk. There's nothing in it. He's looking at it with some pride.
-registrar: That is where the Vow used to stand. I dusted it for thirty years. I believed that if I kept every paper straight, then nobody would ever be hurt, because there would be a rule, and the rule would see to it.
+registrar: That is where the Vow used to stand. I dusted it for three hundred years. I believed that if I kept every paper straight, then nobody would ever be hurt, because there would be a rule, and the rule would see to it.
 juni.soft: And it didn't.
 registrar: It hurt them in alphabetical order.
 > wait 700

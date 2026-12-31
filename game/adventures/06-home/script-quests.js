@@ -190,7 +190,7 @@ juni.warm: That's my gran!
 > wait 700
 : *She's not been out for some time.*
 > wait 600
-juni.sad: No. She died. It's nine years.
+juni.sad: No. She died. It's five years now.
 : The Duke doesn't say anything. One bubble comes up, slowly, and stays on the top of the water, and goes.
 : *I see. I had supposed that I'd offended her.*
 > wait 600

@@ -10,10 +10,15 @@ export default String.raw`
 : There's nobody in. The fire's low. Hesper's polishing a glass that's been clean since breakfast.
 ami.look: It's Monday.
 hesper: Is it?
-ami.look: You said to ask you on a Monday. You said that you'd have your hat on.
+[fr_hesper2] ami.look: You said to ask you on a Monday. You said that you'd have your hat on.
 > wait 500
 : The hat's on its hook, behind the bar. It's straw. It's got nineteen years of dust on it, and a small spider, who's doing very well.
-hesper: Oh, *that*. Well, I would, love. Only there's a man coming about the barrels.
++ [!fr_hesper2] ami.look: Whose is that?
++ [!fr_hesper2] hesper: The hat? It's mine, love. I was eighteen. I was off to see the sea, and my mother put her back out. So I said I'd mind the bar, just for the week.
++ [!fr_hesper2] juni.sad: And you never got there?
++ [!fr_hesper2] ami.soft: You could go today. We'd mind the bar.
+[fr_hesper2] hesper: Oh, *that*. Well, I would, love. Only there's a man coming about the barrels.
++ [!fr_hesper2] hesper: Well, I would, love. Only there's a man coming about the barrels.
 juni.look: When?
 hesper: Thursday.
 > wait 700

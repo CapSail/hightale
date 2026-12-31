@@ -24,7 +24,7 @@ juni.worry: I don't know if that's true.
 ami.worry: I can't hear you.
 tam: Hear what?
 ami.look: She hums. All the time. On the inside. It's really annoying.
-: It's the first time in the best part of a year that either of them has been alone in there. It's very tidy. Neither of them likes it at all.
+: It's the first time in well over a year that either of them has been alone in there. It's very tidy. Neither of them likes it at all.
 tam: There's one light. Up on Lantern Fell, by the old observatory. It's the wrong colour for a fire. It's the right colour, if you see what I mean.
 juni.grave: Somebody's got it indoors.
 ami.grave: Then we'll go and knock.

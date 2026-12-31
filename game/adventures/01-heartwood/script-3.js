@@ -215,7 +215,7 @@ ami.look: Is it?
 juni.worry: Bram's got a bad hip. Bram can't *bend*.
 > emote juni !
 > wait 900
-juni.sad: That was you. The Pack had been gone for three years. That was you, all that month?
+juni.sad: That was you. The Pack had been gone for seven years. That was you, all that month?
 ami.look: You weren't answering the door. I thought you might be cold.
 > wait 900
 : Juni looks at the fire, because it's easier. She made Bram a cake.
