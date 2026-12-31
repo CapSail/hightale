@@ -132,3 +132,5 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 .fishbox .two .wood{white-space:nowrap}@media (max-width:345px){.fishbox .two .wood{font-size:18px;padding-left:2px;padding-right:2px}}
 .wide .cutin .a{background-position:50% 58%}
 .chip.them canvas{filter:drop-shadow(0 0 1px #ffe2bc)}
+/* a hero's picture is never wider than her face: alone, or in a wide window, it stands beside the words */
+.card2:only-child{padding-left:128px;min-height:124px;align-content:center}.card2:only-child>i{position:absolute;left:4px;top:4px;bottom:4px;width:112px;height:auto;margin:0}@media (min-width:520px){.card2{padding-left:128px;min-height:124px;align-content:center}.card2>i{position:absolute;left:4px;top:4px;bottom:4px;width:112px;height:auto;margin:0}}
