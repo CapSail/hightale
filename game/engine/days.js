@@ -1,7 +1,7 @@
 // Days at home: sleeping, the moon calendar, wild things, the larder, the produce box, Gran's almanac, the fair, and gifts for friends.
 // Everything it remembers is in G.days, so a new sort of thing only needs a line in content/days.js or content/friends.js.
 import { G, $, el, ok, hash, give, has, pic, person, J, save, tap, toast, snd, note, chord, wait } from './core.js';
-import { W, isB, route, refresh, burst, setWild } from './world.js'; import { play, fade, emote, CAST, SCENES } from './story.js'; import { sheet, row, grow, plotCount } from './home.js';
+import { W, isB, route, refresh, burst, setWild } from './world.js'; import { play, fade, emote, CAST, SCENES, HOOK } from './story.js'; import { sheet, row, grow, plotCount } from './home.js';
 import { ITEMS, many } from '../content/items.js'; import { PHASES, WILD, LARDER, PAGES, MORNINGS, NIGHTS, RIVALS, VERDICT } from '../content/days.js'; import { FRIENDS, STEPS } from '../content/friends.js';
 const H = 3600e3, D = () => G.days, fixed = (k) => G.farm.fixed.includes(k), str = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7);
 export const phase = () => (G.flags.home ? Math.floor((Math.max(1, D().n) - 1) / 3) % 4 : -1);
@@ -20,12 +20,12 @@ function night(home) {
 }
 const dayCard = (h, sub, list) => new Promise((r) => { const b = el('div', 'levelbox paper day', `<h3>${h}</h3>${sub ? `<p class="moonline">${sub}</p>` : ''}${list.map((t) => `<p>${t}</p>`).join('')}`, $('#ui')); el('button', 'wood', 'Up we get', b).onclick = () => { tap(); b.remove(); r(); }; });
 export async function sleep() {
-  const d = D(), home = !!G.flags.home; const lie = (t, ms) => { G.open = true; if (G.party.some((k) => G.hurt[k] >= 1)) { G.hurt = {}; save(); snd('heal', 0.4); return toast('They don\u2019t sleep. They lie down for an hour, and get up feeling much better.', 3400); } toast(t, ms); };
+  const d = D(), home = !!G.flags.home; const lie = (t, ms) => { G.open = true; if (G.party.some((k) => G.hurt[k] >= 1)) { G.hurt = {}; HOOK.rested?.(); save(); snd('heal', 0.4); return toast('They don\u2019t sleep. They lie down for an hour, and get up feeling much better.', 3400); } toast(t, ms); };
   if (home && !ok('calm')) return lie(G.flags.m_moon && !G.flags.n_moon ? 'It has been night since yesterday. Another one won\'t help.' : 'Not tonight. If they sleep, somebody else will have forgotten them by morning.', 3600);
   if (G.flags.d_quarrel && !G.flags.d_done) return lie('It is a very wide bed tonight. Neither of them can face it.', 3400);
   const left = NEED - d.did; if (left > 0) return lie(home ? `Nobody is tired yet. Do a few small things first. ${left} more would do it.` : `They have hardly sat down. ${left} more small thing${left > 1 ? 's' : ''} first.`, 3400);
   const p = phase(); let go = false; const s = sheet(home ? 'Turn in?' : 'Sit down for an hour?', home ? 'Tomorrow the beds have grown, the hens have laid, and the carter has been for the box.' : 'There is no time for a night in bed. But an hour does the garden good, and them too.'); if (home) row(s.body, PHASES[p].icon, `Day ${Math.max(1, d.n)}. ${PHASES[p].name}`, PHASES[p].note, null); el('button', 'wood wide', home ? 'Blow out the candle' : 'Put their feet up', s.body).onclick = () => { tap(); go = true; s.close(); }; await s.closed; if (!go) return;
-  G.open = true; document.querySelector('#fade').className = 'candle'; await fade(true, 900); const list = night(home); await wait(500); chord([262, 330, 392, 523], 0.16, 1.4, 0.05); refresh(); await fade(false, 900); save();
+  G.open = true; document.querySelector('#fade').className = 'candle'; await fade(true, 900); const list = night(home); HOOK.rested?.(); await wait(500); chord([262, 330, 392, 523], 0.16, 1.4, 0.05); refresh(); await fade(false, 900); save();
   const mo = home && d.n > 1 && MORNINGS.find(([id, c]) => !G.flags[id] && ok(c)); if (mo) { G.flags[mo[0]] = 1; await play(mo[0]); W.busy = true; }
   const q = phase(), first = home && (d.n - 1) % 3 === 0; if (home && !mo) list.unshift(NIGHTS[hash(d.t, 5, 17) * NIGHTS.length | 0]); if (home && q === 2 && ribbonOpen()) list.push('<b>The fair is on in Sill.</b> It is by the noticeboard.');
   await dayCard(home ? `Day ${d.n}` : 'An hour later', home ? `<b>${PHASES[q].name}.</b> ${first ? PHASES[q].note : ''}` : '', list.length ? list : ['The garden looks better for it. So do they.']); save();

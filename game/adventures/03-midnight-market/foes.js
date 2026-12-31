@@ -9,7 +9,7 @@ export const FOES = {
 export const FIGHTS = {
   m_crowd: { mul: [5.79, 3.51, 0.69], xp: 230, foes: ['buyer', 'sweet'], lv: 14, hint: 'Snare the buyer when he goes to Outbid you. Masks copy whatever was done last, so do something small before their turn.', ask: 'One big blow, one Twine thief.' },
   m_rows: { mul: [2.93, 3, 0.8], xp: 240, foes: ['seller', 'seller', 'buyer'], lv: 14, hint: 'The sellers mend everybody. Take them first.', ask: 'Healers first.' },
-  m_collector: { end: { t: 'The Collector is coming unpinned. It\'s still holding out its hands.', opts: [{ t: 'Give it a button of your own', flag: 'e_m_collector_button', say: ['Juni pulls one off her coat. "There. That one\'s a present." It doesn\'t know where to put it.'] }, { t: 'Ask which one is its own', flag: 'e_m_collector_own', say: ['Ami asks which of them is its own. It goes through every pin. None of them is.'] }] }, mul: [2.5, 3.3, 0.55], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
-  m_auction: { fresh: true, mul: [1.95, 2.83, 0.8], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
+  m_collector: { end: { t: 'The Collector is coming unpinned. It\'s still holding out its hands.', opts: [{ t: 'Give it a button of your own', flag: 'e_m_collector_button', say: ['Juni pulls one off her coat. "There. That one\'s a present." It doesn\'t know where to put it.'] }, { t: 'Ask which one is its own', flag: 'e_m_collector_own', say: ['Ami asks which of them is its own. It goes through every pin. None of them is.'] }] }, mul: [2.5, 3.21, 0.55], xp: 330, foes: ['collector'], lv: 15, ask: 'Boss. It takes what you save up.' },
+  m_auction: { fresh: true, mul: [1.95, 2.6, 0.8], xp: 480, foes: ['auctioneer'], lv: 16, ask: 'Boss. Count with him.' },
   m_stray: { mul: [3.63, 4.28], xp: 140, foes: ['sweet', 'sweet'], lv: 14 },
 };
