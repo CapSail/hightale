@@ -19,6 +19,7 @@ export default { id: 'slate', name: 'The City With No Trees', foes: FOES, fights
     ['y_done', 'Ami sat down in the road and asked for nothing, and Juni came back. She has learned to say no. Slate has a tree, and it is called Sprig.'],
     ['wd_1', 'It was the next longest night, and the year had run out. Juni asked. Ami had been able to say it since May.'],
     ['wed', 'They were married under the pear blossom, by Wick, with a ribbon and a dreadful bow. The Pack stopped three nights.'],
+    ['wd_ask', 'A year on, on the longest night, Juni asked again, as she had said she would. Ami took all evening to think about it.'],
   ], world: { sheets: [{ id: 'city', name: 'Slate' }], at: { standing: ['vale', 4, 72], slate: ['city', 0, 0], drains: ['under', 120, 0] } },
   ways: [{ map: 'slate', x: 29, y: 26, icon: 'oaktall', name: 'The Great Street', note: 'Slate. There is a tree in the middle of it. She is delighted.', if: 'y_done' }],
   jobs: [
