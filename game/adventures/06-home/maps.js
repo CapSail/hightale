@@ -29,3 +29,5 @@ extend('oldrow', (p) => {
   p.foe('pumpking', 34, 14, 'q_pump1', { still: true, if: 'q_pump0 !q_pump', sight: 0, big: 1.5 });
 });
 extend('hills', (p) => { p.foe('wolf', 12, 38, '', { still: true, if: 'q_cook0', walk: false }); });
+extend('watch', (p) => { p.spot(14, 10, 6, 2, 'eg_1', { if: 'eg_0 !eg_1 calm' }); });
+extend('farmhouse', (p) => { p.spot(3, 9, 9, 1, 'eg_2', { if: 'eg_1 !eg_2' }); p.foe('kit', 2, 8, '', { still: true, if: 'eg_done', sight: 0, big: 1.2 }); p.spot(2, 8, 1, 1, 'eg_pet', { touch: true, label: 'Say hello', if: 'eg_done' }); });
