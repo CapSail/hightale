@@ -69,7 +69,7 @@ button{font:22px/1.05 Jer,sans-serif;color:#ffe9c4;border:0;background:none;padd
 .wide #card::before{content:"";position:absolute;inset:-40px;background:var(--im) center 25%/cover;filter:blur(26px) brightness(.42)}.wide #card img{position:relative;object-fit:contain;object-position:center;animation:none}
 .wide .sheet:not(.tree) .bar,.wide .sheet .scroll,.wide .sheet>.sub{padding-left:max(12px,calc(50% - 380px));padding-right:max(12px,calc(50% - 380px))}.wide .sheet>.sub{margin-left:0;margin-right:0}.wide .sheet.tree .bar{padding:12px 20px}.wide .tree .node{min-height:92px;padding:4px max(8px,calc(50% - 420px))}
 .wide .levelbox,.wide .fishbox{left:calc(50% - 280px);right:calc(50% - 280px)}.wide .toast{max-width:560px}
-.wide #fight .order{right:calc(var(--dw) + 10px);left:12px}.wide #fight .cry,.wide #fight .bossname{right:var(--dw)}.wide .dock{left:auto;right:0;top:0;width:var(--dw);border-top:0;border-left:4px solid #1a0b07;box-shadow:-3px 0 0 #a87838,-6px 0 0 #1a0b07,-20px 0 30px #0006;padding-top:10px}.wide .lostbox{left:calc((100% - var(--dw))/2 - 200px);right:auto;width:400px}
+.wide #fight .order{right:calc(var(--dw) + 10px);left:12px}.wide #fight .cry,.wide #fight .bossname{right:var(--dw)}.wide .dock{left:auto;right:0;top:0;width:var(--dw);border-top:0;border-left:4px solid #1a0b07;box-shadow:-3px 0 0 #a87838,-6px 0 0 #1a0b07,-20px 0 30px #0006;padding-top:10px}.wide .lostbox{left:max(6px,calc((100% - var(--dw))/2 - 200px));right:auto;width:min(400px,calc(100% - var(--dw) - 12px))}
 .wide .cutin i{width:48%;height:46%}.wide .cutin .j{top:6%}.wide .cutin .a{top:44%}.wide .cutin b{top:46%}
 @media (max-height:520px){.wide #talk .box{min-height:0}.wide .plates{padding:0 0 4px}.wide .info{height:62px;font-size:14.5px;line-height:1}.wide .info b{font-size:17px}.wide .foot button{height:40px;min-height:0}.wide .tw h1{font-size:60px}.wide .tw p{margin:2px 0 8px;font-size:18px}.wide .tw{padding:40px 22px 10px}.wide .bt{grid-auto-flow:column;grid-auto-columns:auto;max-width:min(660px,94vw)}.wide .bt button{min-height:48px}}
 @media (max-height:620px){.wide #talk .opts{grid-template-columns:1fr 1fr;left:calc(50% - min(450px,46vw));right:calc(50% - min(450px,46vw))}.wide #talk .opts button{min-height:46px;font-size:19px}}
@@ -97,7 +97,7 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 .getting{font:italic 17px/1.3 Alegreya,serif;color:#f3e2bd;margin:4px 0 0;text-align:center}
 #act,#swap,#gift{touch-action:none}#stick{position:fixed;left:0;top:0;width:0;height:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .16s}#stick.on{opacity:.82}#stick::before,#stick i{content:"";position:absolute;image-rendering:pixelated;background:url(art/stick.png) 0 0/176px 120px no-repeat}#stick::before{width:120px;height:120px;margin:-60px}#stick i{width:54px;height:54px;margin:-27px;background-position:-122px 0}#c{touch-action:none}
 /* a tip about walking or fighting never lies across an open page, and money stays on one line */
-#ui:has(.sheet) .toast.tip{display:none}.sheet .pts{white-space:nowrap}.sheet .tabs button{flex:1 1 auto;padding:0 5px}
+#ui:has(.sheet) .toast.tip{display:none}#ui:has(.levelbox:not(.day)) .toast{top:calc(env(safe-area-inset-top) + 4px);z-index:6}#ui:has(.levelbox:not(.day)) .toast.tip{display:none}.sheet .pts{white-space:nowrap}.sheet .tabs button{flex:1 1 auto;padding:0 5px}
 /* a phone on its side: tips are one small line under the moon, so they never lie on an enemy or its warning */
 @media (max-height:500px){.toast{top:calc(env(safe-area-inset-top) + 62px);font-size:17px;padding:0 4px;border-width:8px}.toast+.toast{margin-top:34px}.toast:has(+.toast){opacity:0}}
 #goal,#mini,#bmenu{touch-action:none}
@@ -130,7 +130,7 @@ body:not(.wide) #talk:not(.plain) .peek{bottom:calc(100% + min(46vw,210px) + 26p
 @media (max-height:699px){.mv b.two{font-size:14px!important;line-height:.86}.mv:has(b.two) small{font-size:12px;line-height:1}}
 @media (max-height:700px){#fight .lostbox:not(.ending){top:50%;translate:0 -50%;height:max-content;max-height:calc(100% - 10px);overflow-y:auto}}
 @media (max-height:520px){#fight .lostbox{top:50%;translate:0 -50%;bottom:auto;height:max-content;max-height:calc(100% - 10px);overflow-y:auto;gap:5px;padding:4px 8px}#fight .lostbox h3{font-size:24px}#fight .lostbox .plain{min-height:0;height:34px}}
-@media (max-height:340px){#fight .lostbox:not(.ending) p{font-size:16px;line-height:1.15;margin:0}#fight .lostbox:not(.ending) h3{font-size:21px;margin:0}}
+@media (max-height:380px){#fight .lostbox:not(.ending) p{font-size:16px;line-height:1.15;margin:0}#fight .lostbox:not(.ending) h3{font-size:21px;margin:0}}
 .fishbox .two .wood{white-space:nowrap}@media (max-width:345px){.fishbox .two .wood{font-size:18px;padding-left:2px;padding-right:2px}}
 .wide .cutin .a{background-position:50% 58%}
 .chip.them canvas{filter:drop-shadow(0 0 1px #ffe2bc)}
