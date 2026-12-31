@@ -579,7 +579,7 @@ juni.shy: Don't you *hello* me. Come here.
 ami.cross: What *is* this?
 juni.shy: It's a buckle. It's so that things stay up.
 ami.cross: I take it all back. I *do* hate you.
-: It comes. The overalls go down with a clank. There are shears in the pocket, and a trowel.
+: It comes. The belt goes down with a clank. There are shears in the pouch, and a trowel.
 ami.dry: Were you expecting trouble?
 juni.warm: It was on my doorstep.
 > wait 500

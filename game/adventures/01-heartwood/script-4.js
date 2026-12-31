@@ -263,7 +263,7 @@ ami.soft: There's always another one coming.
 > wait 600
 ami.shock: How did you *know*?
 juni.warm: You told me. You've been telling me for a minute and a half.
-: After that Ami stops trying to be polite with it. She gets both hands in Juni's curls, and her heels against the slates. The overalls go off the edge of the roof, and nobody hears them land.
+: After that Ami stops trying to be polite with it. She gets both hands in Juni's curls, and her heels against the slates. The bodice goes off the edge of the roof, and nobody hears it land.
 ami.soft: You too. I'm not going up there by myself in front of you.
 : There's not much room on a shed roof. There's enough. They lie the whole length of each other, and the tide has to come through both of them now, and it isn't any smaller for being shared.
 : Each one draws back a little further. Each one takes longer to come. The gaps are the worst part. In the gaps they lie quite still, and look at each other, and *wait*.
@@ -438,7 +438,7 @@ ami: Juni.
 juni.shy: Mm?
 ami.shy: It holds one and a *half*.
 > hot
-: It takes four seconds to get out of a pair of overalls, if you don't mind about the buckles.
+: It takes four seconds to get out of a laced bodice, if you don't mind about the laces.
 : It doesn't hold two. It holds one, with the other one in her lap, and the water right up to the brim. They have to sit very still, or it goes over.
 juni.shy: Are you all right there?
 ami.shy: I'm fine. Don't breathe in.
@@ -508,7 +508,7 @@ ami.warm: I've put down my fork, haven't I?
 juni.shy: Where's the next one going?
 ami.soft: Guess.
 : She guesses. She's wrong. She guesses again, a bit hopefully, and she's told that's greedy.
-: The buckles get undone, for the sake of the overalls. It would be a shame to stain them. Ami is very concerned about the overalls. She folds them. She takes the time to *fold* them.
+: The laces get undone, for the sake of the bodice. It would be a shame to stain it. Ami is very concerned about the bodice. She folds it. She takes the time to *fold* it.
 juni.cross: Ami. If you don't leave that laundry alone...
 > wait 500
 : Then she's back, and it's a sticky business. She follows it down between Juni's breasts, and over the soft part of her belly, and she's extremely thorough. Whenever Juni's breath goes in and doesn't come out, she stays there until it does.

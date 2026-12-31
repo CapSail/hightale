@@ -95,7 +95,7 @@ juni.cross: It's been an hour! I was busy shouting!
 > move juni 47 24 run
 > sound faerie 0.4
 > burst juni moon
-: It's not a kind one. It's got teeth in it, and most of the argument. Ami has a brass buckle in each fist. Juni pulls her in by the ribbon and gives as good as she gets. It goes on for a good deal longer than air.
+: It's not a kind one. It's got teeth in it, and most of the argument. Ami has green laces in each fist. Juni pulls her in by the ribbon and gives as good as she gets. It goes on for a good deal longer than air.
 > emote juni heart
 > emote ami anger
 > wait 500
