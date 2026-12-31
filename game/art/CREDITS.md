@@ -1,0 +1,131 @@
+# Scene pictures: where each one came from
+Each was cropped and made smaller; the photographs were also darkened and given a painted finish. CC0: creativecommons.org/publicdomain/zero/1.0. CC-BY 2.0: creativecommons.org/licenses/by/2.0
+
+- s_beetles.webp: "Beetle Carabus gebleri", Aleksey Gnilenkov. CC-BY 2.0. https://www.flickr.com/photos/gnilenkov/4923990350
+- s_bigbear.webp: "Weapons and Physiognomy of the Grizzly Bear", George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872. CC0. https://americanart.si.edu/collections/search/artwork/?id=4450
+- s_bigbranch.webp: "Wooded Landscape with Bridge", Unidentified. CC0. https://americanart.si.edu/collections/search/artwork/?id=25452
+- s_bigcabbage.webp: "Fresh Cabbage at the West Coast Farmers' Market in Corner Brook, Newfoundland", MariyaZ. CC-BY 2.0. https://www.flickr.com/photos/mariyaz/5097445844
+- s_bigleaf.webp: "Smaller Spotted Beach Leaf Edge Caterpillar, study for book Concealing Coloration in the Animal Kingdom", Emma Beach Thayer, born New York City 1849-died Peekskill, NY 1924. CC0. https://americanart.si.edu/collections/search/artwork/?id=23981
+- s_bigtree.webp: "09-15-09-09", Bill Ilott. CC-BY 2.0. https://www.flickr.com/photos/bostonphotosphere/4354239007
+- s_blackpan.webp: "burnt cow", normanack. CC-BY 2.0. https://www.flickr.com/photos/29278394@N00/2678652258
+- s_blackring.webp: "Baumstrunk Tree Stump", Aah-Yeah. CC-BY 2.0. https://www.flickr.com/photos/aah-yeah/5568665098
+- s_blacksap.webp: "Scar", Michael Figiel. CC-BY 2.0. https://www.flickr.com/photos/130870572@N03/19870191011
+- s_blackspring.webp: "The Brook in the Woods", Worthington Whittredge. CC0. https://www.metmuseum.org/art/collection/search/16875
+- s_blight.webp: "Sunflowers", Vincent van Gogh. CC0. https://www.metmuseum.org/art/collection/search/436524
+- s_canal.webp: "River Don from Ball Street Bridge", Sheffield Tiger. CC-BY 2.0. https://www.flickr.com/photos/sheffield_tiger/2871473472
+- s_cat.webp: "Cat portrait 1.jpg", Sheila Sund. CC-BY 2.0. https://www.flickr.com/photos/sheila_sund/15053007858
+- s_causeway.webp: "Moonlight over the Atlantic Kill Devil Hills NCIMG_0479", bobistraveling. CC-BY 2.0. https://www.flickr.com/photos/bobistraveling/5430330301
+- s_charcoal.webp: "Giant fire to go with the giant sofa", Crystal. CC-BY 2.0. https://www.flickr.com/photos/crystalflickr/92198643
+- s_chips.webp: "IMG_2401", Hungry Dudes. CC-BY 2.0. https://www.flickr.com/photos/twohungrydudes/5422194977
+- s_clock.webp: "254", EarlRShumaker. CC-BY 2.0. https://www.flickr.com/photos/64141731@N03/16186658505/
+- s_clocks.webp: "Untitled", тдцюг. CC-BY 2.0. https://www.flickr.com/photos/deadhomme/4939914114
+- s_cow.webp: "Monarch of the Farm", William H. Howe, born Ravenna, OH 1846-died Bronxville, NY 1929. CC0. https://americanart.si.edu/collections/search/artwork/?id=10825
+- s_crescents.webp: "Croissants with excess of sourdough", pallina60 Loon. CC-BY 2.0. https://www.flickr.com/photos/pallina60loon/20065047313
+- s_crocus.webp: "Crocus 4/11/15", diane cordell. CC-BY 2.0. https://www.flickr.com/photos/dmcordell/16903831827/
+- s_cutmark.webp: "2010_1011 - Tree Textures2_4", Ben Hosking. CC-BY 2.0. https://www.flickr.com/photos/benhosking/5162925350
+- s_deadlamp.webp: "Living by the lamp light", Shashank Gupta. CC-BY 2.0. https://www.flickr.com/photos/shashankgupta/4297093949
+- s_dog.webp: "DSC_0466_DxO", Samantha Vaughan. CC-BY 2.0. https://www.flickr.com/photos/66801853@N06/12970590584
+- s_dogbed.webp: "Wryly", slgckgc. CC-BY 2.0. https://www.flickr.com/photos/slgc/5341257634
+- s_dogroad.webp: "2015-05-11_17-32-42", Torsten Behrens. CC-BY 2.0. https://www.flickr.com/photos/torsten-behrens/17660662086
+- s_edge.webp: "sanc0116", NOAA Photo Library. CC-BY 2.0. https://www.flickr.com/photos/noaaphotolib/5078480248
+- s_elmroots.webp: "Burnham Beeches", Thomas Charles Farrer. CC0. https://www.metmuseum.org/art/collection/search/19389
+- s_emptydress.webp: "Viva Vintage - The Del Rio", Wedding Dress Factory Outlet. CC-BY 2.0. https://www.flickr.com/photos/weddingdress-factoryoutlet/12288501314
+- s_emptyplate.webp: "DSC01877.JPG", David Blaine. CC-BY 2.0. https://www.flickr.com/photos/39718079@N00/2947698317/
+- s_emptywood.webp: "Brooding Silence", John F. Carlson, born Kolsebro, Sweden 1874-died New York City 1945. CC0. https://americanart.si.edu/collections/search/artwork/?id=3775
+- s_envelope.webp: "sealed", Justin Henry. CC-BY 2.0. https://www.flickr.com/photos/zappowbang/2048577203
+- s_envelopes.webp: "Pile of invitations", Mary-Lynn. CC-BY 2.0. https://www.flickr.com/photos/mary-lynn/227366742
+- s_fiveflowers.webp: "Untitled", Pete Birkinshaw. CC-BY 2.0. https://www.flickr.com/photos/binaryape/8683088755
+- s_floordog.webp: "Bee", Sean Loyless. CC-BY 2.0. https://www.flickr.com/photos/haggismac/7390310022
+- s_foxrat.webp: "Red Fox Leaving Backyard", slgckgc. CC-BY 2.0. https://www.flickr.com/photos/slgc/5434682052
+- s_frogs.webp: "Le petit peuple de la mare", Denis Bourez. CC-BY 2.0. https://www.flickr.com/photos/denisbourez/19056208852
+- s_gardenhen.webp: "hen", Andy Roberts. CC-BY 2.0. https://www.flickr.com/photos/aroberts/19209545
+- s_gloves.webp: "Gloves", maker not known. CC0. https://www.metmuseum.org/art/collection/search/168617
+- s_goodpie.webp: "Peach Pie", sailn1. CC-BY 2.0. https://www.flickr.com/photos/moondance38/9558970864
+- s_gratin.webp: "Gratin with Sea Bass, Bacon, Potatoes, Capers in Cream Sauce", Naotake Murayama. CC-BY 2.0. https://www.flickr.com/photos/naotakem/3583036074
+- s_hatbox.webp: "Tea caddy (one of a pair)", maker not known. CC0. https://www.metmuseum.org/art/collection/search/205597
+- s_hatch.webp: "Water Meter", Henry Zbyszynski. CC-BY 2.0. https://www.flickr.com/photos/hankzby/4616066689
+- s_henrow.webp: "Bedtime for birds", normanack. CC-BY 2.0. https://www.flickr.com/photos/29278394@N00/16441671106
+- s_hidveg.webp: "Pumpkins", Natalie HG. CC-BY 2.0. https://www.flickr.com/photos/nataliehg/4017868654
+- s_hotpot.webp: "Bogracs Gulyas", Remus Pereni. CC-BY 2.0. https://www.flickr.com/photos/remus/4569964411
+- s_inflower.webp: "like chandeliers", OiMax. CC-BY 2.0. https://www.flickr.com/photos/oimax/8605499236
+- s_jam.webp: "raspberry jam", Kim. CC-BY 2.0. https://www.flickr.com/photos/mommyknows/7552460562
+- s_jars.webp: "Abbaye d'Orval", Caroline Léna Becker. CC-BY 2.0. https://www.flickr.com/photos/27892629@N04/9054220450
+- s_knoteye.webp: "Tree Love-heart ❤", Carl Milner. CC-BY 2.0. https://www.flickr.com/photos/62766743@N07/8440293021
+- s_lace.webp: "Cape", maker not known. CC0. https://www.metmuseum.org/art/collection/search/102627
+- s_lanelamps.webp: "Iruya, y es de noche", Jorge Gobbi. CC-BY 2.0. https://www.flickr.com/photos/morrissey/1992286138
+- s_lanterndance.webp: "wasp lanterns", Adrian Price. CC-BY 2.0. https://www.flickr.com/photos/ninefish/417028505
+- s_lanterns_wood.webp: "Lanterns at Disney California Adventure", Aranami. CC-BY 2.0. https://www.flickr.com/photos/z0/19818826095
+- s_legthread.webp: "Female Golden Silk Spider", Jeff B. CC-BY 2.0. https://www.flickr.com/photos/jeff83180/231421177
+- s_litlamp.webp: "yellow light", Pablo Romeo. CC-BY 2.0. https://www.flickr.com/photos/8724931@N07/3635594471
+- s_littledoor.webp: "Fort du Mont Vaudois", Thomas Bresson. CC-BY 2.0. https://www.flickr.com/photos/computerhotline/4588622642
+- s_littlefire.webp: "Yosemite Barbie", Spoon Monkey. CC-BY 2.0. https://www.flickr.com/photos/spoonmonkey/196176658
+- s_littletree.webp: "The Flowering Orchard", Vincent van Gogh. CC0. https://www.metmuseum.org/art/collection/search/436527
+- s_loaf.webp: "pumpkin whole wheat bread", Crystal. CC-BY 2.0. https://www.flickr.com/photos/crystalflickr/2257571027
+- s_lobster.webp: "Al Fresco", kizzzbeth. CC-BY 2.0. https://www.flickr.com/photos/31403417@N00/5935259345
+- s_lostwolf.webp: "Arctic Wolf", Marke Clinger. CC-BY 2.0. https://www.flickr.com/photos/clinger/2458723977
+- s_lunchbox.webp: "A Basket of Flowers", Jan Brueghel the Younger. CC0. https://www.metmuseum.org/art/collection/search/435814
+- s_mash.webp: "Mashed Potatoes", Upendra Kanda. CC-BY 2.0. https://www.flickr.com/photos/ukanda/2067719501
+- s_masks.webp: "「日光江戸村」 Don't Worry Be Happy", scion_cho. CC-BY 2.0. https://www.flickr.com/photos/scion02b/2604252766
+- s_melon.webp: "Melon découpé", Frédéric BISSON. CC-BY 2.0. https://www.flickr.com/photos/zigazou76/4595692147
+- s_millwheel.webp: "The Old Mill", John Kane, Scottish, born West Calder, Scotland 1860-died Pittsburgh, PA 1934. CC0. https://americanart.si.edu/collections/search/artwork/?id=113101
+- s_mint.webp: "Mint 'Moroccan'", missellyrh. CC-BY 2.0. https://www.flickr.com/photos/missellyrh/8899467384
+- s_moonrise.webp: "Untitled (moon over a harbor, wharf scene with full moon and masts of boats)", Edward Mitchell Bannister, born St. Andrews, New Brunswick, Canada 1828-died Providence, RI 1901. CC0. https://americanart.si.edu/collections/search/artwork/?id=1043
+- s_observatory.webp: "Rothney Astrophysics Observatory", Sabrina Setaro. CC-BY 2.0. https://www.flickr.com/photos/76827729@N08/9198036455
+- s_oldfire.webp: "Camp Fire", Winslow Homer. CC0. https://www.metmuseum.org/art/collection/search/11112
+- s_oldwall.webp: "woodcock trail", Lin Mei. CC-BY 2.0. https://www.flickr.com/photos/leomei/485776800
+- s_onechair.webp: ". I hate this chair.", Scott Ogle. CC-BY 2.0. https://www.flickr.com/photos/scogle/7959138668
+- s_onionpot.webp: "Interior of a Kitchen", Eliphalet Fraser Andrews, born Steubenville, OH 1835-died Washington, DC 1915. CC0. https://americanart.si.edu/collections/search/artwork/?id=421
+- s_onions.webp: "Onion slices and Crushed Garlic on the Cutting Board", Joy Holland. CC-BY 2.0. https://www.flickr.com/photos/43205168@N06/19004061322
+- s_paperdesk.webp: "Books to be returned...", Hash Milhan. CC-BY 2.0. https://www.flickr.com/photos/hashir/936394705
+- s_pearl.webp: "Bracelet", Vinamra Agrawal. CC-BY 2.0. https://www.flickr.com/photos/vinamra/13885696116
+- s_peas.webp: "Peas", A Thomas McPunk. CC-BY 2.0. https://www.flickr.com/photos/126763824@N06/18674529740
+- s_petals.webp: "Falling", Takashi .M. CC-BY 2.0. https://www.flickr.com/photos/93277085@N08/17038540465
+- s_pinecone.webp: "As we light a path for others, we naturally light our own way. - Mary Anne Radmacher", Kate Ter Haar. CC-BY 2.0. https://www.flickr.com/photos/katerha/5161754611
+- s_pinkflower.webp: "Pink blossom", David Flores. CC-BY 2.0. https://www.flickr.com/photos/magdav/4511075095
+- s_plough.webp: "Banana bread", Suzette - www.suzette.nu. CC-BY 2.0. https://www.flickr.com/photos/suzettesuzette/5319955474
+- s_proudhen.webp: "Chicken", Thomas Vlerick. CC-BY 2.0. https://www.flickr.com/photos/jumpv/6042943482
+- s_pumpking.webp: "Pumpkins In Slindon", Jonathan Rolande. CC-BY 2.0. https://www.flickr.com/photos/jonathanrolande/15464010039
+- s_queue.webp: "Notre Dame no. III", Frank Edwin Scott, born Buffalo, NY 1863-died Paris, France 1929. CC0. https://americanart.si.edu/collections/search/artwork/?id=22049
+- s_redhat.webp: "rebord de fenêtre (SAINT-FELIX,46)", jean-louis Zimmermann. CC-BY 2.0. https://www.flickr.com/photos/jeanlouis_zimmermann/224413300
+- s_ridge.webp: "Italian Landscape with Trees (recto)", Friedrich Salathé. CC0. https://www.metmuseum.org/art/collection/search/366224
+- s_ring.webp: "Untitled", Micky Aldridge. CC-BY 2.0. https://www.flickr.com/photos/gsi-r/16497434577
+- s_ringdance.webp: "Almost ran over this little guy today. This #gnome's home will be preserved on #Instagram henceforth! Love #shrooms and their distinctiveness! #nature #mushrooms #white #grass #fungus #trees #park #woods #georgia", Dimplemonkey. CC-BY 2.0. https://www.flickr.com/photos/dimplemonkey/18785339755
+- s_rootstones.webp: "Raices BW Horizontal", Jesús Alenda. CC-BY 2.0. https://www.flickr.com/photos/susoalenda/10679772754
+- s_rootsup.webp: "roots", Matthew Robinson. CC-BY 2.0. https://www.flickr.com/photos/noisecollusion/121708387
+- s_rootwall.webp: "Martinique", Salim Shadid. CC-BY 2.0. https://www.flickr.com/photos/shadid/294564025
+- s_sadwolves.webp: "DSC03827", jay-jerry. CC-BY 2.0. https://www.flickr.com/photos/jayjerry/9504079490
+- s_secondchair.webp: "Life", Bahador. CC-BY 2.0. https://www.flickr.com/photos/bahadorjn/7799189302
+- s_shoes.webp: "Shoes", Vincent van Gogh. CC0. https://www.metmuseum.org/art/collection/search/436533
+- s_shoot.webp: "la rúcula, 15 de febrero, primeros brotes", Olga Berrios. CC-BY 2.0. https://www.flickr.com/photos/ofernandezberrios/5453199378
+- s_showpear.webp: "febmar  133", Brianna Privett. CC-BY 2.0. https://www.flickr.com/photos/briannaorg/2123445123
+- s_slab.webp: "Lemon blueberry buttermilk pie", Fiona Henderson. CC-BY 2.0. https://www.flickr.com/photos/fifikins/5003508193
+- s_slate.webp: "Nedre Enkeltskillingsveita (ca. 1970)", Municipal Archives of Trondheim. CC-BY 2.0. https://www.flickr.com/photos/trondheim_byarkiv/15142848339
+- s_slaw.webp: "Nutrition _ Sterling Test Kitchen _ Braised Cabbage_6556", Sterling College. CC-BY 2.0. https://www.flickr.com/photos/sterlingcollege/21577136634
+- s_soliddark.webp: "Road to the moon", Vasile Cotovanu. CC-BY 2.0. https://www.flickr.com/photos/vasile23/4569882917
+- s_sootbats.webp: "Great Indian Fruit Bat", Bhawani Das. CC0. https://www.metmuseum.org/art/collection/search/456949
+- s_soup.webp: "Alcuni piatti preparati: crema fredda di sedano", fugzu. CC-BY 2.0. https://www.flickr.com/photos/70253321@N00/9276015238
+- s_spoon.webp: "DSC_0123", Adrian Balas. CC-BY 2.0. https://www.flickr.com/photos/adibalas/12286815985
+- s_sprout.webp: "1399 siberian pine sprout", Sami Sieranoja. CC-BY 2.0. https://www.flickr.com/photos/n0rthw1nd/4349266111
+- s_stones.webp: "Beach pebbles", Hitchster. CC-BY 2.0. https://www.flickr.com/photos/hitchster/3503131324
+- s_storm.webp: "Jävligt deppigt väder idag", Johan Larsson. CC-BY 2.0. https://www.flickr.com/photos/johanl/5120436460
+- s_stumps.webp: "Nisqually National Wildlife Refuge", USFWS - Pacific Region. CC-BY 2.0. https://www.flickr.com/photos/usfwspacific/7845562278
+- s_sunrise.webp: "Sunset on the Sea", John Frederick Kensett. CC0. https://www.metmuseum.org/art/collection/search/11325
+- s_supper.webp: "Peasants Dancing and Feasting", David Teniers the Younger. CC0. https://www.metmuseum.org/art/collection/search/437779
+- s_tamboot.webp: "Garden work done", Paul Wilkinson. CC-BY 2.0. https://www.flickr.com/photos/eepaul/14295886547
+- s_tart.webp: "DSC00267", Debs (ò‿ó)♪. CC-BY 2.0. https://www.flickr.com/photos/littledebbie11/2996954619/
+- s_telescope.webp: "Yepun and the Milky Way", European Southern Observatory. CC-BY 2.0. https://www.flickr.com/photos/esoastronomy/18859884758
+- s_thousand.webp: "metal and thread with cha cha's new collection of fall hats", denise carbonell. CC-BY 2.0. https://www.flickr.com/photos/denisecarbonell/2929998460
+- s_threeflowers.webp: "Sticky Cinquefoil", Tom Hilton. CC-BY 2.0. https://www.flickr.com/photos/tomhilton/2710780978
+- s_threelamps.webp: "Fushimi Inari-taisha Shrine, Kyoto", np&djjewell. CC-BY 2.0. https://www.flickr.com/photos/10110263@N03/4610729816
+- s_tools.webp: "IMG_1491", olaszmelo. CC-BY 2.0. https://www.flickr.com/photos/bluetigger/411093099
+- s_treatytin.webp: "Pule Sheep", :mrMark:. CC-BY 2.0. https://www.flickr.com/photos/what_i_see/4531074805
+- s_treelines.webp: "Boston Common, Massachusetts, 2 April 2011", Phillip Capper. CC-BY 2.0. https://www.flickr.com/photos/flissphil/5584703048
+- s_treesturn.webp: "A Pool in the Forest", Benjamin Rutherford Fitz, born New York City 1855-died Peconic, NY 1891. CC0. https://americanart.si.edu/collections/search/artwork/?id=8392
+- s_treewalk.webp: "Road in Etten", Vincent van Gogh. CC0. https://www.metmuseum.org/art/collection/search/459193
+- s_twobears.webp: "Fall in the Foothills", W. Herbert Dunton, born Augusta, ME 1878-died Taos, NM 1936. CC0. https://americanart.si.edu/collections/search/artwork/?id=7628
+- s_upside.webp: "roasted pear creme brulee tart", Stacy Spensley. CC-BY 2.0. https://www.flickr.com/photos/notahipster/4231966561
+- s_whistle.webp: "Alto⁺⁸ folk flute, 3D printed", Paul Harrison. CC-BY 2.0. https://www.flickr.com/photos/pfh/8046675869
+- s_whitemouse.webp: "IMG_1024.CR2", Jonas Carlberg. CC-BY 2.0. https://www.flickr.com/photos/132595454@N05/19240888651
+- s_whitewolf.webp: "Arctic Wolf (Kenai) @ San Diego Zoo - Backstage Pass", Tammy Lo. CC-BY 2.0. https://www.flickr.com/photos/tammylo/8027470695
+- s_wickroom.webp: "Old Woman Cutting Her Nails", Rembrandt (Rembrandt van Rijn). CC0. https://www.metmuseum.org/art/collection/search/437412
+- s_yellowlamp.webp: "Farola@Valderrobres", Jaume Escofet. CC-BY 2.0. https://www.flickr.com/photos/jaumescar/5470264227
