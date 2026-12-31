@@ -496,6 +496,7 @@ ami.warm: I know I can. That's why I won't.
 > fade out 1400
 > unspawn bess ottoline
 > look off
++ > then n_week
 > goto farmhouse 7 8 up dark
 > then n_home
 
@@ -504,7 +505,7 @@ ami.warm: I know I can. That's why I won't.
 > place juni 5 8 right
 > place ami 9 8 left
 > fade in 1200
-: They stay a week on the fell. There's a good deal of washing-up, and a great many casseroles. Ottoline comes down as far as the gate with them.
+: They stay until the end of the week. Ottoline comes down as far as the gate with them.
 : *I shall see her tonight,* she says. *About nine. A little to the left of where she was.* She's got her father's trousers on.
 > wait 900
 > see onemark
