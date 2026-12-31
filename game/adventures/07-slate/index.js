@@ -1,7 +1,7 @@
-import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import { script, addTo } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js';
-for (const s of [a, b, c]) script(s);
+import { FOES, FIGHTS } from './foes.js'; import './maps.js'; import { script, addTo } from '../../engine/story.js'; import a from './script-1.js'; import b from './script-2.js'; import c from './script-3.js'; import d from './script-4.js';
+for (const s of [a, b, c, d]) script(s);
 const S = (c, t, m, x, y) => [c, t, m, x, y];
-addTo('bram2', '', '[n_done !y_start calm] > then y_start'); addTo('evening', '[!home]', '[y_done !ev_floor] > then ev_floor');
+addTo('bram2', '', '[n_done !y_start calm] > then y_start'); addTo('evening', '[!home]', '[y_done !ev_floor] > then ev_floor\n[y_done ev_floor !ev_wood] > then ev_wood');
 addTo('nan1', '', "[y_done !y_s_nan calm] nan: We had a postcard. From a *tree*. It says that it's very well, and how are we.\n[y_done !y_s_nan calm] dorrit: She's written back. It's four pages.\n[y_done !y_s_nan calm] > set y_s_nan\n[y_done !y_s_nan calm] > end");
 addTo('tam3', '', "[y_done !y_s_tam calm] tam: I hear you grew roots.\n[y_done !y_s_tam calm] juni: Only for a bit.\n[y_done !y_s_tam calm] tam: And that you got her out by sitting down. I told Grey. He said that's how he'd have done it.\n[y_done !y_s_tam calm] > set y_s_tam\n[y_done !y_s_tam calm] > end");
 export default { id: 'slate', name: 'The City With No Trees', foes: FOES, fights: FIGHTS, open: { if: 'n_done !y_start', goal: { map: 'orchard', x: 40, y: 23, t: 'Bram has a letter. He is at the orchard gate' } },
