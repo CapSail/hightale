@@ -432,7 +432,7 @@ ami.look: Look at something *next* to it.
 > face nan down
 > face dorrit up
 > wait 1100
-: So sixty-one people, and eleven wolves, and a bear, all get very interested in a tablecloth.
+: So sixty-one people, and sixty wolves, and a bear, all get very interested in a tablecloth.
 > wait 1300
 > lift kit 0
 > look 17 15

@@ -34,7 +34,7 @@ nan: Under the table, dear. It's a long story. It's the same story as last time.
 # sp_dorrit
 dorrit: That bread's too good. People will expect things.
 # sp_wick
-wick: Sixty-one! She only ever got to forty. She'd be *livid*. She'd be going up and down the lane in her slippers, looking for a sixty-second.
+wick: Don't tell me how many it is. Nan's told me three times. My Linnet would be *livid*. She'd be going up and down the lane in her slippers, looking for a sixty-second.
 
 # sp_pella
 [lettersdone] pella: This is Annis! She makes the soap! She's had two loaves! I've been up since three, and I've never been so happy in my life, and I can't feel my arms!

@@ -166,7 +166,7 @@ juni.warm: Have some more. I made too much.
 : Sorrel puts her spoon down.
 juni.worry: What? What did I say?
 ami.soft: That's what your gran used to say. Every night. *I've made too much.*
-sorrel: Every night, for eleven winters. We all knew. You'd see her smoke start at noon.
+sorrel: Every night, for four winters. We all knew. You'd see her smoke start at noon.
 > wait 500
 sorrel: When did she stop doing it?
 > wait 900
@@ -224,12 +224,12 @@ sorrel: *Fairweather*.
 juni.shy: Oh. You don't have to. I'm not...
 tam: That isn't you. That's your gran.
 > wait 1600
-: Nobody helps her with it. She holds it for sixteen years' worth. It cracks in the middle, and she goes back, and does it again properly.
+: Nobody helps her with it. She holds it for twelve years' worth. It cracks in the middle, and she goes back, and does it again properly.
 > wait 1200
 tam: *Now* it's you.
 > sound wolf 0.5
 > shake 0.3
-: Forty people, and eleven wolves, and they've all been wanting to for months.
+: Forty people, and sixty wolves, and they've all been wanting to for months.
 : Juni's never been in the middle of anything that loud. She'd say thank you, if she'd got anything left to say it with.
 > fade out 1200
 > hide sorrel
@@ -269,7 +269,7 @@ ami.grave: I hate that bit.
 : They're moving about, down there. They're being quiet. There's a wolf being told to hush.
 > emote ami sweat
 ami.shock: No. No, no. Not *again*.
-: She doesn't think. She's eleven. She goes straight out of the door, and down the hill, and she runs all the way.
+: She doesn't think. She's fifteen. She goes straight out of the door, and down the hill, and she runs all the way.
 > fade out 700
 > goto acre 24 18 up dark
 > hide juni
@@ -296,7 +296,7 @@ sorrel: Go and get her. We'll wait.
 ami.look: How long?
 sorrel: I don't know. How long does it take?
 > wait 900
-: Ami opens her mouth. There's nothing in it. She's been getting ready to have this row for sixteen years, and there's nobody on the other side.
+: Ami opens her mouth. There's nothing in it. She's been getting ready to have this row for twelve years, and there's nobody on the other side.
 sorrel: I should have said that the last time. You were hopping from one foot to the other, just like that. I've thought about it a good deal.
 + [u_night] sorrel: We knew how to do it, too. We sat by a wall for you once. Three nights.
 > wait 1000
@@ -309,7 +309,7 @@ ami.shy: *Why?*
 juni.warm: It's four in the morning, love. I know what day it is.
 > anim ami emote 5
 > wait 700
-: So they do it properly. It's number four. *Nobody goes home without saying.* There are forty of them, and eleven wolves, and everybody gets a turn. It takes until noon. Some of them go round twice.
+: So they do it properly. It's number four. *Nobody goes home without saying.* There are forty of them, and sixty wolves, and everybody gets a turn. It takes until noon. Some of them go round twice.
 > fade out 900
 > unset snownight
 > place juni 23 16 up
