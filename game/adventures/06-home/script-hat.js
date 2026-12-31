@@ -6,6 +6,7 @@ export default String.raw`
 > place ami 4 9 up
 > face hesper down
 > title Mondays Are Dead | The Slow Goose
+> look 5 7
 : There's nobody in. The fire's low. Hesper's polishing a glass that's been clean since breakfast.
 ami.look: It's Monday.
 hesper: Is it?
@@ -88,6 +89,7 @@ dorrit: The coach goes at ten.
 : Hesper puts on her hat.
 > fade out 1200
 > unspawn dorrit
+> look off
 > then he_1
 
 # he_1
@@ -112,7 +114,7 @@ ami.soft: Come and see what it's doing.
 > move juni 20 24 slow and
 > move ami 23 24 slow and
 > move hesper 21.5 24 slow
-> look 22 27
+> look 22 25
 : They take an elbow each. It's all downhill. The path gets soft under her boots, and then it isn't a path.
 > wait 700
 ami.soft: Now.
@@ -153,6 +155,7 @@ merrow: So I've been looking out on all of them.
 hesper: I'm *late*.
 merrow: No, no. It's still Monday.
 > wait 1300
+> look 22 26
 > move hesper 22 28
 > move hesper 22 29
 > move merrow 24 26
@@ -166,6 +169,7 @@ hesper: What do you do all day?
 merrow: I go in and out, mostly.
 hesper: That's what I do.
 > wait 1100
+> look 22 27
 > move juni 19 25
 > move ami 20 25
 > face juni right
@@ -194,6 +198,7 @@ ami.shy: I had to get mine off a tree.
 > place ami 4 9 up
 > face hesper down
 > title Tuesday | The Slow Goose
+> look 5 7
 > wait 400
 > fade in 1000
 : The hat's back on its hook. It's gone a funny shape. It's dripping on the barrels.
@@ -218,6 +223,7 @@ juni.warm: *Hesper*.
 hesper: It's only a *bucket*.
 > wait 900
 : She wipes down the bar. She does it all the way to the end, and round the bucket, and she's humming. It goes in, and it goes out.
+> look off
 > heartseed
 > give cider 2
 > set he_done
