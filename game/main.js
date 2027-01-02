@@ -82,13 +82,20 @@ function copies(t) {
 }
 async function credits() { const b = page('Credits'); b.innerHTML += '<div class="paper pg" id="cr"><p>Loading.</p></div>'; const t = await fetch('CREDITS.md').then((r) => r.text()).catch(() => ''); $('#cr').innerHTML = t.split('\n').map((l) => (l.startsWith('# ') ? `<h3>${esc(l.slice(2))}</h3>` : l.trim() ? `<p>${esc(l)}</p>` : '')).join(''); }
 async function ride(w) { W.busy = true; snd('faerie', 0.5); await fade(true); enter(w.map, w.x, w.y, 2); goal(); await fade(false); W.busy = false; first(); }
-async function travel() { if (!G.flags.ways) return; const S = Home.sheet('Rootways', 'Lay a hand on the bark and think of somewhere.'); W.busy = true; $('.pts', S.s).remove(); for (const w of WAYS()) { if (!G.seen[w.map] || !ok(w.if)) continue; Home.row(S.body, w.icon, w.name, w.note, W.m.id === w.map ? 'Here' : 'Go', () => { S.s.remove(); ride(w); }, W.m.id === w.map); } S.closed.then(() => (W.busy = false)); }
+async function travel() { if (!G.flags.ways) return; let to = null; const S = Home.sheet('Rootways', 'Lay a hand on the bark and think of somewhere.'); W.busy = true; $('.pts', S.s).remove(); for (const w of WAYS()) { if (!G.seen[w.map] || !ok(w.if)) continue; Home.row(S.body, w.icon, w.name, w.note, W.m.id === w.map ? 'Here' : 'Go', () => { to = w; S.close(); }, W.m.id === w.map); } await S.closed; W.busy = false; if (to) setTimeout(() => ride(to)); /* after whoever opened this has let go */ }
 // ---------- the phone's Back ----------
 // Back, or Esc, shuts whatever is open on top, one thing at a time. With nothing open it leaves the game, as ever
 const lid = () => { const last = (q) => [...document.querySelectorAll(q)].pop(), s = last('.sheet'); return $('.shut') || last('.levelbox button') || (s ? $('.x', s) : $('.fishbox .stopb') || $('#fight .foot .back')); }, backed = () => { const b = lid(); if (b && !b.hidden) b.click(); };
-let closer = null, kept = false; const mind = () => { const up = !!lid(); if ('CloseWatcher' in window) { if (up && !closer) { closer = new CloseWatcher(); closer.onclose = () => { closer = null; backed(); mind(); }; } else if (!up && closer) { closer.destroy(); closer = null; } } else if (up && !kept) { kept = true; history.pushState({ lid: 1 }, ''); } };
+const born = new WeakMap(); let closer = null, kept = false; const mind = () => { const up = !!lid(); if ('CloseWatcher' in window) { if (up && !closer) { closer = new CloseWatcher(); closer.onclose = () => { closer = null; backed(); mind(); }; } else if (!up && closer) { closer.destroy(); closer = null; } } else if (up && !kept) { kept = true; history.pushState({ lid: 1 }, ''); } };
 if (!('CloseWatcher' in window)) { addEventListener('popstate', () => { if (!kept) return; kept = false; backed(); mind(); }); addEventListener('keydown', (e) => { if (e.key === 'Escape') backed(); }); }
-{ const o = new MutationObserver(mind); for (const q of [document.body, $('#ui'), $('#title')]) o.observe(q, { childList: true }); o.observe($('#fight'), { childList: true, subtree: true }); }
+{ const o = new MutationObserver((l) => { const now = performance.now(); for (const m of l) for (const n of m.addedNodes) if (n.matches?.('.sheet,.levelbox,.lostbox')) born.set(n, now); mind(); }); for (const q of [document.body, $('#ui'), $('#title')]) o.observe(q, { childList: true }); o.observe($('#fight'), { childList: true, subtree: true }); }
+// ---------- one tap, one thing ----------
+// The world answers as the finger lifts, and the browser sends its click just after, to whatever is there by then. A page that had only just opened could be shut, or something on it pressed, by the same tap that opened it.
+// So a tap can only press what was already there when the finger came down, and a page that has just opened is deaf for a moment, in case of a double tap
+let there = null, under = null; const PRESS = 'button,.sheet,.levelbox,.lostbox,.fishbox,#talk';
+addEventListener('pointerdown', (e) => { if (!e.isPrimary) return; under = e.target; there = new Set([...document.querySelectorAll(PRESS)].filter((b) => b.getClientRects().length)); }, true);
+addEventListener('click', (e) => { const was = there, from = under; there = under = null; if (!e.isTrusted || !e.detail || !was) return; const b = e.target.closest?.(PRESS), p = b?.closest('.sheet,.levelbox,.lostbox'); if (!b) return;
+  const redrawn = from && !from.isConnected && from.closest('button')?.textContent === b.textContent, early = p && performance.now() - (born.get(p) ?? -1e9) < 260; if ((was.has(b) || redrawn) && !early) return; e.stopPropagation(); e.preventDefault(); }, true);
 Pad.setup({ back: backed });
 // ---------- small company ----------
 // leave them standing a while and they find something to do about it
